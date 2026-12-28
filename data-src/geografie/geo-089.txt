@@ -1,0 +1,42 @@
+@id geo-089
+@text Nenne eine US-Stadt mit über 500.000 Einwohnern
+@typ geschlossen
+
+1 New York
+1 Los Angeles
+1 Chicago
+1 Houston
+2 Philadelphia
+2 Phoenix
+2 San Antonio
+2 San Diego
+2 Dallas
+2 San Francisco
+2 Seattle
+2 Washington = Washington D.C.
+2 Boston
+2 Las Vegas
+2 Detroit
+2 Denver
+2 Austin
+2 Nashville
+2 Memphis
+2 Atlanta
+3 Jacksonville
+3 San José
+3 Fort Worth
+3 Columbus
+3 Charlotte
+3 Indianapolis
+3 Oklahoma City
+3 El Paso
+3 Portland
+3 Louisville
+3 Baltimore
+3 Milwaukee
+3 Albuquerque
+3 Tucson
+3 Fresno
+3 Sacramento
+3 Mesa
+3 Kansas City

@@ -1,0 +1,42 @@
+@id wis-022
+@text Nenne ein Werk von Johann Wolfgang von Goethe
+@typ geschlossen
+
+1 Faust
+1 Die Leiden des jungen Werther = Werther
+2 Der Erlkönig
+2 Der Zauberlehrling
+2 Prometheus
+2 Iphigenie auf Tauris = Iphigenie
+2 Götz von Berlichingen
+2 Wilhelm Meisters Lehrjahre = Wilhelm Meister
+2 Die Wahlverwandtschaften
+2 Italienische Reise
+2 Faust II = Faust. Der Tragödie zweiter Teil
+2 Egmont
+2 Torquato Tasso
+2 Heidenröslein
+2 Gefunden
+2 Wandrers Nachtlied
+3 Dichtung und Wahrheit
+3 Der Fischer
+3 Ganymed
+3 Mailied
+3 Willkommen und Abschied
+3 Clavigo
+3 Stella
+3 Reineke Fuchs
+3 Hermann und Dorothea
+3 West-östlicher Divan
+3 Zur Farbenlehre = Farbenlehre
+3 Römische Elegien
+3 Novelle
+3 Urfaust
+3 Der Gott und die Bajadere
+3 Der Schatzgräber
+3 Das Göttliche
+3 Der König in Thule
+3 An den Mond
+3 Gesang der Geister über den Wassern
+3 Die Metamorphose der Pflanzen
+3 Xenien

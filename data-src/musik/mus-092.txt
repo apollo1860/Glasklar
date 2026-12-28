@@ -1,0 +1,94 @@
+@id mus-092
+@text Nenne ein Musikgenre
+@typ geschlossen
+
+1 Pop
+1 Rock
+1 Hip-Hop
+1 Techno
+1 Schlager
+2 Rap
+2 Jazz
+2 Klassik
+2 Metal = Heavy Metal
+2 Punk
+2 Reggae
+2 Country
+2 Blues
+2 Soul
+2 Funk
+2 House
+2 R&B = RnB; Rhythm and Blues
+2 Electro = Elektro; EDM
+2 Volksmusik
+2 Indie
+2 Disco
+2 Trap
+2 Reggaeton
+2 Hardstyle
+2 Drum and Bass = Drum ’n’ Bass
+2 Grunge
+2 Gospel
+2 K-Pop
+2 Latin
+2 Rock ’n’ Roll = Rock and Roll
+3 Dubstep
+3 Trance
+3 Ska
+3 Swing
+3 Salsa
+3 Tango
+3 Samba
+3 Bossa Nova
+3 Flamenco
+3 Folk
+3 Bluegrass
+3 Emo
+3 Hardcore
+3 Hardrock
+3 Deutschrap
+3 Gangsta-Rap
+3 Afrobeat
+3 Dancehall
+3 Synthpop
+3 New Wave
+3 Neue Deutsche Welle = NDW
+3 Krautrock
+3 Progressive Rock = Prog
+3 Psychedelic Rock
+3 Britpop
+3 Alternative
+3 Lo-Fi
+3 Ambient
+3 Minimal
+3 Acid House
+3 Deep House
+3 Tech House
+3 Big Room
+3 Eurodance
+3 Italo Disco
+3 Oper
+3 Musical
+3 Chanson
+3 Fado
+3 Polka
+3 Marschmusik
+3 A cappella
+3 Death Metal
+3 Black Metal
+3 Thrash Metal
+3 Nu Metal
+3 Metalcore
+3 Garage Rock
+3 Surf Rock
+3 Rockabilly
+3 Motown
+3 Shoegaze
+3 Drill
+3 Grime
+3 Ballermann = Ballermann-Musik; Partyschlager
+3 Apres-Ski
+3 Gabber
+3 Jungle
+3 UK Garage
+3 Electro Swing

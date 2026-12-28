@@ -1,0 +1,45 @@
+@id wor-061
+@text Nenne einen sauberen Reim auf „Haus“
+@typ geschlossen
+
+1 Maus
+1 raus
+2 aus
+2 Laus
+2 Schmaus
+2 Graus
+2 Strauß
+2 Klaus
+2 Braus
+2 Applaus
+2 heraus
+2 hinaus
+2 voraus
+2 daraus
+2 durchaus
+2 kraus
+2 Saus
+2 Flaus
+2 Fledermaus
+2 Rathaus
+2 Krankenhaus
+2 Hochhaus
+2 Gotteshaus
+2 Schneckenhaus
+2 Feldmaus
+3 Spitzmaus
+3 Computermaus
+3 Kopflaus
+3 Blattlaus
+3 Ohrenschmaus
+3 Gaumenschmaus
+3 Blumenstrauß
+3 Nikolaus
+3 Santa Claus
+3 tagaus
+3 jahraus
+3 geradeaus
+3 überaus
+3 Garaus
+3 Kehraus
+3 Saus und Braus

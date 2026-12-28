@@ -1,0 +1,42 @@
+@id mus-086
+@text Nenne einen Song der Bee Gees
+@typ geschlossen
+
+1 Stayin’ Alive = Staying Alive
+1 How Deep Is Your Love
+2 Night Fever
+2 Tragedy
+2 You Should Be Dancing
+2 Massachusetts
+2 How Can You Mend a Broken Heart
+2 To Love Somebody
+2 Words
+2 Jive Talkin’
+2 More Than a Woman
+2 You Win Again
+2 Too Much Heaven
+2 I Started a Joke
+2 Nights on Broadway
+3 New York Mining Disaster 1941
+3 Holiday
+3 I’ve Gotta Get a Message to You
+3 World
+3 Lonely Days
+3 Run to Me
+3 Love So Right
+3 Fanny (Be Tender with My Love) = Fanny
+3 Love You Inside Out
+3 One
+3 Alone
+3 For Whom the Bell Tolls
+3 Still Waters (Run Deep) = Still Waters
+3 This Is Where I Came In
+3 Spicks and Specks
+3 Islands in the Stream
+3 Emotion
+3 Grease
+3 Guilty
+3 Heartbreaker
+3 Chain Reaction
+3 Woman in Love
+3 Immortality

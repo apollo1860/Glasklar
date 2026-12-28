@@ -1,0 +1,96 @@
+@id all-040
+@text Nenne einen Gegenstand aus der Küche
+@typ geschlossen
+
+1 Messer
+1 Gabel
+1 Löffel
+1 Topf
+1 Pfanne
+2 Schneidebrett
+2 Schneebesen
+2 Kochlöffel
+2 Pfannenwender
+2 Schöpfkelle = Kelle
+2 Sieb = Nudelsieb
+2 Reibe
+2 Dosenöffner
+2 Flaschenöffner
+2 Korkenzieher
+2 Knoblauchpresse
+2 Sparschäler
+2 Nudelholz = Teigrolle
+2 Teller
+2 Tasse
+2 Glas
+2 Schüssel
+2 Mixer = Standmixer
+2 Pürierstab = Stabmixer
+2 Toaster
+2 Wasserkocher
+2 Kaffeemaschine
+2 Mikrowelle
+2 Herd
+2 Backofen = Ofen
+3 Kühlschrank
+3 Gefrierschrank = Gefriertruhe
+3 Spülmaschine = Geschirrspüler
+3 Spüle = Spülbecken
+3 Backblech
+3 Auflaufform
+3 Kuchenform = Springform
+3 Messbecher
+3 Küchenwaage = Waage
+3 Eieruhr = Küchentimer
+3 Topflappen = Ofenhandschuh
+3 Geschirrtuch = Trockentuch
+3 Schwamm = Spülschwamm
+3 Mülleimer
+3 Zange = Grillzange; Küchenzange
+3 Salzstreuer = Pfefferstreuer
+3 Pfeffermühle
+3 Brotkasten
+3 Brotmesser
+3 Thermomix
+3 Airfryer = Heißluftfritteuse
+3 Wok
+3 Schnellkochtopf
+3 Fritteuse
+3 Waffeleisen
+3 Sandwichmaker
+3 Eierkocher
+3 Küchenmaschine
+3 Handrührgerät = Handmixer
+3 Frischhaltefolie
+3 Alufolie
+3 Backpapier
+3 Tupperdose = Tupper; Frischhaltedose
+3 Mörser
+3 Trichter
+3 Salatschleuder
+3 Spätzlepresse = Spätzlehobel
+3 Kartoffelstampfer
+3 Zitruspresse = Zitronenpresse
+3 Teigschaber
+3 Pinsel = Backpinsel
+3 Spritzbeutel
+3 Ausstechform
+3 Eisportionierer
+3 Pizzaschneider
+3 Gemüsehobel = Mandoline
+3 Nussknacker
+3 Apfelentkerner
+3 Eiswürfelform
+3 Kaffeemühle
+3 French Press
+3 Espressokocher
+3 Milchaufschäumer
+3 Fleischklopfer
+3 Fleischwolf
+3 Dampfgarer
+3 Reiskocher
+3 Raclette
+3 Fondue
+3 Kochbuch
+3 Untersetzer
+3 Serviette

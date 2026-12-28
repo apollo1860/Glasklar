@@ -1,0 +1,82 @@
+@id mar-061
+@text Nenne eine Fahrradmarke
+@typ geschlossen
+
+1 Cube
+1 Canyon
+2 Specialized
+2 Trek
+2 Giant
+2 Scott
+2 Bulls
+2 KTM
+2 Ghost
+2 Haibike
+2 Gazelle
+2 Kalkhoff
+2 Riese & Müller = Riese und Müller
+2 Stevens
+2 Focus
+2 Rose
+2 Radon
+2 Merida
+2 Bianchi
+2 Cannondale
+2 Pinarello
+2 Santa Cruz
+2 Orbea
+2 Diamant
+2 Hercules
+2 Pegasus
+2 Kettler
+2 VanMoof
+2 Brompton
+2 BMC
+3 Colnago
+3 Cervélo
+3 Lapierre
+3 Fuji
+3 Felt
+3 Kona
+3 YT Industries = YT
+3 Commencal
+3 Rocky Mountain
+3 Yeti
+3 Pivot
+3 Liv
+3 Look
+3 Wilier
+3 De Rosa
+3 Ridley
+3 Factor
+3 Rotwild
+3 Simplon
+3 Corratec
+3 Centurion
+3 Conway
+3 Fischer
+3 Prophete
+3 Zündapp
+3 Puky
+3 Woom
+3 Early Rider
+3 Babboe
+3 Urban Arrow
+3 Tern
+3 Moustache
+3 Flyer
+3 Velo de Ville
+3 Schindelhauer
+3 Fixie Inc.
+3 Raleigh
+3 Batavus
+3 Sparta
+3 Cortina
+3 Victoria
+3 Rixe
+3 Winora
+3 Staiger
+3 Kreidler
+3 Peugeot
+3 Decathlon = Btwin; Rockrider
+3 Bergamont

@@ -1,0 +1,63 @@
+@id ess-049
+@text Nenne eine Soße oder einen Dip
+@typ geschlossen
+
+1 Ketchup
+1 Mayonnaise = Mayo
+1 Senf
+2 Barbecue-Sauce = BBQ-Soße; BBQ
+2 Currysauce = Currysoße
+2 Knoblauchsauce = Knoblauchsoße
+2 Aioli
+2 Tzatziki
+2 Hollandaise = Sauce Hollandaise
+2 Bolognese
+2 Pesto
+2 Sojasauce = Sojasoße
+2 Sweet Chili = Süß-sauer; Sweet and Sour
+2 Guacamole
+2 Salsa
+2 Remoulade
+2 Cocktailsauce
+2 Bratensoße = Bratensauce; Jus
+2 Béchamel
+2 Ranch
+2 Burgersauce
+2 Samurai-Sauce = Samurai
+2 Sriracha
+2 Tabasco
+2 Hummus
+2 Hot Sauce = Chilisoße
+2 Teriyaki
+2 Pommes-Soße = Pommessauce
+3 Frankfurter Grüne Soße = Grüne Soße
+3 Sauce Tartare = Tartar
+3 Worcestershire = Worcestersauce
+3 Chimichurri
+3 Carbonara
+3 Napoli = Tomatensoße
+3 Rahmsoße = Sahnesoße
+3 Pfeffersoße = Pfeffersauce
+3 Champignonsoße = Pilzsoße
+3 Käsesoße = Käsesauce
+3 Joghurtsoße = Joghurt-Dip
+3 Andalouse
+3 Honig-Senf
+3 Hoisin
+3 Austernsauce
+3 Fischsauce
+3 Erdnusssauce = Satay
+3 Mojo
+3 Sauce Béarnaise = Bearnaise
+3 Vinaigrette
+3 Baba Ganoush
+3 Harissa
+3 Ajvar
+3 Tahin
+3 Gravy
+3 Brown Sauce
+3 Salsa Verde
+3 Kräuterbutter
+3 Sour Cream = Sauerrahm-Dip
+3 Zigeunersauce = Paprikasoße
+3 Mango-Chutney = Chutney

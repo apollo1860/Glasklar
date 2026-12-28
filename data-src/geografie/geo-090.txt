@@ -1,0 +1,40 @@
+@id geo-090
+@text Nenne eine Stadt in den Niederlanden mit mindestens 100.000 Einwohnern
+@typ geschlossen
+
+1 Amsterdam
+1 Rotterdam
+2 Den Haag
+2 Utrecht
+2 Eindhoven
+2 Groningen
+2 Maastricht
+2 Nijmegen
+2 Arnheim = Arnhem
+2 Haarlem
+2 Tilburg
+2 Breda
+2 Enschede
+2 Leiden
+2 Zwolle
+3 Almere
+3 Apeldoorn
+3 Amersfoort
+3 ’s-Hertogenbosch = Den Bosch; Hertogenbosch
+3 Zaanstad
+3 Haarlemmermeer
+3 Dordrecht
+3 Zoetermeer
+3 Delft
+3 Alkmaar
+3 Emmen
+3 Venlo
+3 Leeuwarden
+3 Westland
+3 Deventer
+3 Helmond
+3 Hilversum
+3 Oss
+3 Sittard-Geleen = Sittard
+3 Ede
+3 Amstelveen

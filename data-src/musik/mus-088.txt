@@ -1,0 +1,41 @@
+@id mus-088
+@text Nenne einen Song von Prince
+@typ geschlossen
+
+1 Purple Rain
+1 Kiss
+2 When Doves Cry
+2 1999
+2 Little Red Corvette
+2 Let’s Go Crazy
+2 Raspberry Beret
+2 Nothing Compares 2 U
+2 Cream
+2 Diamonds and Pearls
+2 Sign o’ the Times
+2 The Most Beautiful Girl in the World
+2 Batdance
+2 I Wanna Be Your Lover
+2 U Got the Look
+3 Gett Off
+3 Alphabet St.
+3 Controversy
+3 I Would Die 4 U
+3 Take Me with U
+3 Pop Life
+3 Sometimes It Snows in April
+3 Thieves in the Temple
+3 7
+3 My Name Is Prince
+3 Musicology
+3 Black Sweat
+3 The Beautiful Ones
+3 Darling Nikki
+3 Erotic City
+3 Mountains
+3 Manic Monday
+3 I Feel for You
+3 Partyman
+3 If I Was Your Girlfriend
+3 Head
+3 Dirty Mind

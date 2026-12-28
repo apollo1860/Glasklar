@@ -1,0 +1,54 @@
+@id fil-060
+@text Nenne eine Gewinnerin des Oscars als „Beste Hauptdarstellerin“ (nur Nachname)
+@typ geschlossen
+
+1 Streep = Meryl Streep
+1 Roberts = Julia Roberts
+2 Kidman = Nicole Kidman
+2 Theron = Charlize Theron
+2 Portman = Natalie Portman
+2 Lawrence = Jennifer Lawrence
+2 Stone = Emma Stone
+2 Bullock = Sandra Bullock
+2 Blanchett = Cate Blanchett
+2 Winslet = Kate Winslet
+2 Berry = Halle Berry
+2 Swank = Hilary Swank
+2 Zellweger = Renée Zellweger
+2 Moore = Julianne Moore
+2 Hepburn = Katharine Hepburn; Audrey Hepburn
+2 Taylor = Elizabeth Taylor
+2 Foster = Jodie Foster
+2 Paltrow = Gwyneth Paltrow
+2 Larson = Brie Larson
+2 McDormand = Frances McDormand
+3 Witherspoon = Reese Witherspoon
+3 Cotillard = Marion Cotillard
+3 Mirren = Helen Mirren
+3 Colman = Olivia Colman
+3 Chastain = Jessica Chastain
+3 Yeoh = Michelle Yeoh
+3 Madison = Mikey Madison
+3 Bates = Kathy Bates
+3 Sarandon = Susan Sarandon
+3 Hunter = Holly Hunter
+3 Thompson = Emma Thompson
+3 Fonda = Jane Fonda
+3 Keaton = Diane Keaton
+3 Field = Sally Field
+3 Lange = Jessica Lange
+3 Cher
+3 Bergman = Ingrid Bergman
+3 Leigh = Vivien Leigh
+3 Andrews = Julie Andrews
+3 Loren = Sophia Loren
+3 Kelly = Grace Kelly
+3 Minnelli = Liza Minnelli
+3 Davis = Bette Davis
+3 Crawford = Joan Crawford
+3 Spacek = Sissy Spacek
+3 Tandy = Jessica Tandy
+3 Matlin = Marlee Matlin
+3 Hayward = Susan Hayward
+3 Rainer = Luise Rainer
+3 Buckley = Jessie Buckley

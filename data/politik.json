@@ -3987,5 +3987,1723 @@
     "tier": 4
    }
   ]
+ },
+ {
+  "id": "pol-009",
+  "text": "Nenne einen deutschen Bundesminister oder eine Bundesministerin seit 2005 (inkl. Kanzleramt)",
+  "kategorie": "politik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "pol-009-a0001",
+    "text": "Olaf Scholz",
+    "aliases": [
+     "Scholz"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "pol-009-a0002",
+    "text": "Karl Lauterbach",
+    "aliases": [
+     "Lauterbach"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "pol-009-a0003",
+    "text": "Christian Lindner",
+    "aliases": [
+     "Lindner"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "pol-009-a0004",
+    "text": "Annalena Baerbock",
+    "aliases": [
+     "Baerbock"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "pol-009-a0005",
+    "text": "Robert Habeck",
+    "aliases": [
+     "Habeck"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "pol-009-a0006",
+    "text": "Boris Pistorius",
+    "aliases": [
+     "Pistorius"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0007",
+    "text": "Nancy Faeser",
+    "aliases": [
+     "Faeser"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0008",
+    "text": "Jens Spahn",
+    "aliases": [
+     "Spahn"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0009",
+    "text": "Horst Seehofer",
+    "aliases": [
+     "Seehofer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0010",
+    "text": "Ursula von der Leyen",
+    "aliases": [
+     "von der Leyen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0011",
+    "text": "Wolfgang Schäuble",
+    "aliases": [
+     "Schäuble"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0012",
+    "text": "Peter Altmaier",
+    "aliases": [
+     "Altmaier"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0013",
+    "text": "Andreas Scheuer",
+    "aliases": [
+     "Scheuer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0014",
+    "text": "Heiko Maas",
+    "aliases": [
+     "Maas"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0015",
+    "text": "Sigmar Gabriel",
+    "aliases": [
+     "Gabriel"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0016",
+    "text": "Frank-Walter Steinmeier",
+    "aliases": [
+     "Steinmeier"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0017",
+    "text": "Guido Westerwelle",
+    "aliases": [
+     "Westerwelle"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0018",
+    "text": "Karl-Theodor zu Guttenberg",
+    "aliases": [
+     "Guttenberg"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0019",
+    "text": "Thomas de Maizière",
+    "aliases": [
+     "de Maizière"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0020",
+    "text": "Volker Wissing",
+    "aliases": [
+     "Wissing"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0021",
+    "text": "Hubertus Heil",
+    "aliases": [
+     "Heil"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0022",
+    "text": "Cem Özdemir",
+    "aliases": [
+     "Özdemir"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0023",
+    "text": "Marco Buschmann",
+    "aliases": [
+     "Buschmann"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0024",
+    "text": "Christine Lambrecht",
+    "aliases": [
+     "Lambrecht"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0025",
+    "text": "Svenja Schulze",
+    "aliases": [
+     "Schulze"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0026",
+    "text": "Steffi Lemke",
+    "aliases": [
+     "Lemke"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0027",
+    "text": "Lars Klingbeil",
+    "aliases": [
+     "Klingbeil"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0028",
+    "text": "Alexander Dobrindt",
+    "aliases": [
+     "Dobrindt"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0029",
+    "text": "Johann Wadephul",
+    "aliases": [
+     "Wadephul"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0030",
+    "text": "Katherina Reiche",
+    "aliases": [
+     "Reiche"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0031",
+    "text": "Bärbel Bas",
+    "aliases": [
+     "Bas"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0032",
+    "text": "Dorothee Bär",
+    "aliases": [
+     "Bär"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0033",
+    "text": "Karin Prien",
+    "aliases": [
+     "Prien"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0034",
+    "text": "Julia Klöckner",
+    "aliases": [
+     "Klöckner"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0035",
+    "text": "Peer Steinbrück",
+    "aliases": [
+     "Steinbrück"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0036",
+    "text": "Franziska Giffey",
+    "aliases": [
+     "Giffey"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0037",
+    "text": "Anja Karliczek",
+    "aliases": [
+     "Karliczek"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0038",
+    "text": "Annette Schavan",
+    "aliases": [
+     "Schavan"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0039",
+    "text": "Philipp Rösler",
+    "aliases": [
+     "Rösler"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0040",
+    "text": "Rainer Brüderle",
+    "aliases": [
+     "Brüderle"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0041",
+    "text": "Dirk Niebel",
+    "aliases": [
+     "Niebel"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0042",
+    "text": "Hermann Gröhe",
+    "aliases": [
+     "Gröhe"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0043",
+    "text": "Gerd Müller",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0044",
+    "text": "Bettina Stark-Watzinger",
+    "aliases": [
+     "Stark-Watzinger"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0045",
+    "text": "Klara Geywitz",
+    "aliases": [
+     "Geywitz"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0046",
+    "text": "Lisa Paus",
+    "aliases": [
+     "Paus"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0047",
+    "text": "Wolfgang Schmidt",
+    "aliases": [
+     "Schmidt"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-009-a0048",
+    "text": "Nina Warken",
+    "aliases": [
+     "Warken"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0049",
+    "text": "Stefanie Hubig",
+    "aliases": [
+     "Hubig"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0050",
+    "text": "Patrick Schnieder",
+    "aliases": [
+     "Schnieder"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0051",
+    "text": "Carsten Schneider",
+    "aliases": [
+     "Schneider"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0052",
+    "text": "Alois Rainer",
+    "aliases": [
+     "Rainer"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0053",
+    "text": "Karsten Wildberger",
+    "aliases": [
+     "Wildberger"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0054",
+    "text": "Reem Alabali-Radovan",
+    "aliases": [
+     "Alabali-Radovan"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0055",
+    "text": "Verena Hubertz",
+    "aliases": [
+     "Hubertz"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0056",
+    "text": "Thorsten Frei",
+    "aliases": [
+     "Frei"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0057",
+    "text": "Brigitte Zypries",
+    "aliases": [
+     "Zypries"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0058",
+    "text": "Ulla Schmidt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0059",
+    "text": "Franz Müntefering",
+    "aliases": [
+     "Müntefering"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0060",
+    "text": "Michael Glos",
+    "aliases": [
+     "Glos"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0061",
+    "text": "Ilse Aigner",
+    "aliases": [
+     "Aigner"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0062",
+    "text": "Wolfgang Tiefensee",
+    "aliases": [
+     "Tiefensee"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0063",
+    "text": "Peter Ramsauer",
+    "aliases": [
+     "Ramsauer"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0064",
+    "text": "Hans-Peter Friedrich",
+    "aliases": [
+     "Friedrich"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0065",
+    "text": "Sabine Leutheusser-Schnarrenberger",
+    "aliases": [
+     "Leutheusser-Schnarrenberger"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0066",
+    "text": "Kristina Schröder",
+    "aliases": [
+     "Schröder"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0067",
+    "text": "Manuela Schwesig",
+    "aliases": [
+     "Schwesig"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0068",
+    "text": "Andrea Nahles",
+    "aliases": [
+     "Nahles"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0069",
+    "text": "Barbara Hendricks",
+    "aliases": [
+     "Hendricks"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0070",
+    "text": "Katarina Barley",
+    "aliases": [
+     "Barley"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0071",
+    "text": "Helge Braun",
+    "aliases": [
+     "Braun"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0072",
+    "text": "Ronald Pofalla",
+    "aliases": [
+     "Pofalla"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0073",
+    "text": "Norbert Röttgen",
+    "aliases": [
+     "Röttgen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0074",
+    "text": "Daniel Bahr",
+    "aliases": [
+     "Bahr"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0075",
+    "text": "Johanna Wanka",
+    "aliases": [
+     "Wanka"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0076",
+    "text": "Jörg Kukies",
+    "aliases": [
+     "Kukies"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0077",
+    "text": "Hans Eichel",
+    "aliases": [
+     "Eichel"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0078",
+    "text": "Otto Schily",
+    "aliases": [
+     "Schily"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0079",
+    "text": "Joschka Fischer",
+    "aliases": [
+     "Fischer"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0080",
+    "text": "Renate Künast",
+    "aliases": [
+     "Künast"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0081",
+    "text": "Jürgen Trittin",
+    "aliases": [
+     "Trittin"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0082",
+    "text": "Edelgard Bulmahn",
+    "aliases": [
+     "Bulmahn"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0083",
+    "text": "Heidemarie Wieczorek-Zeul",
+    "aliases": [
+     "Wieczorek-Zeul"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0084",
+    "text": "Peter Struck",
+    "aliases": [
+     "Struck"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0085",
+    "text": "Manfred Stolpe",
+    "aliases": [
+     "Stolpe"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0086",
+    "text": "Wolfgang Clement",
+    "aliases": [
+     "Clement"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0087",
+    "text": "Renate Schmidt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "pol-009-a0088",
+    "text": "Franz Josef Jung",
+    "aliases": [
+     "Jung"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "pol-010",
+  "text": "Nenne einen Vizepräsidenten der USA",
+  "kategorie": "politik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "pol-010-a0001",
+    "text": "Kamala Harris",
+    "aliases": [
+     "Harris"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "pol-010-a0002",
+    "text": "Joe Biden",
+    "aliases": [
+     "Biden"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "pol-010-a0003",
+    "text": "J. D. Vance",
+    "aliases": [
+     "Vance"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "pol-010-a0004",
+    "text": "Mike Pence",
+    "aliases": [
+     "Pence"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-010-a0005",
+    "text": "Dick Cheney",
+    "aliases": [
+     "Cheney"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-010-a0006",
+    "text": "Al Gore",
+    "aliases": [
+     "Gore"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-010-a0007",
+    "text": "George H. W. Bush",
+    "aliases": [
+     "George Bush"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-010-a0008",
+    "text": "Dan Quayle",
+    "aliases": [
+     "Quayle"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-010-a0009",
+    "text": "Richard Nixon",
+    "aliases": [
+     "Nixon"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-010-a0010",
+    "text": "Lyndon B. Johnson",
+    "aliases": [
+     "Lyndon Johnson"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-010-a0011",
+    "text": "Thomas Jefferson",
+    "aliases": [
+     "Jefferson"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-010-a0012",
+    "text": "John Adams",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "pol-010-a0013",
+    "text": "Theodore Roosevelt",
+    "aliases": [
+     "Teddy Roosevelt"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-010-a0014",
+    "text": "Harry S. Truman",
+    "aliases": [
+     "Truman"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-010-a0015",
+    "text": "Gerald Ford",
+    "aliases": [
+     "Ford"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-010-a0016",
+    "text": "Walter Mondale",
+    "aliases": [
+     "Mondale"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0017",
+    "text": "Nelson Rockefeller",
+    "aliases": [
+     "Rockefeller"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0018",
+    "text": "Spiro Agnew",
+    "aliases": [
+     "Agnew"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0019",
+    "text": "Hubert Humphrey",
+    "aliases": [
+     "Humphrey"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0020",
+    "text": "Alben Barkley",
+    "aliases": [
+     "Barkley"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0021",
+    "text": "Henry Wallace",
+    "aliases": [
+     "Wallace"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0022",
+    "text": "John Nance Garner",
+    "aliases": [
+     "Garner"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0023",
+    "text": "Charles Curtis",
+    "aliases": [
+     "Curtis"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0024",
+    "text": "Calvin Coolidge",
+    "aliases": [
+     "Coolidge"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0025",
+    "text": "Thomas R. Marshall",
+    "aliases": [
+     "Marshall"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0026",
+    "text": "James S. Sherman",
+    "aliases": [
+     "Sherman"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0027",
+    "text": "Charles Fairbanks",
+    "aliases": [
+     "Fairbanks"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0028",
+    "text": "Aaron Burr",
+    "aliases": [
+     "Burr"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0029",
+    "text": "John C. Calhoun",
+    "aliases": [
+     "Calhoun"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0030",
+    "text": "Martin Van Buren",
+    "aliases": [
+     "Van Buren"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0031",
+    "text": "John Tyler",
+    "aliases": [
+     "Tyler"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0032",
+    "text": "Millard Fillmore",
+    "aliases": [
+     "Fillmore"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0033",
+    "text": "Andrew Johnson",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0034",
+    "text": "Chester A. Arthur",
+    "aliases": [
+     "Chester Arthur"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0035",
+    "text": "George Clinton",
+    "aliases": [
+     "Clinton"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0036",
+    "text": "Elbridge Gerry",
+    "aliases": [
+     "Gerry"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0037",
+    "text": "Daniel D. Tompkins",
+    "aliases": [
+     "Tompkins"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0038",
+    "text": "Richard M. Johnson",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0039",
+    "text": "George M. Dallas",
+    "aliases": [
+     "Dallas"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0040",
+    "text": "William R. King",
+    "aliases": [
+     "King"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0041",
+    "text": "John C. Breckinridge",
+    "aliases": [
+     "Breckinridge"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0042",
+    "text": "Hannibal Hamlin",
+    "aliases": [
+     "Hamlin"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0043",
+    "text": "Schuyler Colfax",
+    "aliases": [
+     "Colfax"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0044",
+    "text": "Henry Wilson",
+    "aliases": [
+     "Wilson"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0045",
+    "text": "William A. Wheeler",
+    "aliases": [
+     "Wheeler"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0046",
+    "text": "Thomas A. Hendricks",
+    "aliases": [
+     "Hendricks"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0047",
+    "text": "Levi P. Morton",
+    "aliases": [
+     "Morton"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0048",
+    "text": "Adlai Stevenson",
+    "aliases": [
+     "Stevenson"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-010-a0049",
+    "text": "Garret Hobart",
+    "aliases": [
+     "Hobart"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "pol-011",
+  "text": "Nenne einen Staats- oder Regierungschef eines G7-Landes seit 2000",
+  "kategorie": "politik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "pol-011-a0001",
+    "text": "Angela Merkel",
+    "aliases": [
+     "Merkel"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "pol-011-a0002",
+    "text": "Donald Trump",
+    "aliases": [
+     "Trump"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "pol-011-a0003",
+    "text": "Emmanuel Macron",
+    "aliases": [
+     "Macron"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "pol-011-a0004",
+    "text": "Joe Biden",
+    "aliases": [
+     "Biden"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-011-a0005",
+    "text": "Barack Obama",
+    "aliases": [
+     "Obama"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-011-a0006",
+    "text": "George W. Bush",
+    "aliases": [
+     "Bush"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-011-a0007",
+    "text": "Olaf Scholz",
+    "aliases": [
+     "Scholz"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-011-a0008",
+    "text": "Friedrich Merz",
+    "aliases": [
+     "Merz"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-011-a0009",
+    "text": "Gerhard Schröder",
+    "aliases": [
+     "Schröder"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-011-a0010",
+    "text": "Boris Johnson",
+    "aliases": [
+     "Johnson"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-011-a0011",
+    "text": "Tony Blair",
+    "aliases": [
+     "Blair"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-011-a0012",
+    "text": "Theresa May",
+    "aliases": [
+     "May"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-011-a0013",
+    "text": "David Cameron",
+    "aliases": [
+     "Cameron"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-011-a0014",
+    "text": "Gordon Brown",
+    "aliases": [
+     "Brown"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-011-a0015",
+    "text": "Liz Truss",
+    "aliases": [
+     "Truss"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-011-a0016",
+    "text": "Rishi Sunak",
+    "aliases": [
+     "Sunak"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-011-a0017",
+    "text": "Keir Starmer",
+    "aliases": [
+     "Starmer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-011-a0018",
+    "text": "Nicolas Sarkozy",
+    "aliases": [
+     "Sarkozy"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-011-a0019",
+    "text": "François Hollande",
+    "aliases": [
+     "Hollande"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-011-a0020",
+    "text": "Jacques Chirac",
+    "aliases": [
+     "Chirac"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-011-a0021",
+    "text": "Silvio Berlusconi",
+    "aliases": [
+     "Berlusconi"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-011-a0022",
+    "text": "Giorgia Meloni",
+    "aliases": [
+     "Meloni"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-011-a0023",
+    "text": "Mario Draghi",
+    "aliases": [
+     "Draghi"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-011-a0024",
+    "text": "Justin Trudeau",
+    "aliases": [
+     "Trudeau"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-011-a0025",
+    "text": "Mark Carney",
+    "aliases": [
+     "Carney"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-011-a0026",
+    "text": "Shinzō Abe",
+    "aliases": [
+     "Abe"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-011-a0027",
+    "text": "Bill Clinton",
+    "aliases": [
+     "Clinton"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-011-a0028",
+    "text": "Romano Prodi",
+    "aliases": [
+     "Prodi"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0029",
+    "text": "Matteo Renzi",
+    "aliases": [
+     "Renzi"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0030",
+    "text": "Giuseppe Conte",
+    "aliases": [
+     "Conte"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0031",
+    "text": "Mario Monti",
+    "aliases": [
+     "Monti"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0032",
+    "text": "Enrico Letta",
+    "aliases": [
+     "Letta"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0033",
+    "text": "Paolo Gentiloni",
+    "aliases": [
+     "Gentiloni"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0034",
+    "text": "Giuliano Amato",
+    "aliases": [
+     "Amato"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0035",
+    "text": "Massimo D’Alema",
+    "aliases": [
+     "D’Alema"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0036",
+    "text": "Stephen Harper",
+    "aliases": [
+     "Harper"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0037",
+    "text": "Paul Martin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0038",
+    "text": "Jean Chrétien",
+    "aliases": [
+     "Chretien"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0039",
+    "text": "Junichirō Koizumi",
+    "aliases": [
+     "Koizumi"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0040",
+    "text": "Yoshihiko Noda",
+    "aliases": [
+     "Noda"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0041",
+    "text": "Naoto Kan",
+    "aliases": [
+     "Kan"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0042",
+    "text": "Yukio Hatoyama",
+    "aliases": [
+     "Hatoyama"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0043",
+    "text": "Tarō Asō",
+    "aliases": [
+     "Aso"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0044",
+    "text": "Yasuo Fukuda",
+    "aliases": [
+     "Fukuda"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0045",
+    "text": "Yoshirō Mori",
+    "aliases": [
+     "Mori"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0046",
+    "text": "Yoshihide Suga",
+    "aliases": [
+     "Suga"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0047",
+    "text": "Fumio Kishida",
+    "aliases": [
+     "Kishida"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0048",
+    "text": "Shigeru Ishiba",
+    "aliases": [
+     "Ishiba"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0049",
+    "text": "Sanae Takaichi",
+    "aliases": [
+     "Takaichi"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0050",
+    "text": "Keizō Obuchi",
+    "aliases": [
+     "Obuchi"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0051",
+    "text": "Michel Barnier",
+    "aliases": [
+     "Barnier"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0052",
+    "text": "Gabriel Attal",
+    "aliases": [
+     "Attal"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0053",
+    "text": "Élisabeth Borne",
+    "aliases": [
+     "Borne"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0054",
+    "text": "Jean Castex",
+    "aliases": [
+     "Castex"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0055",
+    "text": "Édouard Philippe",
+    "aliases": [
+     "Philippe"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0056",
+    "text": "Manuel Valls",
+    "aliases": [
+     "Valls"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0057",
+    "text": "François Fillon",
+    "aliases": [
+     "Fillon"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0058",
+    "text": "Dominique de Villepin",
+    "aliases": [
+     "de Villepin"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0059",
+    "text": "Jean-Pierre Raffarin",
+    "aliases": [
+     "Raffarin"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0060",
+    "text": "Lionel Jospin",
+    "aliases": [
+     "Jospin"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0061",
+    "text": "Jean-Marc Ayrault",
+    "aliases": [
+     "Ayrault"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0062",
+    "text": "Bernard Cazeneuve",
+    "aliases": [
+     "Cazeneuve"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0063",
+    "text": "François Bayrou",
+    "aliases": [
+     "Bayrou"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0064",
+    "text": "Sébastien Lecornu",
+    "aliases": [
+     "Lecornu"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0065",
+    "text": "Sergio Mattarella",
+    "aliases": [
+     "Mattarella"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0066",
+    "text": "Giorgio Napolitano",
+    "aliases": [
+     "Napolitano"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0067",
+    "text": "Carlo Azeglio Ciampi",
+    "aliases": [
+     "Ciampi"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0068",
+    "text": "Frank-Walter Steinmeier",
+    "aliases": [
+     "Steinmeier"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0069",
+    "text": "Joachim Gauck",
+    "aliases": [
+     "Gauck"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0070",
+    "text": "Christian Wulff",
+    "aliases": [
+     "Wulff"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0071",
+    "text": "Horst Köhler",
+    "aliases": [
+     "Köhler"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0072",
+    "text": "Johannes Rau",
+    "aliases": [
+     "Rau"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0073",
+    "text": "Queen Elizabeth II.",
+    "aliases": [
+     "Elizabeth II",
+     "Queen Elizabeth",
+     "Elizabeth"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0074",
+    "text": "König Charles III.",
+    "aliases": [
+     "Charles III",
+     "King Charles",
+     "Charles"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0075",
+    "text": "Kaiser Akihito",
+    "aliases": [
+     "Akihito"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-011-a0076",
+    "text": "Kaiser Naruhito",
+    "aliases": [
+     "Naruhito"
+    ],
+    "tier": 3
+   }
+  ]
  }
 ]

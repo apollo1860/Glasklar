@@ -1,0 +1,78 @@
+@id all-051
+@text Nenne etwas, das man zum Campen mitnimmt
+@typ geschlossen
+
+1 Zelt
+1 Schlafsack
+1 Isomatte = Luftmatratze
+2 Taschenlampe = Stirnlampe
+2 Campingkocher = Gaskocher
+2 Campingstuhl
+2 Campingtisch
+2 Kühlbox
+2 Grill
+2 Feuerzeug = Streichhölzer
+2 Taschenmesser
+2 Rucksack
+2 Wasserkanister
+2 Topf
+2 Geschirr = Campinggeschirr
+2 Besteck
+2 Toilettenpapier = Klopapier
+2 Mückenspray = Insektenspray; Autan
+2 Sonnencreme
+2 Erste-Hilfe-Set
+2 Handtuch
+2 Wechselkleidung
+2 Regenjacke
+2 Powerbank
+2 Kissen
+2 Decke
+2 Hängematte
+2 Laterne = Campinglampe
+2 Heringe
+2 Zeltplane = Tarp
+3 Hammer
+3 Seil = Wäscheleine
+3 Müllbeutel
+3 Bier
+3 Würstchen
+3 Marshmallows
+3 Gitarre
+3 Kartenspiel
+3 Bluetooth-Box
+3 Fernglas
+3 Kompass
+3 Karte = Landkarte
+3 Wasserfilter
+3 Thermoskanne
+3 Panzertape = Gaffa
+3 Kabelbinder
+3 Klappspaten
+3 Axt = Beil
+3 Holz = Feuerholz
+3 Anzünder = Grillanzünder
+3 Pavillon
+3 Moskitonetz
+3 Waschtasche = Kulturbeutel
+3 Zahnbürste
+3 Badeschlappen = Flip-Flops
+3 Gaskartusche
+3 Kaffee
+3 Dosenravioli = Dosenfutter; Konserven
+3 Wanderschuhe
+3 Mütze
+3 Solarpanel
+3 Campingdusche
+3 Campingtoilette
+3 Dosenöffner
+3 Spülschüssel
+3 Biwaksack
+3 Trekkingstöcke
+3 Bärenspray
+3 Signalpfeife
+3 Notfalldecke
+3 Funkgerät
+3 Gaslaterne
+3 Spirituskocher
+3 Trangia

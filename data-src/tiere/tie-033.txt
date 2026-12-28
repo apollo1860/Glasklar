@@ -1,0 +1,59 @@
+@id tie-033
+@text Nenne ein Tier aus der afrikanischen Savanne
+@typ geschlossen
+
+1 Löwe
+1 Elefant
+1 Giraffe
+1 Zebra
+2 Nashorn
+2 Nilpferd = Flusspferd
+2 Gepard
+2 Leopard
+2 Hyäne
+2 Gnu
+2 Gazelle
+2 Antilope
+2 Büffel = Kaffernbüffel
+2 Warzenschwein
+2 Strauß
+2 Pavian
+2 Erdmännchen
+2 Geier
+2 Krokodil = Nilkrokodil
+2 Impala
+2 Springbock
+3 Afrikanischer Wildhund = Wildhund
+3 Schakal
+3 Serval
+3 Karakal
+3 Erdferkel
+3 Schuppentier
+3 Honigdachs
+3 Kudu
+3 Oryx
+3 Elenantilope
+3 Topi
+3 Dikdik
+3 Sekretär
+3 Marabu
+3 Perlhuhn
+3 Webervogel
+3 Nashornvogel
+3 Mungo
+3 Klippschliefer
+3 Termite
+3 Tsetsefliege
+3 Grüne Meerkatze = Meerkatze
+3 Löffelhund
+3 Ginsterkatze
+3 Zibetkatze
+3 Gerenuk
+3 Wasserbock
+3 Riedbock
+3 Kronenkranich
+3 Flamingo
+3 Puffotter
+3 Schwarze Mamba = Mamba
+3 Kobra = Speikobra
+3 Python = Felsenpython

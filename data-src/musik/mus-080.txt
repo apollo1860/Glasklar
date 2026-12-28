@@ -1,0 +1,39 @@
+@id mus-080
+@text Nenne einen Song von Tina Turner
+@typ geschlossen
+
+1 The Best = Simply the Best
+1 What’s Love Got to Do with It
+2 Private Dancer
+2 We Don’t Need Another Hero (Thunderdome) = We Don’t Need Another Hero
+2 Proud Mary
+2 GoldenEye
+2 Nutbush City Limits
+2 River Deep – Mountain High
+2 Let’s Stay Together
+2 Steamy Windows
+2 Typical Male
+2 Better Be Good to Me
+2 I Don’t Wanna Lose You
+2 Whatever You Want
+2 It Takes Two
+2 Addicted to Love
+3 I Can’t Stand the Rain
+3 Two People
+3 What You Get Is What You See
+3 Foreign Affair
+3 Undercover Agent for the Blues
+3 Look Me in the Heart
+3 Way of the World
+3 Missing You
+3 I Don’t Wanna Fight
+3 On Silent Wings
+3 Something Beautiful Remains
+3 When the Heartache Is Over
+3 Open Arms
+3 Cose della vita
+3 In Your Wildest Dreams
+3 Tonight
+3 Show Some Respect
+3 Break Every Rule
+3 Paradise Is Here

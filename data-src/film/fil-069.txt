@@ -1,0 +1,54 @@
+@id fil-069
+@text Nenne eine Figur aus „The Walking Dead“
+@typ geschlossen
+
+1 Rick Grimes = Rick
+1 Daryl Dixon = Daryl
+1 Negan
+2 Michonne
+2 Glenn Rhee = Glenn
+2 Maggie Greene = Maggie
+2 Carl Grimes = Carl
+2 Carol Peletier = Carol
+2 Shane Walsh = Shane
+2 Lori Grimes = Lori
+2 Andrea
+2 Der Governor = Philip Blake
+2 Merle Dixon = Merle
+2 Hershel Greene = Hershel
+2 Judith Grimes = Judith
+2 Morgan Jones = Morgan
+2 Eugene Porter = Eugene
+2 Abraham Ford = Abraham
+2 Rosita Espinosa = Rosita
+2 Sasha Williams = Sasha
+3 Tyreese Williams = Tyreese
+3 Beth Greene = Beth
+3 Dale Horvath = Dale
+3 Sophia Peletier = Sophia
+3 T-Dog
+3 Gabriel Stokes = Gabriel
+3 Tara Chambler = Tara
+3 Aaron
+3 Jesus = Paul Rovia
+3 Ezekiel = König Ezekiel
+3 Shiva
+3 Dwight
+3 Simon
+3 Alpha
+3 Beta
+3 Lydia
+3 Siddiq
+3 Enid
+3 Deanna Monroe = Deanna
+3 Jadis = Anne
+3 Gareth
+3 Noah
+3 Milton Mamet = Milton
+3 Spencer Monroe = Spencer
+3 Yumiko
+3 Magna
+3 Connie
+3 Lance Hornsby = Hornsby
+3 Pamela Milton = Pamela
+3 Leah Shaw = Leah

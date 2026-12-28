@@ -1,0 +1,87 @@
+@id mar-055
+@text Nenne einen Online-Shop oder Online-Marktplatz
+@typ geschlossen
+
+1 Amazon
+1 Zalando
+1 eBay
+2 Otto
+2 Temu
+2 Shein
+2 AliExpress
+2 Etsy
+2 About You
+2 Kleinanzeigen = eBay Kleinanzeigen
+2 Vinted
+2 Wish
+2 MediaMarkt
+2 Saturn
+2 Notebooksbilliger
+2 Alternate
+2 Mindfactory
+2 Cyberport
+2 Galaxus
+2 Kaufland
+2 Lidl
+2 IKEA
+2 Home24
+2 Wayfair
+2 Westwing
+2 Bonprix
+2 Tchibo
+2 Douglas
+2 Flaconi
+2 dm
+3 Rossmann
+3 Shop Apotheke
+3 DocMorris
+3 Zooplus
+3 Fressnapf
+3 Thalia
+3 Hugendubel
+3 Bücher.de
+3 Weltbild
+3 Rebuy
+3 Momox
+3 Back Market
+3 Asos
+3 Mytheresa
+3 Breuninger
+3 Galeria
+3 Baur
+3 Quelle
+3 Neckermann
+3 Conrad
+3 Pollin
+3 Reichelt
+3 Thomann
+3 Musicstore
+3 Bergfreunde
+3 Globetrotter
+3 Bike24
+3 Rose
+3 Decathlon
+3 Snipes
+3 Footlocker
+3 Sportscheck
+3 Planet Sports
+3 Hood.de = Hood
+3 Rakuten
+3 Real = real.de
+3 Check24
+3 Idealo
+3 Booking = Booking.com
+3 Airbnb
+3 Lieferando
+3 Wolt
+3 Uber Eats
+3 Flink
+3 Knuspr
+3 Rewe Lieferservice = Rewe
+3 Picnic
+3 HelloFresh
+3 Mytoys
+3 Smyths Toys = Smyths
+3 Apple Store
+3 Google Play = Play Store
+3 Steam

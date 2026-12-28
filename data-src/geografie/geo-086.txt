@@ -1,0 +1,34 @@
+@id geo-086
+@text Nenne eine Hauptstadt, die mit „S“ oder „T“ beginnt
+@typ geschlossen
+
+1 Stockholm
+2 Sofia
+2 Seoul
+2 Santiago = Santiago de Chile
+2 Sarajevo
+2 Skopje
+2 San Marino
+2 Singapur
+2 San José
+2 San Salvador
+2 Santo Domingo
+3 Sanaa
+3 Sucre
+3 Suva
+3 São Tomé
+3 St. George’s = Saint George’s
+3 St. John’s = Saint John’s
+3 Sri Jayawardenepura Kotte = Kotte
+1 Tokio = Tokyo
+2 Teheran
+2 Taschkent
+2 Tiflis = Tbilisi
+2 Tirana
+2 Tallinn
+2 Tunis
+2 Tripolis
+2 Taipeh = Taipei
+3 Tegucigalpa
+3 Thimphu
+3 Tarawa

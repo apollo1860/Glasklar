@@ -19298,5 +19298,6454 @@
     "tier": 4
    }
   ]
+ },
+ {
+  "id": "mus-066",
+  "text": "Nenne einen Song der Fantastischen Vier",
+  "kategorie": "musik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mus-066-a0001",
+    "text": "Die da!?",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-066-a0002",
+    "text": "MfG",
+    "aliases": [
+     "MfG – Mit freundlichen Grüßen",
+     "Mit freundlichen Grüßen"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "mus-066-a0003",
+    "text": "Sie ist weg",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-066-a0004",
+    "text": "Tag am Meer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-066-a0005",
+    "text": "Troy",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-066-a0006",
+    "text": "Was geht",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-066-a0007",
+    "text": "Einfach sein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-066-a0008",
+    "text": "Ernten was wir säen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-066-a0009",
+    "text": "Populär",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-066-a0010",
+    "text": "Le Smou",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-066-a0011",
+    "text": "Gebt uns ruhig die Schuld (den Rest könnt ihr behalten)",
+    "aliases": [
+     "Gebt uns ruhig die Schuld"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-066-a0012",
+    "text": "Krieger",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-066-a0013",
+    "text": "Zusammen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-066-a0014",
+    "text": "Tunnel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-066-a0015",
+    "text": "Smudo in Zukunft",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-066-a0016",
+    "text": "Picknicker",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-066-a0017",
+    "text": "Weiter als du denkst",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-066-a0018",
+    "text": "Garnichsotoll",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-066-a0019",
+    "text": "Endzeitstimmung",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-066-a0020",
+    "text": "Geboren",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-066-a0021",
+    "text": "Danke",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-066-a0022",
+    "text": "Spiesser",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-066-a0023",
+    "text": "Hausmeister Thomas D",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-066-a0024",
+    "text": "Frohes Fest",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-066-a0025",
+    "text": "Junge trifft Mädchen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-066-a0026",
+    "text": "25",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-066-a0027",
+    "text": "Ichisichisichisich",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-066-a0028",
+    "text": "Buenos Dias Messias",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-066-a0029",
+    "text": "Hip Hop Musik",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-066-a0030",
+    "text": "Saft",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mus-067",
+  "text": "Nenne einen Song von Cro",
+  "kategorie": "musik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mus-067-a0001",
+    "text": "Easy",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-067-a0002",
+    "text": "Traum",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-067-a0003",
+    "text": "Einmal um die Welt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-067-a0004",
+    "text": "Whatever",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-067-a0005",
+    "text": "Bye Bye",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-067-a0006",
+    "text": "Du",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-067-a0007",
+    "text": "Hi Kids",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-067-a0008",
+    "text": "Melodie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-067-a0009",
+    "text": "Unendlichkeit",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-067-a0010",
+    "text": "King of Raop",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-067-a0011",
+    "text": "Bad Chick",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-067-a0012",
+    "text": "Valentinstag",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-067-a0013",
+    "text": "Computiful",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-067-a0014",
+    "text": "Meine Zeit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-067-a0015",
+    "text": "Hey Girl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-067-a0016",
+    "text": "1 Million",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-067-a0017",
+    "text": "Baum",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-067-a0018",
+    "text": "Slow Down",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-067-a0019",
+    "text": "Todas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-067-a0020",
+    "text": "Wir waren hier",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mus-068",
+  "text": "Nenne einen Song von Kraftklub",
+  "kategorie": "musik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mus-068-a0001",
+    "text": "Schüsse in die Luft",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-068-a0002",
+    "text": "Songs für Liam",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-068-a0003",
+    "text": "Ich will nicht nach Berlin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-068-a0004",
+    "text": "Dein Lied",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-068-a0005",
+    "text": "Unsere Fans",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-068-a0006",
+    "text": "Randale",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-068-a0007",
+    "text": "Kein Liebeslied",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-068-a0008",
+    "text": "Hand in Hand",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-068-a0009",
+    "text": "Chemie Chemie Ya",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-068-a0010",
+    "text": "Fahr mit mir (4x4)",
+    "aliases": [
+     "Fahr mit mir"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-068-a0011",
+    "text": "Ein Song reicht",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-068-a0012",
+    "text": "Teil dieser Band",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-068-a0013",
+    "text": "Blau",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-068-a0014",
+    "text": "Karl-Marx-Stadt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-068-a0015",
+    "text": "Melancholie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-068-a0016",
+    "text": "Sklave",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-068-a0017",
+    "text": "Liebe zu dritt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-068-a0018",
+    "text": "Wittenberg ist nicht Paris",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-068-a0019",
+    "text": "Kein Gott, kein Staat, nur du",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-068-a0020",
+    "text": "Schief in jedem Chor",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-068-a0021",
+    "text": "Vierter September",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-068-a0022",
+    "text": "Am Ende",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mus-069",
+  "text": "Nenne einen Song von Deichkind",
+  "kategorie": "musik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mus-069-a0001",
+    "text": "Remmidemmi",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-069-a0002",
+    "text": "Leider geil",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-069-a0003",
+    "text": "Arbeit nervt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-069-a0004",
+    "text": "Bück dich hoch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-069-a0005",
+    "text": "So’ne Musik",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-069-a0006",
+    "text": "Krawall und Remmidemmi",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-069-a0007",
+    "text": "Limit",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-069-a0008",
+    "text": "Like mich am Arsch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-069-a0009",
+    "text": "Richtig gutes Zeug",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-069-a0010",
+    "text": "Denken Sie groß",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-069-a0011",
+    "text": "Bon Voyage",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-069-a0012",
+    "text": "Illegale Fans",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-069-a0013",
+    "text": "Kids in meinem Alter",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-069-a0014",
+    "text": "Wer sagt denn das?",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-069-a0015",
+    "text": "Hört ihr die Signale",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-069-a0016",
+    "text": "Selber machen lassen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-069-a0017",
+    "text": "Porzellan und Elefanten",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-069-a0018",
+    "text": "Dinge",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-069-a0019",
+    "text": "Wutboy",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-069-a0020",
+    "text": "Partnerlook",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-069-a0021",
+    "text": "Autonom",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-069-a0022",
+    "text": "Ich betäube mich",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-069-a0023",
+    "text": "Mehr als lebensgefährlich",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-069-a0024",
+    "text": "Komm schon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-069-a0025",
+    "text": "Iron Sky",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-069-a0026",
+    "text": "In der Natur",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mus-070",
+  "text": "Nenne einen Song von Tokio Hotel",
+  "kategorie": "musik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mus-070-a0001",
+    "text": "Durch den Monsun",
+    "aliases": [
+     "Monsoon"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "mus-070-a0002",
+    "text": "Schrei",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-070-a0003",
+    "text": "Rette mich",
+    "aliases": [
+     "Rescue Me"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-070-a0004",
+    "text": "Der letzte Tag",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-070-a0005",
+    "text": "Spring nicht",
+    "aliases": [
+     "Don’t Jump"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-070-a0006",
+    "text": "Übers Ende der Welt",
+    "aliases": [
+     "Ready, Set, Go!"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-070-a0007",
+    "text": "An deiner Seite",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-070-a0008",
+    "text": "Automatisch",
+    "aliases": [
+     "Automatic"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-070-a0009",
+    "text": "Ich bin nicht ich",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-070-a0010",
+    "text": "Totgeliebt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-070-a0011",
+    "text": "Geh",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-070-a0012",
+    "text": "World Behind My Wall",
+    "aliases": [
+     "Lass uns laufen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-070-a0013",
+    "text": "Feel It All",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-070-a0014",
+    "text": "Love Who Loves You Back",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-070-a0015",
+    "text": "Run, Run, Run",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-070-a0016",
+    "text": "Wir schließen uns ein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-070-a0017",
+    "text": "Schwarz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-070-a0018",
+    "text": "Ich brech aus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-070-a0019",
+    "text": "Leb die Sekunde",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-070-a0020",
+    "text": "Unendlichkeit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-070-a0021",
+    "text": "Freunde bleiben",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-070-a0022",
+    "text": "Hilf mir fliegen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-070-a0023",
+    "text": "Thema Nr. 1",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-070-a0024",
+    "text": "1000 Meere",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-070-a0025",
+    "text": "Alien",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-070-a0026",
+    "text": "Dark Side of the Sun",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-070-a0027",
+    "text": "Something New",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-070-a0028",
+    "text": "Melancholic Paradise",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-070-a0029",
+    "text": "When It Rains It Pours",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-070-a0030",
+    "text": "Hurricanes and Suns",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-070-a0031",
+    "text": "Noise",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-070-a0032",
+    "text": "Humanoid",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-070-a0033",
+    "text": "Girl Got a Gun",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mus-071",
+  "text": "Nenne einen Song von Scooter",
+  "kategorie": "musik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mus-071-a0001",
+    "text": "How Much Is the Fish?",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-071-a0002",
+    "text": "Hyper Hyper",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-071-a0003",
+    "text": "Maria (I Like It Loud)",
+    "aliases": [
+     "Maria"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-071-a0004",
+    "text": "One (Always Hardcore)",
+    "aliases": [
+     "Always Hardcore"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-071-a0005",
+    "text": "Nessaja",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-071-a0006",
+    "text": "Weekend!",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-071-a0007",
+    "text": "Move Your Ass!",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-071-a0008",
+    "text": "Fire",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-071-a0009",
+    "text": "Posse (I Need You on the Floor)",
+    "aliases": [
+     "Posse"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-071-a0010",
+    "text": "Jigga Jigga!",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-071-a0011",
+    "text": "J’adore Hardcore",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-071-a0012",
+    "text": "Ramp! (The Logical Song)",
+    "aliases": [
+     "Ramp",
+     "The Logical Song"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-071-a0013",
+    "text": "Friends",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-071-a0014",
+    "text": "Endless Summer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-071-a0015",
+    "text": "Back in the U.K.",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-071-a0016",
+    "text": "Aiii Shot the DJ",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-071-a0017",
+    "text": "I’m Raving",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-071-a0018",
+    "text": "Let Me Be Your Valentine",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-071-a0019",
+    "text": "Call Me Mañana",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-071-a0020",
+    "text": "Faster Harder Scooter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-071-a0021",
+    "text": "We Are the Greatest",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-071-a0022",
+    "text": "Break It Up",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-071-a0023",
+    "text": "Rebel Yell",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-071-a0024",
+    "text": "Hello! (Good to Be Back)",
+    "aliases": [
+     "Hello"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mus-071-a0025",
+    "text": "Behind the Cow",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-071-a0026",
+    "text": "Apache Rocks the Bottom!",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-071-a0027",
+    "text": "Nobody",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-071-a0028",
+    "text": "She’s the Sun",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-071-a0029",
+    "text": "Fuck the Millennium",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-071-a0030",
+    "text": "Shake That!",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-071-a0031",
+    "text": "4 AM",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-071-a0032",
+    "text": "Lass uns tanzen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-071-a0033",
+    "text": "Stuck on Replay",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-071-a0034",
+    "text": "Oi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-071-a0035",
+    "text": "FCK 2020",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-071-a0036",
+    "text": "God Save the Rave",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-071-a0037",
+    "text": "Bora! Bora! Bora!",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-071-a0038",
+    "text": "Wicked!",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mus-072",
+  "text": "Nenne einen Song von Modern Talking",
+  "kategorie": "musik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mus-072-a0001",
+    "text": "You’re My Heart, You’re My Soul",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-072-a0002",
+    "text": "Cheri Cheri Lady",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-072-a0003",
+    "text": "Brother Louie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-072-a0004",
+    "text": "Atlantis Is Calling (S.O.S. for Love)",
+    "aliases": [
+     "Atlantis Is Calling"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-072-a0005",
+    "text": "Geronimo’s Cadillac",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-072-a0006",
+    "text": "You Can Win If You Want",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-072-a0007",
+    "text": "Jet Airliner",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-072-a0008",
+    "text": "Sexy Sexy Lover",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-072-a0009",
+    "text": "Win the Race",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-072-a0010",
+    "text": "China in Her Eyes",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-072-a0011",
+    "text": "Don’t Give Up",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-072-a0012",
+    "text": "Lady Lai",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-072-a0013",
+    "text": "Give Me Peace on Earth",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-072-a0014",
+    "text": "Heaven Will Know",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-072-a0015",
+    "text": "There’s Too Much Blue in Missing You",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-072-a0016",
+    "text": "Just We Two (Mona Lisa)",
+    "aliases": [
+     "Just We Two"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mus-072-a0017",
+    "text": "Do You Wanna",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-072-a0018",
+    "text": "Diamonds Never Made a Lady",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-072-a0019",
+    "text": "One in a Million",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-072-a0020",
+    "text": "Ready for the Victory",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-072-a0021",
+    "text": "Angie’s Heart",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-072-a0022",
+    "text": "Ready for Romance",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-072-a0023",
+    "text": "Sweet Little Sheila",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-072-a0024",
+    "text": "Lonely Tears in Chinatown",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-072-a0025",
+    "text": "Romantic Warriors",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-072-a0026",
+    "text": "Riding on a White Swan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-072-a0027",
+    "text": "Who Will Love You Like I Do",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-072-a0028",
+    "text": "Like a Hero",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-072-a0029",
+    "text": "TV Makes the Superstar",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-072-a0030",
+    "text": "Ten Thousand Lonely Drums",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mus-073",
+  "text": "Nenne einen Song von Falco",
+  "kategorie": "musik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mus-073-a0001",
+    "text": "Rock Me Amadeus",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-073-a0002",
+    "text": "Der Kommissar",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-073-a0003",
+    "text": "Jeanny",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-073-a0004",
+    "text": "Vienna Calling",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-073-a0005",
+    "text": "Out of the Dark",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-073-a0006",
+    "text": "Coming Home (Jeanny Part 2)",
+    "aliases": [
+     "Coming Home"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-073-a0007",
+    "text": "Junge Römer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-073-a0008",
+    "text": "Emotional",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-073-a0009",
+    "text": "Titanic",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-073-a0010",
+    "text": "Egoist",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-073-a0011",
+    "text": "Nachtflug",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-073-a0012",
+    "text": "Ganz Wien",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-073-a0013",
+    "text": "Maschine brennt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-073-a0014",
+    "text": "Auf der Flucht",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-073-a0015",
+    "text": "Wiener Blut",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-073-a0016",
+    "text": "The Sound of Musik",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-073-a0017",
+    "text": "Data de Groove",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-073-a0018",
+    "text": "Body Next to Body",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-073-a0019",
+    "text": "America",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-073-a0020",
+    "text": "Mutter, der Mann mit dem Koks ist da",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-073-a0021",
+    "text": "Verdammt wir leben noch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-073-a0022",
+    "text": "Push! Push!",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-073-a0023",
+    "text": "Kann es Liebe sein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-073-a0024",
+    "text": "Helden von heute",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-073-a0025",
+    "text": "Munich Girls",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mus-074",
+  "text": "Nenne einen Song von Nirvana",
+  "kategorie": "musik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mus-074-a0001",
+    "text": "Smells Like Teen Spirit",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-074-a0002",
+    "text": "Come as You Are",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-074-a0003",
+    "text": "Lithium",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-074-a0004",
+    "text": "Heart-Shaped Box",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-074-a0005",
+    "text": "In Bloom",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-074-a0006",
+    "text": "Rape Me",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-074-a0007",
+    "text": "All Apologies",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-074-a0008",
+    "text": "The Man Who Sold the World",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-074-a0009",
+    "text": "Where Did You Sleep Last Night",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-074-a0010",
+    "text": "About a Girl",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-074-a0011",
+    "text": "Polly",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-074-a0012",
+    "text": "Something in the Way",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-074-a0013",
+    "text": "Breed",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-074-a0014",
+    "text": "Dumb",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-074-a0015",
+    "text": "Lake of Fire",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-074-a0016",
+    "text": "Pennyroyal Tea",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-074-a0017",
+    "text": "Drain You",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-074-a0018",
+    "text": "Territorial Pissings",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-074-a0019",
+    "text": "Lounge Act",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-074-a0020",
+    "text": "Stay Away",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-074-a0021",
+    "text": "On a Plain",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-074-a0022",
+    "text": "Endless, Nameless",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-074-a0023",
+    "text": "Serve the Servants",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-074-a0024",
+    "text": "Scentless Apprentice",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-074-a0025",
+    "text": "Milk It",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-074-a0026",
+    "text": "Radio Friendly Unit Shifter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-074-a0027",
+    "text": "Very Ape",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-074-a0028",
+    "text": "Tourette’s",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-074-a0029",
+    "text": "Frances Farmer Will Have Her Revenge on Seattle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-074-a0030",
+    "text": "Sliver",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-074-a0031",
+    "text": "Aneurysm",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-074-a0032",
+    "text": "Love Buzz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-074-a0033",
+    "text": "Negative Creep",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-074-a0034",
+    "text": "School",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-074-a0035",
+    "text": "Blew",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-074-a0036",
+    "text": "Been a Son",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-074-a0037",
+    "text": "Dive",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-074-a0038",
+    "text": "You Know You’re Right",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-074-a0039",
+    "text": "Molly’s Lips",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-074-a0040",
+    "text": "Plateau",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-074-a0041",
+    "text": "Oh Me",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-074-a0042",
+    "text": "Jesus Doesn’t Want Me for a Sunbeam",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-074-a0043",
+    "text": "Marigold",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-074-a0044",
+    "text": "Sappy",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mus-075",
+  "text": "Nenne einen Song von Guns N’ Roses",
+  "kategorie": "musik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mus-075-a0001",
+    "text": "Sweet Child o’ Mine",
+    "aliases": [
+     "Sweet Child of Mine"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "mus-075-a0002",
+    "text": "Welcome to the Jungle",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-075-a0003",
+    "text": "November Rain",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-075-a0004",
+    "text": "Paradise City",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-075-a0005",
+    "text": "Knockin’ on Heaven’s Door",
+    "aliases": [
+     "Knocking on Heavens Door"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-075-a0006",
+    "text": "Don’t Cry",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-075-a0007",
+    "text": "Patience",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-075-a0008",
+    "text": "Live and Let Die",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-075-a0009",
+    "text": "You Could Be Mine",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-075-a0010",
+    "text": "Civil War",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-075-a0011",
+    "text": "Estranged",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-075-a0012",
+    "text": "Nightrain",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-075-a0013",
+    "text": "It’s So Easy",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-075-a0014",
+    "text": "Mr. Brownstone",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-075-a0015",
+    "text": "Rocket Queen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-075-a0016",
+    "text": "Garden of Eden",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-075-a0017",
+    "text": "Dead Horse",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-075-a0018",
+    "text": "Yesterdays",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-075-a0019",
+    "text": "Since I Don’t Have You",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-075-a0020",
+    "text": "Chinese Democracy",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-075-a0021",
+    "text": "Better",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-075-a0022",
+    "text": "Used to Love Her",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-075-a0023",
+    "text": "Out ta Get Me",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-075-a0024",
+    "text": "Think About You",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-075-a0025",
+    "text": "Coma",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-075-a0026",
+    "text": "Pretty Tied Up",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-075-a0027",
+    "text": "Get in the Ring",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-075-a0028",
+    "text": "Double Talkin’ Jive",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-075-a0029",
+    "text": "Breakdown",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-075-a0030",
+    "text": "14 Years",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-075-a0031",
+    "text": "Bad Obsession",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-075-a0032",
+    "text": "Right Next Door to Hell",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-075-a0033",
+    "text": "Absurd",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-075-a0034",
+    "text": "Hard Skool",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-075-a0035",
+    "text": "Perhaps",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-075-a0036",
+    "text": "Sympathy for the Devil",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mus-076",
+  "text": "Nenne einen Song von Maroon 5",
+  "kategorie": "musik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mus-076-a0001",
+    "text": "Moves Like Jagger",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-076-a0002",
+    "text": "Sugar",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-076-a0003",
+    "text": "This Love",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-076-a0004",
+    "text": "She Will Be Loved",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-076-a0005",
+    "text": "Payphone",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-076-a0006",
+    "text": "Memories",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-076-a0007",
+    "text": "Girls Like You",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-076-a0008",
+    "text": "Animals",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-076-a0009",
+    "text": "Maps",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-076-a0010",
+    "text": "One More Night",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-076-a0011",
+    "text": "Daylight",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-076-a0012",
+    "text": "Misery",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-076-a0013",
+    "text": "Harder to Breathe",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-076-a0014",
+    "text": "Makes Me Wonder",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-076-a0015",
+    "text": "Don’t Wanna Know",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-076-a0016",
+    "text": "Wake Up Call",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-076-a0017",
+    "text": "Sunday Morning",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-076-a0018",
+    "text": "What Lovers Do",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-076-a0019",
+    "text": "Beautiful Mistakes",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-076-a0020",
+    "text": "Cold",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-076-a0021",
+    "text": "Wait",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-076-a0022",
+    "text": "Lost",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-076-a0023",
+    "text": "Love Somebody",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-076-a0024",
+    "text": "Won’t Go Home Without You",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-076-a0025",
+    "text": "Never Gonna Leave This Bed",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-076-a0026",
+    "text": "Give a Little More",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-076-a0027",
+    "text": "Lucky Strike",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-076-a0028",
+    "text": "Middle Ground",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-076-a0029",
+    "text": "Nobody’s Love",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-076-a0030",
+    "text": "It Was Always You",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-076-a0031",
+    "text": "Stereo Hearts",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mus-077",
+  "text": "Nenne einen Song der Backstreet Boys",
+  "kategorie": "musik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mus-077-a0001",
+    "text": "Everybody (Backstreet’s Back)",
+    "aliases": [
+     "Everybody",
+     "Backstreet’s Back"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "mus-077-a0002",
+    "text": "I Want It That Way",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-077-a0003",
+    "text": "As Long as You Love Me",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-077-a0004",
+    "text": "Larger than Life",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-077-a0005",
+    "text": "Show Me the Meaning of Being Lonely",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-077-a0006",
+    "text": "Quit Playing Games (with My Heart)",
+    "aliases": [
+     "Quit Playing Games"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-077-a0007",
+    "text": "Shape of My Heart",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-077-a0008",
+    "text": "We’ve Got It Goin’ On",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-077-a0009",
+    "text": "I’ll Never Break Your Heart",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-077-a0010",
+    "text": "Get Down (You’re the One for Me)",
+    "aliases": [
+     "Get Down"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-077-a0011",
+    "text": "All I Have to Give",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-077-a0012",
+    "text": "The One",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-077-a0013",
+    "text": "Incomplete",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-077-a0014",
+    "text": "Drowning",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-077-a0015",
+    "text": "Anywhere for You",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-077-a0016",
+    "text": "The Call",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-077-a0017",
+    "text": "Inconsolable",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-077-a0018",
+    "text": "Straight Through My Heart",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-077-a0019",
+    "text": "Bigger",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-077-a0020",
+    "text": "Don’t Go Breaking My Heart",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-077-a0021",
+    "text": "Chances",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-077-a0022",
+    "text": "Just Want You to Know",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-077-a0023",
+    "text": "Helpless When She Smiles",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-077-a0024",
+    "text": "In a World Like This",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-077-a0025",
+    "text": "No Place",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-077-a0026",
+    "text": "Spanish Eyes",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-077-a0027",
+    "text": "Christmas Time",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mus-078",
+  "text": "Nenne einen Song von Whitney Houston",
+  "kategorie": "musik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mus-078-a0001",
+    "text": "I Will Always Love You",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-078-a0002",
+    "text": "I Wanna Dance with Somebody",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-078-a0003",
+    "text": "Greatest Love of All",
+    "aliases": [
+     "The Greatest Love of All"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-078-a0004",
+    "text": "How Will I Know",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-078-a0005",
+    "text": "One Moment in Time",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-078-a0006",
+    "text": "Saving All My Love for You",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-078-a0007",
+    "text": "I Have Nothing",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-078-a0008",
+    "text": "It’s Not Right but It’s Okay",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-078-a0009",
+    "text": "My Love Is Your Love",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-078-a0010",
+    "text": "I’m Every Woman",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-078-a0011",
+    "text": "Run to You",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-078-a0012",
+    "text": "Didn’t We Almost Have It All",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-078-a0013",
+    "text": "When You Believe",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-078-a0014",
+    "text": "So Emotional",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-078-a0015",
+    "text": "Where Do Broken Hearts Go",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-078-a0016",
+    "text": "Queen of the Night",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-078-a0017",
+    "text": "Exhale (Shoop Shoop)",
+    "aliases": [
+     "Exhale"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mus-078-a0018",
+    "text": "I’m Your Baby Tonight",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-078-a0019",
+    "text": "All the Man That I Need",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-078-a0020",
+    "text": "Love Will Save the Day",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-078-a0021",
+    "text": "You Give Good Love",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-078-a0022",
+    "text": "Heartbreak Hotel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-078-a0023",
+    "text": "I Believe in You and Me",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-078-a0024",
+    "text": "Step by Step",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-078-a0025",
+    "text": "Million Dollar Bill",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-078-a0026",
+    "text": "I Look to You",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-078-a0027",
+    "text": "Count on Me",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-078-a0028",
+    "text": "Could I Have This Kiss Forever",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-078-a0029",
+    "text": "Higher Love",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-078-a0030",
+    "text": "The Star-Spangled Banner",
+    "aliases": [
+     "Star Spangled Banner"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mus-078-a0031",
+    "text": "Miracle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-078-a0032",
+    "text": "My Name Is Not Susan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-078-a0033",
+    "text": "I Learned from the Best",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mus-079",
+  "text": "Nenne einen Song von Mariah Carey",
+  "kategorie": "musik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mus-079-a0001",
+    "text": "All I Want for Christmas Is You",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-079-a0002",
+    "text": "Hero",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-079-a0003",
+    "text": "We Belong Together",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-079-a0004",
+    "text": "Without You",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-079-a0005",
+    "text": "Fantasy",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-079-a0006",
+    "text": "Always Be My Baby",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-079-a0007",
+    "text": "Vision of Love",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-079-a0008",
+    "text": "One Sweet Day",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-079-a0009",
+    "text": "Emotions",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-079-a0010",
+    "text": "Honey",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-079-a0011",
+    "text": "My All",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-079-a0012",
+    "text": "Dreamlover",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-079-a0013",
+    "text": "Heartbreaker",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-079-a0014",
+    "text": "Touch My Body",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-079-a0015",
+    "text": "Obsessed",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-079-a0016",
+    "text": "When You Believe",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-079-a0017",
+    "text": "Someday",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-079-a0018",
+    "text": "Love Takes Time",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-079-a0019",
+    "text": "I’ll Be There",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-079-a0020",
+    "text": "Endless Love",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-079-a0021",
+    "text": "Butterfly",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-079-a0022",
+    "text": "Thank God I Found You",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-079-a0023",
+    "text": "I Still Believe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-079-a0024",
+    "text": "Breakdown",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-079-a0025",
+    "text": "Shake It Off",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-079-a0026",
+    "text": "Don’t Forget About Us",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-079-a0027",
+    "text": "It’s Like That",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-079-a0028",
+    "text": "Can’t Let Go",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-079-a0029",
+    "text": "Anytime You Need a Friend",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-079-a0030",
+    "text": "Make It Happen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-079-a0031",
+    "text": "Loverboy",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-079-a0032",
+    "text": "Through the Rain",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-079-a0033",
+    "text": "Bye Bye",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-079-a0034",
+    "text": "I Don’t",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-079-a0035",
+    "text": "Infinity",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-079-a0036",
+    "text": "Oh Santa!",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-079-a0037",
+    "text": "Open Arms",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-079-a0038",
+    "text": "Never Too Far",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mus-080",
+  "text": "Nenne einen Song von Tina Turner",
+  "kategorie": "musik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mus-080-a0001",
+    "text": "The Best",
+    "aliases": [
+     "Simply the Best"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "mus-080-a0002",
+    "text": "What’s Love Got to Do with It",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-080-a0003",
+    "text": "Private Dancer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-080-a0004",
+    "text": "We Don’t Need Another Hero (Thunderdome)",
+    "aliases": [
+     "We Don’t Need Another Hero"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-080-a0005",
+    "text": "Proud Mary",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-080-a0006",
+    "text": "GoldenEye",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-080-a0007",
+    "text": "Nutbush City Limits",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-080-a0008",
+    "text": "River Deep – Mountain High",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-080-a0009",
+    "text": "Let’s Stay Together",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-080-a0010",
+    "text": "Steamy Windows",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-080-a0011",
+    "text": "Typical Male",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-080-a0012",
+    "text": "Better Be Good to Me",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-080-a0013",
+    "text": "I Don’t Wanna Lose You",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-080-a0014",
+    "text": "Whatever You Want",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-080-a0015",
+    "text": "It Takes Two",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-080-a0016",
+    "text": "Addicted to Love",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-080-a0017",
+    "text": "I Can’t Stand the Rain",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-080-a0018",
+    "text": "Two People",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-080-a0019",
+    "text": "What You Get Is What You See",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-080-a0020",
+    "text": "Foreign Affair",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-080-a0021",
+    "text": "Undercover Agent for the Blues",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-080-a0022",
+    "text": "Look Me in the Heart",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-080-a0023",
+    "text": "Way of the World",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-080-a0024",
+    "text": "Missing You",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-080-a0025",
+    "text": "I Don’t Wanna Fight",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-080-a0026",
+    "text": "On Silent Wings",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-080-a0027",
+    "text": "Something Beautiful Remains",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-080-a0028",
+    "text": "When the Heartache Is Over",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-080-a0029",
+    "text": "Open Arms",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-080-a0030",
+    "text": "Cose della vita",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-080-a0031",
+    "text": "In Your Wildest Dreams",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-080-a0032",
+    "text": "Tonight",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-080-a0033",
+    "text": "Show Some Respect",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-080-a0034",
+    "text": "Break Every Rule",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-080-a0035",
+    "text": "Paradise Is Here",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mus-081",
+  "text": "Nenne einen Song von Phil Collins oder Genesis",
+  "kategorie": "musik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mus-081-a0001",
+    "text": "In the Air Tonight",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-081-a0002",
+    "text": "Another Day in Paradise",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-081-a0003",
+    "text": "You’ll Be in My Heart",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-081-a0004",
+    "text": "Against All Odds (Take a Look at Me Now)",
+    "aliases": [
+     "Against All Odds"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-081-a0005",
+    "text": "Sussudio",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-081-a0006",
+    "text": "One More Night",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-081-a0007",
+    "text": "You Can’t Hurry Love",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-081-a0008",
+    "text": "Two Hearts",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-081-a0009",
+    "text": "Easy Lover",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-081-a0010",
+    "text": "Groovy Kind of Love",
+    "aliases": [
+     "A Groovy Kind of Love"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-081-a0011",
+    "text": "I Wish It Would Rain Down",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-081-a0012",
+    "text": "Invisible Touch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-081-a0013",
+    "text": "Land of Confusion",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-081-a0014",
+    "text": "I Can’t Dance",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-081-a0015",
+    "text": "Mama",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-081-a0016",
+    "text": "Follow You Follow Me",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-081-a0017",
+    "text": "Jesus He Knows Me",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-081-a0018",
+    "text": "Son of Man",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-081-a0019",
+    "text": "Strangers Like Me",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-081-a0020",
+    "text": "Take Me Home",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-081-a0021",
+    "text": "Don’t Lose My Number",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-081-a0022",
+    "text": "Do You Remember?",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-081-a0023",
+    "text": "Both Sides of the Story",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-081-a0024",
+    "text": "Dance into the Light",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-081-a0025",
+    "text": "Something Happened on the Way to Heaven",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-081-a0026",
+    "text": "I Missed Again",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-081-a0027",
+    "text": "Separate Lives",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-081-a0028",
+    "text": "True Colors",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-081-a0029",
+    "text": "No Son of Mine",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-081-a0030",
+    "text": "Turn It On Again",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-081-a0031",
+    "text": "Abacab",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-081-a0032",
+    "text": "That’s All",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-081-a0033",
+    "text": "Throwing It All Away",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-081-a0034",
+    "text": "Tonight, Tonight, Tonight",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-081-a0035",
+    "text": "Hold On My Heart",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-081-a0036",
+    "text": "Misunderstanding",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-081-a0037",
+    "text": "Home by the Sea",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-081-a0038",
+    "text": "Supper’s Ready",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-081-a0039",
+    "text": "Carpet Crawlers",
+    "aliases": [
+     "The Carpet Crawlers"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mus-081-a0040",
+    "text": "Congo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-081-a0041",
+    "text": "Domino",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-081-a0042",
+    "text": "Illegal Alien",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mus-082",
+  "text": "Nenne einen Song von Daft Punk",
+  "kategorie": "musik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mus-082-a0001",
+    "text": "Get Lucky",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-082-a0002",
+    "text": "One More Time",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-082-a0003",
+    "text": "Around the World",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-082-a0004",
+    "text": "Harder, Better, Faster, Stronger",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-082-a0005",
+    "text": "Da Funk",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-082-a0006",
+    "text": "Digital Love",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-082-a0007",
+    "text": "Instant Crush",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-082-a0008",
+    "text": "Lose Yourself to Dance",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-082-a0009",
+    "text": "Technologic",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-082-a0010",
+    "text": "Robot Rock",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-082-a0011",
+    "text": "Something About Us",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-082-a0012",
+    "text": "Aerodynamic",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-082-a0013",
+    "text": "Starboy",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-082-a0014",
+    "text": "I Feel It Coming",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-082-a0015",
+    "text": "Derezzed",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-082-a0016",
+    "text": "Revolution 909",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-082-a0017",
+    "text": "Burnin’",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-082-a0018",
+    "text": "Human After All",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-082-a0019",
+    "text": "Television Rules the Nation",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-082-a0020",
+    "text": "Face to Face",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-082-a0021",
+    "text": "Voyager",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-082-a0022",
+    "text": "Veridis Quo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-082-a0023",
+    "text": "Giorgio by Moroder",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-082-a0024",
+    "text": "Doin’ It Right",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-082-a0025",
+    "text": "Touch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-082-a0026",
+    "text": "Contact",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-082-a0027",
+    "text": "The Game of Love",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-082-a0028",
+    "text": "Within",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-082-a0029",
+    "text": "Fragments of Time",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-082-a0030",
+    "text": "Beyond",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-082-a0031",
+    "text": "Motherboard",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-082-a0032",
+    "text": "End of Line",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-082-a0033",
+    "text": "The Grid",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-082-a0034",
+    "text": "Superheroes",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-082-a0035",
+    "text": "Crescendolls",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-082-a0036",
+    "text": "Short Circuit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-082-a0037",
+    "text": "High Life",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-082-a0038",
+    "text": "Rollin’ & Scratchin’",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-082-a0039",
+    "text": "Alive",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-082-a0040",
+    "text": "Teachers",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-082-a0041",
+    "text": "Phoenix",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-082-a0042",
+    "text": "Fresh",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-082-a0043",
+    "text": "Rinzler",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mus-083",
+  "text": "Nenne einen Song von David Guetta",
+  "kategorie": "musik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mus-083-a0001",
+    "text": "Titanium",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-083-a0002",
+    "text": "Sexy Bitch",
+    "aliases": [
+     "Sexy Chick"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "mus-083-a0003",
+    "text": "When Love Takes Over",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-083-a0004",
+    "text": "Without You",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-083-a0005",
+    "text": "Memories",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-083-a0006",
+    "text": "Play Hard",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-083-a0007",
+    "text": "Hey Mama",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-083-a0008",
+    "text": "Turn Me On",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-083-a0009",
+    "text": "Where Them Girls At",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-083-a0010",
+    "text": "Lovers on the Sun",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-083-a0011",
+    "text": "Dangerous",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-083-a0012",
+    "text": "She Wolf (Falling to Pieces)",
+    "aliases": [
+     "She Wolf"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-083-a0013",
+    "text": "Bang My Head",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-083-a0014",
+    "text": "Gettin’ Over You",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-083-a0015",
+    "text": "I’m Good (Blue)",
+    "aliases": [
+     "I’m Good",
+     "Blue"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-083-a0016",
+    "text": "This One’s for You",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-083-a0017",
+    "text": "Love Is Gone",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-083-a0018",
+    "text": "Little Bad Girl",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-083-a0019",
+    "text": "Who’s That Chick?",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-083-a0020",
+    "text": "2U",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-083-a0021",
+    "text": "Flames",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-083-a0022",
+    "text": "Baby Don’t Hurt Me",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-083-a0023",
+    "text": "Crazy What Love Can Do",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-083-a0024",
+    "text": "Light My Body Up",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-083-a0025",
+    "text": "Shot Me Down",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-083-a0026",
+    "text": "Club Can’t Handle Me",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-083-a0027",
+    "text": "The World Is Mine",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-083-a0028",
+    "text": "Just a Little More Love",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-083-a0029",
+    "text": "Stay (Don’t Go Away)",
+    "aliases": [
+     "Stay"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mus-083-a0030",
+    "text": "Like I Do",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-083-a0031",
+    "text": "Don’t Leave Me Alone",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-083-a0032",
+    "text": "Mad Love",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-083-a0033",
+    "text": "One Love",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-083-a0034",
+    "text": "Versace on the Floor",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-083-a0035",
+    "text": "Let’s Love",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-083-a0036",
+    "text": "Remember",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mus-084",
+  "text": "Nenne einen Song von Miley Cyrus",
+  "kategorie": "musik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mus-084-a0001",
+    "text": "Flowers",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-084-a0002",
+    "text": "Wrecking Ball",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-084-a0003",
+    "text": "Party in the U.S.A.",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-084-a0004",
+    "text": "The Climb",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-084-a0005",
+    "text": "We Can’t Stop",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-084-a0006",
+    "text": "Malibu",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-084-a0007",
+    "text": "Midnight Sky",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-084-a0008",
+    "text": "See You Again",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-084-a0009",
+    "text": "7 Things",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-084-a0010",
+    "text": "Adore You",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-084-a0011",
+    "text": "Nothing Breaks Like a Heart",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-084-a0012",
+    "text": "Best of Both Worlds",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-084-a0013",
+    "text": "Hoedown Throwdown",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-084-a0014",
+    "text": "Prisoner",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-084-a0015",
+    "text": "Angels Like You",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-084-a0016",
+    "text": "Used to Be Young",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-084-a0017",
+    "text": "Can’t Be Tamed",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-084-a0018",
+    "text": "Who Owns My Heart",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-084-a0019",
+    "text": "When I Look at You",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-084-a0020",
+    "text": "Younger Now",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-084-a0021",
+    "text": "Mother’s Daughter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-084-a0022",
+    "text": "Slide Away",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-084-a0023",
+    "text": "Plastic Hearts",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-084-a0024",
+    "text": "Jaded",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-084-a0025",
+    "text": "River",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-084-a0026",
+    "text": "Doctor (Work It Out)",
+    "aliases": [
+     "Doctor"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mus-084-a0027",
+    "text": "Dooo It!",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-084-a0028",
+    "text": "Start All Over",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-084-a0029",
+    "text": "Fly on the Wall",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-084-a0030",
+    "text": "Butterfly Fly Away",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-084-a0031",
+    "text": "Nobody’s Perfect",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-084-a0032",
+    "text": "He Could Be the One",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-084-a0033",
+    "text": "Ready, Set, Don’t Go",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-084-a0034",
+    "text": "SMS (Bangerz)",
+    "aliases": [
+     "SMS"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mus-084-a0035",
+    "text": "Edge of Midnight",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-084-a0036",
+    "text": "Island",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-084-a0037",
+    "text": "Handstand",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-084-a0038",
+    "text": "End of the World",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mus-085",
+  "text": "Nenne einen Song von One Direction",
+  "kategorie": "musik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mus-085-a0001",
+    "text": "What Makes You Beautiful",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-085-a0002",
+    "text": "Story of My Life",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-085-a0003",
+    "text": "Night Changes",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-085-a0004",
+    "text": "Best Song Ever",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-085-a0005",
+    "text": "Drag Me Down",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-085-a0006",
+    "text": "Steal My Girl",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-085-a0007",
+    "text": "Little Things",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-085-a0008",
+    "text": "One Thing",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-085-a0009",
+    "text": "Live While We’re Young",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-085-a0010",
+    "text": "Kiss You",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-085-a0011",
+    "text": "Perfect",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-085-a0012",
+    "text": "History",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-085-a0013",
+    "text": "You & I",
+    "aliases": [
+     "You and I"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-085-a0014",
+    "text": "Midnight Memories",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-085-a0015",
+    "text": "Gotta Be You",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-085-a0016",
+    "text": "Diana",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-085-a0017",
+    "text": "Infinity",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-085-a0018",
+    "text": "Fireproof",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-085-a0019",
+    "text": "Through the Dark",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-085-a0020",
+    "text": "Over Again",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-085-a0021",
+    "text": "Moments",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-085-a0022",
+    "text": "More Than This",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-085-a0023",
+    "text": "Last First Kiss",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-085-a0024",
+    "text": "Strong",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-085-a0025",
+    "text": "Happily",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-085-a0026",
+    "text": "Truly Madly Deeply",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-085-a0027",
+    "text": "Little Black Dress",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-085-a0028",
+    "text": "18",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-085-a0029",
+    "text": "Fool’s Gold",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-085-a0030",
+    "text": "Where Do Broken Hearts Go",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-085-a0031",
+    "text": "Ready to Run",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-085-a0032",
+    "text": "Spaces",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-085-a0033",
+    "text": "No Control",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-085-a0034",
+    "text": "Olivia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-085-a0035",
+    "text": "Home",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-085-a0036",
+    "text": "If I Could Fly",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-085-a0037",
+    "text": "Hey Angel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-085-a0038",
+    "text": "Clouds",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-085-a0039",
+    "text": "Change Your Ticket",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-085-a0040",
+    "text": "Better Than Words",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-085-a0041",
+    "text": "Stockholm Syndrome",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-085-a0042",
+    "text": "Act My Age",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mus-086",
+  "text": "Nenne einen Song der Bee Gees",
+  "kategorie": "musik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mus-086-a0001",
+    "text": "Stayin’ Alive",
+    "aliases": [
+     "Staying Alive"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "mus-086-a0002",
+    "text": "How Deep Is Your Love",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-086-a0003",
+    "text": "Night Fever",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-086-a0004",
+    "text": "Tragedy",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-086-a0005",
+    "text": "You Should Be Dancing",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-086-a0006",
+    "text": "Massachusetts",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-086-a0007",
+    "text": "How Can You Mend a Broken Heart",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-086-a0008",
+    "text": "To Love Somebody",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-086-a0009",
+    "text": "Words",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-086-a0010",
+    "text": "Jive Talkin’",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-086-a0011",
+    "text": "More Than a Woman",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-086-a0012",
+    "text": "You Win Again",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-086-a0013",
+    "text": "Too Much Heaven",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-086-a0014",
+    "text": "I Started a Joke",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-086-a0015",
+    "text": "Nights on Broadway",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-086-a0016",
+    "text": "New York Mining Disaster 1941",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-086-a0017",
+    "text": "Holiday",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-086-a0018",
+    "text": "I’ve Gotta Get a Message to You",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-086-a0019",
+    "text": "World",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-086-a0020",
+    "text": "Lonely Days",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-086-a0021",
+    "text": "Run to Me",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-086-a0022",
+    "text": "Love So Right",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-086-a0023",
+    "text": "Fanny (Be Tender with My Love)",
+    "aliases": [
+     "Fanny"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mus-086-a0024",
+    "text": "Love You Inside Out",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-086-a0025",
+    "text": "One",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-086-a0026",
+    "text": "Alone",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-086-a0027",
+    "text": "For Whom the Bell Tolls",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-086-a0028",
+    "text": "Still Waters (Run Deep)",
+    "aliases": [
+     "Still Waters"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mus-086-a0029",
+    "text": "This Is Where I Came In",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-086-a0030",
+    "text": "Spicks and Specks",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-086-a0031",
+    "text": "Islands in the Stream",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-086-a0032",
+    "text": "Emotion",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-086-a0033",
+    "text": "Grease",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-086-a0034",
+    "text": "Guilty",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-086-a0035",
+    "text": "Heartbreaker",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-086-a0036",
+    "text": "Chain Reaction",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-086-a0037",
+    "text": "Woman in Love",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-086-a0038",
+    "text": "Immortality",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mus-087",
+  "text": "Nenne einen Song von Simon & Garfunkel",
+  "kategorie": "musik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mus-087-a0001",
+    "text": "The Sound of Silence",
+    "aliases": [
+     "Sound of Silence"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "mus-087-a0002",
+    "text": "Mrs. Robinson",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-087-a0003",
+    "text": "Bridge over Troubled Water",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-087-a0004",
+    "text": "The Boxer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-087-a0005",
+    "text": "Cecilia",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-087-a0006",
+    "text": "El Cóndor Pasa",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-087-a0007",
+    "text": "Scarborough Fair",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-087-a0008",
+    "text": "Homeward Bound",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-087-a0009",
+    "text": "America",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-087-a0010",
+    "text": "I Am a Rock",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-087-a0011",
+    "text": "The 59th Street Bridge Song (Feelin’ Groovy)",
+    "aliases": [
+     "Feelin’ Groovy"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-087-a0012",
+    "text": "April Come She Will",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-087-a0013",
+    "text": "Kathy’s Song",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-087-a0014",
+    "text": "A Hazy Shade of Winter",
+    "aliases": [
+     "Hazy Shade of Winter"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mus-087-a0015",
+    "text": "At the Zoo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-087-a0016",
+    "text": "Fakin’ It",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-087-a0017",
+    "text": "Bookends",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-087-a0018",
+    "text": "Old Friends",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-087-a0019",
+    "text": "The Only Living Boy in New York",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-087-a0020",
+    "text": "So Long, Frank Lloyd Wright",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-087-a0021",
+    "text": "Keep the Customer Satisfied",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-087-a0022",
+    "text": "Baby Driver",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-087-a0023",
+    "text": "Song for the Asking",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-087-a0024",
+    "text": "Why Don’t You Write Me",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-087-a0025",
+    "text": "Wednesday Morning, 3 A.M.",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-087-a0026",
+    "text": "Leaves That Are Green",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-087-a0027",
+    "text": "Richard Cory",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-087-a0028",
+    "text": "A Most Peculiar Man",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-087-a0029",
+    "text": "Patterns",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-087-a0030",
+    "text": "Overs",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-087-a0031",
+    "text": "Save the Life of My Child",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-087-a0032",
+    "text": "The Dangling Conversation",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-087-a0033",
+    "text": "For Emily, Whenever I May Find Her",
+    "aliases": [
+     "For Emily"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mus-087-a0034",
+    "text": "Bleecker Street",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-087-a0035",
+    "text": "Sparrow",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-087-a0036",
+    "text": "My Little Town",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-087-a0037",
+    "text": "Punky’s Dilemma",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mus-088",
+  "text": "Nenne einen Song von Prince",
+  "kategorie": "musik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mus-088-a0001",
+    "text": "Purple Rain",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-088-a0002",
+    "text": "Kiss",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-088-a0003",
+    "text": "When Doves Cry",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-088-a0004",
+    "text": "1999",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-088-a0005",
+    "text": "Little Red Corvette",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-088-a0006",
+    "text": "Let’s Go Crazy",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-088-a0007",
+    "text": "Raspberry Beret",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-088-a0008",
+    "text": "Nothing Compares 2 U",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-088-a0009",
+    "text": "Cream",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-088-a0010",
+    "text": "Diamonds and Pearls",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-088-a0011",
+    "text": "Sign o’ the Times",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-088-a0012",
+    "text": "The Most Beautiful Girl in the World",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-088-a0013",
+    "text": "Batdance",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-088-a0014",
+    "text": "I Wanna Be Your Lover",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-088-a0015",
+    "text": "U Got the Look",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-088-a0016",
+    "text": "Gett Off",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-088-a0017",
+    "text": "Alphabet St.",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-088-a0018",
+    "text": "Controversy",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-088-a0019",
+    "text": "I Would Die 4 U",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-088-a0020",
+    "text": "Take Me with U",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-088-a0021",
+    "text": "Pop Life",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-088-a0022",
+    "text": "Sometimes It Snows in April",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-088-a0023",
+    "text": "Thieves in the Temple",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-088-a0024",
+    "text": "7",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-088-a0025",
+    "text": "My Name Is Prince",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-088-a0026",
+    "text": "Musicology",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-088-a0027",
+    "text": "Black Sweat",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-088-a0028",
+    "text": "The Beautiful Ones",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-088-a0029",
+    "text": "Darling Nikki",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-088-a0030",
+    "text": "Erotic City",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-088-a0031",
+    "text": "Mountains",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-088-a0032",
+    "text": "Manic Monday",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-088-a0033",
+    "text": "I Feel for You",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-088-a0034",
+    "text": "Partyman",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-088-a0035",
+    "text": "If I Was Your Girlfriend",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-088-a0036",
+    "text": "Head",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-088-a0037",
+    "text": "Dirty Mind",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mus-089",
+  "text": "Nenne einen Song von Stevie Wonder",
+  "kategorie": "musik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mus-089-a0001",
+    "text": "I Just Called to Say I Love You",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-089-a0002",
+    "text": "Superstition",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-089-a0003",
+    "text": "Isn’t She Lovely",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-089-a0004",
+    "text": "Sir Duke",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-089-a0005",
+    "text": "Signed, Sealed, Delivered (I’m Yours)",
+    "aliases": [
+     "Signed Sealed Delivered"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-089-a0006",
+    "text": "You Are the Sunshine of My Life",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-089-a0007",
+    "text": "Part-Time Lover",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-089-a0008",
+    "text": "Happy Birthday",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-089-a0009",
+    "text": "Higher Ground",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-089-a0010",
+    "text": "Living for the City",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-089-a0011",
+    "text": "My Cherie Amour",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-089-a0012",
+    "text": "Master Blaster (Jammin’)",
+    "aliases": [
+     "Master Blaster"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-089-a0013",
+    "text": "I Wish",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-089-a0014",
+    "text": "Uptight (Everything’s Alright)",
+    "aliases": [
+     "Uptight"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-089-a0015",
+    "text": "For Once in My Life",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-089-a0016",
+    "text": "Ebony and Ivory",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-089-a0017",
+    "text": "Fingertips",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-089-a0018",
+    "text": "Overjoyed",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-089-a0019",
+    "text": "Lately",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-089-a0020",
+    "text": "Ribbon in the Sky",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-089-a0021",
+    "text": "That Girl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-089-a0022",
+    "text": "Don’t You Worry ’bout a Thing",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-089-a0023",
+    "text": "Boogie On Reggae Woman",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-089-a0024",
+    "text": "You Haven’t Done Nothin’",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-089-a0025",
+    "text": "As",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-089-a0026",
+    "text": "Knocks Me Off My Feet",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-089-a0027",
+    "text": "Send One Your Love",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-089-a0028",
+    "text": "Yester-Me, Yester-You, Yesterday",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-089-a0029",
+    "text": "Never Had a Dream Come True",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-089-a0030",
+    "text": "Golden Lady",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-089-a0031",
+    "text": "Too High",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-089-a0032",
+    "text": "Pastime Paradise",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-089-a0033",
+    "text": "Love’s in Need of Love Today",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-089-a0034",
+    "text": "I Was Made to Love Her",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-089-a0035",
+    "text": "Hey Love",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-089-a0036",
+    "text": "Go Home",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-089-a0037",
+    "text": "Skeletons",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-089-a0038",
+    "text": "That’s What Friends Are For",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-089-a0039",
+    "text": "We Are the World",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mus-090",
+  "text": "Nenne einen Song von Fleetwood Mac",
+  "kategorie": "musik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mus-090-a0001",
+    "text": "Dreams",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-090-a0002",
+    "text": "Go Your Own Way",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-090-a0003",
+    "text": "Everywhere",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-090-a0004",
+    "text": "Little Lies",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-090-a0005",
+    "text": "Landslide",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-090-a0006",
+    "text": "Rhiannon",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-090-a0007",
+    "text": "The Chain",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-090-a0008",
+    "text": "Don’t Stop",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-090-a0009",
+    "text": "Seven Wonders",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-090-a0010",
+    "text": "Albatross",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-090-a0011",
+    "text": "Big Love",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-090-a0012",
+    "text": "Tusk",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-090-a0013",
+    "text": "Sara",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-090-a0014",
+    "text": "Gypsy",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-090-a0015",
+    "text": "Say You Love Me",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-090-a0016",
+    "text": "Black Magic Woman",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-090-a0017",
+    "text": "Man of the World",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-090-a0018",
+    "text": "Oh Well",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-090-a0019",
+    "text": "Need Your Love So Bad",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-090-a0020",
+    "text": "Songbird",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-090-a0021",
+    "text": "Hold Me",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-090-a0022",
+    "text": "Silver Springs",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-090-a0023",
+    "text": "You Make Loving Fun",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-090-a0024",
+    "text": "Never Going Back Again",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-090-a0025",
+    "text": "Second Hand News",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-090-a0026",
+    "text": "I Don’t Want to Know",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-090-a0027",
+    "text": "Gold Dust Woman",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-090-a0028",
+    "text": "Over My Head",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-090-a0029",
+    "text": "Family Man",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-090-a0030",
+    "text": "Isn’t It Midnight",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-090-a0031",
+    "text": "As Long as You Follow",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-090-a0032",
+    "text": "Save Me",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-090-a0033",
+    "text": "Paper Doll",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-090-a0034",
+    "text": "Think About Me",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-090-a0035",
+    "text": "Monday Morning",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-090-a0036",
+    "text": "Warm Ways",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-090-a0037",
+    "text": "The Green Manalishi",
+    "aliases": [
+     "Green Manalishi"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mus-091",
+  "text": "Nenne ein Musical",
+  "kategorie": "musik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mus-091-a0001",
+    "text": "König der Löwen",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-091-a0002",
+    "text": "Mamma Mia!",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-091-a0003",
+    "text": "Cats",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-091-a0004",
+    "text": "Das Phantom der Oper",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-091-a0005",
+    "text": "Tarzan",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-091-a0006",
+    "text": "Starlight Express",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-091-a0007",
+    "text": "Grease",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-091-a0008",
+    "text": "Les Misérables",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-091-a0009",
+    "text": "Hamilton",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-091-a0010",
+    "text": "Wicked",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-091-a0011",
+    "text": "We Will Rock You",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-091-a0012",
+    "text": "Tanz der Vampire",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-091-a0013",
+    "text": "Elisabeth",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-091-a0014",
+    "text": "Hair",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-091-a0015",
+    "text": "West Side Story",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-091-a0016",
+    "text": "Chicago",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-091-a0017",
+    "text": "Mary Poppins",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-091-a0018",
+    "text": "Aladdin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-091-a0019",
+    "text": "Die Eiskönigin",
+    "aliases": [
+     "Frozen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-091-a0020",
+    "text": "Dirty Dancing",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-091-a0021",
+    "text": "Hinterm Horizont",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-091-a0022",
+    "text": "Rocky Horror Show",
+    "aliases": [
+     "The Rocky Horror Show"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-091-a0023",
+    "text": "Jesus Christ Superstar",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-091-a0024",
+    "text": "Evita",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-091-a0025",
+    "text": "Sister Act",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-091-a0026",
+    "text": "Ich war noch niemals in New York",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-091-a0027",
+    "text": "Moulin Rouge",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-091-a0028",
+    "text": "Harry Potter und das verfluchte Kind",
+    "aliases": [
+     "Harry Potter"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-091-a0029",
+    "text": "Miss Saigon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0030",
+    "text": "Cabaret",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0031",
+    "text": "My Fair Lady",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0032",
+    "text": "The Sound of Music",
+    "aliases": [
+     "Meine Lieder, meine Träume"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0033",
+    "text": "Rent",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0034",
+    "text": "Book of Mormon",
+    "aliases": [
+     "The Book of Mormon"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0035",
+    "text": "Hairspray",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0036",
+    "text": "Kinky Boots",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0037",
+    "text": "Rebecca",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0038",
+    "text": "Mozart!",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0039",
+    "text": "Ludwig²",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0040",
+    "text": "Hercules",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0041",
+    "text": "Die Schöne und das Biest",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0042",
+    "text": "Pretty Woman",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0043",
+    "text": "Bodyguard",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0044",
+    "text": "Ghost",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0045",
+    "text": "Rocky",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0046",
+    "text": "Back to the Future",
+    "aliases": [
+     "Zurück in die Zukunft"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0047",
+    "text": "Saturday Night Fever",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0048",
+    "text": "Joseph and the Amazing Technicolor Dreamcoat",
+    "aliases": [
+     "Joseph"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0049",
+    "text": "Anything Goes",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0050",
+    "text": "Kiss Me, Kate",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0051",
+    "text": "Annie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0052",
+    "text": "Oliver!",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0053",
+    "text": "Fame",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0054",
+    "text": "Footloose",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0055",
+    "text": "Linie 1",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0056",
+    "text": "Der Schuh des Manitu",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0057",
+    "text": "Die Päpstin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0058",
+    "text": "Monty Python’s Spamalot",
+    "aliases": [
+     "Spamalot"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0059",
+    "text": "Dear Evan Hansen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0060",
+    "text": "Six",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0061",
+    "text": "Shrek – Das Musical",
+    "aliases": [
+     "Shrek"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0062",
+    "text": "Der Glöckner von Notre Dame",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0063",
+    "text": "Matilda",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0064",
+    "text": "Charlie und die Schokoladenfabrik",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0065",
+    "text": "Bat Out of Hell",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0066",
+    "text": "Tina",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0067",
+    "text": "MJ",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0068",
+    "text": "Thriller",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-091-a0069",
+    "text": "Blue Man Group",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mus-092",
+  "text": "Nenne ein Musikgenre",
+  "kategorie": "musik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mus-092-a0001",
+    "text": "Pop",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-092-a0002",
+    "text": "Rock",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-092-a0003",
+    "text": "Hip-Hop",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-092-a0004",
+    "text": "Techno",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-092-a0005",
+    "text": "Schlager",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mus-092-a0006",
+    "text": "Rap",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-092-a0007",
+    "text": "Jazz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-092-a0008",
+    "text": "Klassik",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-092-a0009",
+    "text": "Metal",
+    "aliases": [
+     "Heavy Metal"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-092-a0010",
+    "text": "Punk",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-092-a0011",
+    "text": "Reggae",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-092-a0012",
+    "text": "Country",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-092-a0013",
+    "text": "Blues",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-092-a0014",
+    "text": "Soul",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-092-a0015",
+    "text": "Funk",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-092-a0016",
+    "text": "House",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-092-a0017",
+    "text": "R&B",
+    "aliases": [
+     "RnB",
+     "Rhythm and Blues"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-092-a0018",
+    "text": "Electro",
+    "aliases": [
+     "Elektro",
+     "EDM"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-092-a0019",
+    "text": "Volksmusik",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-092-a0020",
+    "text": "Indie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-092-a0021",
+    "text": "Disco",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-092-a0022",
+    "text": "Trap",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-092-a0023",
+    "text": "Reggaeton",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-092-a0024",
+    "text": "Hardstyle",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-092-a0025",
+    "text": "Drum and Bass",
+    "aliases": [
+     "Drum ’n’ Bass"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-092-a0026",
+    "text": "Grunge",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-092-a0027",
+    "text": "Gospel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-092-a0028",
+    "text": "K-Pop",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-092-a0029",
+    "text": "Latin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mus-092-a0030",
+    "text": "Rock ’n’ Roll",
+    "aliases": [
+     "Rock and Roll"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mus-092-a0031",
+    "text": "Dubstep",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0032",
+    "text": "Trance",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0033",
+    "text": "Ska",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0034",
+    "text": "Swing",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0035",
+    "text": "Salsa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0036",
+    "text": "Tango",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0037",
+    "text": "Samba",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0038",
+    "text": "Bossa Nova",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0039",
+    "text": "Flamenco",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0040",
+    "text": "Folk",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0041",
+    "text": "Bluegrass",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0042",
+    "text": "Emo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0043",
+    "text": "Hardcore",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0044",
+    "text": "Hardrock",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0045",
+    "text": "Deutschrap",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0046",
+    "text": "Gangsta-Rap",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0047",
+    "text": "Afrobeat",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0048",
+    "text": "Dancehall",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0049",
+    "text": "Synthpop",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0050",
+    "text": "New Wave",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0051",
+    "text": "Neue Deutsche Welle",
+    "aliases": [
+     "NDW"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0052",
+    "text": "Krautrock",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0053",
+    "text": "Progressive Rock",
+    "aliases": [
+     "Prog"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0054",
+    "text": "Psychedelic Rock",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0055",
+    "text": "Britpop",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0056",
+    "text": "Alternative",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0057",
+    "text": "Lo-Fi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0058",
+    "text": "Ambient",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0059",
+    "text": "Minimal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0060",
+    "text": "Acid House",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0061",
+    "text": "Deep House",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0062",
+    "text": "Tech House",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0063",
+    "text": "Big Room",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0064",
+    "text": "Eurodance",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0065",
+    "text": "Italo Disco",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0066",
+    "text": "Oper",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0067",
+    "text": "Musical",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0068",
+    "text": "Chanson",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0069",
+    "text": "Fado",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0070",
+    "text": "Polka",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0071",
+    "text": "Marschmusik",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0072",
+    "text": "A cappella",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0073",
+    "text": "Death Metal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0074",
+    "text": "Black Metal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0075",
+    "text": "Thrash Metal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0076",
+    "text": "Nu Metal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0077",
+    "text": "Metalcore",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0078",
+    "text": "Garage Rock",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0079",
+    "text": "Surf Rock",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0080",
+    "text": "Rockabilly",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0081",
+    "text": "Motown",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0082",
+    "text": "Shoegaze",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0083",
+    "text": "Drill",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0084",
+    "text": "Grime",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0085",
+    "text": "Ballermann",
+    "aliases": [
+     "Ballermann-Musik",
+     "Partyschlager"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0086",
+    "text": "Apres-Ski",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0087",
+    "text": "Gabber",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0088",
+    "text": "Jungle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0089",
+    "text": "UK Garage",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mus-092-a0090",
+    "text": "Electro Swing",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
  }
 ]

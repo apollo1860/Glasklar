@@ -1,0 +1,42 @@
+@id mus-071
+@text Nenne einen Song von Scooter
+@typ geschlossen
+
+1 How Much Is the Fish?
+1 Hyper Hyper
+2 Maria (I Like It Loud) = Maria
+2 One (Always Hardcore) = Always Hardcore
+2 Nessaja
+2 Weekend!
+2 Move Your Ass!
+2 Fire
+2 Posse (I Need You on the Floor) = Posse
+2 Jigga Jigga!
+2 J’adore Hardcore
+2 Ramp! (The Logical Song) = Ramp; The Logical Song
+2 Friends
+2 Endless Summer
+2 Back in the U.K.
+3 Aiii Shot the DJ
+3 I’m Raving
+3 Let Me Be Your Valentine
+3 Call Me Mañana
+3 Faster Harder Scooter
+3 We Are the Greatest
+3 Break It Up
+3 Rebel Yell
+3 Hello! (Good to Be Back) = Hello
+3 Behind the Cow
+3 Apache Rocks the Bottom!
+3 Nobody
+3 She’s the Sun
+3 Fuck the Millennium
+3 Shake That!
+3 4 AM
+3 Lass uns tanzen
+3 Stuck on Replay
+3 Oi
+3 FCK 2020
+3 God Save the Rave
+3 Bora! Bora! Bora!
+3 Wicked!

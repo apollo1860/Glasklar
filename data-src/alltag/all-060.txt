@@ -1,0 +1,60 @@
+@id all-060
+@text Nenne ein Schmuckstück oder Accessoire
+@typ geschlossen
+
+1 Ring
+1 Kette = Halskette
+1 Ohrringe = Ohrring
+1 Armband
+2 Uhr = Armbanduhr
+2 Brille
+2 Sonnenbrille
+2 Gürtel
+2 Handtasche = Tasche
+2 Rucksack
+2 Hut
+2 Mütze
+2 Cap = Kappe; Basecap
+2 Schal
+2 Halstuch
+2 Krawatte
+2 Fliege
+2 Manschettenknöpfe
+2 Krawattennadel
+2 Brosche
+2 Anhänger
+2 Piercing
+2 Nasenpiercing
+2 Fußkettchen
+2 Haarreif
+2 Haarspange = Spange
+2 Haargummi = Scrunchie
+2 Stirnband
+2 Handschuhe
+2 Geldbeutel = Portemonnaie; Geldbörse
+2 Schlüsselanhänger
+2 Regenschirm = Schirm
+2 Fächer
+2 Diadem = Tiara
+2 Krone
+2 Medaillon
+2 Charm-Armband = Charms
+2 Siegelring
+2 Ehering = Trauring
+2 Verlobungsring
+2 Perlenkette
+2 Choker
+2 Creolen
+2 Ohrstecker
+2 Smartwatch
+2 Fitnessarmband = Fitnesstracker
+2 Clutch
+2 Bauchtasche
+2 Einstecktuch
+2 Hosenträger
+2 Brillenkette
+2 Haarnadel
+2 Haarband
+2 Bandana
+2 Taschenuhr
+2 Spazierstock = Gehstock

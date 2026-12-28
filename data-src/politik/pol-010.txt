@@ -1,0 +1,53 @@
+@id pol-010
+@text Nenne einen Vizepräsidenten der USA
+@typ geschlossen
+
+1 Kamala Harris = Harris
+1 Joe Biden = Biden
+1 J. D. Vance = Vance
+2 Mike Pence = Pence
+2 Dick Cheney = Cheney
+2 Al Gore = Gore
+2 George H. W. Bush = George Bush
+2 Dan Quayle = Quayle
+2 Richard Nixon = Nixon
+2 Lyndon B. Johnson = Lyndon Johnson
+2 Thomas Jefferson = Jefferson
+2 John Adams
+2 Theodore Roosevelt = Teddy Roosevelt
+2 Harry S. Truman = Truman
+2 Gerald Ford = Ford
+3 Walter Mondale = Mondale
+3 Nelson Rockefeller = Rockefeller
+3 Spiro Agnew = Agnew
+3 Hubert Humphrey = Humphrey
+3 Alben Barkley = Barkley
+3 Henry Wallace = Wallace
+3 John Nance Garner = Garner
+3 Charles Curtis = Curtis
+3 Calvin Coolidge = Coolidge
+3 Thomas R. Marshall = Marshall
+3 James S. Sherman = Sherman
+3 Charles Fairbanks = Fairbanks
+3 Aaron Burr = Burr
+3 John C. Calhoun = Calhoun
+3 Martin Van Buren = Van Buren
+3 John Tyler = Tyler
+3 Millard Fillmore = Fillmore
+3 Andrew Johnson
+3 Chester A. Arthur = Chester Arthur
+3 George Clinton = Clinton
+3 Elbridge Gerry = Gerry
+3 Daniel D. Tompkins = Tompkins
+3 Richard M. Johnson
+3 George M. Dallas = Dallas
+3 William R. King = King
+3 John C. Breckinridge = Breckinridge
+3 Hannibal Hamlin = Hamlin
+3 Schuyler Colfax = Colfax
+3 Henry Wilson = Wilson
+3 William A. Wheeler = Wheeler
+3 Thomas A. Hendricks = Hendricks
+3 Levi P. Morton = Morton
+3 Adlai Stevenson = Stevenson
+3 Garret Hobart = Hobart

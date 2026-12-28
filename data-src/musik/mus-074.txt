@@ -1,0 +1,48 @@
+@id mus-074
+@text Nenne einen Song von Nirvana
+@typ geschlossen
+
+1 Smells Like Teen Spirit
+1 Come as You Are
+2 Lithium
+2 Heart-Shaped Box
+2 In Bloom
+2 Rape Me
+2 All Apologies
+2 The Man Who Sold the World
+2 Where Did You Sleep Last Night
+2 About a Girl
+2 Polly
+2 Something in the Way
+2 Breed
+2 Dumb
+3 Lake of Fire
+3 Pennyroyal Tea
+3 Drain You
+3 Territorial Pissings
+3 Lounge Act
+3 Stay Away
+3 On a Plain
+3 Endless, Nameless
+3 Serve the Servants
+3 Scentless Apprentice
+3 Milk It
+3 Radio Friendly Unit Shifter
+3 Very Ape
+3 Tourette’s
+3 Frances Farmer Will Have Her Revenge on Seattle
+3 Sliver
+3 Aneurysm
+3 Love Buzz
+3 Negative Creep
+3 School
+3 Blew
+3 Been a Son
+3 Dive
+3 You Know You’re Right
+3 Molly’s Lips
+3 Plateau
+3 Oh Me
+3 Jesus Doesn’t Want Me for a Sunbeam
+3 Marigold
+3 Sappy

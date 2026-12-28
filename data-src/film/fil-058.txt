@@ -1,0 +1,43 @@
+@id fil-058
+@text Nenne einen Film von DreamWorks Animation
+@typ geschlossen
+
+1 Shrek
+1 Madagascar
+2 Kung Fu Panda
+2 Drachenzähmen leicht gemacht
+2 Große Haie – Kleine Fische = Shark Tale
+2 Ab durch die Hecke
+2 Megamind
+2 Der gestiefelte Kater
+2 Die Croods
+2 Trolls
+2 Boss Baby
+2 Der wilde Roboter
+2 Antz
+2 Der Prinz von Ägypten
+2 Chicken Run
+2 Monsters vs. Aliens
+2 Spirit – Der wilde Mustang = Spirit
+2 Shrek 2
+2 Shrek der Dritte
+2 Für immer Shrek
+2 Madagascar 2
+2 Madagascar 3
+2 Kung Fu Panda 2
+2 Kung Fu Panda 3
+2 Kung Fu Panda 4
+3 Sinbad – Der Herr der sieben Meere = Sinbad
+3 Der Weg nach El Dorado = Road to El Dorado
+3 Flutsch und weg
+3 Bee Movie = Bee Movie – Das Honigkomplott
+3 Die Pinguine aus Madagascar
+3 Home – Ein smektakulärer Trip = Home
+3 Captain Underpants
+3 Abominable = Everest – Ein Yeti will hoch hinaus
+3 Die Bad Guys = The Bad Guys
+3 Ruby taucht ab
+3 Mr. Peabody & Sherman
+3 Turbo
+3 Die Hüter des Lichts
+3 Wallace & Gromit – Auf der Jagd nach dem Riesenkaninchen

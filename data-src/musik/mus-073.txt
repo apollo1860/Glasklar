@@ -1,0 +1,29 @@
+@id mus-073
+@text Nenne einen Song von Falco
+@typ geschlossen
+
+1 Rock Me Amadeus
+1 Der Kommissar
+2 Jeanny
+2 Vienna Calling
+2 Out of the Dark
+2 Coming Home (Jeanny Part 2) = Coming Home
+2 Junge Römer
+2 Emotional
+2 Titanic
+2 Egoist
+2 Nachtflug
+3 Ganz Wien
+3 Maschine brennt
+3 Auf der Flucht
+3 Wiener Blut
+3 The Sound of Musik
+3 Data de Groove
+3 Body Next to Body
+3 America
+3 Mutter, der Mann mit dem Koks ist da
+3 Verdammt wir leben noch
+3 Push! Push!
+3 Kann es Liebe sein
+3 Helden von heute
+3 Munich Girls

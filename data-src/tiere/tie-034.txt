@@ -1,0 +1,43 @@
+@id tie-034
+@text Nenne ein Amphibium
+@typ geschlossen
+
+1 Frosch
+1 Kröte
+2 Salamander = Feuersalamander
+2 Molch
+2 Laubfrosch
+2 Grasfrosch
+2 Erdkröte
+2 Axolotl
+2 Pfeilgiftfrosch
+2 Ochsenfrosch
+2 Teichmolch
+2 Bergmolch
+2 Kammmolch
+2 Unke
+3 Gelbbauchunke
+3 Rotbauchunke
+3 Wasserfrosch
+3 Seefrosch
+3 Moorfrosch
+3 Springfrosch
+3 Kreuzkröte
+3 Wechselkröte
+3 Knoblauchkröte
+3 Geburtshelferkröte
+3 Alpensalamander
+3 Fadenmolch
+3 Riesensalamander
+3 Olm = Grottenolm
+3 Aga-Kröte
+3 Krallenfrosch
+3 Glasfrosch
+3 Hornfrosch
+3 Blindwühle
+3 Rotaugenlaubfrosch
+3 Goliathfrosch
+3 Wabenkröte
+3 Schaufelfußkröte
+3 Tomatenfrosch
+3 Tigersalamander

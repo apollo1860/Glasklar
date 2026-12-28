@@ -1,0 +1,47 @@
+@id tie-035
+@text Nenne ein Krebstier oder eine Meeresfrucht
+@typ geschlossen
+
+1 Garnele = Shrimp; Shrimps; Krabbe
+1 Hummer
+1 Muschel
+2 Krebs = Flusskrebs
+2 Languste
+2 Scampi
+2 Tintenfisch
+2 Oktopus = Krake
+2 Kalmar = Calamari
+2 Auster
+2 Miesmuschel
+2 Jakobsmuschel
+2 Venusmuschel
+2 Taschenkrebs
+2 Königskrabbe = Kamtschatkakrabbe
+2 Seeigel
+2 Schnecke = Meeresschnecke
+2 Krill
+2 Hummerkrabbe = Riesengarnele; King Prawn
+3 Herzmuschel
+3 Schwertmuschel
+3 Abalone = Seeohr
+3 Wellhornschnecke
+3 Strandschnecke
+3 Sepia
+3 Seegurke
+3 Bärenkrebs
+3 Schneekrabbe
+3 Wollhandkrabbe
+3 Einsiedlerkrebs
+3 Fangschreckenkrebs
+3 Nordseekrabbe = Granat
+3 Kaisergranat = Langostino
+3 Entenmuschel
+3 Seepocke
+3 Asseln = Assel
+3 Wasserfloh
+3 Kammmuschel
+3 Steckmuschel
+3 Teppichmuschel
+3 Rotgarnele
+3 Tiefseegarnele
+3 Spinnenkrabbe = Seespinne

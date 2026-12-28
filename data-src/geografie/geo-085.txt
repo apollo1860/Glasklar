@@ -1,0 +1,24 @@
+@id geo-085
+@text Nenne eine Hauptstadt, die mit „M“ beginnt
+@typ geschlossen
+
+1 Madrid
+1 Moskau
+2 Mexiko-Stadt = Mexico City
+2 Minsk
+2 Monaco
+2 Manila
+2 Montevideo
+2 Mogadischu
+3 Managua
+3 Maputo
+3 Manama
+3 Maskat
+3 Malé
+3 Monrovia
+3 Maseru
+3 Mbabane
+3 Malabo
+3 Moroni
+3 Majuro
+3 Melekeok

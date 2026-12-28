@@ -1,0 +1,37 @@
+@id mus-070
+@text Nenne einen Song von Tokio Hotel
+@typ geschlossen
+
+1 Durch den Monsun = Monsoon
+1 Schrei
+2 Rette mich = Rescue Me
+2 Der letzte Tag
+2 Spring nicht = Don’t Jump
+2 Übers Ende der Welt = Ready, Set, Go!
+2 An deiner Seite
+2 Automatisch = Automatic
+2 Ich bin nicht ich
+2 Totgeliebt
+2 Geh
+2 World Behind My Wall = Lass uns laufen
+2 Feel It All
+2 Love Who Loves You Back
+2 Run, Run, Run
+3 Wir schließen uns ein
+3 Schwarz
+3 Ich brech aus
+3 Leb die Sekunde
+3 Unendlichkeit
+3 Freunde bleiben
+3 Hilf mir fliegen
+3 Thema Nr. 1
+3 1000 Meere
+3 Alien
+3 Dark Side of the Sun
+3 Something New
+3 Melancholic Paradise
+3 When It Rains It Pours
+3 Hurricanes and Suns
+3 Noise
+3 Humanoid
+3 Girl Got a Gun

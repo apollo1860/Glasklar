@@ -1,0 +1,47 @@
+@id fil-070
+@text Nenne eine Figur aus „Die Tribute von Panem“
+@typ geschlossen
+
+1 Katniss Everdeen = Katniss
+1 Peeta Mellark = Peeta
+1 Gale Hawthorne = Gale
+2 Haymitch Abernathy = Haymitch
+2 Effie Trinket = Effie
+2 Präsident Snow = Snow; Coriolanus Snow
+2 Primrose Everdeen = Prim; Primrose
+2 Rue
+2 Cinna
+2 Finnick Odair = Finnick
+2 Caesar Flickerman = Caesar
+2 Präsidentin Coin = Coin; Alma Coin
+2 Johanna Mason = Johanna
+2 Cato
+2 Plutarch Heavensbee = Plutarch
+3 Clove
+3 Glimmer
+3 Marvel
+3 Fuchsgesicht = Foxface
+3 Thresh
+3 Seneca Crane = Seneca
+3 Beetee
+3 Wiress
+3 Mags
+3 Annie Cresta = Annie
+3 Boggs
+3 Cressida
+3 Castor
+3 Pollux
+3 Tigris
+3 Butterblume = Buttercup
+3 Madge Undersee = Madge
+3 Lucy Gray Baird = Lucy Gray
+3 Sejanus Plinth = Sejanus
+3 Volumnia Gaul = Dr. Gaul
+3 Casca Highbottom = Highbottom
+3 Lucretius Flickerman = Lucky Flickerman
+3 Gloss
+3 Cashmere
+3 Brutus
+3 Enobaria
+3 Messalla
+3 Paylor

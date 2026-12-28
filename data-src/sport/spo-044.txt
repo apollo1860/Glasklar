@@ -1,0 +1,34 @@
+@id spo-044
+@text Nenne ein Stadion, in dem schon Bundesliga-Spiele stattfanden (z. B. Allianz Arena)
+@typ geschlossen
+
+1 Allianz Arena
+1 Signal Iduna Park = Westfalenstadion
+2 Veltins-Arena = Arena AufSchalke
+2 Volksparkstadion
+2 BayArena
+2 Red Bull Arena
+2 MHPArena = Mercedes-Benz-Arena; Neckarstadion
+2 Deutsche Bank Park = Waldstadion
+2 Borussia-Park
+2 Weserstadion
+2 RheinEnergieStadion = Müngersdorfer Stadion
+2 Volkswagen Arena
+2 Europa-Park Stadion
+2 Mewa Arena
+2 PreZero Arena
+2 WWK Arena
+2 Stadion An der Alten Försterei = Alte Försterei
+2 Millerntor-Stadion = Millerntor
+2 Voith-Arena
+2 Olympiastadion Berlin
+3 Max-Morlock-Stadion = Frankenstadion
+3 Fritz-Walter-Stadion = Betzenberg; Betze
+3 Vonovia Ruhrstadion = Ruhrstadion
+3 Heinz von Heiden Arena = Niedersachsenstadion
+3 Merkur Spiel-Arena = Arena Düsseldorf
+3 Holstein-Stadion
+3 Wildparkstadion
+3 Merck-Stadion am Böllenfalltor = Böllenfalltor
+3 Grünwalder Stadion = Grünwalder
+2 Olympiastadion München

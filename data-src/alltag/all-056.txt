@@ -1,0 +1,54 @@
+@id all-056
+@text Nenne eine Frisur
+@typ geschlossen
+
+1 Glatze
+1 Pferdeschwanz = Zopf
+1 Bob
+1 Iro = Irokese
+2 Undercut
+2 Dutt
+2 Zöpfe = Flechtzopf; Bauernzopf
+2 Pony
+2 Locken
+2 Dreadlocks = Dreads; Rastas
+2 Vokuhila
+2 Pixie Cut = Pixie
+2 Afro
+2 Seitenscheitel
+2 Mittelscheitel
+2 Topfschnitt
+2 Buzz Cut = Stoppelschnitt
+2 Fade = Skin Fade
+2 Sidecut
+2 Cornrows
+2 Long Bob = Lob
+2 Stufenschnitt
+2 Pagenkopf
+2 Messy Bun
+2 Space Buns
+2 Fischgrätzopf
+2 Französischer Zopf = Französischer Zopf geflochten
+2 Hochsteckfrisur
+2 Wolf Cut
+2 Mullet
+2 Quiff
+2 Pompadour
+2 Tolle = Elvis-Tolle
+2 Man Bun
+2 Kurzhaarschnitt
+2 Bürstenschnitt
+2 Dauerwelle
+2 Afro-Puffs = Afro Puff
+2 Braids = Box Braids
+2 Wasserwelle
+2 Beehive = Bienenkorb
+2 Rockabilly
+2 Shag = Shag Cut
+2 Curtain Bangs
+2 Tonsur
+2 Fransen = Fransenschnitt
+2 Caesar Cut
+2 Crew Cut
+2 Slick Back = Slicked Back
+2 Rattenschwanz = Rattenschwänzchen

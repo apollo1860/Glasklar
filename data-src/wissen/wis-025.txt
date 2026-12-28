@@ -1,0 +1,29 @@
+@id wis-025
+@text Nenne ein Sternzeichen (westlich oder chinesisch)
+@typ geschlossen
+
+1 Widder
+1 Stier
+1 Zwillinge
+1 Krebs
+1 Löwe
+1 Jungfrau
+1 Waage
+1 Skorpion
+1 Schütze
+1 Steinbock
+1 Wassermann
+1 Fische
+2 Ratte
+2 Büffel = Ochse
+2 Tiger
+2 Hase = Kaninchen
+2 Drache
+2 Schlange
+2 Pferd
+2 Ziege = Schaf
+2 Affe
+2 Hahn
+2 Hund
+2 Schwein
+3 Schlangenträger

@@ -10806,5 +10806,3786 @@
     "tier": 4
    }
   ]
+ },
+ {
+  "id": "spo-035",
+  "text": "Nenne einen Verein aus der Champions-League-Ligaphase 2025/26",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-035-a0001",
+    "text": "FC Bayern München",
+    "aliases": [
+     "Bayern",
+     "Bayern München",
+     "FC Bayern"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-035-a0002",
+    "text": "Real Madrid",
+    "aliases": [
+     "Real"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-035-a0003",
+    "text": "FC Barcelona",
+    "aliases": [
+     "Barcelona",
+     "Barca"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-035-a0004",
+    "text": "Borussia Dortmund",
+    "aliases": [
+     "Dortmund",
+     "BVB"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-035-a0005",
+    "text": "Bayer 04 Leverkusen",
+    "aliases": [
+     "Leverkusen",
+     "Bayer Leverkusen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-035-a0006",
+    "text": "Eintracht Frankfurt",
+    "aliases": [
+     "Frankfurt"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-035-a0007",
+    "text": "Manchester City",
+    "aliases": [
+     "Man City"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-035-a0008",
+    "text": "FC Liverpool",
+    "aliases": [
+     "Liverpool"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-035-a0009",
+    "text": "FC Arsenal",
+    "aliases": [
+     "Arsenal"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-035-a0010",
+    "text": "FC Chelsea",
+    "aliases": [
+     "Chelsea"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-035-a0011",
+    "text": "Paris Saint-Germain",
+    "aliases": [
+     "PSG",
+     "Paris"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-035-a0012",
+    "text": "Juventus Turin",
+    "aliases": [
+     "Juventus",
+     "Juve"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-035-a0013",
+    "text": "Inter Mailand",
+    "aliases": [
+     "Inter"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-035-a0014",
+    "text": "Tottenham Hotspur",
+    "aliases": [
+     "Tottenham",
+     "Spurs"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-035-a0015",
+    "text": "Newcastle United",
+    "aliases": [
+     "Newcastle"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-035-a0016",
+    "text": "Atlético Madrid",
+    "aliases": [
+     "Atletico"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-035-a0017",
+    "text": "Athletic Bilbao",
+    "aliases": [
+     "Bilbao"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-035-a0018",
+    "text": "FC Villarreal",
+    "aliases": [
+     "Villarreal"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-035-a0019",
+    "text": "SSC Neapel",
+    "aliases": [
+     "Neapel",
+     "Napoli"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-035-a0020",
+    "text": "Atalanta Bergamo",
+    "aliases": [
+     "Atalanta"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-035-a0021",
+    "text": "Olympique Marseille",
+    "aliases": [
+     "Marseille"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-035-a0022",
+    "text": "AS Monaco",
+    "aliases": [
+     "Monaco"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-035-a0023",
+    "text": "Benfica Lissabon",
+    "aliases": [
+     "Benfica"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-035-a0024",
+    "text": "Sporting Lissabon",
+    "aliases": [
+     "Sporting"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-035-a0025",
+    "text": "PSV Eindhoven",
+    "aliases": [
+     "PSV",
+     "Eindhoven"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-035-a0026",
+    "text": "Ajax Amsterdam",
+    "aliases": [
+     "Ajax"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-035-a0027",
+    "text": "FC Brügge",
+    "aliases": [
+     "Club Brügge",
+     "Brügge"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-035-a0028",
+    "text": "Galatasaray Istanbul",
+    "aliases": [
+     "Galatasaray"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-035-a0029",
+    "text": "Olympiakos Piräus",
+    "aliases": [
+     "Olympiakos"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-035-a0030",
+    "text": "FC Kopenhagen",
+    "aliases": [
+     "Kopenhagen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-035-a0031",
+    "text": "Union Saint-Gilloise",
+    "aliases": [
+     "Union SG"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-035-a0032",
+    "text": "Slavia Prag",
+    "aliases": [
+     "Slavia"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-035-a0033",
+    "text": "Bodø/Glimt",
+    "aliases": [
+     "Bodo Glimt"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-035-a0034",
+    "text": "Qarabağ Ağdam",
+    "aliases": [
+     "Qarabag"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-035-a0035",
+    "text": "Kairat Almaty",
+    "aliases": [
+     "Kairat"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-035-a0036",
+    "text": "Pafos FC",
+    "aliases": [
+     "Pafos"
+    ],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "spo-036",
+  "text": "Nenne einen Formel-1-Fahrer aus der Saison 2025",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-036-a0001",
+    "text": "Max Verstappen",
+    "aliases": [
+     "Verstappen"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-036-a0002",
+    "text": "Lewis Hamilton",
+    "aliases": [
+     "Hamilton"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-036-a0003",
+    "text": "Charles Leclerc",
+    "aliases": [
+     "Leclerc"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-036-a0004",
+    "text": "Lando Norris",
+    "aliases": [
+     "Norris"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-036-a0005",
+    "text": "Oscar Piastri",
+    "aliases": [
+     "Piastri"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-036-a0006",
+    "text": "Fernando Alonso",
+    "aliases": [
+     "Alonso"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-036-a0007",
+    "text": "George Russell",
+    "aliases": [
+     "Russell"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-036-a0008",
+    "text": "Carlos Sainz",
+    "aliases": [
+     "Sainz"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-036-a0009",
+    "text": "Nico Hülkenberg",
+    "aliases": [
+     "Hülkenberg",
+     "Hulkenberg"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-036-a0010",
+    "text": "Andrea Kimi Antonelli",
+    "aliases": [
+     "Antonelli",
+     "Kimi Antonelli"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-036-a0011",
+    "text": "Lance Stroll",
+    "aliases": [
+     "Stroll"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-036-a0012",
+    "text": "Pierre Gasly",
+    "aliases": [
+     "Gasly"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-036-a0013",
+    "text": "Esteban Ocon",
+    "aliases": [
+     "Ocon"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-036-a0014",
+    "text": "Yuki Tsunoda",
+    "aliases": [
+     "Tsunoda"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-036-a0015",
+    "text": "Liam Lawson",
+    "aliases": [
+     "Lawson"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-036-a0016",
+    "text": "Alexander Albon",
+    "aliases": [
+     "Albon",
+     "Alex Albon"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-036-a0017",
+    "text": "Isack Hadjar",
+    "aliases": [
+     "Hadjar"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-036-a0018",
+    "text": "Oliver Bearman",
+    "aliases": [
+     "Bearman"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-036-a0019",
+    "text": "Gabriel Bortoleto",
+    "aliases": [
+     "Bortoleto"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-036-a0020",
+    "text": "Franco Colapinto",
+    "aliases": [
+     "Colapinto"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-036-a0021",
+    "text": "Jack Doohan",
+    "aliases": [
+     "Doohan"
+    ],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "spo-037",
+  "text": "Nenne einen Spieler aus dem Kader des FC Bayern 2025/26",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-037-a0001",
+    "text": "Harry Kane",
+    "aliases": [
+     "Kane"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-037-a0002",
+    "text": "Manuel Neuer",
+    "aliases": [
+     "Neuer"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-037-a0003",
+    "text": "Joshua Kimmich",
+    "aliases": [
+     "Kimmich"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-037-a0004",
+    "text": "Jamal Musiala",
+    "aliases": [
+     "Musiala"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-037-a0005",
+    "text": "Leon Goretzka",
+    "aliases": [
+     "Goretzka"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-037-a0006",
+    "text": "Serge Gnabry",
+    "aliases": [
+     "Gnabry"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-037-a0007",
+    "text": "Michael Olise",
+    "aliases": [
+     "Olise"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-037-a0008",
+    "text": "Luis Díaz",
+    "aliases": [
+     "Diaz"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-037-a0009",
+    "text": "Alphonso Davies",
+    "aliases": [
+     "Davies"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-037-a0010",
+    "text": "Dayot Upamecano",
+    "aliases": [
+     "Upamecano"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-037-a0011",
+    "text": "Jonathan Tah",
+    "aliases": [
+     "Tah"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-037-a0012",
+    "text": "Kim Min-jae",
+    "aliases": [
+     "Min-jae Kim",
+     "Kim"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-037-a0013",
+    "text": "Konrad Laimer",
+    "aliases": [
+     "Laimer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-037-a0014",
+    "text": "Aleksandar Pavlović",
+    "aliases": [
+     "Pavlovic"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-037-a0015",
+    "text": "Josip Stanišić",
+    "aliases": [
+     "Stanisic"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-037-a0016",
+    "text": "Sacha Boey",
+    "aliases": [
+     "Boey"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-037-a0017",
+    "text": "Raphaël Guerreiro",
+    "aliases": [
+     "Guerreiro"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-037-a0018",
+    "text": "Hiroki Ito",
+    "aliases": [
+     "Ito"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-037-a0019",
+    "text": "Nicolas Jackson",
+    "aliases": [
+     "Jackson"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-037-a0020",
+    "text": "Lennart Karl",
+    "aliases": [
+     "Karl"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-037-a0021",
+    "text": "Tom Bischof",
+    "aliases": [
+     "Bischof"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-037-a0022",
+    "text": "Jonas Urbig",
+    "aliases": [
+     "Urbig"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-037-a0023",
+    "text": "Sven Ulreich",
+    "aliases": [
+     "Ulreich"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-037-a0024",
+    "text": "Leon Klanac",
+    "aliases": [
+     "Klanac"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-037-a0025",
+    "text": "Wisdom Mike",
+    "aliases": [
+     "Mike"
+    ],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "spo-038",
+  "text": "Nenne einen Verein aus der 1. oder 2. Fußball-Bundesliga 2025/26",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-038-a0001",
+    "text": "FC Bayern München",
+    "aliases": [
+     "Bayern",
+     "FC Bayern",
+     "Bayern München"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-038-a0002",
+    "text": "Borussia Dortmund",
+    "aliases": [
+     "Dortmund",
+     "BVB"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-038-a0003",
+    "text": "FC Schalke 04",
+    "aliases": [
+     "Schalke"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-038-a0004",
+    "text": "Hamburger SV",
+    "aliases": [
+     "HSV",
+     "Hamburg"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-038-a0005",
+    "text": "Bayer 04 Leverkusen",
+    "aliases": [
+     "Leverkusen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-038-a0006",
+    "text": "RB Leipzig",
+    "aliases": [
+     "Leipzig"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-038-a0007",
+    "text": "VfB Stuttgart",
+    "aliases": [
+     "Stuttgart"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-038-a0008",
+    "text": "Eintracht Frankfurt",
+    "aliases": [
+     "Frankfurt"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-038-a0009",
+    "text": "Borussia Mönchengladbach",
+    "aliases": [
+     "Gladbach",
+     "Mönchengladbach"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-038-a0010",
+    "text": "SV Werder Bremen",
+    "aliases": [
+     "Werder",
+     "Bremen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-038-a0011",
+    "text": "1. FC Köln",
+    "aliases": [
+     "Köln",
+     "FC Köln"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-038-a0012",
+    "text": "VfL Wolfsburg",
+    "aliases": [
+     "Wolfsburg"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-038-a0013",
+    "text": "SC Freiburg",
+    "aliases": [
+     "Freiburg"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-038-a0014",
+    "text": "1. FSV Mainz 05",
+    "aliases": [
+     "Mainz"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-038-a0015",
+    "text": "TSG Hoffenheim",
+    "aliases": [
+     "Hoffenheim"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-038-a0016",
+    "text": "FC Augsburg",
+    "aliases": [
+     "Augsburg"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-038-a0017",
+    "text": "1. FC Union Berlin",
+    "aliases": [
+     "Union Berlin",
+     "Union"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-038-a0018",
+    "text": "FC St. Pauli",
+    "aliases": [
+     "St Pauli",
+     "Pauli"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-038-a0019",
+    "text": "1. FC Heidenheim",
+    "aliases": [
+     "Heidenheim"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-038-a0020",
+    "text": "Hertha BSC",
+    "aliases": [
+     "Hertha"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-038-a0021",
+    "text": "Hannover 96",
+    "aliases": [
+     "Hannover"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-038-a0022",
+    "text": "1. FC Nürnberg",
+    "aliases": [
+     "Nürnberg",
+     "Club"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-038-a0023",
+    "text": "1. FC Kaiserslautern",
+    "aliases": [
+     "Kaiserslautern",
+     "FCK"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-038-a0024",
+    "text": "Fortuna Düsseldorf",
+    "aliases": [
+     "Düsseldorf",
+     "Fortuna"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-038-a0025",
+    "text": "VfL Bochum",
+    "aliases": [
+     "Bochum"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-038-a0026",
+    "text": "Holstein Kiel",
+    "aliases": [
+     "Kiel"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-038-a0027",
+    "text": "Karlsruher SC",
+    "aliases": [
+     "KSC",
+     "Karlsruhe"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-038-a0028",
+    "text": "SV Darmstadt 98",
+    "aliases": [
+     "Darmstadt"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-038-a0029",
+    "text": "SC Paderborn 07",
+    "aliases": [
+     "Paderborn"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-038-a0030",
+    "text": "Eintracht Braunschweig",
+    "aliases": [
+     "Braunschweig"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-038-a0031",
+    "text": "1. FC Magdeburg",
+    "aliases": [
+     "Magdeburg"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-038-a0032",
+    "text": "SpVgg Greuther Fürth",
+    "aliases": [
+     "Greuther Fürth",
+     "Fürth"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-038-a0033",
+    "text": "Arminia Bielefeld",
+    "aliases": [
+     "Bielefeld",
+     "Arminia"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-038-a0034",
+    "text": "Dynamo Dresden",
+    "aliases": [
+     "Dresden",
+     "Dynamo"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-038-a0035",
+    "text": "Preußen Münster",
+    "aliases": [
+     "Münster"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-038-a0036",
+    "text": "SV Elversberg",
+    "aliases": [
+     "Elversberg"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "spo-039",
+  "text": "Nenne einen Spieler aus dem deutschen Europameister-Kader 1996",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-039-a0001",
+    "text": "Jürgen Klinsmann",
+    "aliases": [
+     "Klinsmann"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-039-a0002",
+    "text": "Oliver Bierhoff",
+    "aliases": [
+     "Bierhoff"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-039-a0003",
+    "text": "Matthias Sammer",
+    "aliases": [
+     "Sammer"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-039-a0004",
+    "text": "Andreas Köpke",
+    "aliases": [
+     "Köpke"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-039-a0005",
+    "text": "Andreas Möller",
+    "aliases": [
+     "Möller"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-039-a0006",
+    "text": "Thomas Häßler",
+    "aliases": [
+     "Häßler"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-039-a0007",
+    "text": "Mehmet Scholl",
+    "aliases": [
+     "Scholl"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-039-a0008",
+    "text": "Christian Ziege",
+    "aliases": [
+     "Ziege"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-039-a0009",
+    "text": "Dieter Eilts",
+    "aliases": [
+     "Eilts"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-039-a0010",
+    "text": "Thomas Helmer",
+    "aliases": [
+     "Helmer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-039-a0011",
+    "text": "Jürgen Kohler",
+    "aliases": [
+     "Kohler"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-039-a0012",
+    "text": "Markus Babbel",
+    "aliases": [
+     "Babbel"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-039-a0013",
+    "text": "Stefan Kuntz",
+    "aliases": [
+     "Kuntz"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-039-a0014",
+    "text": "Oliver Kahn",
+    "aliases": [
+     "Kahn"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-039-a0015",
+    "text": "Fredi Bobic",
+    "aliases": [
+     "Bobic"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-039-a0016",
+    "text": "Thomas Strunz",
+    "aliases": [
+     "Strunz"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-039-a0017",
+    "text": "Steffen Freund",
+    "aliases": [
+     "Freund"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-039-a0018",
+    "text": "Stefan Reuter",
+    "aliases": [
+     "Reuter"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-039-a0019",
+    "text": "Marco Bode",
+    "aliases": [
+     "Bode"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-039-a0020",
+    "text": "René Schneider",
+    "aliases": [
+     "Schneider"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-039-a0021",
+    "text": "Oliver Reck",
+    "aliases": [
+     "Reck"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-039-a0022",
+    "text": "Jens Todt",
+    "aliases": [
+     "Todt"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-039-a0023",
+    "text": "Mario Basler",
+    "aliases": [
+     "Basler"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "spo-040",
+  "text": "Nenne einen Spieler aus dem deutschen WM-Kader 2006 („Sommermärchen“)",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-040-a0001",
+    "text": "Michael Ballack",
+    "aliases": [
+     "Ballack"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-040-a0002",
+    "text": "Miroslav Klose",
+    "aliases": [
+     "Klose"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-040-a0003",
+    "text": "Lukas Podolski",
+    "aliases": [
+     "Podolski",
+     "Poldi"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-040-a0004",
+    "text": "Bastian Schweinsteiger",
+    "aliases": [
+     "Schweinsteiger",
+     "Schweini"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-040-a0005",
+    "text": "Philipp Lahm",
+    "aliases": [
+     "Lahm"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-040-a0006",
+    "text": "Jens Lehmann",
+    "aliases": [
+     "Lehmann"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-040-a0007",
+    "text": "Oliver Kahn",
+    "aliases": [
+     "Kahn"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-040-a0008",
+    "text": "Per Mertesacker",
+    "aliases": [
+     "Mertesacker"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-040-a0009",
+    "text": "Christoph Metzelder",
+    "aliases": [
+     "Metzelder"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-040-a0010",
+    "text": "Arne Friedrich",
+    "aliases": [
+     "Friedrich"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-040-a0011",
+    "text": "Torsten Frings",
+    "aliases": [
+     "Frings"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-040-a0012",
+    "text": "Bernd Schneider",
+    "aliases": [
+     "Schneider"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-040-a0013",
+    "text": "Tim Borowski",
+    "aliases": [
+     "Borowski"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-040-a0014",
+    "text": "Oliver Neuville",
+    "aliases": [
+     "Neuville"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-040-a0015",
+    "text": "David Odonkor",
+    "aliases": [
+     "Odonkor"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-040-a0016",
+    "text": "Gerald Asamoah",
+    "aliases": [
+     "Asamoah"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-040-a0017",
+    "text": "Mike Hanke",
+    "aliases": [
+     "Hanke"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-040-a0018",
+    "text": "Robert Huth",
+    "aliases": [
+     "Huth"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-040-a0019",
+    "text": "Marcell Jansen",
+    "aliases": [
+     "Jansen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-040-a0020",
+    "text": "Thomas Hitzlsperger",
+    "aliases": [
+     "Hitzlsperger"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-040-a0021",
+    "text": "Sebastian Kehl",
+    "aliases": [
+     "Kehl"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-040-a0022",
+    "text": "Jens Nowotny",
+    "aliases": [
+     "Nowotny"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-040-a0023",
+    "text": "Timo Hildebrand",
+    "aliases": [
+     "Hildebrand"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "spo-041",
+  "text": "Nenne einen Gewinner der Tour de France seit 1980",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-041-a0001",
+    "text": "Jan Ullrich",
+    "aliases": [
+     "Ullrich"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-041-a0002",
+    "text": "Lance Armstrong",
+    "aliases": [
+     "Armstrong"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-041-a0003",
+    "text": "Tadej Pogačar",
+    "aliases": [
+     "Pogacar"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-041-a0004",
+    "text": "Jonas Vingegaard",
+    "aliases": [
+     "Vingegaard"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-041-a0005",
+    "text": "Miguel Induráin",
+    "aliases": [
+     "Indurain"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-041-a0006",
+    "text": "Chris Froome",
+    "aliases": [
+     "Froome"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-041-a0007",
+    "text": "Bradley Wiggins",
+    "aliases": [
+     "Wiggins"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-041-a0008",
+    "text": "Marco Pantani",
+    "aliases": [
+     "Pantani"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-041-a0009",
+    "text": "Greg LeMond",
+    "aliases": [
+     "LeMond"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-041-a0010",
+    "text": "Bernard Hinault",
+    "aliases": [
+     "Hinault"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-041-a0011",
+    "text": "Bjarne Riis",
+    "aliases": [
+     "Riis"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-041-a0012",
+    "text": "Alberto Contador",
+    "aliases": [
+     "Contador"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-041-a0013",
+    "text": "Vincenzo Nibali",
+    "aliases": [
+     "Nibali"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-041-a0014",
+    "text": "Cadel Evans",
+    "aliases": [
+     "Evans"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-041-a0015",
+    "text": "Geraint Thomas",
+    "aliases": [
+     "Thomas"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-041-a0016",
+    "text": "Egan Bernal",
+    "aliases": [
+     "Bernal"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-041-a0017",
+    "text": "Carlos Sastre",
+    "aliases": [
+     "Sastre"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-041-a0018",
+    "text": "Óscar Pereiro",
+    "aliases": [
+     "Pereiro"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-041-a0019",
+    "text": "Andy Schleck",
+    "aliases": [
+     "Schleck"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-041-a0020",
+    "text": "Laurent Fignon",
+    "aliases": [
+     "Fignon"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-041-a0021",
+    "text": "Pedro Delgado",
+    "aliases": [
+     "Delgado"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-041-a0022",
+    "text": "Stephen Roche",
+    "aliases": [
+     "Roche"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-041-a0023",
+    "text": "Joop Zoetemelk",
+    "aliases": [
+     "Zoetemelk"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-041-a0024",
+    "text": "Floyd Landis",
+    "aliases": [
+     "Landis"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "spo-042",
+  "text": "Nenne eine Spielposition oder Rolle im Fußball",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-042-a0001",
+    "text": "Torwart",
+    "aliases": [
+     "Torhüter",
+     "Keeper"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-042-a0002",
+    "text": "Stürmer",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "spo-042-a0003",
+    "text": "Verteidiger",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "spo-042-a0004",
+    "text": "Mittelfeldspieler",
+    "aliases": [
+     "Mittelfeld"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-042-a0005",
+    "text": "Innenverteidiger",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-042-a0006",
+    "text": "Außenverteidiger",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-042-a0007",
+    "text": "Linksverteidiger",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-042-a0008",
+    "text": "Rechtsverteidiger",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-042-a0009",
+    "text": "Libero",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-042-a0010",
+    "text": "Mittelstürmer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-042-a0011",
+    "text": "Flügelspieler",
+    "aliases": [
+     "Flügelstürmer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-042-a0012",
+    "text": "Linksaußen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-042-a0013",
+    "text": "Rechtsaußen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-042-a0014",
+    "text": "Sechser",
+    "aliases": [
+     "Defensives Mittelfeld"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-042-a0015",
+    "text": "Zehner",
+    "aliases": [
+     "Offensives Mittelfeld",
+     "Spielmacher"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-042-a0016",
+    "text": "Kapitän",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-042-a0017",
+    "text": "Achter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-042-a0018",
+    "text": "Neuner",
+    "aliases": [
+     "Falsche Neun"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-042-a0019",
+    "text": "Abwehrchef",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-042-a0020",
+    "text": "Manndecker",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-042-a0021",
+    "text": "Vorstopper",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-042-a0022",
+    "text": "Außenbahnspieler",
+    "aliases": [
+     "Schienenspieler"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-042-a0023",
+    "text": "Sturmspitze",
+    "aliases": [
+     "Stoßstürmer"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-042-a0024",
+    "text": "Ersatzspieler",
+    "aliases": [
+     "Joker",
+     "Einwechselspieler"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-042-a0025",
+    "text": "Schiedsrichter",
+    "aliases": [
+     "Schiri"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-042-a0026",
+    "text": "Linienrichter",
+    "aliases": [
+     "Schiedsrichterassistent"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-042-a0027",
+    "text": "Trainer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-042-a0028",
+    "text": "Box-to-Box-Spieler",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-042-a0029",
+    "text": "Wingback",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-042-a0030",
+    "text": "Ausputzer",
+    "aliases": [],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "spo-043",
+  "text": "Nenne einen Gewinner des Ballon d’Or (Männer)",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-043-a0001",
+    "text": "Lionel Messi",
+    "aliases": [
+     "Messi"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-043-a0002",
+    "text": "Cristiano Ronaldo",
+    "aliases": [
+     "Ronaldo",
+     "CR7"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-043-a0003",
+    "text": "Luka Modrić",
+    "aliases": [
+     "Modric"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-043-a0004",
+    "text": "Karim Benzema",
+    "aliases": [
+     "Benzema"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-043-a0005",
+    "text": "Rodri",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-043-a0006",
+    "text": "Ousmane Dembélé",
+    "aliases": [
+     "Dembele"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-043-a0007",
+    "text": "Zinédine Zidane",
+    "aliases": [
+     "Zidane"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-043-a0008",
+    "text": "Ronaldinho",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-043-a0009",
+    "text": "Kaká",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-043-a0010",
+    "text": "Ronaldo Nazário",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-043-a0011",
+    "text": "Franz Beckenbauer",
+    "aliases": [
+     "Beckenbauer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-043-a0012",
+    "text": "Gerd Müller",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-043-a0013",
+    "text": "Lothar Matthäus",
+    "aliases": [
+     "Matthäus"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-043-a0014",
+    "text": "Karl-Heinz Rummenigge",
+    "aliases": [
+     "Rummenigge"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-043-a0015",
+    "text": "Matthias Sammer",
+    "aliases": [
+     "Sammer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-043-a0016",
+    "text": "Johan Cruyff",
+    "aliases": [
+     "Cruyff"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-043-a0017",
+    "text": "Marco van Basten",
+    "aliases": [
+     "van Basten"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-043-a0018",
+    "text": "Michel Platini",
+    "aliases": [
+     "Platini"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-043-a0019",
+    "text": "Fabio Cannavaro",
+    "aliases": [
+     "Cannavaro"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-043-a0020",
+    "text": "Andrij Schewtschenko",
+    "aliases": [
+     "Schewtschenko",
+     "Shevchenko"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-043-a0021",
+    "text": "Pavel Nedvěd",
+    "aliases": [
+     "Nedved"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-043-a0022",
+    "text": "Michael Owen",
+    "aliases": [
+     "Owen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-043-a0023",
+    "text": "Luís Figo",
+    "aliases": [
+     "Figo"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-043-a0024",
+    "text": "Rivaldo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-043-a0025",
+    "text": "George Weah",
+    "aliases": [
+     "Weah"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-043-a0026",
+    "text": "Roberto Baggio",
+    "aliases": [
+     "Baggio"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-043-a0027",
+    "text": "Jean-Pierre Papin",
+    "aliases": [
+     "Papin"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-043-a0028",
+    "text": "Ruud Gullit",
+    "aliases": [
+     "Gullit"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-043-a0029",
+    "text": "Igor Belanow",
+    "aliases": [
+     "Belanow"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-043-a0030",
+    "text": "Paolo Rossi",
+    "aliases": [
+     "Rossi"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-043-a0031",
+    "text": "Kevin Keegan",
+    "aliases": [
+     "Keegan"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-043-a0032",
+    "text": "Allan Simonsen",
+    "aliases": [
+     "Simonsen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-043-a0033",
+    "text": "Oleg Blochin",
+    "aliases": [
+     "Blochin"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-043-a0034",
+    "text": "George Best",
+    "aliases": [
+     "Best"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-043-a0035",
+    "text": "Gianni Rivera",
+    "aliases": [
+     "Rivera"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-043-a0036",
+    "text": "Bobby Charlton",
+    "aliases": [
+     "Charlton"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-043-a0037",
+    "text": "Eusébio",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-043-a0038",
+    "text": "Denis Law",
+    "aliases": [
+     "Law"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-043-a0039",
+    "text": "Lew Jaschin",
+    "aliases": [
+     "Jaschin"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-043-a0040",
+    "text": "Alfredo Di Stéfano",
+    "aliases": [
+     "Di Stefano"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-043-a0041",
+    "text": "Raymond Kopa",
+    "aliases": [
+     "Kopa"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-043-a0042",
+    "text": "Stanley Matthews",
+    "aliases": [
+     "Matthews"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-043-a0043",
+    "text": "Florian Albert",
+    "aliases": [
+     "Albert"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-043-a0044",
+    "text": "Omar Sívori",
+    "aliases": [
+     "Sivori"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-043-a0045",
+    "text": "Josef Masopust",
+    "aliases": [
+     "Masopust"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-043-a0046",
+    "text": "Luis Suárez Miramontes",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "spo-044",
+  "text": "Nenne ein Stadion, in dem schon Bundesliga-Spiele stattfanden (z. B. Allianz Arena)",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-044-a0001",
+    "text": "Allianz Arena",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "spo-044-a0002",
+    "text": "Signal Iduna Park",
+    "aliases": [
+     "Westfalenstadion"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-044-a0003",
+    "text": "Veltins-Arena",
+    "aliases": [
+     "Arena AufSchalke"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-044-a0004",
+    "text": "Volksparkstadion",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-044-a0005",
+    "text": "BayArena",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-044-a0006",
+    "text": "Red Bull Arena",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-044-a0007",
+    "text": "MHPArena",
+    "aliases": [
+     "Mercedes-Benz-Arena",
+     "Neckarstadion"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-044-a0008",
+    "text": "Deutsche Bank Park",
+    "aliases": [
+     "Waldstadion"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-044-a0009",
+    "text": "Borussia-Park",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-044-a0010",
+    "text": "Weserstadion",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-044-a0011",
+    "text": "RheinEnergieStadion",
+    "aliases": [
+     "Müngersdorfer Stadion"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-044-a0012",
+    "text": "Volkswagen Arena",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-044-a0013",
+    "text": "Europa-Park Stadion",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-044-a0014",
+    "text": "Mewa Arena",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-044-a0015",
+    "text": "PreZero Arena",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-044-a0016",
+    "text": "WWK Arena",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-044-a0017",
+    "text": "Stadion An der Alten Försterei",
+    "aliases": [
+     "Alte Försterei"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-044-a0018",
+    "text": "Millerntor-Stadion",
+    "aliases": [
+     "Millerntor"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-044-a0019",
+    "text": "Voith-Arena",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-044-a0020",
+    "text": "Olympiastadion Berlin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-044-a0021",
+    "text": "Max-Morlock-Stadion",
+    "aliases": [
+     "Frankenstadion"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-044-a0022",
+    "text": "Fritz-Walter-Stadion",
+    "aliases": [
+     "Betzenberg",
+     "Betze"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-044-a0023",
+    "text": "Vonovia Ruhrstadion",
+    "aliases": [
+     "Ruhrstadion"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-044-a0024",
+    "text": "Heinz von Heiden Arena",
+    "aliases": [
+     "Niedersachsenstadion"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-044-a0025",
+    "text": "Merkur Spiel-Arena",
+    "aliases": [
+     "Arena Düsseldorf"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-044-a0026",
+    "text": "Holstein-Stadion",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-044-a0027",
+    "text": "Wildparkstadion",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-044-a0028",
+    "text": "Merck-Stadion am Böllenfalltor",
+    "aliases": [
+     "Böllenfalltor"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-044-a0029",
+    "text": "Grünwalder Stadion",
+    "aliases": [
+     "Grünwalder"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-044-a0030",
+    "text": "Olympiastadion München",
+    "aliases": [],
+    "tier": 2
+   }
+  ]
+ },
+ {
+  "id": "spo-045",
+  "text": "Nenne eine Kampfsportart",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-045-a0001",
+    "text": "Boxen",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "spo-045-a0002",
+    "text": "Karate",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "spo-045-a0003",
+    "text": "Judo",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "spo-045-a0004",
+    "text": "Taekwondo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-045-a0005",
+    "text": "Kickboxen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-045-a0006",
+    "text": "MMA",
+    "aliases": [
+     "Mixed Martial Arts"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-045-a0007",
+    "text": "Ringen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-045-a0008",
+    "text": "Kung Fu",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-045-a0009",
+    "text": "Jiu-Jitsu",
+    "aliases": [
+     "Brazilian Jiu-Jitsu",
+     "BJJ"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-045-a0010",
+    "text": "Muay Thai",
+    "aliases": [
+     "Thaiboxen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-045-a0011",
+    "text": "Krav Maga",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-045-a0012",
+    "text": "Fechten",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-045-a0013",
+    "text": "Aikido",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-045-a0014",
+    "text": "Wing Chun",
+    "aliases": [
+     "Wing Tsun"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-045-a0015",
+    "text": "Sumo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-045-a0016",
+    "text": "Capoeira",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-045-a0017",
+    "text": "Kendo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-045-a0018",
+    "text": "Ju-Jutsu",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-045-a0019",
+    "text": "Wrestling",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-045-a0020",
+    "text": "Tai Chi",
+    "aliases": [
+     "Taiji"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-045-a0021",
+    "text": "Hapkido",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-045-a0022",
+    "text": "Escrima",
+    "aliases": [
+     "Arnis",
+     "Kali"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-045-a0023",
+    "text": "Savate",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-045-a0024",
+    "text": "Sambo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-045-a0025",
+    "text": "Silat",
+    "aliases": [
+     "Pencak Silat"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-045-a0026",
+    "text": "Systema",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-045-a0027",
+    "text": "Jeet Kune Do",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-045-a0028",
+    "text": "Kyokushin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-045-a0029",
+    "text": "Shaolin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-045-a0030",
+    "text": "Iaido",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-045-a0031",
+    "text": "Kyudo",
+    "aliases": [
+     "Bogenschießen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-045-a0032",
+    "text": "Glima",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-045-a0033",
+    "text": "Schwingen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-045-a0034",
+    "text": "Lethwei",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-045-a0035",
+    "text": "Sanda",
+    "aliases": [
+     "Sanshou"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-045-a0036",
+    "text": "Bartitsu",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-045-a0037",
+    "text": "Luta Livre",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-045-a0038",
+    "text": "Grappling",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "spo-046",
+  "text": "Nenne eine Ballsportart",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-046-a0001",
+    "text": "Fußball",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "spo-046-a0002",
+    "text": "Basketball",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "spo-046-a0003",
+    "text": "Handball",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "spo-046-a0004",
+    "text": "Volleyball",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "spo-046-a0005",
+    "text": "Tennis",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "spo-046-a0006",
+    "text": "Tischtennis",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-046-a0007",
+    "text": "Badminton",
+    "aliases": [
+     "Federball"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-046-a0008",
+    "text": "Golf",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-046-a0009",
+    "text": "American Football",
+    "aliases": [
+     "Football"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-046-a0010",
+    "text": "Rugby",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-046-a0011",
+    "text": "Baseball",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-046-a0012",
+    "text": "Eishockey",
+    "aliases": [
+     "Hockey"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-046-a0013",
+    "text": "Feldhockey",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-046-a0014",
+    "text": "Wasserball",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-046-a0015",
+    "text": "Beachvolleyball",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-046-a0016",
+    "text": "Bowling",
+    "aliases": [
+     "Kegeln"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-046-a0017",
+    "text": "Billard",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-046-a0018",
+    "text": "Squash",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-046-a0019",
+    "text": "Cricket",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-046-a0020",
+    "text": "Faustball",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-046-a0021",
+    "text": "Völkerball",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-046-a0022",
+    "text": "Futsal",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-046-a0023",
+    "text": "Padel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-046-a0024",
+    "text": "Lacrosse",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-046-a0025",
+    "text": "Softball",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-046-a0026",
+    "text": "Unihockey",
+    "aliases": [
+     "Floorball"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-046-a0027",
+    "text": "Prellball",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-046-a0028",
+    "text": "Korbball",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-046-a0029",
+    "text": "Sepak Takraw",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-046-a0030",
+    "text": "Gaelic Football",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-046-a0031",
+    "text": "Hurling",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-046-a0032",
+    "text": "Polo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-046-a0033",
+    "text": "Radball",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-046-a0034",
+    "text": "Kanupolo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-046-a0035",
+    "text": "Petanque",
+    "aliases": [
+     "Boule",
+     "Boccia"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-046-a0036",
+    "text": "Torball",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-046-a0037",
+    "text": "Goalball",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-046-a0038",
+    "text": "Sitzvolleyball",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-046-a0039",
+    "text": "Footvolley",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-046-a0040",
+    "text": "Teqball",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-046-a0041",
+    "text": "Pickleball",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-046-a0042",
+    "text": "Spikeball",
+    "aliases": [
+     "Roundnet"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-046-a0043",
+    "text": "Kickball",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-046-a0044",
+    "text": "Dodgeball",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-046-a0045",
+    "text": "Krocket",
+    "aliases": [
+     "Croquet"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-046-a0046",
+    "text": "Minigolf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-046-a0047",
+    "text": "Fußballtennis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-046-a0048",
+    "text": "Australian Football",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-046-a0049",
+    "text": "Netball",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-046-a0050",
+    "text": "Pelota",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-046-a0051",
+    "text": "Racquetball",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-046-a0052",
+    "text": "Tamburello",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "spo-047",
+  "text": "Nenne eine Wassersportart",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-047-a0001",
+    "text": "Schwimmen",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "spo-047-a0002",
+    "text": "Surfen",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "spo-047-a0003",
+    "text": "Segeln",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-047-a0004",
+    "text": "Tauchen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-047-a0005",
+    "text": "Rudern",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-047-a0006",
+    "text": "Kanu",
+    "aliases": [
+     "Kanufahren",
+     "Kajak"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-047-a0007",
+    "text": "Wasserski",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-047-a0008",
+    "text": "Wakeboarden",
+    "aliases": [
+     "Wakeboard"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-047-a0009",
+    "text": "Kitesurfen",
+    "aliases": [
+     "Kiten"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-047-a0010",
+    "text": "Windsurfen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-047-a0011",
+    "text": "Stand-Up-Paddling",
+    "aliases": [
+     "SUP"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-047-a0012",
+    "text": "Wasserball",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-047-a0013",
+    "text": "Synchronschwimmen",
+    "aliases": [
+     "Kunstschwimmen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-047-a0014",
+    "text": "Turmspringen",
+    "aliases": [
+     "Wasserspringen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-047-a0015",
+    "text": "Schnorcheln",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-047-a0016",
+    "text": "Rafting",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-047-a0017",
+    "text": "Jetski",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-047-a0018",
+    "text": "Apnoetauchen",
+    "aliases": [
+     "Freediving"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-047-a0019",
+    "text": "Bodyboarden",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-047-a0020",
+    "text": "Triathlon",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-047-a0021",
+    "text": "Freiwasserschwimmen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-047-a0022",
+    "text": "Drachenboot",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-047-a0023",
+    "text": "Kanupolo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-047-a0024",
+    "text": "Flossenschwimmen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-047-a0025",
+    "text": "Unterwasserrugby",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-047-a0026",
+    "text": "Unterwasserhockey",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-047-a0027",
+    "text": "Canyoning",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-047-a0028",
+    "text": "Wildwasser",
+    "aliases": [
+     "Wildwasserkajak"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-047-a0029",
+    "text": "Wingfoil",
+    "aliases": [
+     "Wingfoilen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-047-a0030",
+    "text": "Foilen",
+    "aliases": [
+     "Hydrofoil"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-047-a0031",
+    "text": "Tubing",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-047-a0032",
+    "text": "Parasailing",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-047-a0033",
+    "text": "Flyboard",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-047-a0034",
+    "text": "Eisschwimmen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-047-a0035",
+    "text": "Rettungsschwimmen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-047-a0036",
+    "text": "Motorbootrennen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-047-a0037",
+    "text": "Klippenspringen",
+    "aliases": [
+     "Cliff Diving"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-047-a0038",
+    "text": "Kanuslalom",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-047-a0039",
+    "text": "Kanurennsport",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-047-a0040",
+    "text": "Bodysurfen",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "spo-048",
+  "text": "Nenne eine Fun- oder Extremsportart",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-048-a0001",
+    "text": "Skateboarden",
+    "aliases": [
+     "Skaten"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-048-a0002",
+    "text": "Fallschirmspringen",
+    "aliases": [
+     "Skydiving"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-048-a0003",
+    "text": "Bungee-Jumping",
+    "aliases": [
+     "Bungee"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-048-a0004",
+    "text": "Klettern",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-048-a0005",
+    "text": "Bouldern",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-048-a0006",
+    "text": "Paragliding",
+    "aliases": [
+     "Gleitschirmfliegen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-048-a0007",
+    "text": "Snowboarden",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-048-a0008",
+    "text": "Parkour",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-048-a0009",
+    "text": "BMX",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-048-a0010",
+    "text": "Mountainbiken",
+    "aliases": [
+     "Mountainbike",
+     "MTB"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-048-a0011",
+    "text": "Inlineskaten",
+    "aliases": [
+     "Inliner"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-048-a0012",
+    "text": "Base-Jumping",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-048-a0013",
+    "text": "Wingsuit",
+    "aliases": [
+     "Wingsuit-Fliegen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-048-a0014",
+    "text": "Freeclimbing",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-048-a0015",
+    "text": "Kitesurfen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-048-a0016",
+    "text": "Surfen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-048-a0017",
+    "text": "Wakeboarden",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-048-a0018",
+    "text": "Rafting",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-048-a0019",
+    "text": "Canyoning",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-048-a0020",
+    "text": "Freeriden",
+    "aliases": [
+     "Freeride"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-048-a0021",
+    "text": "Slackline",
+    "aliases": [
+     "Slacklinen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-048-a0022",
+    "text": "Trampolin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-048-a0023",
+    "text": "Downhill",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-048-a0024",
+    "text": "Motocross",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-048-a0025",
+    "text": "Paintball",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-048-a0026",
+    "text": "Lasertag",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-048-a0027",
+    "text": "Speedriding",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-048-a0028",
+    "text": "Highlining",
+    "aliases": [
+     "Highline"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-048-a0029",
+    "text": "Eisklettern",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-048-a0030",
+    "text": "Hängegleiten",
+    "aliases": [
+     "Drachenfliegen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-048-a0031",
+    "text": "Zorbing",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-048-a0032",
+    "text": "Sandboarding",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-048-a0033",
+    "text": "Freerunning",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-048-a0034",
+    "text": "Scooter",
+    "aliases": [
+     "Stuntscooter"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-048-a0035",
+    "text": "Longboarden",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-048-a0036",
+    "text": "Dirtjump",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-048-a0037",
+    "text": "Höhlentauchen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-048-a0038",
+    "text": "Apnoetauchen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-048-a0039",
+    "text": "Ultramarathon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-048-a0040",
+    "text": "Via Ferrata",
+    "aliases": [
+     "Klettersteig"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-048-a0041",
+    "text": "Skitouren",
+    "aliases": [
+     "Skitour"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-048-a0042",
+    "text": "Heliskiing",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-048-a0043",
+    "text": "Free Solo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-048-a0044",
+    "text": "Cliff Diving",
+    "aliases": [
+     "Klippenspringen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-048-a0045",
+    "text": "Quad",
+    "aliases": [
+     "Quadfahren"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "spo-049",
+  "text": "Nenne eine Sportart, bei der man einen Schläger benutzt",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-049-a0001",
+    "text": "Tennis",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "spo-049-a0002",
+    "text": "Tischtennis",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "spo-049-a0003",
+    "text": "Badminton",
+    "aliases": [
+     "Federball"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-049-a0004",
+    "text": "Golf",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-049-a0005",
+    "text": "Eishockey",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-049-a0006",
+    "text": "Hockey",
+    "aliases": [
+     "Feldhockey"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-049-a0007",
+    "text": "Squash",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-049-a0008",
+    "text": "Baseball",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-049-a0009",
+    "text": "Cricket",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-049-a0010",
+    "text": "Padel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-049-a0011",
+    "text": "Minigolf",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-049-a0012",
+    "text": "Polo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-049-a0013",
+    "text": "Lacrosse",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-049-a0014",
+    "text": "Softball",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-049-a0015",
+    "text": "Pickleball",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-049-a0016",
+    "text": "Unihockey",
+    "aliases": [
+     "Floorball"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-049-a0017",
+    "text": "Racquetball",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-049-a0018",
+    "text": "Speedminton",
+    "aliases": [
+     "Crossminton"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-049-a0019",
+    "text": "Beachtennis",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-049-a0020",
+    "text": "Hurling",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-049-a0021",
+    "text": "Krocket",
+    "aliases": [
+     "Croquet"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-049-a0022",
+    "text": "Bandy",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-049-a0023",
+    "text": "Rinkhockey",
+    "aliases": [
+     "Rollhockey"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-049-a0024",
+    "text": "Jai Alai",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-049-a0025",
+    "text": "Tamburello",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-049-a0026",
+    "text": "Shinty",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-049-a0027",
+    "text": "Camogie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-049-a0028",
+    "text": "Pelota Paleta",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-049-a0029",
+    "text": "Real Tennis",
+    "aliases": [
+     "Jeu de Paume"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-049-a0030",
+    "text": "Rackets",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-049-a0031",
+    "text": "Unterwasserhockey",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-049-a0032",
+    "text": "Inlinehockey",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-049-a0033",
+    "text": "Streethockey",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
  }
 ]

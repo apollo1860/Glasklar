@@ -1,0 +1,55 @@
+@id fil-061
+@text Nenne einen Zauberspruch aus „Harry Potter“
+@typ geschlossen
+
+1 Expelliarmus
+1 Avada Kedavra
+1 Wingardium Leviosa
+2 Expecto Patronum
+2 Lumos
+2 Nox
+2 Alohomora
+2 Crucio
+2 Imperio
+2 Accio
+2 Stupor
+2 Obliviate
+2 Riddikulus
+2 Petrificus Totalus
+2 Sectumsempra
+2 Morsmordre
+2 Reparo
+3 Avis
+3 Aguamenti
+3 Confundo
+3 Diffindo
+3 Engorgio
+3 Episkey
+3 Finite Incantatem = Finite
+3 Incendio
+3 Levicorpus
+3 Liberacorpus
+3 Muffliato
+3 Protego
+3 Reducto
+3 Rictusempra
+3 Serpensortia
+3 Silencio
+3 Tarantallegra
+3 Impedimenta
+3 Legilimens
+3 Orchideus
+3 Densaugeo
+3 Locomotor
+3 Sonorus
+3 Quietus
+3 Scourgify = Ratzeputz
+3 Tergeo
+3 Colloportus
+3 Anapneo
+3 Brackium Emendo
+3 Prior Incantato
+3 Point Me = Weise mich
+3 Mobilicorpus
+3 Deletrius
+3 Fidelius = Fidelius-Zauber

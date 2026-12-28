@@ -1,0 +1,56 @@
+@id all-044
+@text Nenne einen Raum in einer Wohnung oder einem Haus
+@typ geschlossen
+
+1 Küche
+1 Bad = Badezimmer
+1 Schlafzimmer
+1 Wohnzimmer
+2 Kinderzimmer
+2 Flur = Diele; Gang
+2 Keller
+2 Dachboden = Speicher
+2 Gästezimmer
+2 Arbeitszimmer = Büro
+2 Esszimmer
+2 Toilette = WC; Gäste-WC; Klo
+2 Abstellkammer = Abstellraum
+2 Garage
+2 Waschküche
+2 Balkon
+2 Terrasse
+2 Wintergarten
+2 Ankleidezimmer = Ankleide
+2 Speisekammer
+2 Hobbyraum
+2 Partykeller
+2 Treppenhaus
+2 Hauswirtschaftsraum = HWR
+2 Heizungskeller = Heizungsraum
+2 Loggia
+3 Sauna
+3 Fitnessraum
+3 Kino = Heimkino
+3 Bibliothek
+3 Salon
+3 Vorratsraum
+3 Windfang
+3 Galerie
+3 Empore
+3 Dachterrasse
+3 Atelier
+3 Musikzimmer
+3 Spielzimmer
+3 Nähzimmer
+3 Bügelzimmer
+3 Wellnessbereich
+3 Weinkeller
+3 Schwimmbad = Pool
+3 Lagerraum
+3 Studio
+3 Gartenhaus
+3 Kammer
+3 Stube
+3 Mansarde
+3 Souterrain
+3 Werkstatt

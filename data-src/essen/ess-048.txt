@@ -1,0 +1,46 @@
+@id ess-048
+@text Nenne ein Kartoffelgericht oder eine Kartoffelbeilage
+@typ geschlossen
+
+1 Pommes = Pommes frites
+1 Kartoffelpüree = Kartoffelbrei; Stampf
+1 Bratkartoffeln
+1 Kartoffelsalat
+2 Kroketten
+2 Rösti
+2 Kartoffelpuffer = Reibekuchen; Reiberdatschi
+2 Salzkartoffeln
+2 Pellkartoffeln
+2 Gratin = Kartoffelgratin
+2 Ofenkartoffel = Folienkartoffel
+2 Kartoffelknödel = Kartoffelklöße
+2 Kartoffelsuppe
+2 Wedges = Kartoffelecken
+2 Chips = Kartoffelchips
+2 Gnocchi
+2 Kartoffelauflauf
+2 Rosmarinkartoffeln
+2 Schupfnudeln
+2 Hash Browns
+2 Herzoginkartoffeln
+3 Pommes Anna = Kartoffeltorte
+3 Kartoffelgulasch
+3 Tortilla = Tortilla de patatas
+3 Patatas bravas = Bravas
+3 Dauphinoise = Gratin dauphinois
+3 Himmel und Ääd = Himmel und Erde
+3 Bauernfrühstück
+3 Kartoffelpizza
+3 Hasselback-Kartoffeln = Fächerkartoffeln
+3 Kartoffelkäs
+3 Kartoffelbrot
+3 Kartoffelwaffeln
+3 Shepherd’s Pie
+3 Bubble and Squeak
+3 Poutine
+3 Curly Fries
+3 Süßkartoffelpommes
+3 Kartoffelstrudel
+3 Kartoffelnudeln = Fingernudeln
+3 Kartoffeltaschen
+3 Twister = Spiralkartoffel

@@ -1,0 +1,31 @@
+@id fil-059
+@text Nenne einen Star-Wars-Film oder eine Star-Wars-Serie
+@typ geschlossen
+
+1 Krieg der Sterne = Eine neue Hoffnung; Episode IV
+1 Das Imperium schlägt zurück = Episode V
+1 Die Rückkehr der Jedi-Ritter = Episode VI
+2 Die dunkle Bedrohung = Episode I
+2 Angriff der Klonkrieger = Episode II
+2 Die Rache der Sith = Episode III
+2 Das Erwachen der Macht = Episode VII
+2 Die letzten Jedi = Episode VIII
+2 Der Aufstieg Skywalkers = Episode IX
+2 Rogue One
+2 Solo = Solo: A Star Wars Story
+2 The Mandalorian = Mandalorian
+2 The Clone Wars = Clone Wars
+2 Andor
+2 Obi-Wan Kenobi
+2 Das Buch von Boba Fett = The Book of Boba Fett
+2 Ahsoka
+3 The Acolyte
+3 Rebels = Star Wars Rebels
+3 The Bad Batch = Bad Batch
+3 Skeleton Crew
+3 Resistance = Star Wars Resistance
+3 Tales of the Jedi
+3 Visions = Star Wars Visions
+3 Tales of the Empire
+3 Holiday Special = Star Wars Holiday Special
+3 Die Ewoks

@@ -1,0 +1,37 @@
+@id fil-056
+@text Nenne einen Film mit Robin Williams
+@typ geschlossen
+
+1 Mrs. Doubtfire
+1 Jumanji
+2 Der Club der toten Dichter
+2 Good Will Hunting
+2 Hook
+2 Aladdin
+2 Good Morning, Vietnam
+2 Nachts im Museum
+2 Patch Adams
+2 Der 200 Jahre Mann
+2 Flubber
+2 Zeit des Erwachens
+2 Hinter dem Horizont
+2 The Birdcage = Birdcage
+3 König der Fischer
+3 Insomnia
+3 One Hour Photo
+3 Popeye
+3 Toys
+3 Jack
+3 Ein Vater zuviel = Fathers’ Day
+3 Nachts im Museum 2
+3 Nachts im Museum 3
+3 Happy Feet
+3 Robots
+3 Der Butler
+3 RV = Die Chaoscamper
+3 Hamlet
+3 Moscow on the Hudson = Moskau in New York
+3 Garp und wie er die Welt sah
+3 Cadillac Man
+3 Man of the Year
+3 License to Wed = Lizenz zum Heiraten

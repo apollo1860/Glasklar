@@ -1,0 +1,62 @@
+@id mar-049
+@text Nenne eine Jeansmarke
+@typ geschlossen
+
+1 Levi’s
+1 Wrangler
+1 Lee
+2 Diesel
+2 Tommy Hilfiger = Hilfiger
+2 G-Star = G-Star Raw
+2 Mustang
+2 Pepe Jeans = Pepe
+2 Replay
+2 Jack & Jones = Jack and Jones
+2 Calvin Klein = Calvin Klein Jeans
+2 Guess
+2 Edwin
+2 Only
+2 Camel Active
+2 Mavi
+2 Lee Cooper
+2 Tom Tailor
+2 Cross
+2 Brax
+2 Mac = MAC Jeans
+2 Hollister
+2 Abercrombie & Fitch = Abercrombie
+2 True Religion
+2 Gap
+2 H&M = H und M
+2 Zara
+3 Closed
+3 Nudie Jeans = Nudie
+3 Acne Studios = Acne
+3 A.P.C.
+3 Cheap Monday
+3 Dr. Denim
+3 Evisu
+3 7 for All Mankind
+3 Citizens of Humanity
+3 AG Jeans
+3 Paige
+3 Frame
+3 Mother
+3 Weekday
+3 Carhartt
+3 Dickies
+3 Kuyichi
+3 Armedangels
+3 Lois
+3 Big Star
+3 Colorado Denim
+3 Garcia
+3 Timezone
+3 Herrlicher
+3 Angels
+3 Joker
+3 Pioneer
+3 Stooker
+3 Buena Vista
+3 Cambio
+3 Pierre Cardin

@@ -1,0 +1,99 @@
+@id mar-048
+@text Nenne eine Kosmetik- oder Körperpflegemarke
+@typ geschlossen
+
+1 Nivea
+1 L’Oréal
+1 Dove
+2 Balea
+2 Garnier
+2 Maybelline
+2 Rimmel
+2 Essence
+2 Catrice
+2 Astor
+2 MAC
+2 Clinique
+2 Estée Lauder
+2 Lancôme
+2 Lush
+2 The Body Shop = Body Shop
+2 Weleda
+2 Sebamed
+2 Eucerin
+2 La Roche-Posay
+2 Vichy
+2 Neutrogena
+2 CeraVe
+2 The Ordinary
+2 Rituals
+2 Kiko = Kiko Milano
+2 NYX
+2 Benefit
+2 Urban Decay
+2 Too Faced
+3 Fenty Beauty = Fenty
+3 Rare Beauty
+3 Bebe
+3 Penaten
+3 Schwarzkopf
+3 Pantene
+3 Head & Shoulders = Head and Shoulders
+3 Herbal Essences
+3 Gliss Kur = Gliss
+3 Syoss
+3 Guhl
+3 Wella
+3 Axe
+3 Old Spice
+3 Gillette
+3 Wilkinson
+3 Rexona
+3 Fa
+3 Duschdas
+3 Palmolive
+3 Alverde
+3 Lavera
+3 Sante
+3 Isana
+3 Bioderma
+3 Avène
+3 Kiehl’s
+3 Biotherm
+3 Shiseido
+3 Clarins
+3 Sisley
+3 Dr. Hauschka = Hauschka
+3 Annemarie Börlind = Börlind
+3 Babor
+3 Artdeco
+3 Manhattan
+3 Max Factor
+3 Revlon
+3 Covergirl
+3 Bourjois
+3 Rival de Loop = Rival
+3 Trend It Up
+3 Misslyn
+3 Anastasia Beverly Hills
+3 Huda Beauty
+3 Charlotte Tilbury
+3 Glossier
+3 Paula’s Choice
+3 Drunk Elephant
+3 Sol de Janeiro
+3 Olaplex
+3 Kérastase
+3 Redken
+3 Bulldog
+3 Cien
+3 Florena
+3 Kneipp
+3 Tetesept
+3 Bübchen
+3 Mixa
+3 Ebelin
+3 Labello
+3 Blistex
+3 Carmex
+3 Burt’s Bees

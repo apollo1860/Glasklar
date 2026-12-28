@@ -1,0 +1,95 @@
+@id all-042
+@text Nenne ein Kleidungsstück
+@typ geschlossen
+
+1 T-Shirt = Shirt
+1 Hose
+1 Jeans
+1 Pullover = Pulli
+1 Jacke
+2 Hemd
+2 Bluse
+2 Rock
+2 Kleid
+2 Socken
+2 Unterhose = Boxershorts; Slip
+2 BH = Büstenhalter
+2 Mantel
+2 Hoodie = Kapuzenpullover
+2 Weste
+2 Sakko = Jackett
+2 Anzug
+2 Krawatte
+2 Schal
+2 Mütze
+2 Handschuhe
+2 Shorts = Kurze Hose
+2 Jogginghose
+2 Leggings
+2 Strumpfhose
+2 Pyjama = Schlafanzug
+2 Bademantel
+2 Badehose
+2 Bikini
+2 Badeanzug
+3 Top
+3 Tanktop = Unterhemd
+3 Polohemd = Poloshirt
+3 Strickjacke = Cardigan
+3 Daunenjacke
+3 Regenjacke
+3 Lederhose
+3 Dirndl
+3 Overall
+3 Latzhose
+3 Trainingsanzug
+3 Sweatshirt = Sweater
+3 Rollkragenpullover
+3 Blazer
+3 Smoking
+3 Schürze
+3 Kappe = Cap; Basecap
+3 Hut
+3 Gürtel
+3 Fliege
+3 Poncho
+3 Parka
+3 Trenchcoat
+3 Bomberjacke
+3 Lederjacke
+3 Jeansjacke
+3 Windbreaker
+3 Fleecejacke
+3 Kimono
+3 Sari
+3 Kilt
+3 Tunika
+3 Body
+3 Korsett
+3 Negligé
+3 Stringtanga = String; Tanga
+3 Strapse
+3 Halstuch
+3 Stirnband
+3 Sturmhaube
+3 Beanie
+3 Baskenmütze
+3 Zylinder
+3 Kniestrümpfe
+3 Overknees
+3 Hosenträger
+3 Chino
+3 Cargohose
+3 Caprihose
+3 Minirock
+3 Bleistiftrock
+3 Abendkleid
+3 Hochzeitskleid = Brautkleid
+3 Trikot
+3 Neoprenanzug
+3 Skianzug = Skihose; Skijacke
+3 Gilet
+3 Bolero
+3 Cape = Umhang
+3 Jumpsuit
+3 Crop Top

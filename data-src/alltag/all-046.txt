@@ -1,0 +1,39 @@
+@id all-046
+@text Nenne etwas, das in einen Erste-Hilfe-Kasten gehört
+@typ geschlossen
+
+1 Pflaster
+1 Verband = Mullbinde; Binde
+1 Schere
+2 Verbandpäckchen
+2 Kompresse = Wundkompresse
+2 Dreiecktuch
+2 Rettungsdecke = Rettungsfolie; Goldfolie
+2 Einmalhandschuhe = Handschuhe
+2 Fixierbinde
+2 Elastische Binde
+2 Heftpflaster = Rollenpflaster
+2 Desinfektionsmittel = Desinfektionsspray
+2 Pinzette
+2 Sicherheitsnadel = Sicherheitsnadeln
+2 Kühlpack = Kühlkompresse
+2 Verbandtuch
+2 Wundpflaster = Pflasterstreifen
+2 Mundschutz = Maske
+2 Beatmungstuch
+2 Erste-Hilfe-Broschüre = Anleitung
+2 Fingerkuppenverband
+2 Brandsalbe
+2 Zeckenzange = Zeckenkarte
+2 Fieberthermometer = Thermometer
+2 Schmerztabletten = Ibuprofen; Paracetamol
+2 Vliesstofftuch
+2 Augenklappe
+2 Blasenpflaster
+2 Klammerpflaster = Wundnahtstreifen
+2 Tape
+3 Taschenlampe
+3 Warnweste
+3 Notfallnummern
+3 Salbe = Wundsalbe
+3 Notizblock

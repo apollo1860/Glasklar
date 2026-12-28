@@ -1,0 +1,48 @@
+@id wor-056
+@text Nenne ein Synonym für „Freund“ (Kumpel)
+@typ geschlossen
+
+1 Kumpel
+1 Bro
+2 Bruder
+2 Kollege
+2 Buddy
+2 Homie
+2 Spezi = Spezl
+2 Kamerad
+2 Gefährte
+2 Weggefährte
+2 Vertrauter
+2 Partner
+2 Alter
+2 Digga = Diggi; Digger
+2 Brudi
+2 Bestie
+2 BFF = Bester Freund
+2 Habibi
+2 Kollega
+2 Atze
+2 Compagnon
+2 Genosse
+2 Verbündeter
+2 Mitstreiter
+2 Gesell = Geselle
+3 Haberer
+3 Mate
+3 Dude
+3 Amigo
+3 Kumpane
+3 Seelenverwandter
+3 Busenfreund
+3 Intimus
+3 Liebster
+3 Schatz
+3 Lover
+3 Boyfriend
+3 Lebensgefährte
+3 Freundchen
+3 Vertrauensperson
+3 Sportsfreund
+3 Jugendfreund = Kindheitsfreund
+3 Schulfreund
+3 Bekannter

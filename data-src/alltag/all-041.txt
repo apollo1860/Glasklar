@@ -1,0 +1,76 @@
+@id all-041
+@text Nenne ein Möbelstück
+@typ geschlossen
+
+1 Tisch
+1 Stuhl
+1 Bett
+1 Schrank = Kleiderschrank
+1 Sofa = Couch
+2 Sessel
+2 Regal = Bücherregal
+2 Kommode
+2 Hocker
+2 Bank
+2 Schreibtisch
+2 Nachttisch = Nachtkästchen
+2 Couchtisch
+2 Esstisch
+2 Sideboard
+2 Vitrine
+2 Garderobe
+2 Schuhschrank
+2 Spiegel
+2 Hochbett
+2 Etagenbett
+2 Wiege
+2 Kinderbett
+2 Schaukelstuhl
+2 Liegestuhl = Liege
+2 Hängematte
+2 Barhocker
+2 Bürostuhl = Drehstuhl
+2 Gamingstuhl
+2 TV-Board = Lowboard; Fernsehschrank
+3 Badschrank = Spiegelschrank
+3 Waschtisch
+3 Küchenschrank = Hängeschrank
+3 Kücheninsel = Kochinsel
+3 Truhe
+3 Sitzsack
+3 Schlafsofa = Schlafcouch
+3 Ottomane
+3 Chaiselongue
+3 Récamiere
+3 Sekretär
+3 Anrichte
+3 Büfett = Buffet
+3 Konsole
+3 Paravent
+3 Wandregal
+3 Standregal
+3 Eckbank
+3 Fußhocker = Pouf
+3 Futon
+3 Boxspringbett
+3 Wasserbett
+3 Himmelbett
+3 Klappbett
+3 Stehpult
+3 Rollcontainer
+3 Aktenschrank
+3 Kleiderständer
+3 Stummer Diener
+3 Hutablage
+3 Wickelkommode = Wickeltisch
+3 Laufstall
+3 Hochstuhl
+3 Gartenbank
+3 Strandkorb
+3 Sonnenliege
+3 Klappstuhl
+3 Thron
+3 Bettkasten
+3 Vertiko
+3 Teewagen = Servierwagen
+3 Beistelltisch

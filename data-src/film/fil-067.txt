@@ -1,0 +1,39 @@
+@id fil-067
+@text Nenne eine Figur aus „Avatar – Der Herr der Elemente“
+@typ geschlossen
+
+1 Aang
+1 Katara
+1 Sokka
+1 Zuko
+2 Toph = Toph Beifong
+2 Iroh = Onkel Iroh
+2 Appa
+2 Momo
+2 Azula
+2 Ozai = Feuerlord Ozai
+2 Suki
+2 Mai
+2 Ty Lee
+3 Zhao = Admiral Zhao
+3 Jet
+3 Yue = Prinzessin Yue
+3 Hakoda
+3 Bumi = König Bumi
+3 Roku = Avatar Roku
+3 Kyoshi = Avatar Kyoshi
+3 Haru
+3 Combustion Man = Sparky Sparky Boom Man
+3 Gyatso = Mönch Gyatso
+3 Pakku = Meister Pakku
+3 Long Feng
+3 Teo
+3 Kohlkopfhändler = Kohlhändler
+3 Jeong Jeong
+3 Piandao
+3 June
+3 Hama
+3 Ursa
+3 Lu Ten
+3 Korra
+3 Koh

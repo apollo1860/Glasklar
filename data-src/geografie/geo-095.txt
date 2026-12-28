@@ -1,0 +1,37 @@
+@id geo-095
+@text Nenne einen Bezirk von London
+@typ geschlossen
+
+1 Westminster
+1 Camden
+1 Greenwich
+2 Kensington and Chelsea = Kensington; Chelsea
+2 Hackney
+2 Islington
+2 Tower Hamlets
+2 Southwark
+2 Lambeth
+2 Wandsworth
+2 Hammersmith and Fulham = Hammersmith; Fulham
+2 City of London = The City
+2 Richmond upon Thames = Richmond
+2 Wimbledon = Merton
+2 Croydon
+2 Brent = Wembley
+3 Newham
+3 Lewisham
+3 Haringey
+3 Ealing
+3 Hounslow
+3 Hillingdon
+3 Harrow
+3 Barnet
+3 Enfield
+3 Waltham Forest
+3 Redbridge
+3 Havering
+3 Barking and Dagenham
+3 Bexley
+3 Bromley
+3 Sutton
+3 Kingston upon Thames = Kingston

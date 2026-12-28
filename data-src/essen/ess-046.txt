@@ -1,0 +1,46 @@
+@id ess-046
+@text Nenne ein mexikanisches Gericht
+@typ geschlossen
+
+1 Tacos = Taco
+1 Burrito
+1 Nachos
+1 Quesadilla
+2 Enchiladas = Enchilada
+2 Fajitas = Fajita
+2 Guacamole
+2 Chili con Carne
+2 Tortilla
+2 Salsa
+2 Chimichanga
+2 Tamales
+2 Churros
+2 Pico de Gallo
+2 Tostadas
+2 Taco Salad = Tacosalat
+3 Mole
+3 Pozole
+3 Ceviche
+3 Elote
+3 Chilaquiles
+3 Huevos Rancheros
+3 Carnitas
+3 Barbacoa
+3 Cochinita Pibil
+3 Tacos al Pastor = Al Pastor
+3 Birria
+3 Sopes
+3 Gorditas
+3 Flautas = Taquitos
+3 Frijoles = Bohnenmus; Refried Beans
+3 Arroz = Mexikanischer Reis
+3 Tres Leches
+3 Flan
+3 Chili sin Carne
+3 Chiles en Nogada
+3 Menudo
+3 Tlayuda
+3 Sopa de Tortilla = Tortillasuppe
+3 Queso = Chili con Queso
+3 Jalapeños
+3 Burrito Bowl

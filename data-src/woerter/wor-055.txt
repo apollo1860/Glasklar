@@ -1,0 +1,52 @@
+@id wor-055
+@text Nenne ein Synonym für „verrückt“
+@typ geschlossen
+
+1 irre
+1 bekloppt
+1 durchgeknallt
+2 wahnsinnig
+2 geisteskrank
+2 übergeschnappt
+2 plemplem
+2 meschugge
+2 crazy
+2 gaga
+2 balla balla
+2 bescheuert
+2 behämmert
+2 neben der Spur
+2 nicht ganz dicht
+2 einen an der Waffel
+2 einen Vogel haben = Vogel
+2 durchgedreht
+2 abgedreht
+2 schräg
+2 skurril
+2 exzentrisch
+2 verschroben
+2 wirr
+2 krank
+3 psycho
+3 irrsinnig
+3 hirnrissig
+3 hirnverbrannt
+3 geistesgestört
+3 umnachtet
+3 debil
+3 närrisch
+3 toll
+3 spinnert
+3 spinnig
+3 gestört
+3 lunatic
+3 loco
+3 bonkers
+3 nuts
+3 einen Knall haben = Knall
+3 einen Sprung in der Schüssel
+3 nicht alle Tassen im Schrank = Tassen im Schrank
+3 einen Dachschaden
+3 einen Sockenschuss
+3 Schraube locker
+3 Rad ab

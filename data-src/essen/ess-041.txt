@@ -1,0 +1,52 @@
+@id ess-041
+@text Nenne ein typisch bayerisches Gericht
+@typ geschlossen
+
+1 Weißwurst = Weißwürste
+1 Schweinsbraten = Schweinebraten
+1 Brezn = Brezel; Breze
+1 Obatzda = Obazda
+2 Leberkäse = Leberkas
+2 Haxn = Schweinshaxe; Haxe
+2 Knödel = Semmelknödel; Kartoffelknödel; Kloß
+2 Kaiserschmarrn
+2 Dampfnudeln = Dampfnudel
+2 Leberknödelsuppe = Leberknödel
+2 Brathendl = Hendl
+2 Krustenbraten
+2 Kässpatzn = Käsespätzle; Kasspatzn
+2 Wurstsalat
+2 Steckerlfisch
+2 Radi
+2 Apfelstrudel = Strudel
+2 Auszogne = Auszogene; Ausgezogene
+2 Rohrnudeln = Rohrnudel
+2 Fleischpflanzerl = Fleischpflanzl
+2 Schupfnudeln
+2 Krautsalat
+2 Sauerkraut
+2 Bayerisch Creme = Bayerische Creme
+3 Pichelsteiner
+3 Saures Lüngerl = Lüngerl
+3 Tellerfleisch
+3 Kronfleisch
+3 Milzwurst
+3 Presssack
+3 Schmalznudel
+3 Zwetschgendatschi = Datschi
+3 Germknödel
+3 Kalbsvögerl
+3 Schäufele
+3 Fingernudeln
+3 Rahmschwammerl = Schwammerl
+3 Brotzeit
+3 Wammerl
+3 Zwiebelrostbraten
+3 Kartoffelsalat
+3 Grießnockerlsuppe
+3 Schweinsbratwürstl = Schweinswürstl
+3 Ofenschlupfer
+3 Krautwickerl
+3 Kalbshaxe
+3 Spanferkel
+3 Ente = Bayerische Ente

@@ -1,0 +1,51 @@
+@id ess-042
+@text Nenne eine Sushi-Art oder Sushi-Zutat
+@typ geschlossen
+
+1 Maki
+1 Nigiri
+1 California Roll
+2 Sashimi
+2 Inside Out = Uramaki
+2 Temaki
+2 Lachs = Sake
+2 Thunfisch = Maguro; Thun
+2 Avocado
+2 Gurke = Kappa
+2 Wasabi
+2 Ingwer = Gari
+2 Sojasauce = Sojasoße
+2 Nori
+2 Reis = Sushi-Reis
+2 Garnele = Ebi
+2 Philadelphia Roll
+2 Crunchy Roll
+2 Futomaki
+2 Hosomaki
+3 Gunkan
+3 Chirashi
+3 Inari
+3 Oshi
+3 Aal = Unagi
+3 Tamago
+3 Surimi
+3 Sesam
+3 Lachsrogen = Ikura
+3 Tobiko
+3 Gelbschwanzmakrele = Hamachi
+3 Tintenfisch = Ika
+3 Oktopus = Tako
+3 Jakobsmuschel = Hotate
+3 Seeigel = Uni
+3 Dragon Roll
+3 Rainbow Roll
+3 Spicy Tuna
+3 Mayo = Mayonnaise
+3 Teriyaki
+3 Frischkäse
+3 Edamame
+3 Miso = Misosuppe
+3 Makrele = Saba
+3 Wakame = Algensalat
+3 Tempura
+3 Rettich = Daikon

@@ -1,0 +1,51 @@
+@id fil-062
+@text Nenne eine Figur aus „Grey’s Anatomy“
+@typ geschlossen
+
+1 Meredith Grey = Meredith; Grey
+1 Derek Shepherd = Derek; McDreamy
+2 Cristina Yang = Cristina; Yang
+2 Izzie Stevens = Izzie
+2 George O’Malley = George
+2 Alex Karev = Karev; Alex
+2 Miranda Bailey = Bailey
+2 Richard Webber = Webber
+2 Mark Sloan = McSteamy; Sloan
+2 Callie Torres = Callie
+2 Arizona Robbins = Arizona
+2 Owen Hunt = Owen
+2 Jackson Avery = Jackson
+2 April Kepner = April
+2 Lexie Grey = Lexie
+2 Addison Montgomery = Addison
+2 Preston Burke = Burke
+3 Teddy Altman = Teddy
+3 Amelia Shepherd = Amelia
+3 Jo Wilson = Jo
+3 Maggie Pierce = Maggie
+3 Andrew DeLuca = DeLuca
+3 Ben Warren = Ben
+3 Catherine Fox = Catherine Avery
+3 Nathan Riggs = Riggs
+3 Stephanie Edwards = Stephanie
+3 Levi Schmitt = Schmitt
+3 Tom Koracick = Koracick
+3 Atticus Lincoln = Link
+3 Erica Hahn = Hahn
+3 Ellis Grey = Ellis
+3 Thatcher Grey = Thatcher
+3 Leah Murphy = Leah
+3 Shane Ross = Shane
+3 Heather Brooks = Heather
+3 Penny Blake = Penny
+3 Lucas Adams = Lucas
+3 Mika Yasuda = Mika
+3 Simone Griffith = Simone
+3 Jules Millin = Jules
+3 Winston Ndugu = Winston
+3 Kai Bartley = Kai
+3 Nick Marsh = Nick
+3 Carina DeLuca = Carina
+3 Denny Duquette = Denny
+3 Tucker Jones = Tucker
+3 Zola Shepherd = Zola

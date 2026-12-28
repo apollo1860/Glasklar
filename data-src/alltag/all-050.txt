@@ -1,0 +1,61 @@
+@id all-050
+@text Nenne eine PC-Komponente oder ein Computerzubehör
+@typ geschlossen
+
+1 Maus
+1 Tastatur
+1 Monitor = Bildschirm
+1 Grafikkarte = GPU
+2 Prozessor = CPU
+2 Arbeitsspeicher = RAM
+2 Festplatte = HDD
+2 SSD
+2 Mainboard = Motherboard
+2 Netzteil
+2 Gehäuse
+2 Lüfter
+2 CPU-Kühler = Kühler
+2 Wasserkühlung
+2 Soundkarte
+2 Netzwerkkarte
+2 WLAN-Karte = WLAN-Stick
+2 Laufwerk = DVD-Laufwerk; CD-Laufwerk
+2 Wärmeleitpaste
+2 Webcam
+2 Mikrofon
+2 Headset
+2 Lautsprecher = Boxen
+2 Mauspad
+2 Drucker
+2 Scanner
+2 USB-Stick
+2 Externe Festplatte
+2 Router
+2 Kabel = HDMI-Kabel
+3 USB-Hub
+3 Docking-Station
+3 Controller = Gamepad
+3 Joystick
+3 Grafiktablett
+3 Kartenleser
+3 BIOS = UEFI
+3 Kühlkörper
+3 RGB-Beleuchtung = RGB
+3 M.2 = NVMe
+3 Bluetooth-Adapter
+3 KVM-Switch
+3 USV
+3 Capture Card = Capture-Karte
+3 Riser-Kabel
+3 Lüftersteuerung
+3 Staubfilter
+3 Handgelenkauflage
+3 Ergonomische Maus = Vertikalmaus
+3 Trackball
+3 Touchpad
+3 Stylus = Eingabestift
+3 Monitorarm
+3 Streamdeck
+3 Green Screen
+3 Ringlicht
+3 VR-Brille

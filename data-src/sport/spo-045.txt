@@ -1,0 +1,42 @@
+@id spo-045
+@text Nenne eine Kampfsportart
+@typ geschlossen
+
+1 Boxen
+1 Karate
+1 Judo
+2 Taekwondo
+2 Kickboxen
+2 MMA = Mixed Martial Arts
+2 Ringen
+2 Kung Fu
+2 Jiu-Jitsu = Brazilian Jiu-Jitsu; BJJ
+2 Muay Thai = Thaiboxen
+2 Krav Maga
+2 Fechten
+2 Aikido
+2 Wing Chun = Wing Tsun
+2 Sumo
+2 Capoeira
+2 Kendo
+2 Ju-Jutsu
+2 Wrestling
+2 Tai Chi = Taiji
+3 Hapkido
+3 Escrima = Arnis; Kali
+3 Savate
+3 Sambo
+3 Silat = Pencak Silat
+3 Systema
+3 Jeet Kune Do
+3 Kyokushin
+3 Shaolin
+3 Iaido
+3 Kyudo = Bogenschießen
+3 Glima
+3 Schwingen
+3 Lethwei
+3 Sanda = Sanshou
+3 Bartitsu
+3 Luta Livre
+3 Grappling

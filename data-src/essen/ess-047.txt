@@ -1,0 +1,51 @@
+@id ess-047
+@text Nenne ein Gericht, das man beim Griechen bestellen kann
+@typ geschlossen
+
+1 Gyros
+1 Bauernsalat = Griechischer Salat; Choriatiki
+1 Souvlaki
+1 Tzatziki
+2 Moussaka
+2 Bifteki
+2 Suzuki = Soutzoukakia
+2 Pita
+2 Feta = Schafskäse
+2 Saganaki
+2 Dolmades = Dolmadakia; Gefüllte Weinblätter
+2 Calamari = Kalamari; Tintenfisch
+2 Gigantes
+2 Pastitsio
+2 Metaxa-Sauce = Metaxasoße
+2 Taramas = Taramosalata
+2 Spanakopita
+2 Keftedes
+2 Kotopoulo = Hähnchen
+2 Lammkotelett = Paidakia
+2 Gyros-Teller
+2 Ouzo
+2 Baklava
+2 Pommes = Pommes frites
+2 Reis = Tomatenreis
+2 Krautsalat
+2 Kalamata-Oliven = Oliven
+3 Stifado
+3 Kleftiko
+3 Gemista
+3 Fava
+3 Melitzanosalata
+3 Tirokafteri
+3 Loukoumades
+3 Galaktoboureko
+3 Kokoretsi
+3 Spetsofai
+3 Tyropita
+3 Fasolada
+3 Avgolemono
+3 Bougatsa
+3 Grillteller = Gemischter Grillteller
+3 Zeus-Platte
+3 Kokkinisto
+3 Giouvetsi
+3 Briam
+3 Dakos

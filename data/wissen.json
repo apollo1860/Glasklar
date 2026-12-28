@@ -7980,5 +7980,4561 @@
     "tier": 4
    }
   ]
+ },
+ {
+  "id": "wis-020",
+  "text": "Nenne einen Planeten, Zwergplaneten oder Mond im Sonnensystem",
+  "kategorie": "wissen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wis-020-a0001",
+    "text": "Mars",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-020-a0002",
+    "text": "Erde",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-020-a0003",
+    "text": "Mond",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-020-a0004",
+    "text": "Jupiter",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-020-a0005",
+    "text": "Saturn",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-020-a0006",
+    "text": "Venus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-020-a0007",
+    "text": "Merkur",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-020-a0008",
+    "text": "Uranus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-020-a0009",
+    "text": "Neptun",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-020-a0010",
+    "text": "Pluto",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-020-a0011",
+    "text": "Titan",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-020-a0012",
+    "text": "Europa",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-020-a0013",
+    "text": "Ganymed",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-020-a0014",
+    "text": "Io",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-020-a0015",
+    "text": "Kallisto",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-020-a0016",
+    "text": "Phobos",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-020-a0017",
+    "text": "Deimos",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-020-a0018",
+    "text": "Ceres",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-020-a0019",
+    "text": "Eris",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-020-a0020",
+    "text": "Triton",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-020-a0021",
+    "text": "Enceladus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-020-a0022",
+    "text": "Mimas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-020-a0023",
+    "text": "Rhea",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-020-a0024",
+    "text": "Dione",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-020-a0025",
+    "text": "Tethys",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-020-a0026",
+    "text": "Iapetus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-020-a0027",
+    "text": "Hyperion",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-020-a0028",
+    "text": "Phoebe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-020-a0029",
+    "text": "Miranda",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-020-a0030",
+    "text": "Ariel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-020-a0031",
+    "text": "Umbriel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-020-a0032",
+    "text": "Titania",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-020-a0033",
+    "text": "Oberon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-020-a0034",
+    "text": "Charon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-020-a0035",
+    "text": "Nereide",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-020-a0036",
+    "text": "Haumea",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-020-a0037",
+    "text": "Makemake",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-020-a0038",
+    "text": "Amalthea",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-020-a0039",
+    "text": "Pan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-020-a0040",
+    "text": "Proteus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-020-a0041",
+    "text": "Sedna",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-020-a0042",
+    "text": "Nix",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-020-a0043",
+    "text": "Hydra",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-020-a0044",
+    "text": "Styx",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-020-a0045",
+    "text": "Puck",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-020-a0046",
+    "text": "Janus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-020-a0047",
+    "text": "Epimetheus",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wis-021",
+  "text": "Nenne ein Theaterstück von William Shakespeare",
+  "kategorie": "wissen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wis-021-a0001",
+    "text": "Romeo und Julia",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-021-a0002",
+    "text": "Hamlet",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-021-a0003",
+    "text": "Macbeth",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-021-a0004",
+    "text": "Ein Sommernachtstraum",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-021-a0005",
+    "text": "Othello",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-021-a0006",
+    "text": "König Lear",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-021-a0007",
+    "text": "Der Kaufmann von Venedig",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-021-a0008",
+    "text": "Der Widerspenstigen Zähmung",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-021-a0009",
+    "text": "Julius Caesar",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-021-a0010",
+    "text": "Viel Lärm um nichts",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-021-a0011",
+    "text": "Was ihr wollt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-021-a0012",
+    "text": "Der Sturm",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-021-a0013",
+    "text": "Wie es euch gefällt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-021-a0014",
+    "text": "Richard III.",
+    "aliases": [
+     "Richard der Dritte"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-021-a0015",
+    "text": "Richard II.",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-021-a0016",
+    "text": "Heinrich IV.",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-021-a0017",
+    "text": "Heinrich V.",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-021-a0018",
+    "text": "Heinrich VI.",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-021-a0019",
+    "text": "Heinrich VIII.",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-021-a0020",
+    "text": "König Johann",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-021-a0021",
+    "text": "Antonius und Cleopatra",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-021-a0022",
+    "text": "Coriolanus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-021-a0023",
+    "text": "Titus Andronicus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-021-a0024",
+    "text": "Timon von Athen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-021-a0025",
+    "text": "Troilus und Cressida",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-021-a0026",
+    "text": "Die lustigen Weiber von Windsor",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-021-a0027",
+    "text": "Die Komödie der Irrungen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-021-a0028",
+    "text": "Ende gut, alles gut",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-021-a0029",
+    "text": "Maß für Maß",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-021-a0030",
+    "text": "Ein Wintermärchen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-021-a0031",
+    "text": "Cymbeline",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-021-a0032",
+    "text": "Perikles",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-021-a0033",
+    "text": "Die beiden Veroneser",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-021-a0034",
+    "text": "Verlorene Liebesmüh",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-021-a0035",
+    "text": "Die zwei edlen Vettern",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wis-022",
+  "text": "Nenne ein Werk von Johann Wolfgang von Goethe",
+  "kategorie": "wissen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wis-022-a0001",
+    "text": "Faust",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-022-a0002",
+    "text": "Die Leiden des jungen Werther",
+    "aliases": [
+     "Werther"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "wis-022-a0003",
+    "text": "Der Erlkönig",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-022-a0004",
+    "text": "Der Zauberlehrling",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-022-a0005",
+    "text": "Prometheus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-022-a0006",
+    "text": "Iphigenie auf Tauris",
+    "aliases": [
+     "Iphigenie"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-022-a0007",
+    "text": "Götz von Berlichingen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-022-a0008",
+    "text": "Wilhelm Meisters Lehrjahre",
+    "aliases": [
+     "Wilhelm Meister"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-022-a0009",
+    "text": "Die Wahlverwandtschaften",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-022-a0010",
+    "text": "Italienische Reise",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-022-a0011",
+    "text": "Faust II",
+    "aliases": [
+     "Faust. Der Tragödie zweiter Teil"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-022-a0012",
+    "text": "Egmont",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-022-a0013",
+    "text": "Torquato Tasso",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-022-a0014",
+    "text": "Heidenröslein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-022-a0015",
+    "text": "Gefunden",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-022-a0016",
+    "text": "Wandrers Nachtlied",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-022-a0017",
+    "text": "Dichtung und Wahrheit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-022-a0018",
+    "text": "Der Fischer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-022-a0019",
+    "text": "Ganymed",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-022-a0020",
+    "text": "Mailied",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-022-a0021",
+    "text": "Willkommen und Abschied",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-022-a0022",
+    "text": "Clavigo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-022-a0023",
+    "text": "Stella",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-022-a0024",
+    "text": "Reineke Fuchs",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-022-a0025",
+    "text": "Hermann und Dorothea",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-022-a0026",
+    "text": "West-östlicher Divan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-022-a0027",
+    "text": "Zur Farbenlehre",
+    "aliases": [
+     "Farbenlehre"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-022-a0028",
+    "text": "Römische Elegien",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-022-a0029",
+    "text": "Novelle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-022-a0030",
+    "text": "Urfaust",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-022-a0031",
+    "text": "Der Gott und die Bajadere",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-022-a0032",
+    "text": "Der Schatzgräber",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-022-a0033",
+    "text": "Das Göttliche",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-022-a0034",
+    "text": "Der König in Thule",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-022-a0035",
+    "text": "An den Mond",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-022-a0036",
+    "text": "Gesang der Geister über den Wassern",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-022-a0037",
+    "text": "Die Metamorphose der Pflanzen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-022-a0038",
+    "text": "Xenien",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wis-023",
+  "text": "Nenne ein Buch von Stephen King",
+  "kategorie": "wissen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wis-023-a0001",
+    "text": "Es",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-023-a0002",
+    "text": "Shining",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-023-a0003",
+    "text": "Friedhof der Kuscheltiere",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-023-a0004",
+    "text": "Carrie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-023-a0005",
+    "text": "Misery",
+    "aliases": [
+     "Sie"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-023-a0006",
+    "text": "The Green Mile",
+    "aliases": [
+     "Green Mile"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-023-a0007",
+    "text": "Der dunkle Turm",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-023-a0008",
+    "text": "Stand by Me",
+    "aliases": [
+     "Die Leiche"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-023-a0009",
+    "text": "Christine",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-023-a0010",
+    "text": "Cujo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-023-a0011",
+    "text": "Brennen muss Salem",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-023-a0012",
+    "text": "The Stand",
+    "aliases": [
+     "Das letzte Gefecht"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-023-a0013",
+    "text": "Die Verurteilten",
+    "aliases": [
+     "Pin-up",
+     "Rita Hayworth and Shawshank Redemption"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-023-a0014",
+    "text": "Der Nebel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-023-a0015",
+    "text": "Feuerkind",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-023-a0016",
+    "text": "Dead Zone",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-023-a0017",
+    "text": "Das Spiel",
+    "aliases": [
+     "Gerald’s Game"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-023-a0018",
+    "text": "Dolores",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-023-a0019",
+    "text": "Der Anschlag",
+    "aliases": [
+     "11/22/63"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-023-a0020",
+    "text": "Doctor Sleep",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-023-a0021",
+    "text": "Die Arena",
+    "aliases": [
+     "Under the Dome"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-023-a0022",
+    "text": "Duddits",
+    "aliases": [
+     "Dreamcatcher"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-023-a0023",
+    "text": "Puls",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0024",
+    "text": "Das Institut",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0025",
+    "text": "Billy Summers",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0026",
+    "text": "Holly",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0027",
+    "text": "Mr. Mercedes",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0028",
+    "text": "Der Outsider",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0029",
+    "text": "Revival",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0030",
+    "text": "Love",
+    "aliases": [
+     "Lisey’s Story"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0031",
+    "text": "Sara",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0032",
+    "text": "Schlaflos",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0033",
+    "text": "Das Mädchen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0034",
+    "text": "Atlantis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0035",
+    "text": "Sunset",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0036",
+    "text": "Joyland",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0037",
+    "text": "Wahn",
+    "aliases": [
+     "Duma Key"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0038",
+    "text": "Todesmarsch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0039",
+    "text": "Menschenjagd",
+    "aliases": [
+     "Running Man"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0040",
+    "text": "Sprengstoff",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0041",
+    "text": "Der Talisman",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0042",
+    "text": "Das schwarze Haus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0043",
+    "text": "Schwarz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0044",
+    "text": "Drei",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0045",
+    "text": "Tot",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0046",
+    "text": "Glas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0047",
+    "text": "Wolfsmond",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0048",
+    "text": "Susannah",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0049",
+    "text": "Der Turm",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0050",
+    "text": "Achterbahn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0051",
+    "text": "Desperation",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0052",
+    "text": "Regulator",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0053",
+    "text": "Das Bild",
+    "aliases": [
+     "Rose Madder"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0054",
+    "text": "Der Buick",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0055",
+    "text": "Fairy Tale",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0056",
+    "text": "Später",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0057",
+    "text": "Blut",
+    "aliases": [
+     "If It Bleeds"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-023-a0058",
+    "text": "Nachtschicht",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wis-024",
+  "text": "Nenne eine Figur von Astrid Lindgren",
+  "kategorie": "wissen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wis-024-a0001",
+    "text": "Pippi Langstrumpf",
+    "aliases": [
+     "Pippi"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "wis-024-a0002",
+    "text": "Michel aus Lönneberga",
+    "aliases": [
+     "Michel"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "wis-024-a0003",
+    "text": "Ronja Räubertochter",
+    "aliases": [
+     "Ronja"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-024-a0004",
+    "text": "Karlsson vom Dach",
+    "aliases": [
+     "Karlsson"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-024-a0005",
+    "text": "Kalle Blomquist",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-024-a0006",
+    "text": "Tommy",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-024-a0007",
+    "text": "Annika",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-024-a0008",
+    "text": "Herr Nilsson",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-024-a0009",
+    "text": "Kleiner Onkel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-024-a0010",
+    "text": "Lotta",
+    "aliases": [
+     "Lotta aus der Krachmacherstraße"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-024-a0011",
+    "text": "Mio",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-024-a0012",
+    "text": "Birk",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-024-a0013",
+    "text": "Jonathan Löwenherz",
+    "aliases": [
+     "Jonathan"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-024-a0014",
+    "text": "Krümel",
+    "aliases": [
+     "Karl Löwenherz"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-024-a0015",
+    "text": "Madita",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-024-a0016",
+    "text": "Lisabet",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-024-a0017",
+    "text": "Ida",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-024-a0018",
+    "text": "Alfred",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-024-a0019",
+    "text": "Lina",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-024-a0020",
+    "text": "Mattis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-024-a0021",
+    "text": "Lovis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-024-a0022",
+    "text": "Borka",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-024-a0023",
+    "text": "Glatzen-Per",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-024-a0024",
+    "text": "Graugnome",
+    "aliases": [
+     "Graugnom"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-024-a0025",
+    "text": "Wilddruden",
+    "aliases": [
+     "Wilddrude"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-024-a0026",
+    "text": "Lillebror",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-024-a0027",
+    "text": "Fräulein Bock",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-024-a0028",
+    "text": "Eva-Lotta",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-024-a0029",
+    "text": "Anders",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-024-a0030",
+    "text": "Rasmus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-024-a0031",
+    "text": "Tengil",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-024-a0032",
+    "text": "Katla",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-024-a0033",
+    "text": "Bullerbü",
+    "aliases": [
+     "Kinder aus Bullerbü"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-024-a0034",
+    "text": "Lasse",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-024-a0035",
+    "text": "Bosse",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-024-a0036",
+    "text": "Inga",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-024-a0037",
+    "text": "Britta",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-024-a0038",
+    "text": "Ole",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-024-a0039",
+    "text": "Lisa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-024-a0040",
+    "text": "Polizist Kling und Klang",
+    "aliases": [
+     "Kling und Klang"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-024-a0041",
+    "text": "Efraim Langstrumpf",
+    "aliases": [
+     "Kapitän Langstrumpf"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-024-a0042",
+    "text": "Fräulein Prysselius",
+    "aliases": [
+     "Prysselius"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wis-025",
+  "text": "Nenne ein Sternzeichen (westlich oder chinesisch)",
+  "kategorie": "wissen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wis-025-a0001",
+    "text": "Widder",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-025-a0002",
+    "text": "Stier",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-025-a0003",
+    "text": "Zwillinge",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-025-a0004",
+    "text": "Krebs",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-025-a0005",
+    "text": "Löwe",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-025-a0006",
+    "text": "Jungfrau",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-025-a0007",
+    "text": "Waage",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-025-a0008",
+    "text": "Skorpion",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-025-a0009",
+    "text": "Schütze",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-025-a0010",
+    "text": "Steinbock",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-025-a0011",
+    "text": "Wassermann",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-025-a0012",
+    "text": "Fische",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-025-a0013",
+    "text": "Ratte",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-025-a0014",
+    "text": "Büffel",
+    "aliases": [
+     "Ochse"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-025-a0015",
+    "text": "Tiger",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-025-a0016",
+    "text": "Hase",
+    "aliases": [
+     "Kaninchen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-025-a0017",
+    "text": "Drache",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-025-a0018",
+    "text": "Schlange",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-025-a0019",
+    "text": "Pferd",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-025-a0020",
+    "text": "Ziege",
+    "aliases": [
+     "Schaf"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-025-a0021",
+    "text": "Affe",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-025-a0022",
+    "text": "Hahn",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-025-a0023",
+    "text": "Hund",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-025-a0024",
+    "text": "Schwein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-025-a0025",
+    "text": "Schlangenträger",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wis-026",
+  "text": "Nenne eine geometrische Form oder einen geometrischen Körper",
+  "kategorie": "wissen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wis-026-a0001",
+    "text": "Kreis",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-026-a0002",
+    "text": "Dreieck",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-026-a0003",
+    "text": "Quadrat",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-026-a0004",
+    "text": "Rechteck",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-026-a0005",
+    "text": "Würfel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-026-a0006",
+    "text": "Kugel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-026-a0007",
+    "text": "Pyramide",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-026-a0008",
+    "text": "Kegel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-026-a0009",
+    "text": "Zylinder",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-026-a0010",
+    "text": "Raute",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-026-a0011",
+    "text": "Trapez",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-026-a0012",
+    "text": "Parallelogramm",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-026-a0013",
+    "text": "Ellipse",
+    "aliases": [
+     "Oval"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-026-a0014",
+    "text": "Fünfeck",
+    "aliases": [
+     "Pentagon"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-026-a0015",
+    "text": "Sechseck",
+    "aliases": [
+     "Hexagon"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-026-a0016",
+    "text": "Achteck",
+    "aliases": [
+     "Oktagon"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-026-a0017",
+    "text": "Quader",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-026-a0018",
+    "text": "Prisma",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-026-a0019",
+    "text": "Stern",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-026-a0020",
+    "text": "Herz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-026-a0021",
+    "text": "Rhombus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-026-a0022",
+    "text": "Drachenviereck",
+    "aliases": [
+     "Drachen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-026-a0023",
+    "text": "Halbkreis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-026-a0024",
+    "text": "Siebeneck",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-026-a0025",
+    "text": "Zehneck",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-026-a0026",
+    "text": "Vieleck",
+    "aliases": [
+     "Polygon"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-026-a0027",
+    "text": "Tetraeder",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-026-a0028",
+    "text": "Oktaeder",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-026-a0029",
+    "text": "Dodekaeder",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-026-a0030",
+    "text": "Ikosaeder",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-026-a0031",
+    "text": "Torus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-026-a0032",
+    "text": "Kegelstumpf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-026-a0033",
+    "text": "Halbkugel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-026-a0034",
+    "text": "Ellipsoid",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-026-a0035",
+    "text": "Parabel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-026-a0036",
+    "text": "Hyperbel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-026-a0037",
+    "text": "Spirale",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-026-a0038",
+    "text": "Kreuz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-026-a0039",
+    "text": "Gleichseitiges Dreieck",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-026-a0040",
+    "text": "Rechtwinkliges Dreieck",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-026-a0041",
+    "text": "Spat",
+    "aliases": [
+     "Parallelepiped"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-026-a0042",
+    "text": "Möbiusband",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-026-a0043",
+    "text": "Kreisring",
+    "aliases": [
+     "Ring"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-026-a0044",
+    "text": "Sektor",
+    "aliases": [
+     "Kreissektor"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-026-a0045",
+    "text": "Neuneck",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-026-a0046",
+    "text": "Zwölfeck",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wis-027",
+  "text": "Nenne einen Edelstein oder Schmuckstein",
+  "kategorie": "wissen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wis-027-a0001",
+    "text": "Diamant",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-027-a0002",
+    "text": "Rubin",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-027-a0003",
+    "text": "Smaragd",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-027-a0004",
+    "text": "Saphir",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-027-a0005",
+    "text": "Amethyst",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-027-a0006",
+    "text": "Topas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-027-a0007",
+    "text": "Opal",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-027-a0008",
+    "text": "Perle",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-027-a0009",
+    "text": "Bernstein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-027-a0010",
+    "text": "Jade",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-027-a0011",
+    "text": "Türkis",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-027-a0012",
+    "text": "Bergkristall",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-027-a0013",
+    "text": "Aquamarin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-027-a0014",
+    "text": "Granat",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-027-a0015",
+    "text": "Onyx",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-027-a0016",
+    "text": "Turmalin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-027-a0017",
+    "text": "Rosenquarz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-027-a0018",
+    "text": "Citrin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-027-a0019",
+    "text": "Lapislazuli",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-027-a0020",
+    "text": "Mondstein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-027-a0021",
+    "text": "Tigerauge",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-027-a0022",
+    "text": "Achat",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-027-a0023",
+    "text": "Malachit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-027-a0024",
+    "text": "Peridot",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-027-a0025",
+    "text": "Tansanit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-027-a0026",
+    "text": "Spinell",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-027-a0027",
+    "text": "Alexandrit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-027-a0028",
+    "text": "Zirkon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-027-a0029",
+    "text": "Jaspis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-027-a0030",
+    "text": "Karneol",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-027-a0031",
+    "text": "Hämatit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-027-a0032",
+    "text": "Obsidian",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-027-a0033",
+    "text": "Rauchquarz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-027-a0034",
+    "text": "Morganit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-027-a0035",
+    "text": "Labradorit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-027-a0036",
+    "text": "Koralle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-027-a0037",
+    "text": "Chrysopras",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-027-a0038",
+    "text": "Rhodonit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-027-a0039",
+    "text": "Aventurin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-027-a0040",
+    "text": "Fluorit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-027-a0041",
+    "text": "Moissanit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-027-a0042",
+    "text": "Larimar",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-027-a0043",
+    "text": "Sodalith",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-027-a0044",
+    "text": "Heliotrop",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-027-a0045",
+    "text": "Tsavorit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-027-a0046",
+    "text": "Kunzit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-027-a0047",
+    "text": "Beryll",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-027-a0048",
+    "text": "Quarz",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wis-028",
+  "text": "Nenne ein Vitamin oder einen Mineralstoff",
+  "kategorie": "wissen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wis-028-a0001",
+    "text": "Vitamin C",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-028-a0002",
+    "text": "Vitamin D",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-028-a0003",
+    "text": "Magnesium",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-028-a0004",
+    "text": "Eisen",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-028-a0005",
+    "text": "Vitamin A",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-028-a0006",
+    "text": "Vitamin B12",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-028-a0007",
+    "text": "Vitamin E",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-028-a0008",
+    "text": "Vitamin K",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-028-a0009",
+    "text": "Calcium",
+    "aliases": [
+     "Kalzium"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-028-a0010",
+    "text": "Zink",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-028-a0011",
+    "text": "Kalium",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-028-a0012",
+    "text": "Natrium",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-028-a0013",
+    "text": "Jod",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-028-a0014",
+    "text": "Folsäure",
+    "aliases": [
+     "Vitamin B9",
+     "Folat"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-028-a0015",
+    "text": "Selen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-028-a0016",
+    "text": "Biotin",
+    "aliases": [
+     "Vitamin B7",
+     "Vitamin H"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-028-a0017",
+    "text": "Vitamin B6",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-028-a0018",
+    "text": "Vitamin B1",
+    "aliases": [
+     "Thiamin"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-028-a0019",
+    "text": "Vitamin B2",
+    "aliases": [
+     "Riboflavin"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-028-a0020",
+    "text": "Vitamin B3",
+    "aliases": [
+     "Niacin"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-028-a0021",
+    "text": "Vitamin B5",
+    "aliases": [
+     "Pantothensäure"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-028-a0022",
+    "text": "Phosphor",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-028-a0023",
+    "text": "Chlorid",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-028-a0024",
+    "text": "Kupfer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-028-a0025",
+    "text": "Mangan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-028-a0026",
+    "text": "Fluorid",
+    "aliases": [
+     "Fluor"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-028-a0027",
+    "text": "Chrom",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-028-a0028",
+    "text": "Molybdän",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-028-a0029",
+    "text": "Schwefel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-028-a0030",
+    "text": "Kobalt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-028-a0031",
+    "text": "Silizium",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-028-a0032",
+    "text": "Bor",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-028-a0033",
+    "text": "Vitamin D3",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-028-a0034",
+    "text": "Vitamin K2",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-028-a0035",
+    "text": "Beta-Carotin",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wis-029",
+  "text": "Nenne ein Hormon",
+  "kategorie": "wissen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wis-029-a0001",
+    "text": "Testosteron",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-029-a0002",
+    "text": "Östrogen",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-029-a0003",
+    "text": "Adrenalin",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-029-a0004",
+    "text": "Insulin",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-029-a0005",
+    "text": "Cortisol",
+    "aliases": [
+     "Kortisol"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-029-a0006",
+    "text": "Melatonin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-029-a0007",
+    "text": "Serotonin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-029-a0008",
+    "text": "Dopamin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-029-a0009",
+    "text": "Oxytocin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-029-a0010",
+    "text": "Progesteron",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-029-a0011",
+    "text": "Endorphin",
+    "aliases": [
+     "Endorphine"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-029-a0012",
+    "text": "Schilddrüsenhormon",
+    "aliases": [
+     "Thyroxin",
+     "T4"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-029-a0013",
+    "text": "Wachstumshormon",
+    "aliases": [
+     "Somatotropin",
+     "HGH"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-029-a0014",
+    "text": "Glukagon",
+    "aliases": [
+     "Glucagon"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-029-a0015",
+    "text": "Noradrenalin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-029-a0016",
+    "text": "Leptin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-029-a0017",
+    "text": "Ghrelin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-029-a0018",
+    "text": "Prolaktin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-029-a0019",
+    "text": "HCG",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-029-a0020",
+    "text": "Triiodthyronin",
+    "aliases": [
+     "T3"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-029-a0021",
+    "text": "Vasopressin",
+    "aliases": [
+     "ADH",
+     "Antidiuretisches Hormon"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-029-a0022",
+    "text": "Aldosteron",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-029-a0023",
+    "text": "Calcitonin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-029-a0024",
+    "text": "Parathormon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-029-a0025",
+    "text": "FSH",
+    "aliases": [
+     "Follikelstimulierendes Hormon"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-029-a0026",
+    "text": "LH",
+    "aliases": [
+     "Luteinisierendes Hormon"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-029-a0027",
+    "text": "TSH",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-029-a0028",
+    "text": "ACTH",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-029-a0029",
+    "text": "Erythropoetin",
+    "aliases": [
+     "EPO"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-029-a0030",
+    "text": "Renin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-029-a0031",
+    "text": "Histamin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-029-a0032",
+    "text": "DHEA",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-029-a0033",
+    "text": "Östradiol",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-029-a0034",
+    "text": "Gastrin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-029-a0035",
+    "text": "Sekretin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-029-a0036",
+    "text": "Somatostatin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-029-a0037",
+    "text": "GnRH",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-029-a0038",
+    "text": "Relaxin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-029-a0039",
+    "text": "Inhibin",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wis-030",
+  "text": "Nenne einen äußerlich sichtbaren Körperteil",
+  "kategorie": "wissen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wis-030-a0001",
+    "text": "Kopf",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-030-a0002",
+    "text": "Arm",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-030-a0003",
+    "text": "Bein",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-030-a0004",
+    "text": "Hand",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-030-a0005",
+    "text": "Fuß",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-030-a0006",
+    "text": "Auge",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-030-a0007",
+    "text": "Nase",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-030-a0008",
+    "text": "Mund",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-030-a0009",
+    "text": "Ohr",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-030-a0010",
+    "text": "Finger",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-030-a0011",
+    "text": "Zeh",
+    "aliases": [
+     "Zehe"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-030-a0012",
+    "text": "Knie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-030-a0013",
+    "text": "Ellbogen",
+    "aliases": [
+     "Ellenbogen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-030-a0014",
+    "text": "Schulter",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-030-a0015",
+    "text": "Hals",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-030-a0016",
+    "text": "Bauch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-030-a0017",
+    "text": "Rücken",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-030-a0018",
+    "text": "Brust",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-030-a0019",
+    "text": "Po",
+    "aliases": [
+     "Hintern",
+     "Gesäß"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-030-a0020",
+    "text": "Haare",
+    "aliases": [
+     "Haar"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-030-a0021",
+    "text": "Lippe",
+    "aliases": [
+     "Lippen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-030-a0022",
+    "text": "Kinn",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-030-a0023",
+    "text": "Stirn",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-030-a0024",
+    "text": "Wange",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-030-a0025",
+    "text": "Daumen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-030-a0026",
+    "text": "Nacken",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-030-a0027",
+    "text": "Ferse",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-030-a0028",
+    "text": "Wade",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-030-a0029",
+    "text": "Oberschenkel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-030-a0030",
+    "text": "Hüfte",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-030-a0031",
+    "text": "Bauchnabel",
+    "aliases": [
+     "Nabel"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-030-a0032",
+    "text": "Augenbraue",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-030-a0033",
+    "text": "Wimper",
+    "aliases": [
+     "Wimpern"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-030-a0034",
+    "text": "Augenlid",
+    "aliases": [
+     "Lid"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-030-a0035",
+    "text": "Nasenloch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-030-a0036",
+    "text": "Ohrläppchen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-030-a0037",
+    "text": "Kiefer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-030-a0038",
+    "text": "Schläfe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-030-a0039",
+    "text": "Handgelenk",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-030-a0040",
+    "text": "Knöchel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-030-a0041",
+    "text": "Fingernagel",
+    "aliases": [
+     "Nagel"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-030-a0042",
+    "text": "Handfläche",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-030-a0043",
+    "text": "Handrücken",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-030-a0044",
+    "text": "Unterarm",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-030-a0045",
+    "text": "Oberarm",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-030-a0046",
+    "text": "Achsel",
+    "aliases": [
+     "Achselhöhle"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-030-a0047",
+    "text": "Schienbein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-030-a0048",
+    "text": "Kniekehle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-030-a0049",
+    "text": "Fußsohle",
+    "aliases": [
+     "Sohle"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-030-a0050",
+    "text": "Taille",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-030-a0051",
+    "text": "Brustwarze",
+    "aliases": [
+     "Nippel"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-030-a0052",
+    "text": "Zunge",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-030-a0053",
+    "text": "Zahn",
+    "aliases": [
+     "Zähne"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-030-a0054",
+    "text": "Penis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-030-a0055",
+    "text": "Vulva",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-030-a0056",
+    "text": "Hoden",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-030-a0057",
+    "text": "Leiste",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-030-a0058",
+    "text": "Kehle",
+    "aliases": [
+     "Kehlkopf"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-030-a0059",
+    "text": "Grübchen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-030-a0060",
+    "text": "Fußrücken",
+    "aliases": [
+     "Rist",
+     "Spann"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wis-031",
+  "text": "Nenne eine Kunstepoche oder einen Kunststil",
+  "kategorie": "wissen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wis-031-a0001",
+    "text": "Barock",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-031-a0002",
+    "text": "Renaissance",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-031-a0003",
+    "text": "Impressionismus",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-031-a0004",
+    "text": "Romantik",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-031-a0005",
+    "text": "Gotik",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-031-a0006",
+    "text": "Expressionismus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-031-a0007",
+    "text": "Kubismus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-031-a0008",
+    "text": "Surrealismus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-031-a0009",
+    "text": "Pop-Art",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-031-a0010",
+    "text": "Klassizismus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-031-a0011",
+    "text": "Jugendstil",
+    "aliases": [
+     "Art nouveau"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-031-a0012",
+    "text": "Rokoko",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-031-a0013",
+    "text": "Romanik",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-031-a0014",
+    "text": "Moderne",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-031-a0015",
+    "text": "Realismus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-031-a0016",
+    "text": "Dadaismus",
+    "aliases": [
+     "Dada"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-031-a0017",
+    "text": "Bauhaus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-031-a0018",
+    "text": "Art déco",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-031-a0019",
+    "text": "Abstrakte Kunst",
+    "aliases": [
+     "Abstraktion"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-031-a0020",
+    "text": "Antike",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-031-a0021",
+    "text": "Biedermeier",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0022",
+    "text": "Manierismus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0023",
+    "text": "Futurismus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0024",
+    "text": "Fauvismus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0025",
+    "text": "Pointillismus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0026",
+    "text": "Postimpressionismus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0027",
+    "text": "Symbolismus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0028",
+    "text": "Minimalismus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0029",
+    "text": "Konzeptkunst",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0030",
+    "text": "Abstrakter Expressionismus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0031",
+    "text": "Op-Art",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0032",
+    "text": "Fotorealismus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0033",
+    "text": "Neue Sachlichkeit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0034",
+    "text": "Historismus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0035",
+    "text": "Klassik",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0036",
+    "text": "Naturalismus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0037",
+    "text": "Streetart",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0038",
+    "text": "Graffiti",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0039",
+    "text": "Brutalismus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0040",
+    "text": "Byzantinische Kunst",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0041",
+    "text": "Präraffaeliten",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0042",
+    "text": "Der Blaue Reiter",
+    "aliases": [
+     "Blauer Reiter"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0043",
+    "text": "Die Brücke",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0044",
+    "text": "Fluxus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0045",
+    "text": "Informel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0046",
+    "text": "Zero",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0047",
+    "text": "Suprematismus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0048",
+    "text": "Konstruktivismus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0049",
+    "text": "De Stijl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0050",
+    "text": "Art brut",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0051",
+    "text": "Land Art",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-031-a0052",
+    "text": "Performance",
+    "aliases": [
+     "Performancekunst"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wis-032",
+  "text": "Nenne eine Wissenschaft, die auf „-logie“ endet",
+  "kategorie": "wissen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wis-032-a0001",
+    "text": "Biologie",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-032-a0002",
+    "text": "Psychologie",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-032-a0003",
+    "text": "Geologie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-032-a0004",
+    "text": "Soziologie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-032-a0005",
+    "text": "Theologie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-032-a0006",
+    "text": "Archäologie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-032-a0007",
+    "text": "Astrologie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-032-a0008",
+    "text": "Ökologie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-032-a0009",
+    "text": "Zoologie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-032-a0010",
+    "text": "Technologie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-032-a0011",
+    "text": "Kardiologie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-032-a0012",
+    "text": "Neurologie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-032-a0013",
+    "text": "Dermatologie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-032-a0014",
+    "text": "Gynäkologie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-032-a0015",
+    "text": "Radiologie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-032-a0016",
+    "text": "Urologie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-032-a0017",
+    "text": "Onkologie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-032-a0018",
+    "text": "Pathologie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-032-a0019",
+    "text": "Meteorologie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-032-a0020",
+    "text": "Anthropologie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-032-a0021",
+    "text": "Ethnologie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-032-a0022",
+    "text": "Mythologie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-032-a0023",
+    "text": "Kriminologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0024",
+    "text": "Virologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0025",
+    "text": "Immunologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0026",
+    "text": "Mikrobiologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0027",
+    "text": "Pharmakologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0028",
+    "text": "Physiologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0029",
+    "text": "Toxikologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0030",
+    "text": "Hämatologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0031",
+    "text": "Gastroenterologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0032",
+    "text": "Nephrologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0033",
+    "text": "Endokrinologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0034",
+    "text": "Rheumatologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0035",
+    "text": "Ophthalmologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0036",
+    "text": "Ornithologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0037",
+    "text": "Entomologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0038",
+    "text": "Paläontologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0039",
+    "text": "Seismologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0040",
+    "text": "Vulkanologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0041",
+    "text": "Ozeanologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0042",
+    "text": "Kosmologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0043",
+    "text": "Philologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0044",
+    "text": "Etymologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0045",
+    "text": "Terminologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0046",
+    "text": "Methodologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0047",
+    "text": "Ontologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0048",
+    "text": "Ethologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0049",
+    "text": "Histologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0050",
+    "text": "Zytologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0051",
+    "text": "Genealogie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0052",
+    "text": "Gerontologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0053",
+    "text": "Parapsychologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0054",
+    "text": "Hydrologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0055",
+    "text": "Glaziologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0056",
+    "text": "Limnologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0057",
+    "text": "Mineralogie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0058",
+    "text": "Petrologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0059",
+    "text": "Klimatologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0060",
+    "text": "Sexologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0061",
+    "text": "Musikologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0062",
+    "text": "Politologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0063",
+    "text": "Ägyptologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0064",
+    "text": "Sinologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0065",
+    "text": "Japanologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0066",
+    "text": "Indologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0067",
+    "text": "Islamologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0068",
+    "text": "Ufologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0069",
+    "text": "Kryptologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0070",
+    "text": "Pneumologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0071",
+    "text": "Allergologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0072",
+    "text": "Angiologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0073",
+    "text": "Infektiologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0074",
+    "text": "Traumatologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0075",
+    "text": "Andrologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0076",
+    "text": "Odontologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0077",
+    "text": "Ichthyologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0078",
+    "text": "Herpetologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0079",
+    "text": "Mykologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0080",
+    "text": "Bakteriologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0081",
+    "text": "Parasitologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0082",
+    "text": "Epidemiologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0083",
+    "text": "Primatologie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-032-a0084",
+    "text": "Kynologie",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wis-033",
+  "text": "Nenne eine Währung, die es vor dem Euro gab",
+  "kategorie": "wissen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wis-033-a0001",
+    "text": "D-Mark",
+    "aliases": [
+     "Deutsche Mark",
+     "Mark"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "wis-033-a0002",
+    "text": "Lira",
+    "aliases": [
+     "Italienische Lira"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "wis-033-a0003",
+    "text": "Franc",
+    "aliases": [
+     "Französischer Franc"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "wis-033-a0004",
+    "text": "Schilling",
+    "aliases": [
+     "Österreichischer Schilling"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-033-a0005",
+    "text": "Peseta",
+    "aliases": [
+     "Spanische Peseta"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-033-a0006",
+    "text": "Gulden",
+    "aliases": [
+     "Niederländischer Gulden"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-033-a0007",
+    "text": "Drachme",
+    "aliases": [
+     "Griechische Drachme"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-033-a0008",
+    "text": "Escudo",
+    "aliases": [
+     "Portugiesischer Escudo"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-033-a0009",
+    "text": "Belgischer Franc",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-033-a0010",
+    "text": "Luxemburgischer Franc",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-033-a0011",
+    "text": "Irisches Pfund",
+    "aliases": [
+     "Irish Pound",
+     "Punt"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-033-a0012",
+    "text": "Finnmark",
+    "aliases": [
+     "Markka"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-033-a0013",
+    "text": "Ecu",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-033-a0014",
+    "text": "Tolar",
+    "aliases": [
+     "Slowenischer Tolar"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-033-a0015",
+    "text": "Slowakische Krone",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-033-a0016",
+    "text": "Estnische Krone",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-033-a0017",
+    "text": "Lats",
+    "aliases": [
+     "Lettischer Lats"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-033-a0018",
+    "text": "Litas",
+    "aliases": [
+     "Litauischer Litas"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-033-a0019",
+    "text": "Maltesische Lira",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-033-a0020",
+    "text": "Zypern-Pfund",
+    "aliases": [
+     "Zypriotisches Pfund"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-033-a0021",
+    "text": "Kuna",
+    "aliases": [
+     "Kroatische Kuna"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-033-a0022",
+    "text": "Monegassischer Franc",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-033-a0023",
+    "text": "Vatikanische Lira",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-033-a0024",
+    "text": "Mark der DDR",
+    "aliases": [
+     "Ostmark",
+     "DDR-Mark"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-033-a0025",
+    "text": "Reichsmark",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-033-a0026",
+    "text": "Goldmark",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-033-a0027",
+    "text": "Rentenmark",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-033-a0028",
+    "text": "Taler",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-033-a0029",
+    "text": "Kreuzer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-033-a0030",
+    "text": "Groschen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-033-a0031",
+    "text": "Pfennig",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-033-a0032",
+    "text": "Heller",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-033-a0033",
+    "text": "Dukaten",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wis-034",
+  "text": "Nenne eine Primzahl unter 100",
+  "kategorie": "wissen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wis-034-a0001",
+    "text": "2",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-034-a0002",
+    "text": "3",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-034-a0003",
+    "text": "5",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-034-a0004",
+    "text": "7",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-034-a0005",
+    "text": "11",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-034-a0006",
+    "text": "13",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-034-a0007",
+    "text": "17",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-034-a0008",
+    "text": "19",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-034-a0009",
+    "text": "23",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-034-a0010",
+    "text": "29",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-034-a0011",
+    "text": "31",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-034-a0012",
+    "text": "37",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-034-a0013",
+    "text": "41",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-034-a0014",
+    "text": "43",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-034-a0015",
+    "text": "47",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-034-a0016",
+    "text": "53",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-034-a0017",
+    "text": "59",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-034-a0018",
+    "text": "61",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-034-a0019",
+    "text": "67",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-034-a0020",
+    "text": "71",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-034-a0021",
+    "text": "73",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-034-a0022",
+    "text": "79",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-034-a0023",
+    "text": "83",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-034-a0024",
+    "text": "89",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-034-a0025",
+    "text": "97",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wis-035",
+  "text": "Nenne eine Krankheit, gegen die man in Deutschland impfen kann",
+  "kategorie": "wissen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wis-035-a0001",
+    "text": "Grippe",
+    "aliases": [
+     "Influenza"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "wis-035-a0002",
+    "text": "Corona",
+    "aliases": [
+     "Covid-19",
+     "Covid",
+     "Coronavirus"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "wis-035-a0003",
+    "text": "Masern",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wis-035-a0004",
+    "text": "Tetanus",
+    "aliases": [
+     "Wundstarrkrampf"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "wis-035-a0005",
+    "text": "Mumps",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-035-a0006",
+    "text": "Röteln",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-035-a0007",
+    "text": "Windpocken",
+    "aliases": [
+     "Varizellen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-035-a0008",
+    "text": "Keuchhusten",
+    "aliases": [
+     "Pertussis"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-035-a0009",
+    "text": "Diphtherie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-035-a0010",
+    "text": "Kinderlähmung",
+    "aliases": [
+     "Polio",
+     "Poliomyelitis"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-035-a0011",
+    "text": "Hepatitis B",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-035-a0012",
+    "text": "Hepatitis A",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-035-a0013",
+    "text": "FSME",
+    "aliases": [
+     "Zeckenimpfung",
+     "Frühsommer-Meningoenzephalitis"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-035-a0014",
+    "text": "Tollwut",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-035-a0015",
+    "text": "HPV",
+    "aliases": [
+     "Humane Papillomviren",
+     "Gebärmutterhalskrebs"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-035-a0016",
+    "text": "Gürtelrose",
+    "aliases": [
+     "Herpes Zoster"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-035-a0017",
+    "text": "Pneumokokken",
+    "aliases": [
+     "Lungenentzündung"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-035-a0018",
+    "text": "Meningokokken",
+    "aliases": [
+     "Hirnhautentzündung"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-035-a0019",
+    "text": "Rotaviren",
+    "aliases": [
+     "Rotavirus"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wis-035-a0020",
+    "text": "Gelbfieber",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-035-a0021",
+    "text": "Typhus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wis-035-a0022",
+    "text": "Cholera",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-035-a0023",
+    "text": "Japanische Enzephalitis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-035-a0024",
+    "text": "Haemophilus influenzae Typ b",
+    "aliases": [
+     "Hib"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-035-a0025",
+    "text": "RSV",
+    "aliases": [
+     "Respiratorisches Synzytial-Virus"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-035-a0026",
+    "text": "Tuberkulose",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-035-a0027",
+    "text": "Dengue",
+    "aliases": [
+     "Dengue-Fieber"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-035-a0028",
+    "text": "Mpox",
+    "aliases": [
+     "Affenpocken"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wis-035-a0029",
+    "text": "Pocken",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wis-035-a0030",
+    "text": "Chikungunya",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
  }
 ]

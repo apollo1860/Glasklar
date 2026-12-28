@@ -1,0 +1,37 @@
+@id spo-049
+@text Nenne eine Sportart, bei der man einen Schläger benutzt
+@typ geschlossen
+
+1 Tennis
+1 Tischtennis
+1 Badminton = Federball
+2 Golf
+2 Eishockey
+2 Hockey = Feldhockey
+2 Squash
+2 Baseball
+2 Cricket
+2 Padel
+2 Minigolf
+2 Polo
+2 Lacrosse
+2 Softball
+2 Pickleball
+2 Unihockey = Floorball
+2 Racquetball
+2 Speedminton = Crossminton
+2 Beachtennis
+2 Hurling
+2 Krocket = Croquet
+2 Bandy
+3 Rinkhockey = Rollhockey
+3 Jai Alai
+3 Tamburello
+3 Shinty
+3 Camogie
+3 Pelota Paleta
+3 Real Tennis = Jeu de Paume
+3 Rackets
+3 Unterwasserhockey
+3 Inlinehockey
+3 Streethockey

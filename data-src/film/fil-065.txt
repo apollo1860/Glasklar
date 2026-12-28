@@ -1,0 +1,32 @@
+@id fil-065
+@text Nenne eine Figur aus „Brooklyn Nine-Nine“
+@typ geschlossen
+
+1 Jake Peralta = Jake; Peralta
+1 Amy Santiago = Amy; Santiago
+1 Captain Holt = Raymond Holt; Holt
+2 Rosa Diaz = Rosa
+2 Terry Jeffords = Terry
+2 Charles Boyle = Charles; Boyle
+2 Gina Linetti = Gina
+2 Michael Hitchcock = Hitchcock
+2 Norm Scully = Scully
+2 Doug Judy = Pontiac Bandit
+2 Kevin Cozner = Kevin
+2 Cheddar
+3 Adrian Pimento = Pimento
+3 Madeline Wuntch = Wuntch
+3 Vulture = Keith Pembroke
+3 Seamus Murphy = Seamus
+3 Teddy Wells = Teddy
+3 Sophia Perez = Sophia
+3 Bill Hummertrout = Bill
+3 Nikolaj Boyle = Nikolaj
+3 Genevieve Mirren-Carter = Genevieve
+3 Karen Peralta = Karen
+3 Roger Peralta = Roger
+3 Victor Santiago = Victor
+3 Debbie Fogle = Debbie
+3 Mlepnos
+3 Caleb = Caleb the Cannibal
+3 Jimmy Brogan = Jimmy

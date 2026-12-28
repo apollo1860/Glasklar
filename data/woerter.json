@@ -22081,5 +22081,6060 @@
     "tier": 3
    }
   ]
+ },
+ {
+  "id": "wor-049",
+  "text": "Nenne ein Synonym für „Toilette“",
+  "kategorie": "woerter",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wor-049-a0001",
+    "text": "Klo",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-049-a0002",
+    "text": "WC",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-049-a0003",
+    "text": "Örtchen",
+    "aliases": [
+     "Stilles Örtchen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-049-a0004",
+    "text": "Lokus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-049-a0005",
+    "text": "Abort",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-049-a0006",
+    "text": "Latrine",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-049-a0007",
+    "text": "Pissoir",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-049-a0008",
+    "text": "Bad",
+    "aliases": [
+     "Badezimmer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-049-a0009",
+    "text": "Häuschen",
+    "aliases": [
+     "Häusl",
+     "Häusle"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-049-a0010",
+    "text": "Thron",
+    "aliases": [
+     "Porzellanthron"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-049-a0011",
+    "text": "Topf",
+    "aliases": [
+     "Töpfchen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-049-a0012",
+    "text": "Plumpsklo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-049-a0013",
+    "text": "Dixi",
+    "aliases": [
+     "Dixiklo"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-049-a0014",
+    "text": "Restroom",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-049-a0015",
+    "text": "Bathroom",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-049-a0016",
+    "text": "Waschraum",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-049-a0017",
+    "text": "Sanitäranlage",
+    "aliases": [
+     "Sanitäranlagen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-049-a0018",
+    "text": "Nasszelle",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-049-a0019",
+    "text": "Bedürfnisanstalt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-049-a0020",
+    "text": "Abtritt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-049-a0021",
+    "text": "Donnerbalken",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-049-a0022",
+    "text": "Scheißhaus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-049-a0023",
+    "text": "Abe",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-049-a0024",
+    "text": "Lavatory",
+    "aliases": [
+     "Lavabo"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-049-a0025",
+    "text": "00",
+    "aliases": [
+     "Null-Null"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-049-a0026",
+    "text": "Closet",
+    "aliases": [
+     "Klosett"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-049-a0027",
+    "text": "Herrentoilette",
+    "aliases": [
+     "Herren"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-049-a0028",
+    "text": "Damentoilette",
+    "aliases": [
+     "Damen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-049-a0029",
+    "text": "Gästeklo",
+    "aliases": [
+     "Gäste-WC"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-049-a0030",
+    "text": "Retirade",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wor-050",
+  "text": "Nenne ein Synonym für „Polizei“",
+  "kategorie": "woerter",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wor-050-a0001",
+    "text": "Bullen",
+    "aliases": [
+     "Bulle"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "wor-050-a0002",
+    "text": "Cops",
+    "aliases": [
+     "Cop"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "wor-050-a0003",
+    "text": "Polizisten",
+    "aliases": [
+     "Polizist"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-050-a0004",
+    "text": "Schmiere",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-050-a0005",
+    "text": "Gesetzeshüter",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-050-a0006",
+    "text": "Staatsmacht",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-050-a0007",
+    "text": "Ordnungshüter",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-050-a0008",
+    "text": "Grüne",
+    "aliases": [
+     "Grünen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-050-a0009",
+    "text": "Freund und Helfer",
+    "aliases": [
+     "Dein Freund und Helfer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-050-a0010",
+    "text": "Trachtengruppe",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-050-a0011",
+    "text": "Sheriff",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-050-a0012",
+    "text": "Wachtmeister",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-050-a0013",
+    "text": "Schutzmann",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-050-a0014",
+    "text": "Schupo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-050-a0015",
+    "text": "Gendarm",
+    "aliases": [
+     "Gendarmerie"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-050-a0016",
+    "text": "Kripo",
+    "aliases": [
+     "Kriminalpolizei"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-050-a0017",
+    "text": "Streife",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-050-a0018",
+    "text": "Bereitschaftspolizei",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-050-a0019",
+    "text": "Blaulicht",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-050-a0020",
+    "text": "Polente",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-050-a0021",
+    "text": "Udel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-050-a0022",
+    "text": "Bobby",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-050-a0023",
+    "text": "Flics",
+    "aliases": [
+     "Flic"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-050-a0024",
+    "text": "Carabinieri",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-050-a0025",
+    "text": "Guardia Civil",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-050-a0026",
+    "text": "Rennleitung",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-050-a0027",
+    "text": "Bullerei",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-050-a0028",
+    "text": "Staatsgewalt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-050-a0029",
+    "text": "Ordnungsamt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-050-a0030",
+    "text": "Law Enforcement",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-050-a0031",
+    "text": "Exekutive",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-050-a0032",
+    "text": "Wache",
+    "aliases": [
+     "Polizeiwache"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-050-a0033",
+    "text": "Revier",
+    "aliases": [
+     "Polizeirevier"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-050-a0034",
+    "text": "Uniformierte",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-050-a0035",
+    "text": "Schergen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-050-a0036",
+    "text": "Feds",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wor-051",
+  "text": "Nenne ein Synonym für „Auto“",
+  "kategorie": "woerter",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wor-051-a0001",
+    "text": "Karre",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-051-a0002",
+    "text": "Wagen",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-051-a0003",
+    "text": "PKW",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-051-a0004",
+    "text": "Kiste",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-051-a0005",
+    "text": "Schlitten",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-051-a0006",
+    "text": "Fahrzeug",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-051-a0007",
+    "text": "Kraftfahrzeug",
+    "aliases": [
+     "Kfz"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-051-a0008",
+    "text": "Automobil",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-051-a0009",
+    "text": "Kutsche",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-051-a0010",
+    "text": "Hobel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-051-a0011",
+    "text": "Gefährt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-051-a0012",
+    "text": "Mühle",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-051-a0013",
+    "text": "Schüssel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-051-a0014",
+    "text": "Rostlaube",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-051-a0015",
+    "text": "Klapperkiste",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-051-a0016",
+    "text": "Blechkiste",
+    "aliases": [
+     "Blechbüchse"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-051-a0017",
+    "text": "Flitzer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-051-a0018",
+    "text": "Boliden",
+    "aliases": [
+     "Bolide"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-051-a0019",
+    "text": "Benz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-051-a0020",
+    "text": "Personenkraftwagen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-051-a0021",
+    "text": "Untersatz",
+    "aliases": [
+     "Fahrbarer Untersatz"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-051-a0022",
+    "text": "Ofen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-051-a0023",
+    "text": "Möhre",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-051-a0024",
+    "text": "Kalesche",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-051-a0025",
+    "text": "Wägelchen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-051-a0026",
+    "text": "Car",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-051-a0027",
+    "text": "Vehikel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-051-a0028",
+    "text": "Gurke",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-051-a0029",
+    "text": "Schleuder",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-051-a0030",
+    "text": "Bock",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-051-a0031",
+    "text": "Limousine",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-051-a0032",
+    "text": "Kombi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-051-a0033",
+    "text": "Cabrio",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-051-a0034",
+    "text": "Karosse",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-051-a0035",
+    "text": "Schrottkarre",
+    "aliases": [
+     "Schrottmühle"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-051-a0036",
+    "text": "Familienkutsche",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-051-a0037",
+    "text": "Kleinwagen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-051-a0038",
+    "text": "Straßenkreuzer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-051-a0039",
+    "text": "Benzinkutsche",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wor-052",
+  "text": "Nenne ein Synonym für „toll“",
+  "kategorie": "woerter",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wor-052-a0001",
+    "text": "super",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-052-a0002",
+    "text": "geil",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-052-a0003",
+    "text": "cool",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-052-a0004",
+    "text": "klasse",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-052-a0005",
+    "text": "spitze",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-052-a0006",
+    "text": "genial",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-052-a0007",
+    "text": "großartig",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-052-a0008",
+    "text": "fantastisch",
+    "aliases": [
+     "phantastisch"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-052-a0009",
+    "text": "wunderbar",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-052-a0010",
+    "text": "hervorragend",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-052-a0011",
+    "text": "prima",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-052-a0012",
+    "text": "stark",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-052-a0013",
+    "text": "krass",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-052-a0014",
+    "text": "mega",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-052-a0015",
+    "text": "nice",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-052-a0016",
+    "text": "top",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-052-a0017",
+    "text": "grandios",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-052-a0018",
+    "text": "fabelhaft",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-052-a0019",
+    "text": "herrlich",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-052-a0020",
+    "text": "bombastisch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-052-a0021",
+    "text": "sensationell",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-052-a0022",
+    "text": "phänomenal",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-052-a0023",
+    "text": "überragend",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-052-a0024",
+    "text": "ausgezeichnet",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-052-a0025",
+    "text": "exzellent",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-052-a0026",
+    "text": "brillant",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0027",
+    "text": "famos",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0028",
+    "text": "sagenhaft",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0029",
+    "text": "traumhaft",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0030",
+    "text": "himmlisch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0031",
+    "text": "göttlich",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0032",
+    "text": "affengeil",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0033",
+    "text": "hammer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0034",
+    "text": "bombe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0035",
+    "text": "lit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0036",
+    "text": "fett",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0037",
+    "text": "knorke",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0038",
+    "text": "dufte",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0039",
+    "text": "töfte",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0040",
+    "text": "urst",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0041",
+    "text": "bärig",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0042",
+    "text": "leiwand",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0043",
+    "text": "lässig",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0044",
+    "text": "fein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0045",
+    "text": "schön",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0046",
+    "text": "gut",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0047",
+    "text": "beeindruckend",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0048",
+    "text": "umwerfend",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0049",
+    "text": "atemberaubend",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0050",
+    "text": "wundervoll",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0051",
+    "text": "einzigartig",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0052",
+    "text": "erstklassig",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0053",
+    "text": "vortrefflich",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0054",
+    "text": "endgeil",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0055",
+    "text": "oberaffengeil",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0056",
+    "text": "sahne",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0057",
+    "text": "1A",
+    "aliases": [
+     "eins a"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0058",
+    "text": "Weltklasse",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0059",
+    "text": "bestens",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-052-a0060",
+    "text": "tipptopp",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wor-053",
+  "text": "Nenne ein Synonym für „wütend“",
+  "kategorie": "woerter",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wor-053-a0001",
+    "text": "sauer",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-053-a0002",
+    "text": "böse",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-053-a0003",
+    "text": "zornig",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-053-a0004",
+    "text": "verärgert",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-053-a0005",
+    "text": "genervt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-053-a0006",
+    "text": "rasend",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-053-a0007",
+    "text": "aufgebracht",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-053-a0008",
+    "text": "empört",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-053-a0009",
+    "text": "erbost",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-053-a0010",
+    "text": "fuchsteufelswild",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-053-a0011",
+    "text": "stinksauer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-053-a0012",
+    "text": "angepisst",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-053-a0013",
+    "text": "geladen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-053-a0014",
+    "text": "gereizt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-053-a0015",
+    "text": "grantig",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-053-a0016",
+    "text": "grimmig",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-053-a0017",
+    "text": "aggressiv",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-053-a0018",
+    "text": "außer sich",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-053-a0019",
+    "text": "in Rage",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-053-a0020",
+    "text": "auf 180",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-053-a0021",
+    "text": "wutentbrannt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-053-a0022",
+    "text": "entrüstet",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-053-a0023",
+    "text": "erzürnt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-053-a0024",
+    "text": "verstimmt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-053-a0025",
+    "text": "ungehalten",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-053-a0026",
+    "text": "indigniert",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-053-a0027",
+    "text": "mies gelaunt",
+    "aliases": [
+     "schlecht gelaunt"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-053-a0028",
+    "text": "angefressen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-053-a0029",
+    "text": "hässig",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-053-a0030",
+    "text": "grummelig",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-053-a0031",
+    "text": "fuchsig",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-053-a0032",
+    "text": "giftig",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-053-a0033",
+    "text": "tobend",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-053-a0034",
+    "text": "cholerisch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-053-a0035",
+    "text": "explosiv",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-053-a0036",
+    "text": "kochend",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-053-a0037",
+    "text": "schäumend",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-053-a0038",
+    "text": "beleidigt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-053-a0039",
+    "text": "pissig",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-053-a0040",
+    "text": "mürrisch",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wor-054",
+  "text": "Nenne ein Synonym für „kaputt“",
+  "kategorie": "woerter",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wor-054-a0001",
+    "text": "defekt",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-054-a0002",
+    "text": "hinüber",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-054-a0003",
+    "text": "zerbrochen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-054-a0004",
+    "text": "beschädigt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-054-a0005",
+    "text": "im Eimer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-054-a0006",
+    "text": "futsch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-054-a0007",
+    "text": "hin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-054-a0008",
+    "text": "zerstört",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-054-a0009",
+    "text": "ramponiert",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-054-a0010",
+    "text": "Schrott",
+    "aliases": [
+     "schrottreif"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-054-a0011",
+    "text": "entzwei",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-054-a0012",
+    "text": "außer Betrieb",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-054-a0013",
+    "text": "funktionsunfähig",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-054-a0014",
+    "text": "marode",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-054-a0015",
+    "text": "morsch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-054-a0016",
+    "text": "zerschlagen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-054-a0017",
+    "text": "zersplittert",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-054-a0018",
+    "text": "im Arsch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-054-a0019",
+    "text": "verreckt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-054-a0020",
+    "text": "geschrottet",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-054-a0021",
+    "text": "lädiert",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-054-a0022",
+    "text": "abgenutzt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-054-a0023",
+    "text": "verschlissen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-054-a0024",
+    "text": "ausgeleiert",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-054-a0025",
+    "text": "durch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-054-a0026",
+    "text": "platt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-054-a0027",
+    "text": "erledigt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-054-a0028",
+    "text": "tot",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-054-a0029",
+    "text": "Totalschaden",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-054-a0030",
+    "text": "erschöpft",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-054-a0031",
+    "text": "fertig",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-054-a0032",
+    "text": "groggy",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-054-a0033",
+    "text": "ausgelaugt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-054-a0034",
+    "text": "am Ende",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-054-a0035",
+    "text": "down",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-054-a0036",
+    "text": "zerrissen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-054-a0037",
+    "text": "gerissen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-054-a0038",
+    "text": "gebrochen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-054-a0039",
+    "text": "verbeult",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-054-a0040",
+    "text": "angeschlagen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-054-a0041",
+    "text": "lahm",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-054-a0042",
+    "text": "dysfunktional",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wor-055",
+  "text": "Nenne ein Synonym für „verrückt“",
+  "kategorie": "woerter",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wor-055-a0001",
+    "text": "irre",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-055-a0002",
+    "text": "bekloppt",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-055-a0003",
+    "text": "durchgeknallt",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-055-a0004",
+    "text": "wahnsinnig",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-055-a0005",
+    "text": "geisteskrank",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-055-a0006",
+    "text": "übergeschnappt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-055-a0007",
+    "text": "plemplem",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-055-a0008",
+    "text": "meschugge",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-055-a0009",
+    "text": "crazy",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-055-a0010",
+    "text": "gaga",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-055-a0011",
+    "text": "balla balla",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-055-a0012",
+    "text": "bescheuert",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-055-a0013",
+    "text": "behämmert",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-055-a0014",
+    "text": "neben der Spur",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-055-a0015",
+    "text": "nicht ganz dicht",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-055-a0016",
+    "text": "einen an der Waffel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-055-a0017",
+    "text": "einen Vogel haben",
+    "aliases": [
+     "Vogel"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-055-a0018",
+    "text": "durchgedreht",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-055-a0019",
+    "text": "abgedreht",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-055-a0020",
+    "text": "schräg",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-055-a0021",
+    "text": "skurril",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-055-a0022",
+    "text": "exzentrisch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-055-a0023",
+    "text": "verschroben",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-055-a0024",
+    "text": "wirr",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-055-a0025",
+    "text": "krank",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-055-a0026",
+    "text": "psycho",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-055-a0027",
+    "text": "irrsinnig",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-055-a0028",
+    "text": "hirnrissig",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-055-a0029",
+    "text": "hirnverbrannt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-055-a0030",
+    "text": "geistesgestört",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-055-a0031",
+    "text": "umnachtet",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-055-a0032",
+    "text": "debil",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-055-a0033",
+    "text": "närrisch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-055-a0034",
+    "text": "toll",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-055-a0035",
+    "text": "spinnert",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-055-a0036",
+    "text": "spinnig",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-055-a0037",
+    "text": "gestört",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-055-a0038",
+    "text": "lunatic",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-055-a0039",
+    "text": "loco",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-055-a0040",
+    "text": "bonkers",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-055-a0041",
+    "text": "nuts",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-055-a0042",
+    "text": "einen Knall haben",
+    "aliases": [
+     "Knall"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-055-a0043",
+    "text": "einen Sprung in der Schüssel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-055-a0044",
+    "text": "nicht alle Tassen im Schrank",
+    "aliases": [
+     "Tassen im Schrank"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-055-a0045",
+    "text": "einen Dachschaden",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-055-a0046",
+    "text": "einen Sockenschuss",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-055-a0047",
+    "text": "Schraube locker",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-055-a0048",
+    "text": "Rad ab",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wor-056",
+  "text": "Nenne ein Synonym für „Freund“ (Kumpel)",
+  "kategorie": "woerter",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wor-056-a0001",
+    "text": "Kumpel",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-056-a0002",
+    "text": "Bro",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-056-a0003",
+    "text": "Bruder",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-056-a0004",
+    "text": "Kollege",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-056-a0005",
+    "text": "Buddy",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-056-a0006",
+    "text": "Homie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-056-a0007",
+    "text": "Spezi",
+    "aliases": [
+     "Spezl"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-056-a0008",
+    "text": "Kamerad",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-056-a0009",
+    "text": "Gefährte",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-056-a0010",
+    "text": "Weggefährte",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-056-a0011",
+    "text": "Vertrauter",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-056-a0012",
+    "text": "Partner",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-056-a0013",
+    "text": "Alter",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-056-a0014",
+    "text": "Digga",
+    "aliases": [
+     "Diggi",
+     "Digger"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-056-a0015",
+    "text": "Brudi",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-056-a0016",
+    "text": "Bestie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-056-a0017",
+    "text": "BFF",
+    "aliases": [
+     "Bester Freund"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-056-a0018",
+    "text": "Habibi",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-056-a0019",
+    "text": "Kollega",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-056-a0020",
+    "text": "Atze",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-056-a0021",
+    "text": "Compagnon",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-056-a0022",
+    "text": "Genosse",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-056-a0023",
+    "text": "Verbündeter",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-056-a0024",
+    "text": "Mitstreiter",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-056-a0025",
+    "text": "Gesell",
+    "aliases": [
+     "Geselle"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-056-a0026",
+    "text": "Haberer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-056-a0027",
+    "text": "Mate",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-056-a0028",
+    "text": "Dude",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-056-a0029",
+    "text": "Amigo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-056-a0030",
+    "text": "Kumpane",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-056-a0031",
+    "text": "Seelenverwandter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-056-a0032",
+    "text": "Busenfreund",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-056-a0033",
+    "text": "Intimus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-056-a0034",
+    "text": "Liebster",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-056-a0035",
+    "text": "Schatz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-056-a0036",
+    "text": "Lover",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-056-a0037",
+    "text": "Boyfriend",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-056-a0038",
+    "text": "Lebensgefährte",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-056-a0039",
+    "text": "Freundchen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-056-a0040",
+    "text": "Vertrauensperson",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-056-a0041",
+    "text": "Sportsfreund",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-056-a0042",
+    "text": "Jugendfreund",
+    "aliases": [
+     "Kindheitsfreund"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-056-a0043",
+    "text": "Schulfreund",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-056-a0044",
+    "text": "Bekannter",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wor-057",
+  "text": "Nenne ein Synonym für „Kind“",
+  "kategorie": "woerter",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wor-057-a0001",
+    "text": "Baby",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-057-a0002",
+    "text": "Kleiner",
+    "aliases": [
+     "Kleine"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "wor-057-a0003",
+    "text": "Knirps",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-057-a0004",
+    "text": "Zwerg",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-057-a0005",
+    "text": "Gör",
+    "aliases": [
+     "Göre",
+     "Gören"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-057-a0006",
+    "text": "Balg",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-057-a0007",
+    "text": "Racker",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-057-a0008",
+    "text": "Fratz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-057-a0009",
+    "text": "Spross",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-057-a0010",
+    "text": "Nachwuchs",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-057-a0011",
+    "text": "Sprössling",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-057-a0012",
+    "text": "Kid",
+    "aliases": [
+     "Kids"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-057-a0013",
+    "text": "Junge",
+    "aliases": [
+     "Bub"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-057-a0014",
+    "text": "Mädchen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-057-a0015",
+    "text": "Steppke",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-057-a0016",
+    "text": "Kurzer",
+    "aliases": [
+     "Kurze"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-057-a0017",
+    "text": "Bengel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-057-a0018",
+    "text": "Lausbub",
+    "aliases": [
+     "Lausbube",
+     "Lausejunge"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-057-a0019",
+    "text": "Rotznase",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-057-a0020",
+    "text": "Pimpf",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-057-a0021",
+    "text": "Wurm",
+    "aliases": [
+     "Würmchen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-057-a0022",
+    "text": "Knopf",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-057-a0023",
+    "text": "Krümel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-057-a0024",
+    "text": "Säugling",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-057-a0025",
+    "text": "Kleinkind",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-057-a0026",
+    "text": "Teenager",
+    "aliases": [
+     "Teenie"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-057-a0027",
+    "text": "Jugendlicher",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-057-a0028",
+    "text": "Halbstarker",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-057-a0029",
+    "text": "Minderjähriger",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-057-a0030",
+    "text": "Schulkind",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-057-a0031",
+    "text": "Kindergartenkind",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-057-a0032",
+    "text": "Nesthäkchen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-057-a0033",
+    "text": "Stammhalter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-057-a0034",
+    "text": "Nachkomme",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-057-a0035",
+    "text": "Abkömmling",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-057-a0036",
+    "text": "Erbe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-057-a0037",
+    "text": "Kindskopf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-057-a0038",
+    "text": "Bambino",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-057-a0039",
+    "text": "Zögling",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-057-a0040",
+    "text": "Schützling",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-057-a0041",
+    "text": "Hosenscheißer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-057-a0042",
+    "text": "Matz",
+    "aliases": [
+     "Spatz"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-057-a0043",
+    "text": "Mäuschen",
+    "aliases": [
+     "Maus"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-057-a0044",
+    "text": "Engel",
+    "aliases": [
+     "Engelchen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-057-a0045",
+    "text": "Tochter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-057-a0046",
+    "text": "Sohn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-057-a0047",
+    "text": "Enkel",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wor-058",
+  "text": "Nenne ein Synonym für „sterben“",
+  "kategorie": "woerter",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wor-058-a0001",
+    "text": "abkratzen",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-058-a0002",
+    "text": "draufgehen",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-058-a0003",
+    "text": "umkommen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-058-a0004",
+    "text": "verrecken",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-058-a0005",
+    "text": "entschlafen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-058-a0006",
+    "text": "ableben",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-058-a0007",
+    "text": "verscheiden",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-058-a0008",
+    "text": "hinscheiden",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-058-a0009",
+    "text": "dahinscheiden",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-058-a0010",
+    "text": "heimgehen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-058-a0011",
+    "text": "von uns gehen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-058-a0012",
+    "text": "ins Gras beißen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-058-a0013",
+    "text": "den Löffel abgeben",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-058-a0014",
+    "text": "abtreten",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-058-a0015",
+    "text": "abnippeln",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-058-a0016",
+    "text": "krepieren",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-058-a0017",
+    "text": "verenden",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-058-a0018",
+    "text": "erliegen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-058-a0019",
+    "text": "fallen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-058-a0020",
+    "text": "einschlafen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-058-a0021",
+    "text": "hopsgehen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-058-a0022",
+    "text": "über den Jordan gehen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-058-a0023",
+    "text": "das Zeitliche segnen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-058-a0024",
+    "text": "die Radieschen von unten ansehen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-058-a0025",
+    "text": "dahingehen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-058-a0026",
+    "text": "in die ewigen Jagdgründe eingehen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-058-a0027",
+    "text": "die Augen für immer schließen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-058-a0028",
+    "text": "seinen letzten Atemzug tun",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-058-a0029",
+    "text": "tot sein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-058-a0030",
+    "text": "verhungern",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-058-a0031",
+    "text": "verdursten",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-058-a0032",
+    "text": "ertrinken",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-058-a0033",
+    "text": "erfrieren",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-058-a0034",
+    "text": "Exitus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-058-a0035",
+    "text": "versterben",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-058-a0036",
+    "text": "abberufen werden",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-058-a0037",
+    "text": "vor den Herrn treten",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-058-a0038",
+    "text": "abschmieren",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-058-a0039",
+    "text": "verröcheln",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-058-a0040",
+    "text": "dran glauben",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wor-059",
+  "text": "Nenne ein Synonym für „Mund“",
+  "kategorie": "woerter",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wor-059-a0001",
+    "text": "Maul",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-059-a0002",
+    "text": "Klappe",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-059-a0003",
+    "text": "Schnauze",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-059-a0004",
+    "text": "Fresse",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-059-a0005",
+    "text": "Gosch",
+    "aliases": [
+     "Gosche",
+     "Goschn"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-059-a0006",
+    "text": "Mundwerk",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-059-a0007",
+    "text": "Schnute",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-059-a0008",
+    "text": "Lippen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-059-a0009",
+    "text": "Kauleiste",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-059-a0010",
+    "text": "Rachen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-059-a0011",
+    "text": "Schlund",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-059-a0012",
+    "text": "Schnabel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-059-a0013",
+    "text": "Babbel",
+    "aliases": [
+     "Babbelschnut"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-059-a0014",
+    "text": "Futterluke",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-059-a0015",
+    "text": "Mündchen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-059-a0016",
+    "text": "Kussmund",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-059-a0017",
+    "text": "Brotladen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-059-a0018",
+    "text": "Rand",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-059-a0019",
+    "text": "Sabbel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-059-a0020",
+    "text": "Gusche",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-059-a0021",
+    "text": "Muul",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-059-a0022",
+    "text": "Lefze",
+    "aliases": [
+     "Lefzen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-059-a0023",
+    "text": "Labbe",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-059-a0024",
+    "text": "Pappn",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-059-a0025",
+    "text": "Schlappmaul",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-059-a0026",
+    "text": "Mundöffnung",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-059-a0027",
+    "text": "Mundhöhle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-059-a0028",
+    "text": "Os",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-059-a0029",
+    "text": "Kiefer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-059-a0030",
+    "text": "Schnüss",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wor-060",
+  "text": "Nenne einen sauberen Reim auf „Herz“",
+  "kategorie": "woerter",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wor-060-a0001",
+    "text": "Schmerz",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-060-a0002",
+    "text": "Scherz",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-060-a0003",
+    "text": "März",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-060-a0004",
+    "text": "Erz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-060-a0005",
+    "text": "Nerz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-060-a0006",
+    "text": "Terz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-060-a0007",
+    "text": "abwärts",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-060-a0008",
+    "text": "aufwärts",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-060-a0009",
+    "text": "vorwärts",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-060-a0010",
+    "text": "rückwärts",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-060-a0011",
+    "text": "seitwärts",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-060-a0012",
+    "text": "heimwärts",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-060-a0013",
+    "text": "himmelwärts",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-060-a0014",
+    "text": "Kommerz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-060-a0015",
+    "text": "Sterz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-060-a0016",
+    "text": "Merz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-060-a0017",
+    "text": "Hertz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-060-a0018",
+    "text": "Megahertz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-060-a0019",
+    "text": "Kilohertz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-060-a0020",
+    "text": "Gigahertz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-060-a0021",
+    "text": "Weltschmerz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-060-a0022",
+    "text": "Liebesschmerz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-060-a0023",
+    "text": "Kopfschmerz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-060-a0024",
+    "text": "Bauchschmerz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-060-a0025",
+    "text": "Zahnschmerz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-060-a0026",
+    "text": "Trennungsschmerz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-060-a0027",
+    "text": "Phantomschmerz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-060-a0028",
+    "text": "Aprilscherz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-060-a0029",
+    "text": "Lebkuchenherz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-060-a0030",
+    "text": "Kinderherz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-060-a0031",
+    "text": "Löwenherz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-060-a0032",
+    "text": "Mutterherz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-060-a0033",
+    "text": "Bergwärts",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-060-a0034",
+    "text": "talwärts",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-060-a0035",
+    "text": "landwärts",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-060-a0036",
+    "text": "seewärts",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-060-a0037",
+    "text": "ostwärts",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-060-a0038",
+    "text": "westwärts",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-060-a0039",
+    "text": "nordwärts",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-060-a0040",
+    "text": "südwärts",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-060-a0041",
+    "text": "auswärts",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-060-a0042",
+    "text": "einwärts",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-060-a0043",
+    "text": "anderwärts",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wor-061",
+  "text": "Nenne einen sauberen Reim auf „Haus“",
+  "kategorie": "woerter",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wor-061-a0001",
+    "text": "Maus",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-061-a0002",
+    "text": "raus",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-061-a0003",
+    "text": "aus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-061-a0004",
+    "text": "Laus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-061-a0005",
+    "text": "Schmaus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-061-a0006",
+    "text": "Graus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-061-a0007",
+    "text": "Strauß",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-061-a0008",
+    "text": "Klaus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-061-a0009",
+    "text": "Braus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-061-a0010",
+    "text": "Applaus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-061-a0011",
+    "text": "heraus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-061-a0012",
+    "text": "hinaus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-061-a0013",
+    "text": "voraus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-061-a0014",
+    "text": "daraus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-061-a0015",
+    "text": "durchaus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-061-a0016",
+    "text": "kraus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-061-a0017",
+    "text": "Saus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-061-a0018",
+    "text": "Flaus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-061-a0019",
+    "text": "Fledermaus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-061-a0020",
+    "text": "Rathaus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-061-a0021",
+    "text": "Krankenhaus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-061-a0022",
+    "text": "Hochhaus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-061-a0023",
+    "text": "Gotteshaus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-061-a0024",
+    "text": "Schneckenhaus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-061-a0025",
+    "text": "Feldmaus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-061-a0026",
+    "text": "Spitzmaus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-061-a0027",
+    "text": "Computermaus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-061-a0028",
+    "text": "Kopflaus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-061-a0029",
+    "text": "Blattlaus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-061-a0030",
+    "text": "Ohrenschmaus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-061-a0031",
+    "text": "Gaumenschmaus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-061-a0032",
+    "text": "Blumenstrauß",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-061-a0033",
+    "text": "Nikolaus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-061-a0034",
+    "text": "Santa Claus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-061-a0035",
+    "text": "tagaus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-061-a0036",
+    "text": "jahraus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-061-a0037",
+    "text": "geradeaus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-061-a0038",
+    "text": "überaus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-061-a0039",
+    "text": "Garaus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-061-a0040",
+    "text": "Kehraus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-061-a0041",
+    "text": "Saus und Braus",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wor-062",
+  "text": "Nenne einen sauberen Reim auf „Wein“",
+  "kategorie": "woerter",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wor-062-a0001",
+    "text": "Bein",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-062-a0002",
+    "text": "Schwein",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-062-a0003",
+    "text": "klein",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-062-a0004",
+    "text": "fein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-062-a0005",
+    "text": "rein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-062-a0006",
+    "text": "sein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-062-a0007",
+    "text": "mein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-062-a0008",
+    "text": "dein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-062-a0009",
+    "text": "nein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-062-a0010",
+    "text": "Stein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-062-a0011",
+    "text": "Schein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-062-a0012",
+    "text": "allein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-062-a0013",
+    "text": "Verein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-062-a0014",
+    "text": "ein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-062-a0015",
+    "text": "Hain",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-062-a0016",
+    "text": "Rhein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-062-a0017",
+    "text": "Lein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-062-a0018",
+    "text": "Pein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-062-a0019",
+    "text": "Main",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-062-a0020",
+    "text": "Schrein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-062-a0021",
+    "text": "Gebein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-062-a0022",
+    "text": "Sonnenschein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-062-a0023",
+    "text": "Mondschein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-062-a0024",
+    "text": "Führerschein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-062-a0025",
+    "text": "Heiligenschein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-062-a0026",
+    "text": "Edelstein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0027",
+    "text": "Grabstein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0028",
+    "text": "Grundstein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0029",
+    "text": "Meilenstein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0030",
+    "text": "Schornstein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0031",
+    "text": "Ziegelstein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0032",
+    "text": "Pflasterstein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0033",
+    "text": "Wildschwein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0034",
+    "text": "Meerschwein",
+    "aliases": [
+     "Meerschweinchen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0035",
+    "text": "hinein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0036",
+    "text": "herein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0037",
+    "text": "gemein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0038",
+    "text": "Latein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0039",
+    "text": "zum Schein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0040",
+    "text": "Fräulein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0041",
+    "text": "Büchlein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0042",
+    "text": "Entlein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0043",
+    "text": "Glühwein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0044",
+    "text": "Rotwein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0045",
+    "text": "Weißwein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0046",
+    "text": "Elfenbein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0047",
+    "text": "Schienbein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0048",
+    "text": "Nasenbein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0049",
+    "text": "Steißbein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0050",
+    "text": "Schlüsselbein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0051",
+    "text": "Brustbein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0052",
+    "text": "Fischbein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0053",
+    "text": "Kein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0054",
+    "text": "Kerzenschein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0055",
+    "text": "Feuerschein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0056",
+    "text": "Augenschein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0057",
+    "text": "Lichtschein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0058",
+    "text": "Zollverein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0059",
+    "text": "Sportverein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-062-a0060",
+    "text": "Fußballverein",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wor-063",
+  "text": "Nenne einen sauberen Reim auf „Spaß“",
+  "kategorie": "woerter",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wor-063-a0001",
+    "text": "Gas",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-063-a0002",
+    "text": "Glas",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-063-a0003",
+    "text": "Maß",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-063-a0004",
+    "text": "Fraß",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-063-a0005",
+    "text": "Gras",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-063-a0006",
+    "text": "Aas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-063-a0007",
+    "text": "Ananas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-063-a0008",
+    "text": "vergaß",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-063-a0009",
+    "text": "aß",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-063-a0010",
+    "text": "saß",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-063-a0011",
+    "text": "besaß",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-063-a0012",
+    "text": "Übermaß",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-063-a0013",
+    "text": "Ausmaß",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-063-a0014",
+    "text": "Ebenmaß",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-063-a0015",
+    "text": "Augenmaß",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-063-a0016",
+    "text": "Bierglas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-063-a0017",
+    "text": "Weinglas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-063-a0018",
+    "text": "Brennglas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-063-a0019",
+    "text": "Fensterglas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-063-a0020",
+    "text": "Stundenglas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-063-a0021",
+    "text": "Vergrößerungsglas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-063-a0022",
+    "text": "Weizenglas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-063-a0023",
+    "text": "Schnapsglas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-063-a0024",
+    "text": "Wasserglas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-063-a0025",
+    "text": "Lachgas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-063-a0026",
+    "text": "Erdgas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-063-a0027",
+    "text": "Abgas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-063-a0028",
+    "text": "Treibhausgas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-063-a0029",
+    "text": "Vollgas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-063-a0030",
+    "text": "Edelgas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-063-a0031",
+    "text": "Giftgas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-063-a0032",
+    "text": "Tränengas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-063-a0033",
+    "text": "Riesenspaß",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-063-a0034",
+    "text": "Heidenspaß",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-063-a0035",
+    "text": "Mordsspaß",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-063-a0036",
+    "text": "Seegras",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-063-a0037",
+    "text": "Süßgras",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-063-a0038",
+    "text": "Mittelmaß",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-063-a0039",
+    "text": "Höchstmaß",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-063-a0040",
+    "text": "Mindestmaß",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wor-064",
+  "text": "Nenne ein typisch bayerisches Wort",
+  "kategorie": "woerter",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wor-064-a0001",
+    "text": "Servus",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-064-a0002",
+    "text": "Grüß Gott",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-064-a0003",
+    "text": "Brezn",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-064-a0004",
+    "text": "Semmel",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-064-a0005",
+    "text": "Oachkatzlschwoaf",
+    "aliases": [
+     "Oachkatzlschwanz"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-064-a0006",
+    "text": "Gaudi",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-064-a0007",
+    "text": "fesch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-064-a0008",
+    "text": "Bua",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-064-a0009",
+    "text": "Madl",
+    "aliases": [
+     "Madel",
+     "Dirndl"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-064-a0010",
+    "text": "Schmarrn",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-064-a0011",
+    "text": "Habedere",
+    "aliases": [
+     "Habe die Ehre"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-064-a0012",
+    "text": "Pfiat di",
+    "aliases": [
+     "Pfiadi",
+     "Pfiat eich"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-064-a0013",
+    "text": "Griaß di",
+    "aliases": [
+     "Griaß God"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-064-a0014",
+    "text": "Maß",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-064-a0015",
+    "text": "Radler",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-064-a0016",
+    "text": "Obatzda",
+    "aliases": [
+     "Obazda"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-064-a0017",
+    "text": "Brotzeit",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-064-a0018",
+    "text": "Biergarten",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-064-a0019",
+    "text": "Wiesn",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-064-a0020",
+    "text": "Hendl",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-064-a0021",
+    "text": "Haxn",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-064-a0022",
+    "text": "Weißwurscht",
+    "aliases": [
+     "Weißwurst"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-064-a0023",
+    "text": "Leberkas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-064-a0024",
+    "text": "Kaiserschmarrn",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-064-a0025",
+    "text": "Schmankerl",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-064-a0026",
+    "text": "gell",
+    "aliases": [
+     "gä",
+     "gelle"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0027",
+    "text": "fei",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0028",
+    "text": "mei",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0029",
+    "text": "a so",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0030",
+    "text": "Oida",
+    "aliases": [
+     "Alter"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0031",
+    "text": "Kini",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0032",
+    "text": "Bazi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0033",
+    "text": "Depp",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0034",
+    "text": "Hundling",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0035",
+    "text": "Gschwerl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0036",
+    "text": "Grattler",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0037",
+    "text": "Breznsalzer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0038",
+    "text": "Zuagroaster",
+    "aliases": [
+     "Zugereister"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0039",
+    "text": "Preiß",
+    "aliases": [
+     "Preuße",
+     "Saupreiß"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0040",
+    "text": "Spezl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0041",
+    "text": "Hoiz",
+    "aliases": [
+     "Holz"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0042",
+    "text": "Gaudiwurm",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0043",
+    "text": "Schuahplattler",
+    "aliases": [
+     "Schuhplattler"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0044",
+    "text": "Bussi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0045",
+    "text": "Busserl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0046",
+    "text": "Schatzi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0047",
+    "text": "Hackn",
+    "aliases": [
+     "Hackl"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0048",
+    "text": "Kruzifix",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0049",
+    "text": "Himmiherrgott",
+    "aliases": [
+     "Himmelherrgott"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0050",
+    "text": "Sakra",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0051",
+    "text": "Zefix",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0052",
+    "text": "Herrgottsakra",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0053",
+    "text": "Kreizbirnbaum",
+    "aliases": [
+     "Kruzitürken"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0054",
+    "text": "Wurscht",
+    "aliases": [
+     "wurst"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0055",
+    "text": "Gschmarri",
+    "aliases": [
+     "Gschmarre"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0056",
+    "text": "Gwand",
+    "aliases": [
+     "Gewand"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0057",
+    "text": "Tracht",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0058",
+    "text": "Lederhosn",
+    "aliases": [
+     "Lederhose"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0059",
+    "text": "Hoibe",
+    "aliases": [
+     "Halbe"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0060",
+    "text": "Stamperl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0061",
+    "text": "Schnapserl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0062",
+    "text": "Kaas",
+    "aliases": [
+     "Käse"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0063",
+    "text": "Erdäpfel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0064",
+    "text": "Radi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0065",
+    "text": "Gelbe Rübe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0066",
+    "text": "Schwammerl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0067",
+    "text": "Topfen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0068",
+    "text": "Datschi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0069",
+    "text": "Krapfen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0070",
+    "text": "Auszogne",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0071",
+    "text": "Dampfnudl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0072",
+    "text": "Knödel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0073",
+    "text": "boarisch",
+    "aliases": [
+     "bairisch"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0074",
+    "text": "ned",
+    "aliases": [
+     "nicht"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0075",
+    "text": "nix",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0076",
+    "text": "a bisserl",
+    "aliases": [
+     "bisserl"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0077",
+    "text": "ois",
+    "aliases": [
+     "alles"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0078",
+    "text": "gscheid",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0079",
+    "text": "damisch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0080",
+    "text": "narrisch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0081",
+    "text": "grantig",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0082",
+    "text": "Grantler",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0083",
+    "text": "Wampn",
+    "aliases": [
+     "Wampe"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0084",
+    "text": "Watschn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0085",
+    "text": "Bams",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0086",
+    "text": "Fuchtl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0087",
+    "text": "Dult",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0088",
+    "text": "Gamsbart",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0089",
+    "text": "Lüftlmalerei",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0090",
+    "text": "Fensterln",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0091",
+    "text": "Maibaum",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0092",
+    "text": "Kirta",
+    "aliases": [
+     "Kirchweih"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0093",
+    "text": "Fasching",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0094",
+    "text": "Hutschn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0095",
+    "text": "Häusl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0096",
+    "text": "Glump",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-064-a0097",
+    "text": "Graffl",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wor-065",
+  "text": "Nenne eine Zahl von eins bis zwanzig auf Englisch",
+  "kategorie": "woerter",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wor-065-a0001",
+    "text": "One",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-065-a0002",
+    "text": "Two",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-065-a0003",
+    "text": "Three",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-065-a0004",
+    "text": "Four",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-065-a0005",
+    "text": "Five",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-065-a0006",
+    "text": "Six",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-065-a0007",
+    "text": "Seven",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-065-a0008",
+    "text": "Eight",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-065-a0009",
+    "text": "Nine",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-065-a0010",
+    "text": "Ten",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-065-a0011",
+    "text": "Eleven",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-065-a0012",
+    "text": "Twelve",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-065-a0013",
+    "text": "Thirteen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-065-a0014",
+    "text": "Fourteen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-065-a0015",
+    "text": "Fifteen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-065-a0016",
+    "text": "Sixteen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-065-a0017",
+    "text": "Seventeen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-065-a0018",
+    "text": "Eighteen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-065-a0019",
+    "text": "Nineteen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-065-a0020",
+    "text": "Twenty",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wor-066",
+  "text": "Nenne eine lateinische Redewendung",
+  "kategorie": "woerter",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wor-066-a0001",
+    "text": "Carpe diem",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-066-a0002",
+    "text": "Veni, vidi, vici",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-066-a0003",
+    "text": "Alea iacta est",
+    "aliases": [
+     "Die Würfel sind gefallen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-066-a0004",
+    "text": "Et tu, Brute?",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-066-a0005",
+    "text": "In vino veritas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-066-a0006",
+    "text": "Cogito, ergo sum",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-066-a0007",
+    "text": "Memento mori",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-066-a0008",
+    "text": "Mens sana in corpore sano",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-066-a0009",
+    "text": "Errare humanum est",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-066-a0010",
+    "text": "Divide et impera",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-066-a0011",
+    "text": "Tempus fugit",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-066-a0012",
+    "text": "Per aspera ad astra",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-066-a0013",
+    "text": "Quod erat demonstrandum",
+    "aliases": [
+     "qed"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-066-a0014",
+    "text": "Ora et labora",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-066-a0015",
+    "text": "Pecunia non olet",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-066-a0016",
+    "text": "Panem et circenses",
+    "aliases": [
+     "Brot und Spiele"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-066-a0017",
+    "text": "Status quo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-066-a0018",
+    "text": "Ad absurdum",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-066-a0019",
+    "text": "Ad hoc",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-066-a0020",
+    "text": "Ad acta",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-066-a0021",
+    "text": "Alter Ego",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-066-a0022",
+    "text": "Persona non grata",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-066-a0023",
+    "text": "Summa cum laude",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-066-a0024",
+    "text": "Magna cum laude",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-066-a0025",
+    "text": "Cum laude",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-066-a0026",
+    "text": "Vice versa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0027",
+    "text": "Et cetera",
+    "aliases": [
+     "etc"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0028",
+    "text": "Pro und contra",
+    "aliases": [
+     "Pro und Kontra"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0029",
+    "text": "In flagranti",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0030",
+    "text": "Nomen est omen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0031",
+    "text": "Sic transit gloria mundi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0032",
+    "text": "Ceterum censeo Carthaginem esse delendam",
+    "aliases": [
+     "Ceterum censeo"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0033",
+    "text": "Homo homini lupus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0034",
+    "text": "Si vis pacem para bellum",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0035",
+    "text": "Dum spiro spero",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0036",
+    "text": "Ars longa, vita brevis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0037",
+    "text": "Primus inter pares",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0038",
+    "text": "Ave Caesar, morituri te salutant",
+    "aliases": [
+     "Morituri te salutant"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0039",
+    "text": "Do ut des",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0040",
+    "text": "Fiat lux",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0041",
+    "text": "Ultima ratio",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0042",
+    "text": "Conditio sine qua non",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0043",
+    "text": "Caveat emptor",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0044",
+    "text": "Mea culpa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0045",
+    "text": "Deus ex machina",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0046",
+    "text": "De facto",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0047",
+    "text": "De jure",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0048",
+    "text": "Tabula rasa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0049",
+    "text": "Carpe noctem",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0050",
+    "text": "Habemus papam",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0051",
+    "text": "In memoriam",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0052",
+    "text": "Requiescat in pace",
+    "aliases": [
+     "RIP"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0053",
+    "text": "Ad infinitum",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0054",
+    "text": "Post mortem",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0055",
+    "text": "Ante portas",
+    "aliases": [
+     "Hannibal ante portas"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0056",
+    "text": "Terra incognita",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0057",
+    "text": "Corpus delicti",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0058",
+    "text": "Curriculum vitae",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0059",
+    "text": "Mutatis mutandis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0060",
+    "text": "Non scholae sed vitae discimus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0061",
+    "text": "Repetitio est mater studiorum",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0062",
+    "text": "Festina lente",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0063",
+    "text": "Senatus Populusque Romanus",
+    "aliases": [
+     "SPQR"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0064",
+    "text": "Semper fidelis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0065",
+    "text": "Citius, altius, fortius",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0066",
+    "text": "Natura non facit saltus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0067",
+    "text": "Quo vadis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0068",
+    "text": "O tempora, o mores",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0069",
+    "text": "Sapere aude",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0070",
+    "text": "Plus ultra",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0071",
+    "text": "Ecce homo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0072",
+    "text": "Gloria in excelsis Deo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0073",
+    "text": "Agnus Dei",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0074",
+    "text": "Pax vobiscum",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0075",
+    "text": "Dominus vobiscum",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0076",
+    "text": "Urbi et orbi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0077",
+    "text": "Hic et nunc",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0078",
+    "text": "Lapsus linguae",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0079",
+    "text": "Modus operandi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0080",
+    "text": "Modus vivendi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0081",
+    "text": "Opus magnum",
+    "aliases": [
+     "Magnum opus"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0082",
+    "text": "Quid pro quo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0083",
+    "text": "Sui generis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0084",
+    "text": "Verba volant, scripta manent",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0085",
+    "text": "Vox populi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0086",
+    "text": "Ex libris",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0087",
+    "text": "Ex cathedra",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0088",
+    "text": "Ipso facto",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0089",
+    "text": "Pro forma",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0090",
+    "text": "Pars pro toto",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0091",
+    "text": "Inter alia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0092",
+    "text": "Nota bene",
+    "aliases": [
+     "NB"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0093",
+    "text": "Post scriptum",
+    "aliases": [
+     "PS"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0094",
+    "text": "Exempli gratia",
+    "aliases": [
+     "e.g."
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0095",
+    "text": "Id est",
+    "aliases": [
+     "i.e."
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0096",
+    "text": "Anno Domini",
+    "aliases": [
+     "AD"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0097",
+    "text": "Ante meridiem",
+    "aliases": [
+     "am"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-066-a0098",
+    "text": "Post meridiem",
+    "aliases": [
+     "pm"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wor-067",
+  "text": "Nenne ein deutsches Wort mit drei gleichen Buchstaben hintereinander",
+  "kategorie": "woerter",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wor-067-a0001",
+    "text": "Schifffahrt",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-067-a0002",
+    "text": "Kaffeeernte",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-067-a0003",
+    "text": "Teeei",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-067-a0004",
+    "text": "Schwimmmeister",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-067-a0005",
+    "text": "Balletttänzer",
+    "aliases": [
+     "Balletttänzerin"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-067-a0006",
+    "text": "Brennnessel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-067-a0007",
+    "text": "Fußballlegende",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-067-a0008",
+    "text": "Stofffetzen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-067-a0009",
+    "text": "Kontrolllampe",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-067-a0010",
+    "text": "Betttuch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-067-a0011",
+    "text": "Seeelefant",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-067-a0012",
+    "text": "Kaffeeersatz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-067-a0013",
+    "text": "Kammmolch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-067-a0014",
+    "text": "Kunststofffenster",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-067-a0015",
+    "text": "Sauerstoffflasche",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-067-a0016",
+    "text": "Rollladen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-067-a0017",
+    "text": "Programmmusik",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-067-a0018",
+    "text": "Fetttopf",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-067-a0019",
+    "text": "Schritttempo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-067-a0020",
+    "text": "Stalllaterne",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-067-a0021",
+    "text": "Schnelllauf",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-067-a0022",
+    "text": "Stammmannschaft",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-067-a0023",
+    "text": "Wetttrinken",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-067-a0024",
+    "text": "Bestellliste",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-067-a0025",
+    "text": "Volllast",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-067-a0026",
+    "text": "Nulllösung",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-067-a0027",
+    "text": "Nullleiter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-067-a0028",
+    "text": "Fußballlehrer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-067-a0029",
+    "text": "Teeernte",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-067-a0030",
+    "text": "Schneeeule",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-067-a0031",
+    "text": "Zooorchester",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-067-a0032",
+    "text": "Klemmmappe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-067-a0033",
+    "text": "Grifffläche",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-067-a0034",
+    "text": "Stofffarbe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-067-a0035",
+    "text": "Schlammmasse",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-067-a0036",
+    "text": "Rammmaschine",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-067-a0037",
+    "text": "Schalllehre",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-067-a0038",
+    "text": "Schallloch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-067-a0039",
+    "text": "Stillleben",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-067-a0040",
+    "text": "Kontrollleuchte",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-067-a0041",
+    "text": "Fußballländerspiel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-067-a0042",
+    "text": "Schnellläufer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-067-a0043",
+    "text": "Kristalllüster",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-067-a0044",
+    "text": "Stilllegung",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-067-a0045",
+    "text": "Schifffracht",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-067-a0046",
+    "text": "Brennnesseltee",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "wor-068",
+  "text": "Nenne ein Palindrom (vorwärts und rückwärts gleich)",
+  "kategorie": "woerter",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wor-068-a0001",
+    "text": "Anna",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-068-a0002",
+    "text": "Otto",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-068-a0003",
+    "text": "Rentner",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-068-a0004",
+    "text": "Lagerregal",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-068-a0005",
+    "text": "Uhu",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-068-a0006",
+    "text": "Ebbe",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-068-a0007",
+    "text": "Kajak",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-068-a0008",
+    "text": "Radar",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-068-a0009",
+    "text": "Rotor",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-068-a0010",
+    "text": "Reliefpfeiler",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-068-a0011",
+    "text": "Neben",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-068-a0012",
+    "text": "Gag",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-068-a0013",
+    "text": "Tat",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-068-a0014",
+    "text": "Bob",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-068-a0015",
+    "text": "Ehe",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-068-a0016",
+    "text": "Elle",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-068-a0017",
+    "text": "Hannah",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-068-a0018",
+    "text": "Ada",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-068-a0019",
+    "text": "Regallager",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-068-a0020",
+    "text": "Retsinakanister",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-068-a0021",
+    "text": "Nebelleben",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-068-a0022",
+    "text": "Pop",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-068-a0023",
+    "text": "Sugus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-068-a0024",
+    "text": "stets",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-068-a0025",
+    "text": "Reittier",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-068-a0026",
+    "text": "Madam",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-068-a0027",
+    "text": "Level",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-068-a0028",
+    "text": "Emme",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-068-a0029",
+    "text": "Ara",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-068-a0030",
+    "text": "Bub",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-068-a0031",
+    "text": "Pup",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-068-a0032",
+    "text": "Malayalam",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-068-a0033",
+    "text": "Racecar",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-068-a0034",
+    "text": "Civic",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-068-a0035",
+    "text": "Noon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-068-a0036",
+    "text": "Refer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-068-a0037",
+    "text": "Stats",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-068-a0038",
+    "text": "Wow",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-068-a0039",
+    "text": "Mom",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-068-a0040",
+    "text": "Dad",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-068-a0041",
+    "text": "Tenet",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-068-a0042",
+    "text": "Abba",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-068-a0043",
+    "text": "Ede",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-068-a0044",
+    "text": "Eve",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-068-a0045",
+    "text": "Tot",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-068-a0046",
+    "text": "Gig",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
  }
 ]

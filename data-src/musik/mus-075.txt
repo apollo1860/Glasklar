@@ -1,0 +1,40 @@
+@id mus-075
+@text Nenne einen Song von Guns N’ Roses
+@typ geschlossen
+
+1 Sweet Child o’ Mine = Sweet Child of Mine
+1 Welcome to the Jungle
+2 November Rain
+2 Paradise City
+2 Knockin’ on Heaven’s Door = Knocking on Heavens Door
+2 Don’t Cry
+2 Patience
+2 Live and Let Die
+2 You Could Be Mine
+2 Civil War
+2 Estranged
+3 Nightrain
+3 It’s So Easy
+3 Mr. Brownstone
+3 Rocket Queen
+3 Garden of Eden
+3 Dead Horse
+3 Yesterdays
+3 Since I Don’t Have You
+3 Chinese Democracy
+3 Better
+3 Used to Love Her
+3 Out ta Get Me
+3 Think About You
+3 Coma
+3 Pretty Tied Up
+3 Get in the Ring
+3 Double Talkin’ Jive
+3 Breakdown
+3 14 Years
+3 Bad Obsession
+3 Right Next Door to Hell
+3 Absurd
+3 Hard Skool
+3 Perhaps
+3 Sympathy for the Devil

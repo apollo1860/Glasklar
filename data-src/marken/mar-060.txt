@@ -1,0 +1,71 @@
+@id mar-060
+@text Nenne ein Sneaker-Modell
+@typ geschlossen
+
+1 Air Force 1 = Air Force One; AF1
+1 Air Max = Nike Air Max
+1 Stan Smith = Adidas Stan Smith
+2 Air Jordan = Jordan; Jordan 1
+2 Superstar = Adidas Superstar
+2 Chuck Taylor = Converse Chucks; Chucks; All Star
+2 Old Skool = Vans Old Skool
+2 Samba = Adidas Samba
+2 Gazelle = Adidas Gazelle
+2 Yeezy = Yeezy Boost
+2 Dunk = Nike Dunk
+2 Blazer = Nike Blazer
+2 Cortez = Nike Cortez
+2 Air Max 90
+2 Air Max 95
+2 Air Max 97
+2 Air Max Plus = TN
+2 New Balance 550 = 550
+2 New Balance 574 = 574
+2 New Balance 990 = 990
+2 Suede = Puma Suede
+2 Club C = Reebok Club C
+2 Classic Leather = Reebok Classic
+2 Ultraboost
+2 NMD
+2 Continental 80
+2 Spezial = Adidas Spezial; Handball Spezial
+2 Campus = Adidas Campus
+2 Forum = Adidas Forum
+2 Sk8-Hi
+3 Authentic = Vans Authentic
+3 Slip-On = Vans Slip-On
+3 Gel-Lyte = Asics Gel Lyte
+3 Onitsuka Tiger Mexico 66 = Mexico 66
+3 Air Huarache = Huarache
+3 Air Presto = Presto
+3 Air Max 1
+3 Shox = Nike Shox
+3 Free Run = Nike Free
+3 VaporMax
+3 Pegasus
+3 Zoom
+3 Speedcat = Puma Speedcat
+3 Palermo = Puma Palermo
+3 RS-X = Puma RS-X
+3 Cali = Puma Cali
+3 Clyde = Puma Clyde
+3 Run Star Hike
+3 One Star
+3 Jack Purcell
+3 Chuck 70
+3 Ozweego
+3 Ozelia
+3 ZX Flux = ZX
+3 Gel-Kayano = Kayano
+3 Gel-1130 = 1130
+3 327 = New Balance 327
+3 2002R
+3 9060
+3 530
+3 XT-6 = Salomon XT-6
+3 Clifton = Hoka Clifton
+3 Bondi = Hoka Bondi
+3 Cloud = On Cloud
+3 Triple S = Balenciaga Triple S
+3 Achilles Low = Common Projects
+3 Veja V-10 = V-10

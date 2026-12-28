@@ -1,0 +1,73 @@
+@id all-053
+@text Nenne ein Gerät im Fitnessstudio oder eine Fitness-Übung
+@typ geschlossen
+
+1 Laufband
+1 Hantel = Kurzhantel; Langhantel
+1 Liegestütze = Liegestütz
+1 Kniebeuge = Squat; Squats
+2 Bankdrücken = Hantelbank
+2 Kreuzheben = Deadlift
+2 Klimmzug = Klimmzüge; Klimmzugstange
+2 Crosstrainer
+2 Ergometer = Fahrradergometer; Spinning
+2 Rudergerät
+2 Beinpresse
+2 Latzug
+2 Kabelzug
+2 Butterfly
+2 Bizepscurl = Curls
+2 Trizepsdrücken = Dips
+2 Plank = Unterarmstütz
+2 Sit-ups = Crunches
+2 Ausfallschritt = Lunges
+2 Burpees
+2 Kettlebell
+2 Medizinball
+2 Gymnastikball = Pezziball
+2 Springseil
+2 Stepper
+2 Multipresse = Smith Machine
+2 Rückenstrecker = Hyperextension
+2 Beinstrecker
+2 Beinbeuger
+2 Schulterdrücken
+3 Rudern = Rudern vorgebeugt
+3 Seitheben
+3 Wadenheben
+3 Hip Thrust
+3 Mountain Climber
+3 Jumping Jacks = Hampelmann
+3 Box Jumps
+3 TRX = Schlingentrainer
+3 Faszienrolle = Blackroll
+3 Widerstandsband = Fitnessband; Theraband
+3 Yogamatte
+3 Boxsack
+3 Sauna
+3 Battle Rope
+3 Sled = Schlitten
+3 Air Bike
+3 Bulgarian Split Squat
+3 Good Morning
+3 Face Pull
+3 Russian Twist
+3 Bein heben
+3 Wall Sit
+3 Thruster
+3 Clean = Umsetzen
+3 Snatch = Reißen
+3 Farmer’s Walk
+3 Abduktor = Abduktorenmaschine
+3 Adduktor
+3 Bauchmaschine
+3 Pull-over
+3 Arnold Press
+3 Shrugs
+3 Military Press
+3 Kickback
+3 Skullcrusher
+3 Front Squat
+3 Goblet Squat
+3 Romanian Deadlift
+3 Superman

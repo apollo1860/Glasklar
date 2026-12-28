@@ -1,0 +1,111 @@
+@id mar-051
+@text Nenne einen Videospiel-Publisher oder ein Entwicklerstudio
+@typ geschlossen
+
+1 Nintendo
+1 EA = Electronic Arts
+1 Ubisoft
+2 Activision = Activision Blizzard
+2 Blizzard
+2 Rockstar Games = Rockstar
+2 Take-Two = 2K
+2 Sony = PlayStation Studios
+2 Microsoft = Xbox Game Studios
+2 Bethesda
+2 Epic Games = Epic
+2 Valve
+2 Square Enix
+2 Capcom
+2 Konami
+2 Sega
+2 Bandai Namco
+2 CD Projekt Red = CD Projekt
+2 Riot Games = Riot
+2 Mojang
+2 Naughty Dog
+2 FromSoftware
+2 Insomniac
+2 Bungie
+2 BioWare
+2 Treyarch
+2 Infinity Ward
+2 Game Freak
+2 Supercell
+2 Tencent
+3 Mihoyo = HoYoverse
+3 Paradox
+3 Crytek
+3 Deep Silver
+3 THQ Nordic = THQ
+3 Remedy
+3 Kojima Productions = Kojima
+3 Santa Monica Studio
+3 Guerrilla Games = Guerrilla
+3 Sucker Punch
+3 Media Molecule
+3 Polyphony Digital
+3 Retro Studios
+3 Monolith Soft
+3 HAL Laboratory
+3 Intelligent Systems
+3 Rare
+3 Ninja Theory
+3 Obsidian
+3 Double Fine
+3 Playground Games
+3 343 Industries
+3 Arkane
+3 id Software
+3 MachineGames
+3 ZeniMax
+3 DICE
+3 Respawn
+3 Criterion
+3 Codemasters
+3 Maxis
+3 Motive
+3 EA Sports
+3 Ubisoft Montreal
+3 Massive Entertainment
+3 Rocksteady
+3 NetherRealm
+3 Warner Bros. Games = WB Games
+3 Atlus
+3 Platinum Games
+3 Level-5
+3 Koei Tecmo
+3 Spike Chunsoft
+3 SNK
+3 Larian
+3 Supergiant
+3 Team Cherry
+3 ConcernedApe
+3 Annapurna
+3 Devolver Digital = Devolver
+3 Focus Entertainment
+3 Nacon
+3 Embracer
+3 Krafton
+3 Nexon
+3 NCSoft
+3 Pearl Abyss
+3 Gearbox
+3 Firaxis
+3 Relic
+3 Creative Assembly
+3 Frontier
+3 Hello Games
+3 Mimimi
+3 Daedalic
+3 King
+3 Rovio
+3 Zynga
+3 Innersloth
+3 Re-Logic
+3 Psyonix
+3 Unknown Worlds
+3 Facepunch
+3 Avalanche
+3 IO Interactive
+3 Eidos
+3 Crystal Dynamics

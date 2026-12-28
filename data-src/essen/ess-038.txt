@@ -1,0 +1,73 @@
+@id ess-038
+@text Nenne ein Gemüse
+@typ geschlossen
+
+1 Karotte = Möhre; Mohrrübe; Gelbe Rübe
+1 Tomate
+1 Gurke
+1 Paprika
+1 Kartoffel
+2 Brokkoli
+2 Zwiebel
+2 Zucchini
+2 Aubergine
+2 Blumenkohl
+2 Spinat
+2 Erbse = Erbsen
+2 Bohne = Bohnen; Grüne Bohnen
+2 Mais
+2 Kürbis
+2 Lauch = Porree
+2 Sellerie
+2 Kohlrabi
+2 Rosenkohl
+2 Rotkohl = Blaukraut; Rotkraut
+2 Weißkohl = Weißkraut
+2 Grünkohl
+2 Spargel
+2 Radieschen
+2 Rote Bete = Rote Beete
+2 Knoblauch
+2 Salat = Kopfsalat
+2 Champignon = Pilze
+2 Süßkartoffel
+2 Fenchel
+2 Wirsing
+2 Pastinake
+2 Rettich = Radi
+2 Artischocke
+3 Chinakohl
+3 Pak Choi
+3 Okra
+3 Mangold
+3 Schwarzwurzel
+3 Topinambur
+3 Steckrübe
+3 Rübe
+3 Meerrettich = Kren
+3 Frühlingszwiebel
+3 Schalotte
+3 Kichererbse = Kichererbsen
+3 Linse = Linsen
+3 Edamame
+3 Zuckerschote
+3 Avocado
+3 Chili = Peperoni
+3 Ingwer
+3 Bambussprossen
+3 Sojasprossen
+3 Romanesco
+3 Butternut
+3 Hokkaido
+3 Rucola
+3 Feldsalat
+3 Eisbergsalat
+3 Endivie
+3 Chicorée
+3 Radicchio
+3 Maniok
+3 Yamswurzel
+3 Kohl
+3 Spitzkohl
+3 Oliven = Olive
+3 Cornichon = Gewürzgurke

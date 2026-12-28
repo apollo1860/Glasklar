@@ -1,0 +1,53 @@
+@id ess-036
+@text Nenne eine Wurstsorte
+@typ geschlossen
+
+1 Bratwurst
+1 Weißwurst
+1 Currywurst
+1 Salami
+2 Leberwurst
+2 Blutwurst
+2 Wiener = Wiener Würstchen; Wienerle; Frankfurter
+2 Fleischwurst = Lyoner
+2 Bierschinken
+2 Teewurst
+2 Mettwurst
+2 Cervelatwurst = Zervelatwurst
+2 Landjäger
+2 Bockwurst
+2 Knackwurst
+2 Thüringer Rostbratwurst = Thüringer
+2 Nürnberger Rostbratwurst = Nürnberger
+2 Krakauer
+2 Debreziner
+2 Chorizo
+2 Leberkäse = Fleischkäse
+2 Mortadella
+2 Käsekrainer
+3 Pinkel
+3 Saumagen
+3 Presssack
+3 Sülze
+3 Gelbwurst
+3 Regensburger
+3 Bierwurst
+3 Jagdwurst
+3 Pfefferbeißer
+3 Kabanossi
+3 Merguez
+3 Salsiccia
+3 Pfälzer
+3 Grützwurst
+3 Zungenwurst
+3 Schinkenwurst
+3 Rindswurst
+3 Wollwurst
+3 Stockwurst
+3 Grillwurst
+3 Pepperoni
+3 Hot Dog
+3 Kaminwurz
+3 Sucuk
+3 Bregenwurst
+3 Ahle Wurscht

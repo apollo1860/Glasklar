@@ -1,0 +1,65 @@
+@id mar-042
+@text Nenne eine Motorradmarke
+@typ geschlossen
+
+1 Harley-Davidson = Harley
+1 BMW
+1 Ducati
+1 Honda
+1 Yamaha
+1 Kawasaki
+1 Suzuki
+2 KTM
+2 Triumph
+2 Aprilia
+2 Vespa
+2 MV Agusta
+2 Moto Guzzi
+2 Indian
+2 Royal Enfield
+2 Husqvarna
+2 Piaggio
+2 Benelli
+2 Simson
+2 Kreidler
+2 Zündapp
+2 MZ
+3 Buell
+3 Bimota
+3 Norton
+3 BSA
+3 Gilera
+3 Cagiva
+3 Beta
+3 GasGas
+3 Sherco
+3 Husaberg
+3 Victory
+3 Hercules
+3 NSU
+3 Horex
+3 Puch
+3 Peugeot
+3 Kymco
+3 SYM
+3 CFMoto
+3 Zero = Zero Motorcycles
+3 Energica
+3 Bajaj
+3 Hero
+3 TVS
+3 Laverda
+3 Brough Superior
+3 Vincent
+3 Ural
+3 Jawa
+3 Sachs
+3 Rieju
+3 Fantic
+3 Mash
+3 Swm
+3 Voge
+3 Brixton
+3 Mondial = FB Mondial
+3 Derbi
+3 Moto Morini

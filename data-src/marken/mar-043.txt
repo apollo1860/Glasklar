@@ -1,0 +1,46 @@
+@id mar-043
+@text Nenne eine Reifenmarke
+@typ geschlossen
+
+1 Michelin
+1 Continental
+1 Pirelli
+1 Bridgestone
+2 Goodyear
+2 Dunlop
+2 Hankook
+2 Firestone
+2 Vredestein
+2 Nokian
+2 Falken
+2 Yokohama
+2 Uniroyal
+2 Semperit
+2 Fulda
+2 Barum
+2 BFGoodrich
+2 Kumho
+2 Toyo
+2 Nexen
+2 Cooper
+3 Maxxis
+3 Kleber
+3 General Tire = General
+3 GT Radial
+3 Sava
+3 Kormoran
+3 Matador
+3 Debica
+3 Avon
+3 Laufenn
+3 Linglong
+3 Sailun
+3 Nankang
+3 Apollo
+3 Giti
+3 Westlake
+3 Triangle
+3 Federal
+3 Mickey Thompson
+3 Schwalbe
+3 Metzeler

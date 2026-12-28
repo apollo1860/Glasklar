@@ -1,0 +1,40 @@
+@id geo-100
+@text Nenne eine kroatische Insel
+@typ geschlossen
+
+1 Krk
+1 Hvar
+2 Brač
+2 Pag
+2 Korčula
+2 Rab
+2 Cres
+2 Lošinj
+2 Vis
+2 Mljet
+2 Lastovo
+3 Šolta
+3 Čiovo
+3 Dugi Otok
+3 Ugljan
+3 Pašman
+3 Murter
+3 Kornaten = Kornati
+3 Brijuni = Brioni
+3 Lopud
+3 Koločep
+3 Šipan
+3 Silba
+3 Olib
+3 Susak
+3 Ilovik
+3 Unije
+3 Molat
+3 Iž
+3 Zlarin
+3 Prvić
+3 Kaprije
+3 Žirje
+3 Krapanj
+3 Vir
+3 Biševo

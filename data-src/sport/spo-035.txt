@@ -1,0 +1,40 @@
+@id spo-035
+@text Nenne einen Verein aus der Champions-League-Ligaphase 2025/26
+@typ geschlossen
+
+1 FC Bayern München = Bayern; Bayern München; FC Bayern
+1 Real Madrid = Real
+2 FC Barcelona = Barcelona; Barca
+2 Borussia Dortmund = Dortmund; BVB
+2 Bayer 04 Leverkusen = Leverkusen; Bayer Leverkusen
+2 Eintracht Frankfurt = Frankfurt
+2 Manchester City = Man City
+2 FC Liverpool = Liverpool
+2 FC Arsenal = Arsenal
+2 FC Chelsea = Chelsea
+2 Paris Saint-Germain = PSG; Paris
+2 Juventus Turin = Juventus; Juve
+2 Inter Mailand = Inter
+3 Tottenham Hotspur = Tottenham; Spurs
+3 Newcastle United = Newcastle
+3 Atlético Madrid = Atletico
+3 Athletic Bilbao = Bilbao
+3 FC Villarreal = Villarreal
+3 SSC Neapel = Neapel; Napoli
+3 Atalanta Bergamo = Atalanta
+3 Olympique Marseille = Marseille
+3 AS Monaco = Monaco
+3 Benfica Lissabon = Benfica
+3 Sporting Lissabon = Sporting
+3 PSV Eindhoven = PSV; Eindhoven
+3 Ajax Amsterdam = Ajax
+3 FC Brügge = Club Brügge; Brügge
+3 Galatasaray Istanbul = Galatasaray
+3 Olympiakos Piräus = Olympiakos
+3 FC Kopenhagen = Kopenhagen
+4 Union Saint-Gilloise = Union SG
+4 Slavia Prag = Slavia
+4 Bodø/Glimt = Bodo Glimt
+4 Qarabağ Ağdam = Qarabag
+4 Kairat Almaty = Kairat
+4 Pafos FC = Pafos

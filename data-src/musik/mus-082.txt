@@ -1,0 +1,47 @@
+@id mus-082
+@text Nenne einen Song von Daft Punk
+@typ geschlossen
+
+1 Get Lucky
+1 One More Time
+2 Around the World
+2 Harder, Better, Faster, Stronger
+2 Da Funk
+2 Digital Love
+2 Instant Crush
+2 Lose Yourself to Dance
+2 Technologic
+2 Robot Rock
+2 Something About Us
+2 Aerodynamic
+2 Starboy
+2 I Feel It Coming
+3 Derezzed
+3 Revolution 909
+3 Burnin’
+3 Human After All
+3 Television Rules the Nation
+3 Face to Face
+3 Voyager
+3 Veridis Quo
+3 Giorgio by Moroder
+3 Doin’ It Right
+3 Touch
+3 Contact
+3 The Game of Love
+3 Within
+3 Fragments of Time
+3 Beyond
+3 Motherboard
+3 End of Line
+3 The Grid
+3 Superheroes
+3 Crescendolls
+3 Short Circuit
+3 High Life
+3 Rollin’ & Scratchin’
+3 Alive
+3 Teachers
+3 Phoenix
+3 Fresh
+3 Rinzler

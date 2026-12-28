@@ -1,0 +1,29 @@
+@id geo-084
+@text Nenne eine Landeshauptstadt in Deutschland oder Österreich
+@typ geschlossen
+
+1 München
+1 Berlin
+1 Hamburg
+1 Wien
+2 Stuttgart
+2 Düsseldorf
+2 Hannover
+2 Dresden
+2 Wiesbaden
+2 Mainz
+2 Kiel
+2 Bremen
+2 Schwerin
+2 Magdeburg
+2 Potsdam
+2 Erfurt
+2 Saarbrücken
+2 Salzburg
+2 Innsbruck
+2 Graz
+2 Linz
+2 Klagenfurt
+3 Bregenz
+3 St. Pölten = Sankt Pölten
+3 Eisenstadt

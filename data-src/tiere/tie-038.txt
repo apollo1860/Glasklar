@@ -1,0 +1,43 @@
+@id tie-038
+@text Nenne eine Spinne oder ein anderes Spinnentier
+@typ geschlossen
+
+1 Vogelspinne
+1 Schwarze Witwe
+1 Kreuzspinne
+2 Hauswinkelspinne = Winkelspinne
+2 Skorpion
+2 Zecke
+2 Milbe
+2 Weberknecht
+2 Tarantel
+2 Wolfsspinne
+2 Springspinne
+2 Zitterspinne
+2 Wespenspinne
+2 Krabbenspinne
+2 Bananenspinne
+2 Trichternetzspinne
+3 Wasserspinne
+3 Ammen-Dornfinger = Dornfinger
+3 Speispinne
+3 Falltürspinne
+3 Riesenkrabbenspinne
+3 Goldene Seidenspinne
+3 Braune Einsiedlerspinne
+3 Kammspinne = Brasilianische Wanderspinne
+3 Sechsäugige Sandspinne
+3 Walzenspinne
+3 Geißelskorpion
+3 Pseudoskorpion
+3 Grasmilbe
+3 Hausstaubmilbe
+3 Holzbock
+3 Raubmilbe
+3 Spinnmilbe
+3 Kugelspinne
+3 Baldachinspinne
+3 Radnetzspinne
+3 Listspinne = Raubspinne
+3 Rotrückenspinne
+3 Kräuseljagdspinne

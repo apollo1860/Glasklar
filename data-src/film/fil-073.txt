@@ -1,0 +1,35 @@
+@id fil-073
+@text Nenne eine Figur aus „Der König der Löwen“
+@typ geschlossen
+
+1 Simba
+1 Mufasa
+1 Scar
+2 Nala
+2 Timon
+2 Pumbaa
+2 Rafiki
+2 Zazu
+2 Sarabi
+2 Shenzi
+2 Banzai
+2 Ed
+3 Kiara
+3 Kovu
+3 Zira
+3 Nuka
+3 Vitani
+3 Kion
+3 Sarafina
+3 Kopa
+3 Taka
+3 Ma = Timons Mutter
+3 Onkel Max
+3 Ono
+3 Fuli
+3 Bunga
+3 Beshte
+3 Janja
+3 Ushari
+3 Kiburi
+3 Makini

@@ -1,0 +1,46 @@
+@id wis-024
+@text Nenne eine Figur von Astrid Lindgren
+@typ geschlossen
+
+1 Pippi Langstrumpf = Pippi
+1 Michel aus Lönneberga = Michel
+2 Ronja Räubertochter = Ronja
+2 Karlsson vom Dach = Karlsson
+2 Kalle Blomquist
+2 Tommy
+2 Annika
+2 Herr Nilsson
+2 Kleiner Onkel
+2 Lotta = Lotta aus der Krachmacherstraße
+2 Mio
+2 Birk
+2 Jonathan Löwenherz = Jonathan
+2 Krümel = Karl Löwenherz
+2 Madita
+2 Lisabet
+3 Ida
+3 Alfred
+3 Lina
+3 Mattis
+3 Lovis
+3 Borka
+3 Glatzen-Per
+3 Graugnome = Graugnom
+3 Wilddruden = Wilddrude
+3 Lillebror
+3 Fräulein Bock
+3 Eva-Lotta
+3 Anders
+3 Rasmus
+3 Tengil
+3 Katla
+3 Bullerbü = Kinder aus Bullerbü
+3 Lasse
+3 Bosse
+3 Inga
+3 Britta
+3 Ole
+3 Lisa
+3 Polizist Kling und Klang = Kling und Klang
+3 Efraim Langstrumpf = Kapitän Langstrumpf
+3 Fräulein Prysselius = Prysselius

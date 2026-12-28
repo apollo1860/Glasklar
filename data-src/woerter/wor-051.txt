@@ -1,0 +1,43 @@
+@id wor-051
+@text Nenne ein Synonym für „Auto“
+@typ geschlossen
+
+1 Karre
+1 Wagen
+1 PKW
+2 Kiste
+2 Schlitten
+2 Fahrzeug
+2 Kraftfahrzeug = Kfz
+2 Automobil
+2 Kutsche
+2 Hobel
+2 Gefährt
+2 Mühle
+2 Schüssel
+2 Rostlaube
+2 Klapperkiste
+2 Blechkiste = Blechbüchse
+2 Flitzer
+2 Boliden = Bolide
+2 Benz
+2 Personenkraftwagen
+2 Untersatz = Fahrbarer Untersatz
+2 Ofen
+2 Möhre
+2 Kalesche
+2 Wägelchen
+3 Car
+3 Vehikel
+3 Gurke
+3 Schleuder
+3 Bock
+3 Limousine
+3 Kombi
+3 Cabrio
+3 Karosse
+3 Schrottkarre = Schrottmühle
+3 Familienkutsche
+3 Kleinwagen
+3 Straßenkreuzer
+3 Benzinkutsche

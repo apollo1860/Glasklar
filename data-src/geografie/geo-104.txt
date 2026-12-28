@@ -1,0 +1,62 @@
+@id geo-104
+@text Nenne eine Stadt am Rhein
+@typ geschlossen
+
+1 Köln
+1 Düsseldorf
+1 Basel
+2 Mainz
+2 Bonn
+2 Koblenz
+2 Mannheim
+2 Ludwigshafen
+2 Duisburg
+2 Straßburg
+2 Wiesbaden
+2 Worms
+2 Speyer
+2 Leverkusen
+2 Neuss
+2 Konstanz
+2 Schaffhausen
+2 Rüdesheim = Rüdesheim am Rhein
+2 Bingen
+2 Arnheim = Arnhem
+3 Boppard
+3 St. Goar = Sankt Goar
+3 Bacharach
+3 Oberwesel
+3 Lahnstein
+3 Andernach
+3 Neuwied
+3 Remagen
+3 Königswinter
+3 Bad Honnef
+3 Monheim
+3 Dormagen
+3 Krefeld
+3 Wesel
+3 Rees
+3 Emmerich
+3 Breisach
+3 Rheinfelden
+3 Bad Säckingen
+3 Waldshut-Tiengen = Waldshut
+3 Stein am Rhein
+3 Chur
+3 Vaduz
+3 Kehl
+3 Germersheim
+3 Eltville
+3 Lorch
+3 Assmannshausen
+3 Kaub
+3 Sankt Goarshausen = St. Goarshausen
+3 Linz am Rhein
+3 Unkel
+3 Wesseling
+3 Rotterdam
+3 Leiden
+3 Katwijk
+3 Wageningen
+3 Wijk bij Duurstede

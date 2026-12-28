@@ -1,0 +1,53 @@
+@id tie-036
+@text Nenne ein Tier mit Hörnern oder Geweih
+@typ geschlossen
+
+1 Hirsch
+1 Kuh = Rind
+1 Ziege
+1 Nashorn
+2 Elch
+2 Reh = Rehbock
+2 Rentier
+2 Steinbock
+2 Gämse
+2 Widder = Schaf
+2 Stier = Bulle
+2 Büffel
+2 Bison
+2 Antilope
+2 Gazelle
+2 Gnu
+2 Giraffe
+2 Yak
+2 Mufflon
+2 Okapi
+2 Einhorn
+3 Damhirsch
+3 Rothirsch
+3 Wapiti
+3 Kudu
+3 Oryx
+3 Impala
+3 Springbock
+3 Moschusochse
+3 Wisent
+3 Zebu
+3 Watussi-Rind = Watussi
+3 Markhor
+3 Dickhornschaf
+3 Schneeziege
+3 Saiga
+3 Elenantilope
+3 Gabelbock
+3 Narwal
+3 Nashornkäfer
+3 Hirschkäfer
+3 Dornteufel
+3 Krötenechse
+3 Hornviper
+3 Triceratops
+3 Chamäleon = Dreihornchamäleon
+3 Wasserbock
+3 Sitatunga
+3 Bongo

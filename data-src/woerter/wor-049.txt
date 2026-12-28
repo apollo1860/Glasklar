@@ -1,0 +1,34 @@
+@id wor-049
+@text Nenne ein Synonym für „Toilette“
+@typ geschlossen
+
+1 Klo
+1 WC
+2 Örtchen = Stilles Örtchen
+2 Lokus
+2 Abort
+2 Latrine
+2 Pissoir
+2 Bad = Badezimmer
+2 Häuschen = Häusl; Häusle
+2 Thron = Porzellanthron
+2 Topf = Töpfchen
+2 Plumpsklo
+2 Dixi = Dixiklo
+2 Restroom
+2 Bathroom
+2 Waschraum
+2 Sanitäranlage = Sanitäranlagen
+2 Nasszelle
+2 Bedürfnisanstalt
+2 Abtritt
+2 Donnerbalken
+2 Scheißhaus
+2 Abe
+2 Lavatory = Lavabo
+2 00 = Null-Null
+3 Closet = Klosett
+3 Herrentoilette = Herren
+3 Damentoilette = Damen
+3 Gästeklo = Gäste-WC
+3 Retirade

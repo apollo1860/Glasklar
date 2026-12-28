@@ -1,0 +1,77 @@
+@id mar-054
+@text Nenne eine Spielzeugmarke
+@typ geschlossen
+
+1 LEGO
+1 Playmobil
+1 Barbie
+2 Hot Wheels
+2 Matchbox
+2 Hasbro
+2 Mattel
+2 Ravensburger
+2 Schleich
+2 Fisher-Price
+2 Haba
+2 Carrera
+2 Märklin
+2 Nerf
+2 Brio
+2 Steiff
+2 Siku
+2 Bruder
+2 Tonies = Toniebox
+2 Tiptoi
+2 VTech
+2 Kosmos
+2 Schmidt Spiele = Schmidt
+2 Polly Pocket
+2 Furby
+2 Tamagotchi
+2 My Little Pony
+2 Transformers
+2 Bandai
+2 Mega Bloks = Mega
+3 Duplo
+3 Bobby Car = Big
+3 Revell
+3 Fischertechnik
+3 Sylvanian Families
+3 L.O.L. Surprise
+3 Hexbug
+3 Play-Doh
+3 Smoby
+3 Little Tikes
+3 Simba
+3 Dickie
+3 Majorette
+3 Faller
+3 Piko
+3 Roco
+3 Fleischmann
+3 Lionel
+3 Tamiya
+3 Kapla
+3 Plus-Plus
+3 Geomag
+3 Spin Master
+3 Zapf Creation = Baby Born
+3 Käthe Kruse
+3 Goki
+3 Eichhorn
+3 Hape
+3 Janod
+3 Djeco
+3 Melissa & Doug
+3 Clementoni
+3 Jumbo
+3 Hama = Hama-Perlen; Bügelperlen
+3 Crayola
+3 Funko = Funko Pop
+3 Squishmallows
+3 Beanie Babies
+3 Bratz
+3 Monster High
+3 He-Man = Masters of the Universe
+3 G.I. Joe
+3 Action Man

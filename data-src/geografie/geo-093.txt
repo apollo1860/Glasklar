@@ -1,0 +1,67 @@
+@id geo-093
+@text Nenne einen Nationalpark in den USA
+@typ geschlossen
+
+1 Grand Canyon
+1 Yellowstone
+1 Yosemite
+2 Zion
+2 Death Valley
+2 Everglades
+2 Grand Teton
+2 Rocky Mountain
+2 Arches
+2 Bryce Canyon
+2 Glacier
+2 Joshua Tree
+2 Sequoia
+2 Olympic
+2 Great Smoky Mountains
+2 Acadia
+2 Mount Rainier
+2 Canyonlands
+3 Denali
+3 Hawaii Volcanoes
+3 Haleakalā
+3 Kings Canyon
+3 Redwood
+3 Crater Lake
+3 Badlands
+3 Mesa Verde
+3 Capitol Reef
+3 Petrified Forest
+3 White Sands
+3 Big Bend
+3 Carlsbad Caverns
+3 Mammoth Cave
+3 Saguaro
+3 Shenandoah
+3 Glacier Bay
+3 Katmai
+3 Kenai Fjords
+3 Lassen Volcanic
+3 Black Canyon of the Gunnison
+3 Great Sand Dunes
+3 Wind Cave
+3 Theodore Roosevelt
+3 Voyageurs
+3 Isle Royale
+3 Biscayne
+3 Dry Tortugas
+3 Channel Islands
+3 Pinnacles
+3 North Cascades
+3 Great Basin
+3 Guadalupe Mountains
+3 Hot Springs
+3 Cuyahoga Valley
+3 Indiana Dunes
+3 Gateway Arch
+3 New River Gorge
+3 Congaree
+3 Virgin Islands
+3 American Samoa
+3 Gates of the Arctic
+3 Kobuk Valley
+3 Lake Clark
+3 Wrangell-St. Elias

@@ -1,0 +1,52 @@
+@id fil-074
+@text Nenne eine Figur aus „Gilmore Girls“
+@typ geschlossen
+
+1 Lorelai Gilmore = Lorelai
+1 Rory Gilmore = Rory
+2 Luke Danes = Luke
+2 Emily Gilmore = Emily
+2 Richard Gilmore = Richard
+2 Sookie St. James = Sookie
+2 Paris Geller = Paris
+2 Lane Kim = Lane
+2 Jess Mariano = Jess
+2 Dean Forester = Dean
+2 Logan Huntzberger = Logan
+2 Kirk Gleason = Kirk
+2 Michel Gerard = Michel
+2 Mrs. Kim
+2 Taylor Doose = Taylor
+2 Christopher Hayden = Christopher
+3 Jackson Belleville = Jackson
+3 Miss Patty = Patty
+3 Babette Dell = Babette
+3 Zack Van Gerbig = Zack
+3 Max Medina = Max
+3 April Nardini = April
+3 Liz Danes = Liz
+3 T.J.
+3 Gypsy
+3 Lulu
+3 Doyle McMaster = Doyle
+3 Marty
+3 Sherry Tinsdale = Sherry
+3 Gigi
+3 Trix Gilmore = Trix
+3 Mitchum Huntzberger = Mitchum
+3 Shira Huntzberger = Shira
+3 Honor Huntzberger = Honor
+3 Colin McCrae = Colin
+3 Finn
+3 Brian Fuller = Brian
+3 Gil
+3 Madeline Lynn = Madeline
+3 Louise Grant = Louise
+3 Tristan Dugray = Tristan
+3 Headmaster Charleston = Charleston
+3 Jason Stiles = Digger
+3 Anna Nardini = Anna
+3 Nicole Leahy = Nicole
+3 Andrew
+3 Caesar
+3 Lindsay Lister = Lindsay

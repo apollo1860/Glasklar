@@ -1,0 +1,29 @@
+@id fil-057
+@text Nenne einen Film von Studio Ghibli
+@typ geschlossen
+
+1 Chihiros Reise ins Zauberland = Chihiro
+1 Mein Nachbar Totoro = Totoro
+2 Prinzessin Mononoke = Mononoke
+2 Das wandelnde Schloss
+2 Ponyo = Ponyo – Das große Abenteuer am Meer
+2 Kikis kleiner Lieferservice
+2 Das Schloss im Himmel = Laputa
+2 Nausicaä aus dem Tal der Winde = Nausicaa
+2 Der Junge und der Reiher
+2 Wie der Wind sich hebt
+2 Die letzten Glühwürmchen = Grab der Glühwürmchen
+2 Arrietty = Arrietty – Die wundersame Welt der Borger
+3 Porco Rosso
+3 Das Königreich der Katzen
+3 Stimme des Herzens = Whisper of the Heart
+3 Erinnerungen an Marnie
+3 Der Mohnblumenberg
+3 Die Legende der Prinzessin Kaguya = Prinzessin Kaguya
+3 Pom Poko
+3 Tränen der Erinnerung = Only Yesterday
+3 Meine Nachbarn die Yamadas = Die Yamadas
+3 Die Chroniken von Erdsee = Erdsee
+3 Flüstern des Meeres = Ocean Waves
+3 Earwig und die Hexe
+3 Die rote Schildkröte

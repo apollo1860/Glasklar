@@ -1,0 +1,27 @@
+@id spo-040
+@text Nenne einen Spieler aus dem deutschen WM-Kader 2006 („Sommermärchen“)
+@typ geschlossen
+
+1 Michael Ballack = Ballack
+1 Miroslav Klose = Klose
+1 Lukas Podolski = Podolski; Poldi
+1 Bastian Schweinsteiger = Schweinsteiger; Schweini
+1 Philipp Lahm = Lahm
+1 Jens Lehmann = Lehmann
+1 Oliver Kahn = Kahn
+2 Per Mertesacker = Mertesacker
+2 Christoph Metzelder = Metzelder
+2 Arne Friedrich = Friedrich
+2 Torsten Frings = Frings
+2 Bernd Schneider = Schneider
+2 Tim Borowski = Borowski
+2 Oliver Neuville = Neuville
+2 David Odonkor = Odonkor
+2 Gerald Asamoah = Asamoah
+2 Mike Hanke = Hanke
+2 Robert Huth = Huth
+2 Marcell Jansen = Jansen
+3 Thomas Hitzlsperger = Hitzlsperger
+3 Sebastian Kehl = Kehl
+3 Jens Nowotny = Nowotny
+3 Timo Hildebrand = Hildebrand

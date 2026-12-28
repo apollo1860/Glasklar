@@ -1,0 +1,72 @@
+@id all-049
+@text Nenne ein Teil eines Fahrrads
+@typ geschlossen
+
+1 Lenker
+1 Sattel
+1 Pedal = Pedale
+1 Kette
+1 Reifen
+2 Rahmen
+2 Bremse = Bremsen
+2 Klingel
+2 Licht = Lampe; Scheinwerfer
+2 Rücklicht
+2 Gangschaltung = Schaltung
+2 Felge
+2 Speiche = Speichen
+2 Schlauch
+2 Ventil
+2 Gepäckträger
+2 Schutzblech
+2 Ständer
+2 Korb
+2 Reflektor = Katzenauge; Rückstrahler
+2 Dynamo
+2 Kettenblatt
+2 Ritzel
+2 Zahnkranz = Kassette
+2 Tretlager
+2 Kurbel
+2 Nabe
+2 Gabel = Federgabel
+2 Sattelstütze
+2 Vorbau
+3 Griffe = Griff
+3 Bremshebel
+3 Schaltwerk
+3 Umwerfer
+3 Bremsscheibe
+3 Bremsklotz = Bremsbelag
+3 Kettenschutz
+3 Rad = Laufrad
+3 Akku = E-Bike-Akku
+3 Motor = E-Motor
+3 Display = Tacho
+3 Trinkflaschenhalter = Flaschenhalter
+3 Schloss = Fahrradschloss
+3 Steuersatz
+3 Hinterbau = Dämpfer
+3 Rücktritt = Rücktrittbremse
+3 Schnellspanner
+3 Steckachse
+3 Schaltzug = Zug
+3 Bowdenzug
+3 Kettenstrebe
+3 Sitzstrebe
+3 Oberrohr
+3 Unterrohr
+3 Sitzrohr
+3 Steuerrohr
+3 Ausfallende
+3 Schaltauge
+3 Lenkerband
+3 Barends
+3 Klickpedale
+3 Speichenreflektor
+3 Pumpe = Luftpumpe
+3 Kindersitz
+3 Fahrradtasche = Satteltasche
+3 Anhänger
+3 Kettenspanner
+3 Freilauf

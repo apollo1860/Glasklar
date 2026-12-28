@@ -1,0 +1,41 @@
+@id mus-087
+@text Nenne einen Song von Simon & Garfunkel
+@typ geschlossen
+
+1 The Sound of Silence = Sound of Silence
+1 Mrs. Robinson
+2 Bridge over Troubled Water
+2 The Boxer
+2 Cecilia
+2 El Cóndor Pasa
+2 Scarborough Fair
+2 Homeward Bound
+2 America
+2 I Am a Rock
+2 The 59th Street Bridge Song (Feelin’ Groovy) = Feelin’ Groovy
+2 April Come She Will
+3 Kathy’s Song
+3 A Hazy Shade of Winter = Hazy Shade of Winter
+3 At the Zoo
+3 Fakin’ It
+3 Bookends
+3 Old Friends
+3 The Only Living Boy in New York
+3 So Long, Frank Lloyd Wright
+3 Keep the Customer Satisfied
+3 Baby Driver
+3 Song for the Asking
+3 Why Don’t You Write Me
+3 Wednesday Morning, 3 A.M.
+3 Leaves That Are Green
+3 Richard Cory
+3 A Most Peculiar Man
+3 Patterns
+3 Overs
+3 Save the Life of My Child
+3 The Dangling Conversation
+3 For Emily, Whenever I May Find Her = For Emily
+3 Bleecker Street
+3 Sparrow
+3 My Little Town
+3 Punky’s Dilemma

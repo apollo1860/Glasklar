@@ -1,0 +1,102 @@
+@id wor-066
+@text Nenne eine lateinische Redewendung
+@typ geschlossen
+
+1 Carpe diem
+1 Veni, vidi, vici
+2 Alea iacta est = Die Würfel sind gefallen
+2 Et tu, Brute?
+2 In vino veritas
+2 Cogito, ergo sum
+2 Memento mori
+2 Mens sana in corpore sano
+2 Errare humanum est
+2 Divide et impera
+2 Tempus fugit
+2 Per aspera ad astra
+2 Quod erat demonstrandum = qed
+2 Ora et labora
+2 Pecunia non olet
+2 Panem et circenses = Brot und Spiele
+2 Status quo
+2 Ad absurdum
+2 Ad hoc
+2 Ad acta
+2 Alter Ego
+2 Persona non grata
+2 Summa cum laude
+2 Magna cum laude
+2 Cum laude
+3 Vice versa
+3 Et cetera = etc
+3 Pro und contra = Pro und Kontra
+3 In flagranti
+3 Nomen est omen
+3 Sic transit gloria mundi
+3 Ceterum censeo Carthaginem esse delendam = Ceterum censeo
+3 Homo homini lupus
+3 Si vis pacem para bellum
+3 Dum spiro spero
+3 Ars longa, vita brevis
+3 Primus inter pares
+3 Ave Caesar, morituri te salutant = Morituri te salutant
+3 Do ut des
+3 Fiat lux
+3 Ultima ratio
+3 Conditio sine qua non
+3 Caveat emptor
+3 Mea culpa
+3 Deus ex machina
+3 De facto
+3 De jure
+3 Tabula rasa
+3 Carpe noctem
+3 Habemus papam
+3 In memoriam
+3 Requiescat in pace = RIP
+3 Ad infinitum
+3 Post mortem
+3 Ante portas = Hannibal ante portas
+3 Terra incognita
+3 Corpus delicti
+3 Curriculum vitae
+3 Mutatis mutandis
+3 Non scholae sed vitae discimus
+3 Repetitio est mater studiorum
+3 Festina lente
+3 Senatus Populusque Romanus = SPQR
+3 Semper fidelis
+3 Citius, altius, fortius
+3 Natura non facit saltus
+3 Quo vadis
+3 O tempora, o mores
+3 Sapere aude
+3 Plus ultra
+3 Ecce homo
+3 Gloria in excelsis Deo
+3 Agnus Dei
+3 Pax vobiscum
+3 Dominus vobiscum
+3 Urbi et orbi
+3 Hic et nunc
+3 Lapsus linguae
+3 Modus operandi
+3 Modus vivendi
+3 Opus magnum = Magnum opus
+3 Quid pro quo
+3 Sui generis
+3 Verba volant, scripta manent
+3 Vox populi
+3 Ex libris
+3 Ex cathedra
+3 Ipso facto
+3 Pro forma
+3 Pars pro toto
+3 Inter alia
+3 Nota bene = NB
+3 Post scriptum = PS
+3 Exempli gratia = e.g.
+3 Id est = i.e.
+3 Anno Domini = AD
+3 Ante meridiem = am
+3 Post meridiem = pm

@@ -24256,5 +24256,6522 @@
     "tier": 4
    }
   ]
+ },
+ {
+  "id": "fil-050",
+  "text": "Nenne einen Film mit Tom Cruise",
+  "kategorie": "film",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "fil-050-a0001",
+    "text": "Top Gun",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "fil-050-a0002",
+    "text": "Mission: Impossible",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "fil-050-a0003",
+    "text": "Top Gun: Maverick",
+    "aliases": [
+     "Maverick"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-050-a0004",
+    "text": "Rain Man",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-050-a0005",
+    "text": "Jerry Maguire",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-050-a0006",
+    "text": "Eine Frage der Ehre",
+    "aliases": [
+     "A Few Good Men"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-050-a0007",
+    "text": "Minority Report",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-050-a0008",
+    "text": "Krieg der Welten",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-050-a0009",
+    "text": "Edge of Tomorrow",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-050-a0010",
+    "text": "Der letzte Samurai",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-050-a0011",
+    "text": "Collateral",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-050-a0012",
+    "text": "Vanilla Sky",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-050-a0013",
+    "text": "Eyes Wide Shut",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-050-a0014",
+    "text": "Interview mit einem Vampir",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-050-a0015",
+    "text": "Cocktail",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-050-a0016",
+    "text": "Die Firma",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-050-a0017",
+    "text": "Tage des Donners",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-050-a0018",
+    "text": "In einem fernen Land",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-050-a0019",
+    "text": "Geboren am 4. Juli",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-050-a0020",
+    "text": "Magnolia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-050-a0021",
+    "text": "Oblivion",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-050-a0022",
+    "text": "Jack Reacher",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-050-a0023",
+    "text": "Knight and Day",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-050-a0024",
+    "text": "Walküre",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-050-a0025",
+    "text": "Die Mumie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-050-a0026",
+    "text": "Tropic Thunder",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-050-a0027",
+    "text": "Rock of Ages",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-050-a0028",
+    "text": "Barry Seal",
+    "aliases": [
+     "Barry Seal – Only in America"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-050-a0029",
+    "text": "Lockere Geschäfte",
+    "aliases": [
+     "Risky Business"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-050-a0030",
+    "text": "Die Farbe des Geldes",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-050-a0031",
+    "text": "Legende",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-050-a0032",
+    "text": "Mission: Impossible – Dead Reckoning",
+    "aliases": [
+     "Dead Reckoning"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-050-a0033",
+    "text": "Mission: Impossible – The Final Reckoning",
+    "aliases": [
+     "The Final Reckoning"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-050-a0034",
+    "text": "Mission: Impossible – Fallout",
+    "aliases": [
+     "Fallout"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-050-a0035",
+    "text": "Mission: Impossible – Rogue Nation",
+    "aliases": [
+     "Rogue Nation"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-050-a0036",
+    "text": "Mission: Impossible – Phantom Protokoll",
+    "aliases": [
+     "Phantom Protokoll",
+     "Ghost Protocol"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "fil-051",
+  "text": "Nenne einen Film mit Keanu Reeves",
+  "kategorie": "film",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "fil-051-a0001",
+    "text": "Matrix",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "fil-051-a0002",
+    "text": "John Wick",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "fil-051-a0003",
+    "text": "Speed",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-051-a0004",
+    "text": "Gefährliche Brandung",
+    "aliases": [
+     "Point Break"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-051-a0005",
+    "text": "Im Auftrag des Teufels",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-051-a0006",
+    "text": "Constantine",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-051-a0007",
+    "text": "Das Haus am See",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-051-a0008",
+    "text": "Matrix Reloaded",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-051-a0009",
+    "text": "Matrix Revolutions",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-051-a0010",
+    "text": "Matrix Resurrections",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-051-a0011",
+    "text": "John Wick 2",
+    "aliases": [
+     "John Wick: Kapitel 2"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-051-a0012",
+    "text": "John Wick 3",
+    "aliases": [
+     "John Wick: Kapitel 3"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-051-a0013",
+    "text": "John Wick 4",
+    "aliases": [
+     "John Wick: Kapitel 4"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-051-a0014",
+    "text": "Bill & Teds verrückte Reise durch die Zeit",
+    "aliases": [
+     "Bill und Ted"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-051-a0015",
+    "text": "Gefährliche Liebschaften",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-051-a0016",
+    "text": "Dracula",
+    "aliases": [
+     "Bram Stoker’s Dracula"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-051-a0017",
+    "text": "Little Buddha",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-051-a0018",
+    "text": "Der Tag, an dem die Erde stillstand",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-051-a0019",
+    "text": "47 Ronin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-051-a0020",
+    "text": "Knock Knock",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-051-a0021",
+    "text": "The Neon Demon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-051-a0022",
+    "text": "Toy Story 4",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-051-a0023",
+    "text": "Sonic the Hedgehog 3",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-051-a0024",
+    "text": "Ballerina",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-051-a0025",
+    "text": "Mein privates Idaho",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-051-a0026",
+    "text": "Viel Lärm um nichts",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-051-a0027",
+    "text": "Was das Herz begehrt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-051-a0028",
+    "text": "Replicas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-051-a0029",
+    "text": "Siberia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-051-a0030",
+    "text": "Street Kings",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-051-a0031",
+    "text": "Hardball",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-051-a0032",
+    "text": "Sweet November",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-051-a0033",
+    "text": "The Gift",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-051-a0034",
+    "text": "Johnny Mnemonic",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-051-a0035",
+    "text": "Chain Reaction",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-051-a0036",
+    "text": "Feeling Minnesota",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-051-a0037",
+    "text": "Bill & Ted Face the Music",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "fil-052",
+  "text": "Nenne einen Film mit Julia Roberts",
+  "kategorie": "film",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "fil-052-a0001",
+    "text": "Pretty Woman",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "fil-052-a0002",
+    "text": "Notting Hill",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "fil-052-a0003",
+    "text": "Erin Brockovich",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-052-a0004",
+    "text": "Die Braut, die sich nicht traut",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-052-a0005",
+    "text": "Die Hochzeit meines besten Freundes",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-052-a0006",
+    "text": "Ocean’s Eleven",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-052-a0007",
+    "text": "Ocean’s Twelve",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-052-a0008",
+    "text": "Eat Pray Love",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-052-a0009",
+    "text": "Hautnah",
+    "aliases": [
+     "Closer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-052-a0010",
+    "text": "Magnolien aus Stahl",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-052-a0011",
+    "text": "Flatliners",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-052-a0012",
+    "text": "Der Feind in meinem Bett",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-052-a0013",
+    "text": "Hook",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-052-a0014",
+    "text": "Mona Lisas Lächeln",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-052-a0015",
+    "text": "Wunder",
+    "aliases": [
+     "Wonder"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-052-a0016",
+    "text": "Ticket ins Paradies",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-052-a0017",
+    "text": "Der Pelikan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-052-a0018",
+    "text": "Fletchers Visionen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-052-a0019",
+    "text": "Seite an Seite",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-052-a0020",
+    "text": "Mystic Pizza",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-052-a0021",
+    "text": "Valentinstag",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-052-a0022",
+    "text": "Spieglein Spieglein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-052-a0023",
+    "text": "Im August in Osage County",
+    "aliases": [
+     "August: Osage County"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-052-a0024",
+    "text": "Money Monster",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-052-a0025",
+    "text": "Larry Crowne",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-052-a0026",
+    "text": "Duplicity",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-052-a0027",
+    "text": "Der Krieg des Charlie Wilson",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-052-a0028",
+    "text": "Die Mexikanerin",
+    "aliases": [
+     "The Mexican"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-052-a0029",
+    "text": "Leave the World Behind",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-052-a0030",
+    "text": "Ben Is Back",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-052-a0031",
+    "text": "America’s Sweethearts",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-052-a0032",
+    "text": "Michael Collins",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-052-a0033",
+    "text": "Entscheidung aus Liebe",
+    "aliases": [
+     "Dying Young"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "fil-053",
+  "text": "Nenne einen Film mit Dwayne „The Rock“ Johnson",
+  "kategorie": "film",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "fil-053-a0001",
+    "text": "Fast & Furious",
+    "aliases": [
+     "Fast and Furious"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-053-a0002",
+    "text": "Jumanji",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "fil-053-a0003",
+    "text": "Vaiana",
+    "aliases": [
+     "Moana"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-053-a0004",
+    "text": "San Andreas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-053-a0005",
+    "text": "Rampage",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-053-a0006",
+    "text": "Skyscraper",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-053-a0007",
+    "text": "Jungle Cruise",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-053-a0008",
+    "text": "Black Adam",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-053-a0009",
+    "text": "Red Notice",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-053-a0010",
+    "text": "Hobbs & Shaw",
+    "aliases": [
+     "Hobbs and Shaw"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-053-a0011",
+    "text": "Baywatch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-053-a0012",
+    "text": "Die Mumie kehrt zurück",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-053-a0013",
+    "text": "The Scorpion King",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-053-a0014",
+    "text": "Jumanji: The Next Level",
+    "aliases": [
+     "The Next Level"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-053-a0015",
+    "text": "Jumanji: Willkommen im Dschungel",
+    "aliases": [
+     "Willkommen im Dschungel"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-053-a0016",
+    "text": "G.I. Joe: Die Abrechnung",
+    "aliases": [
+     "G.I. Joe"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-053-a0017",
+    "text": "Hercules",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-053-a0018",
+    "text": "Central Intelligence",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-053-a0019",
+    "text": "Pain & Gain",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-053-a0020",
+    "text": "Die Reise zur geheimnisvollen Insel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-053-a0021",
+    "text": "Doom",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-053-a0022",
+    "text": "Walking Tall",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-053-a0023",
+    "text": "Snitch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-053-a0024",
+    "text": "Faster",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-053-a0025",
+    "text": "Zahnfee auf Bewährung",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-053-a0026",
+    "text": "Daddy ohne Plan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-053-a0027",
+    "text": "Red One",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-053-a0028",
+    "text": "DC League of Super-Pets",
+    "aliases": [
+     "Super-Pets"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-053-a0029",
+    "text": "Get Smart",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-053-a0030",
+    "text": "Fast & Furious 5",
+    "aliases": [
+     "Fast Five"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-053-a0031",
+    "text": "Fast & Furious 6",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-053-a0032",
+    "text": "Fast & Furious 7",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-053-a0033",
+    "text": "Fast & Furious 8",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-053-a0034",
+    "text": "Welcome to the Jungle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-053-a0035",
+    "text": "Southland Tales",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-053-a0036",
+    "text": "The Smashing Machine",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-053-a0037",
+    "text": "Be Cool",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "fil-054",
+  "text": "Nenne einen Film mit Bud Spencer und/oder Terence Hill",
+  "kategorie": "film",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "fil-054-a0001",
+    "text": "Vier Fäuste für ein Halleluja",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "fil-054-a0002",
+    "text": "Die rechte und die linke Hand des Teufels",
+    "aliases": [
+     "Die rechte und die linke Hand"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-054-a0003",
+    "text": "Zwei wie Pech und Schwefel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-054-a0004",
+    "text": "Das Krokodil und sein Nilpferd",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-054-a0005",
+    "text": "Vier Fäuste gegen Rio",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-054-a0006",
+    "text": "Plattfuß am Nil",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-054-a0007",
+    "text": "Sie nannten ihn Mücke",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-054-a0008",
+    "text": "Zwei bärenstarke Typen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-054-a0009",
+    "text": "Zwei Asse trumpfen auf",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-054-a0010",
+    "text": "Der Supercop",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-054-a0011",
+    "text": "Banana Joe",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-054-a0012",
+    "text": "Mein Name ist Nobody",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-054-a0013",
+    "text": "Zwei außer Rand und Band",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-054-a0014",
+    "text": "Vier für ein Ave Maria",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-054-a0015",
+    "text": "Gott vergibt … Django nie!",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-054-a0016",
+    "text": "Hügel der blutigen Stiefel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-054-a0017",
+    "text": "Zwei sind nicht zu bremsen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-054-a0018",
+    "text": "Die Troublemaker",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-054-a0019",
+    "text": "Der Bomber",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-054-a0020",
+    "text": "Plattfuß räumt auf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-054-a0021",
+    "text": "Plattfuß in Afrika",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-054-a0022",
+    "text": "Plattfuß in Hongkong",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-054-a0023",
+    "text": "Buddy haut den Lukas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-054-a0024",
+    "text": "Der Große mit seinem außerirdischen Kleinen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-054-a0025",
+    "text": "Aladin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-054-a0026",
+    "text": "Don Camillo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-054-a0027",
+    "text": "Lucky Luke",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-054-a0028",
+    "text": "Mr. Billion",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "fil-055",
+  "text": "Nenne einen Film mit Matthias Schweighöfer",
+  "kategorie": "film",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "fil-055-a0001",
+    "text": "Keinohrhasen",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "fil-055-a0002",
+    "text": "Der Schlussmacher",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "fil-055-a0003",
+    "text": "What a Man",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-055-a0004",
+    "text": "Vaterfreuden",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-055-a0005",
+    "text": "Rubbeldiekatz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-055-a0006",
+    "text": "Der Nanny",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-055-a0007",
+    "text": "Männerherzen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-055-a0008",
+    "text": "Hot Dog",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-055-a0009",
+    "text": "Army of the Dead",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-055-a0010",
+    "text": "Army of Thieves",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-055-a0011",
+    "text": "Heart of Stone",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-055-a0012",
+    "text": "Oppenheimer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-055-a0013",
+    "text": "Der rote Baron",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-055-a0014",
+    "text": "Soloalbum",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-055-a0015",
+    "text": "Polnische Ostern",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-055-a0016",
+    "text": "Friendship!",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-055-a0017",
+    "text": "Zweiohrküken",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-055-a0018",
+    "text": "Mitte Ende August",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-055-a0019",
+    "text": "Kalt ist der Abendhauch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-055-a0020",
+    "text": "Das Wunder von Berlin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-055-a0021",
+    "text": "100 Dinge",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-055-a0022",
+    "text": "Schatz, nimm du sie!",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-055-a0023",
+    "text": "You Are Wanted",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "fil-056",
+  "text": "Nenne einen Film mit Robin Williams",
+  "kategorie": "film",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "fil-056-a0001",
+    "text": "Mrs. Doubtfire",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "fil-056-a0002",
+    "text": "Jumanji",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "fil-056-a0003",
+    "text": "Der Club der toten Dichter",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-056-a0004",
+    "text": "Good Will Hunting",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-056-a0005",
+    "text": "Hook",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-056-a0006",
+    "text": "Aladdin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-056-a0007",
+    "text": "Good Morning, Vietnam",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-056-a0008",
+    "text": "Nachts im Museum",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-056-a0009",
+    "text": "Patch Adams",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-056-a0010",
+    "text": "Der 200 Jahre Mann",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-056-a0011",
+    "text": "Flubber",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-056-a0012",
+    "text": "Zeit des Erwachens",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-056-a0013",
+    "text": "Hinter dem Horizont",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-056-a0014",
+    "text": "The Birdcage",
+    "aliases": [
+     "Birdcage"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-056-a0015",
+    "text": "König der Fischer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-056-a0016",
+    "text": "Insomnia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-056-a0017",
+    "text": "One Hour Photo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-056-a0018",
+    "text": "Popeye",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-056-a0019",
+    "text": "Toys",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-056-a0020",
+    "text": "Jack",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-056-a0021",
+    "text": "Ein Vater zuviel",
+    "aliases": [
+     "Fathers’ Day"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-056-a0022",
+    "text": "Nachts im Museum 2",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-056-a0023",
+    "text": "Nachts im Museum 3",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-056-a0024",
+    "text": "Happy Feet",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-056-a0025",
+    "text": "Robots",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-056-a0026",
+    "text": "Der Butler",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-056-a0027",
+    "text": "RV",
+    "aliases": [
+     "Die Chaoscamper"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-056-a0028",
+    "text": "Hamlet",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-056-a0029",
+    "text": "Moscow on the Hudson",
+    "aliases": [
+     "Moskau in New York"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-056-a0030",
+    "text": "Garp und wie er die Welt sah",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-056-a0031",
+    "text": "Cadillac Man",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-056-a0032",
+    "text": "Man of the Year",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-056-a0033",
+    "text": "License to Wed",
+    "aliases": [
+     "Lizenz zum Heiraten"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "fil-057",
+  "text": "Nenne einen Film von Studio Ghibli",
+  "kategorie": "film",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "fil-057-a0001",
+    "text": "Chihiros Reise ins Zauberland",
+    "aliases": [
+     "Chihiro"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-057-a0002",
+    "text": "Mein Nachbar Totoro",
+    "aliases": [
+     "Totoro"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-057-a0003",
+    "text": "Prinzessin Mononoke",
+    "aliases": [
+     "Mononoke"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-057-a0004",
+    "text": "Das wandelnde Schloss",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-057-a0005",
+    "text": "Ponyo",
+    "aliases": [
+     "Ponyo – Das große Abenteuer am Meer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-057-a0006",
+    "text": "Kikis kleiner Lieferservice",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-057-a0007",
+    "text": "Das Schloss im Himmel",
+    "aliases": [
+     "Laputa"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-057-a0008",
+    "text": "Nausicaä aus dem Tal der Winde",
+    "aliases": [
+     "Nausicaa"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-057-a0009",
+    "text": "Der Junge und der Reiher",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-057-a0010",
+    "text": "Wie der Wind sich hebt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-057-a0011",
+    "text": "Die letzten Glühwürmchen",
+    "aliases": [
+     "Grab der Glühwürmchen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-057-a0012",
+    "text": "Arrietty",
+    "aliases": [
+     "Arrietty – Die wundersame Welt der Borger"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-057-a0013",
+    "text": "Porco Rosso",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-057-a0014",
+    "text": "Das Königreich der Katzen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-057-a0015",
+    "text": "Stimme des Herzens",
+    "aliases": [
+     "Whisper of the Heart"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-057-a0016",
+    "text": "Erinnerungen an Marnie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-057-a0017",
+    "text": "Der Mohnblumenberg",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-057-a0018",
+    "text": "Die Legende der Prinzessin Kaguya",
+    "aliases": [
+     "Prinzessin Kaguya"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-057-a0019",
+    "text": "Pom Poko",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-057-a0020",
+    "text": "Tränen der Erinnerung",
+    "aliases": [
+     "Only Yesterday"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-057-a0021",
+    "text": "Meine Nachbarn die Yamadas",
+    "aliases": [
+     "Die Yamadas"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-057-a0022",
+    "text": "Die Chroniken von Erdsee",
+    "aliases": [
+     "Erdsee"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-057-a0023",
+    "text": "Flüstern des Meeres",
+    "aliases": [
+     "Ocean Waves"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-057-a0024",
+    "text": "Earwig und die Hexe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-057-a0025",
+    "text": "Die rote Schildkröte",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "fil-058",
+  "text": "Nenne einen Film von DreamWorks Animation",
+  "kategorie": "film",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "fil-058-a0001",
+    "text": "Shrek",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "fil-058-a0002",
+    "text": "Madagascar",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "fil-058-a0003",
+    "text": "Kung Fu Panda",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-058-a0004",
+    "text": "Drachenzähmen leicht gemacht",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-058-a0005",
+    "text": "Große Haie – Kleine Fische",
+    "aliases": [
+     "Shark Tale"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-058-a0006",
+    "text": "Ab durch die Hecke",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-058-a0007",
+    "text": "Megamind",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-058-a0008",
+    "text": "Der gestiefelte Kater",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-058-a0009",
+    "text": "Die Croods",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-058-a0010",
+    "text": "Trolls",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-058-a0011",
+    "text": "Boss Baby",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-058-a0012",
+    "text": "Der wilde Roboter",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-058-a0013",
+    "text": "Antz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-058-a0014",
+    "text": "Der Prinz von Ägypten",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-058-a0015",
+    "text": "Chicken Run",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-058-a0016",
+    "text": "Monsters vs. Aliens",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-058-a0017",
+    "text": "Spirit – Der wilde Mustang",
+    "aliases": [
+     "Spirit"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-058-a0018",
+    "text": "Shrek 2",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-058-a0019",
+    "text": "Shrek der Dritte",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-058-a0020",
+    "text": "Für immer Shrek",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-058-a0021",
+    "text": "Madagascar 2",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-058-a0022",
+    "text": "Madagascar 3",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-058-a0023",
+    "text": "Kung Fu Panda 2",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-058-a0024",
+    "text": "Kung Fu Panda 3",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-058-a0025",
+    "text": "Kung Fu Panda 4",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-058-a0026",
+    "text": "Sinbad – Der Herr der sieben Meere",
+    "aliases": [
+     "Sinbad"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-058-a0027",
+    "text": "Der Weg nach El Dorado",
+    "aliases": [
+     "Road to El Dorado"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-058-a0028",
+    "text": "Flutsch und weg",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-058-a0029",
+    "text": "Bee Movie",
+    "aliases": [
+     "Bee Movie – Das Honigkomplott"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-058-a0030",
+    "text": "Die Pinguine aus Madagascar",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-058-a0031",
+    "text": "Home – Ein smektakulärer Trip",
+    "aliases": [
+     "Home"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-058-a0032",
+    "text": "Captain Underpants",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-058-a0033",
+    "text": "Abominable",
+    "aliases": [
+     "Everest – Ein Yeti will hoch hinaus"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-058-a0034",
+    "text": "Die Bad Guys",
+    "aliases": [
+     "The Bad Guys"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-058-a0035",
+    "text": "Ruby taucht ab",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-058-a0036",
+    "text": "Mr. Peabody & Sherman",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-058-a0037",
+    "text": "Turbo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-058-a0038",
+    "text": "Die Hüter des Lichts",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-058-a0039",
+    "text": "Wallace & Gromit – Auf der Jagd nach dem Riesenkaninchen",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "fil-059",
+  "text": "Nenne einen Star-Wars-Film oder eine Star-Wars-Serie",
+  "kategorie": "film",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "fil-059-a0001",
+    "text": "Krieg der Sterne",
+    "aliases": [
+     "Eine neue Hoffnung",
+     "Episode IV"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-059-a0002",
+    "text": "Das Imperium schlägt zurück",
+    "aliases": [
+     "Episode V"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-059-a0003",
+    "text": "Die Rückkehr der Jedi-Ritter",
+    "aliases": [
+     "Episode VI"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-059-a0004",
+    "text": "Die dunkle Bedrohung",
+    "aliases": [
+     "Episode I"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-059-a0005",
+    "text": "Angriff der Klonkrieger",
+    "aliases": [
+     "Episode II"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-059-a0006",
+    "text": "Die Rache der Sith",
+    "aliases": [
+     "Episode III"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-059-a0007",
+    "text": "Das Erwachen der Macht",
+    "aliases": [
+     "Episode VII"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-059-a0008",
+    "text": "Die letzten Jedi",
+    "aliases": [
+     "Episode VIII"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-059-a0009",
+    "text": "Der Aufstieg Skywalkers",
+    "aliases": [
+     "Episode IX"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-059-a0010",
+    "text": "Rogue One",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-059-a0011",
+    "text": "Solo",
+    "aliases": [
+     "Solo: A Star Wars Story"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-059-a0012",
+    "text": "The Mandalorian",
+    "aliases": [
+     "Mandalorian"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-059-a0013",
+    "text": "The Clone Wars",
+    "aliases": [
+     "Clone Wars"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-059-a0014",
+    "text": "Andor",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-059-a0015",
+    "text": "Obi-Wan Kenobi",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-059-a0016",
+    "text": "Das Buch von Boba Fett",
+    "aliases": [
+     "The Book of Boba Fett"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-059-a0017",
+    "text": "Ahsoka",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-059-a0018",
+    "text": "The Acolyte",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-059-a0019",
+    "text": "Rebels",
+    "aliases": [
+     "Star Wars Rebels"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-059-a0020",
+    "text": "The Bad Batch",
+    "aliases": [
+     "Bad Batch"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-059-a0021",
+    "text": "Skeleton Crew",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-059-a0022",
+    "text": "Resistance",
+    "aliases": [
+     "Star Wars Resistance"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-059-a0023",
+    "text": "Tales of the Jedi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-059-a0024",
+    "text": "Visions",
+    "aliases": [
+     "Star Wars Visions"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-059-a0025",
+    "text": "Tales of the Empire",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-059-a0026",
+    "text": "Holiday Special",
+    "aliases": [
+     "Star Wars Holiday Special"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-059-a0027",
+    "text": "Die Ewoks",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "fil-060",
+  "text": "Nenne eine Gewinnerin des Oscars als „Beste Hauptdarstellerin“ (nur Nachname)",
+  "kategorie": "film",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "fil-060-a0001",
+    "text": "Streep",
+    "aliases": [
+     "Meryl Streep"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-060-a0002",
+    "text": "Roberts",
+    "aliases": [
+     "Julia Roberts"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-060-a0003",
+    "text": "Kidman",
+    "aliases": [
+     "Nicole Kidman"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-060-a0004",
+    "text": "Theron",
+    "aliases": [
+     "Charlize Theron"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-060-a0005",
+    "text": "Portman",
+    "aliases": [
+     "Natalie Portman"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-060-a0006",
+    "text": "Lawrence",
+    "aliases": [
+     "Jennifer Lawrence"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-060-a0007",
+    "text": "Stone",
+    "aliases": [
+     "Emma Stone"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-060-a0008",
+    "text": "Bullock",
+    "aliases": [
+     "Sandra Bullock"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-060-a0009",
+    "text": "Blanchett",
+    "aliases": [
+     "Cate Blanchett"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-060-a0010",
+    "text": "Winslet",
+    "aliases": [
+     "Kate Winslet"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-060-a0011",
+    "text": "Berry",
+    "aliases": [
+     "Halle Berry"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-060-a0012",
+    "text": "Swank",
+    "aliases": [
+     "Hilary Swank"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-060-a0013",
+    "text": "Zellweger",
+    "aliases": [
+     "Renée Zellweger"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-060-a0014",
+    "text": "Moore",
+    "aliases": [
+     "Julianne Moore"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-060-a0015",
+    "text": "Hepburn",
+    "aliases": [
+     "Katharine Hepburn",
+     "Audrey Hepburn"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-060-a0016",
+    "text": "Taylor",
+    "aliases": [
+     "Elizabeth Taylor"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-060-a0017",
+    "text": "Foster",
+    "aliases": [
+     "Jodie Foster"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-060-a0018",
+    "text": "Paltrow",
+    "aliases": [
+     "Gwyneth Paltrow"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-060-a0019",
+    "text": "Larson",
+    "aliases": [
+     "Brie Larson"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-060-a0020",
+    "text": "McDormand",
+    "aliases": [
+     "Frances McDormand"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-060-a0021",
+    "text": "Witherspoon",
+    "aliases": [
+     "Reese Witherspoon"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-060-a0022",
+    "text": "Cotillard",
+    "aliases": [
+     "Marion Cotillard"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-060-a0023",
+    "text": "Mirren",
+    "aliases": [
+     "Helen Mirren"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-060-a0024",
+    "text": "Colman",
+    "aliases": [
+     "Olivia Colman"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-060-a0025",
+    "text": "Chastain",
+    "aliases": [
+     "Jessica Chastain"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-060-a0026",
+    "text": "Yeoh",
+    "aliases": [
+     "Michelle Yeoh"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-060-a0027",
+    "text": "Madison",
+    "aliases": [
+     "Mikey Madison"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-060-a0028",
+    "text": "Bates",
+    "aliases": [
+     "Kathy Bates"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-060-a0029",
+    "text": "Sarandon",
+    "aliases": [
+     "Susan Sarandon"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-060-a0030",
+    "text": "Hunter",
+    "aliases": [
+     "Holly Hunter"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-060-a0031",
+    "text": "Thompson",
+    "aliases": [
+     "Emma Thompson"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-060-a0032",
+    "text": "Fonda",
+    "aliases": [
+     "Jane Fonda"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-060-a0033",
+    "text": "Keaton",
+    "aliases": [
+     "Diane Keaton"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-060-a0034",
+    "text": "Field",
+    "aliases": [
+     "Sally Field"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-060-a0035",
+    "text": "Lange",
+    "aliases": [
+     "Jessica Lange"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-060-a0036",
+    "text": "Cher",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-060-a0037",
+    "text": "Bergman",
+    "aliases": [
+     "Ingrid Bergman"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-060-a0038",
+    "text": "Leigh",
+    "aliases": [
+     "Vivien Leigh"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-060-a0039",
+    "text": "Andrews",
+    "aliases": [
+     "Julie Andrews"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-060-a0040",
+    "text": "Loren",
+    "aliases": [
+     "Sophia Loren"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-060-a0041",
+    "text": "Kelly",
+    "aliases": [
+     "Grace Kelly"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-060-a0042",
+    "text": "Minnelli",
+    "aliases": [
+     "Liza Minnelli"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-060-a0043",
+    "text": "Davis",
+    "aliases": [
+     "Bette Davis"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-060-a0044",
+    "text": "Crawford",
+    "aliases": [
+     "Joan Crawford"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-060-a0045",
+    "text": "Spacek",
+    "aliases": [
+     "Sissy Spacek"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-060-a0046",
+    "text": "Tandy",
+    "aliases": [
+     "Jessica Tandy"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-060-a0047",
+    "text": "Matlin",
+    "aliases": [
+     "Marlee Matlin"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-060-a0048",
+    "text": "Hayward",
+    "aliases": [
+     "Susan Hayward"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-060-a0049",
+    "text": "Rainer",
+    "aliases": [
+     "Luise Rainer"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-060-a0050",
+    "text": "Buckley",
+    "aliases": [
+     "Jessie Buckley"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "fil-061",
+  "text": "Nenne einen Zauberspruch aus „Harry Potter“",
+  "kategorie": "film",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "fil-061-a0001",
+    "text": "Expelliarmus",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "fil-061-a0002",
+    "text": "Avada Kedavra",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "fil-061-a0003",
+    "text": "Wingardium Leviosa",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "fil-061-a0004",
+    "text": "Expecto Patronum",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-061-a0005",
+    "text": "Lumos",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-061-a0006",
+    "text": "Nox",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-061-a0007",
+    "text": "Alohomora",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-061-a0008",
+    "text": "Crucio",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-061-a0009",
+    "text": "Imperio",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-061-a0010",
+    "text": "Accio",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-061-a0011",
+    "text": "Stupor",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-061-a0012",
+    "text": "Obliviate",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-061-a0013",
+    "text": "Riddikulus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-061-a0014",
+    "text": "Petrificus Totalus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-061-a0015",
+    "text": "Sectumsempra",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-061-a0016",
+    "text": "Morsmordre",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-061-a0017",
+    "text": "Reparo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-061-a0018",
+    "text": "Avis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0019",
+    "text": "Aguamenti",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0020",
+    "text": "Confundo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0021",
+    "text": "Diffindo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0022",
+    "text": "Engorgio",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0023",
+    "text": "Episkey",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0024",
+    "text": "Finite Incantatem",
+    "aliases": [
+     "Finite"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0025",
+    "text": "Incendio",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0026",
+    "text": "Levicorpus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0027",
+    "text": "Liberacorpus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0028",
+    "text": "Muffliato",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0029",
+    "text": "Protego",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0030",
+    "text": "Reducto",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0031",
+    "text": "Rictusempra",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0032",
+    "text": "Serpensortia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0033",
+    "text": "Silencio",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0034",
+    "text": "Tarantallegra",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0035",
+    "text": "Impedimenta",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0036",
+    "text": "Legilimens",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0037",
+    "text": "Orchideus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0038",
+    "text": "Densaugeo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0039",
+    "text": "Locomotor",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0040",
+    "text": "Sonorus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0041",
+    "text": "Quietus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0042",
+    "text": "Scourgify",
+    "aliases": [
+     "Ratzeputz"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0043",
+    "text": "Tergeo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0044",
+    "text": "Colloportus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0045",
+    "text": "Anapneo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0046",
+    "text": "Brackium Emendo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0047",
+    "text": "Prior Incantato",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0048",
+    "text": "Point Me",
+    "aliases": [
+     "Weise mich"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0049",
+    "text": "Mobilicorpus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0050",
+    "text": "Deletrius",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-061-a0051",
+    "text": "Fidelius",
+    "aliases": [
+     "Fidelius-Zauber"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "fil-062",
+  "text": "Nenne eine Figur aus „Grey’s Anatomy“",
+  "kategorie": "film",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "fil-062-a0001",
+    "text": "Meredith Grey",
+    "aliases": [
+     "Meredith",
+     "Grey"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-062-a0002",
+    "text": "Derek Shepherd",
+    "aliases": [
+     "Derek",
+     "McDreamy"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-062-a0003",
+    "text": "Cristina Yang",
+    "aliases": [
+     "Cristina",
+     "Yang"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-062-a0004",
+    "text": "Izzie Stevens",
+    "aliases": [
+     "Izzie"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-062-a0005",
+    "text": "George O’Malley",
+    "aliases": [
+     "George"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-062-a0006",
+    "text": "Alex Karev",
+    "aliases": [
+     "Karev",
+     "Alex"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-062-a0007",
+    "text": "Miranda Bailey",
+    "aliases": [
+     "Bailey"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-062-a0008",
+    "text": "Richard Webber",
+    "aliases": [
+     "Webber"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-062-a0009",
+    "text": "Mark Sloan",
+    "aliases": [
+     "McSteamy",
+     "Sloan"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-062-a0010",
+    "text": "Callie Torres",
+    "aliases": [
+     "Callie"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-062-a0011",
+    "text": "Arizona Robbins",
+    "aliases": [
+     "Arizona"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-062-a0012",
+    "text": "Owen Hunt",
+    "aliases": [
+     "Owen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-062-a0013",
+    "text": "Jackson Avery",
+    "aliases": [
+     "Jackson"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-062-a0014",
+    "text": "April Kepner",
+    "aliases": [
+     "April"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-062-a0015",
+    "text": "Lexie Grey",
+    "aliases": [
+     "Lexie"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-062-a0016",
+    "text": "Addison Montgomery",
+    "aliases": [
+     "Addison"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-062-a0017",
+    "text": "Preston Burke",
+    "aliases": [
+     "Burke"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-062-a0018",
+    "text": "Teddy Altman",
+    "aliases": [
+     "Teddy"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-062-a0019",
+    "text": "Amelia Shepherd",
+    "aliases": [
+     "Amelia"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-062-a0020",
+    "text": "Jo Wilson",
+    "aliases": [
+     "Jo"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-062-a0021",
+    "text": "Maggie Pierce",
+    "aliases": [
+     "Maggie"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-062-a0022",
+    "text": "Andrew DeLuca",
+    "aliases": [
+     "DeLuca"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-062-a0023",
+    "text": "Ben Warren",
+    "aliases": [
+     "Ben"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-062-a0024",
+    "text": "Catherine Fox",
+    "aliases": [
+     "Catherine Avery"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-062-a0025",
+    "text": "Nathan Riggs",
+    "aliases": [
+     "Riggs"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-062-a0026",
+    "text": "Stephanie Edwards",
+    "aliases": [
+     "Stephanie"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-062-a0027",
+    "text": "Levi Schmitt",
+    "aliases": [
+     "Schmitt"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-062-a0028",
+    "text": "Tom Koracick",
+    "aliases": [
+     "Koracick"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-062-a0029",
+    "text": "Atticus Lincoln",
+    "aliases": [
+     "Link"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-062-a0030",
+    "text": "Erica Hahn",
+    "aliases": [
+     "Hahn"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-062-a0031",
+    "text": "Ellis Grey",
+    "aliases": [
+     "Ellis"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-062-a0032",
+    "text": "Thatcher Grey",
+    "aliases": [
+     "Thatcher"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-062-a0033",
+    "text": "Leah Murphy",
+    "aliases": [
+     "Leah"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-062-a0034",
+    "text": "Shane Ross",
+    "aliases": [
+     "Shane"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-062-a0035",
+    "text": "Heather Brooks",
+    "aliases": [
+     "Heather"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-062-a0036",
+    "text": "Penny Blake",
+    "aliases": [
+     "Penny"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-062-a0037",
+    "text": "Lucas Adams",
+    "aliases": [
+     "Lucas"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-062-a0038",
+    "text": "Mika Yasuda",
+    "aliases": [
+     "Mika"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-062-a0039",
+    "text": "Simone Griffith",
+    "aliases": [
+     "Simone"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-062-a0040",
+    "text": "Jules Millin",
+    "aliases": [
+     "Jules"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-062-a0041",
+    "text": "Winston Ndugu",
+    "aliases": [
+     "Winston"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-062-a0042",
+    "text": "Kai Bartley",
+    "aliases": [
+     "Kai"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-062-a0043",
+    "text": "Nick Marsh",
+    "aliases": [
+     "Nick"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-062-a0044",
+    "text": "Carina DeLuca",
+    "aliases": [
+     "Carina"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-062-a0045",
+    "text": "Denny Duquette",
+    "aliases": [
+     "Denny"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-062-a0046",
+    "text": "Tucker Jones",
+    "aliases": [
+     "Tucker"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-062-a0047",
+    "text": "Zola Shepherd",
+    "aliases": [
+     "Zola"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "fil-063",
+  "text": "Nenne eine Figur aus „Two and a Half Men“",
+  "kategorie": "film",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "fil-063-a0001",
+    "text": "Charlie Harper",
+    "aliases": [
+     "Charlie"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-063-a0002",
+    "text": "Alan Harper",
+    "aliases": [
+     "Alan"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-063-a0003",
+    "text": "Jake Harper",
+    "aliases": [
+     "Jake"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-063-a0004",
+    "text": "Berta",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-063-a0005",
+    "text": "Evelyn Harper",
+    "aliases": [
+     "Evelyn"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-063-a0006",
+    "text": "Walden Schmidt",
+    "aliases": [
+     "Walden"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-063-a0007",
+    "text": "Judith Harper",
+    "aliases": [
+     "Judith"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-063-a0008",
+    "text": "Rose",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-063-a0009",
+    "text": "Herb Melnick",
+    "aliases": [
+     "Herb"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-063-a0010",
+    "text": "Chelsea",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-063-a0011",
+    "text": "Kandi",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-063-a0012",
+    "text": "Jenny Harper",
+    "aliases": [
+     "Jenny"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-063-a0013",
+    "text": "Lyndsey McElroy",
+    "aliases": [
+     "Lyndsey"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-063-a0014",
+    "text": "Zoey",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-063-a0015",
+    "text": "Bridget Schmidt",
+    "aliases": [
+     "Bridget"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-063-a0016",
+    "text": "Mia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-063-a0017",
+    "text": "Louis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-063-a0018",
+    "text": "Gordon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-063-a0019",
+    "text": "Jerome Burnett",
+    "aliases": [
+     "Jerome"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-063-a0020",
+    "text": "Celeste",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-063-a0021",
+    "text": "Larry",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-063-a0022",
+    "text": "Eldridge McElroy",
+    "aliases": [
+     "Eldridge"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-063-a0023",
+    "text": "Nikki",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-063-a0024",
+    "text": "Missi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-063-a0025",
+    "text": "Kate",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-063-a0026",
+    "text": "Teddy Leopold",
+    "aliases": [
+     "Teddy"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-063-a0027",
+    "text": "Dr. Linda Freeman",
+    "aliases": [
+     "Dr. Freeman"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-063-a0028",
+    "text": "Frankie",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "fil-064",
+  "text": "Nenne eine Figur aus „Modern Family“",
+  "kategorie": "film",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "fil-064-a0001",
+    "text": "Phil Dunphy",
+    "aliases": [
+     "Phil"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-064-a0002",
+    "text": "Claire Dunphy",
+    "aliases": [
+     "Claire"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-064-a0003",
+    "text": "Jay Pritchett",
+    "aliases": [
+     "Jay"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-064-a0004",
+    "text": "Gloria Pritchett",
+    "aliases": [
+     "Gloria"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-064-a0005",
+    "text": "Mitchell Pritchett",
+    "aliases": [
+     "Mitchell"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-064-a0006",
+    "text": "Cameron Tucker",
+    "aliases": [
+     "Cameron",
+     "Cam"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-064-a0007",
+    "text": "Haley Dunphy",
+    "aliases": [
+     "Haley"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-064-a0008",
+    "text": "Alex Dunphy",
+    "aliases": [
+     "Alex"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-064-a0009",
+    "text": "Luke Dunphy",
+    "aliases": [
+     "Luke"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-064-a0010",
+    "text": "Manny Delgado",
+    "aliases": [
+     "Manny"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-064-a0011",
+    "text": "Lily Tucker-Pritchett",
+    "aliases": [
+     "Lily"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-064-a0012",
+    "text": "Joe Pritchett",
+    "aliases": [
+     "Joe"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-064-a0013",
+    "text": "Dylan Marshall",
+    "aliases": [
+     "Dylan"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-064-a0014",
+    "text": "Javier Delgado",
+    "aliases": [
+     "Javier"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-064-a0015",
+    "text": "Dede Pritchett",
+    "aliases": [
+     "Dede"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-064-a0016",
+    "text": "Frank Dunphy",
+    "aliases": [
+     "Frank"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-064-a0017",
+    "text": "Pepper Saltzman",
+    "aliases": [
+     "Pepper"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-064-a0018",
+    "text": "Andy Bailey",
+    "aliases": [
+     "Andy"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-064-a0019",
+    "text": "Sal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-064-a0020",
+    "text": "Rainer Shine",
+    "aliases": [
+     "Rainer"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-064-a0021",
+    "text": "Arvin Fennerman",
+    "aliases": [
+     "Arvin"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-064-a0022",
+    "text": "Gil Thorpe",
+    "aliases": [
+     "Gil"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-064-a0023",
+    "text": "Ronaldo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-064-a0024",
+    "text": "Stella",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-064-a0025",
+    "text": "Shorty",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-064-a0026",
+    "text": "Barb Tucker",
+    "aliases": [
+     "Barb"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-064-a0027",
+    "text": "Merle Tucker",
+    "aliases": [
+     "Merle"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-064-a0028",
+    "text": "Pameron Tucker",
+    "aliases": [
+     "Pam"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "fil-065",
+  "text": "Nenne eine Figur aus „Brooklyn Nine-Nine“",
+  "kategorie": "film",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "fil-065-a0001",
+    "text": "Jake Peralta",
+    "aliases": [
+     "Jake",
+     "Peralta"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-065-a0002",
+    "text": "Amy Santiago",
+    "aliases": [
+     "Amy",
+     "Santiago"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-065-a0003",
+    "text": "Captain Holt",
+    "aliases": [
+     "Raymond Holt",
+     "Holt"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-065-a0004",
+    "text": "Rosa Diaz",
+    "aliases": [
+     "Rosa"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-065-a0005",
+    "text": "Terry Jeffords",
+    "aliases": [
+     "Terry"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-065-a0006",
+    "text": "Charles Boyle",
+    "aliases": [
+     "Charles",
+     "Boyle"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-065-a0007",
+    "text": "Gina Linetti",
+    "aliases": [
+     "Gina"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-065-a0008",
+    "text": "Michael Hitchcock",
+    "aliases": [
+     "Hitchcock"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-065-a0009",
+    "text": "Norm Scully",
+    "aliases": [
+     "Scully"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-065-a0010",
+    "text": "Doug Judy",
+    "aliases": [
+     "Pontiac Bandit"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-065-a0011",
+    "text": "Kevin Cozner",
+    "aliases": [
+     "Kevin"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-065-a0012",
+    "text": "Cheddar",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-065-a0013",
+    "text": "Adrian Pimento",
+    "aliases": [
+     "Pimento"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-065-a0014",
+    "text": "Madeline Wuntch",
+    "aliases": [
+     "Wuntch"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-065-a0015",
+    "text": "Vulture",
+    "aliases": [
+     "Keith Pembroke"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-065-a0016",
+    "text": "Seamus Murphy",
+    "aliases": [
+     "Seamus"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-065-a0017",
+    "text": "Teddy Wells",
+    "aliases": [
+     "Teddy"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-065-a0018",
+    "text": "Sophia Perez",
+    "aliases": [
+     "Sophia"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-065-a0019",
+    "text": "Bill Hummertrout",
+    "aliases": [
+     "Bill"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-065-a0020",
+    "text": "Nikolaj Boyle",
+    "aliases": [
+     "Nikolaj"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-065-a0021",
+    "text": "Genevieve Mirren-Carter",
+    "aliases": [
+     "Genevieve"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-065-a0022",
+    "text": "Karen Peralta",
+    "aliases": [
+     "Karen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-065-a0023",
+    "text": "Roger Peralta",
+    "aliases": [
+     "Roger"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-065-a0024",
+    "text": "Victor Santiago",
+    "aliases": [
+     "Victor"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-065-a0025",
+    "text": "Debbie Fogle",
+    "aliases": [
+     "Debbie"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-065-a0026",
+    "text": "Mlepnos",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-065-a0027",
+    "text": "Caleb",
+    "aliases": [
+     "Caleb the Cannibal"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-065-a0028",
+    "text": "Jimmy Brogan",
+    "aliases": [
+     "Jimmy"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "fil-066",
+  "text": "Nenne eine Figur aus „Rick and Morty“",
+  "kategorie": "film",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "fil-066-a0001",
+    "text": "Rick Sanchez",
+    "aliases": [
+     "Rick"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-066-a0002",
+    "text": "Morty Smith",
+    "aliases": [
+     "Morty"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-066-a0003",
+    "text": "Summer Smith",
+    "aliases": [
+     "Summer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-066-a0004",
+    "text": "Beth Smith",
+    "aliases": [
+     "Beth"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-066-a0005",
+    "text": "Jerry Smith",
+    "aliases": [
+     "Jerry"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-066-a0006",
+    "text": "Mr. Meeseeks",
+    "aliases": [
+     "Meeseeks"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-066-a0007",
+    "text": "Mr. Poopybutthole",
+    "aliases": [
+     "Poopybutthole"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-066-a0008",
+    "text": "Birdperson",
+    "aliases": [
+     "Vogelmensch"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-066-a0009",
+    "text": "Squanchy",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-066-a0010",
+    "text": "Evil Morty",
+    "aliases": [
+     "Böser Morty"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-066-a0011",
+    "text": "Pickle Rick",
+    "aliases": [
+     "Gurken-Rick"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-066-a0012",
+    "text": "Unity",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-066-a0013",
+    "text": "Krombopulos Michael",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-066-a0014",
+    "text": "Scary Terry",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-066-a0015",
+    "text": "Mr. Goldenfold",
+    "aliases": [
+     "Goldenfold"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-066-a0016",
+    "text": "Jessica",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-066-a0017",
+    "text": "Tammy",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-066-a0018",
+    "text": "Noob-Noob",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-066-a0019",
+    "text": "Abradolf Lincler",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-066-a0020",
+    "text": "Gearhead",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-066-a0021",
+    "text": "Snowball",
+    "aliases": [
+     "Snuffles"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-066-a0022",
+    "text": "Space Beth",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-066-a0023",
+    "text": "President Curtis",
+    "aliases": [
+     "Präsident"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-066-a0024",
+    "text": "Mr. Nimbus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-066-a0025",
+    "text": "Principal Vagina",
+    "aliases": [
+     "Direktor Vagina"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-066-a0026",
+    "text": "Ethan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-066-a0027",
+    "text": "Gazorpazorpfield",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-066-a0028",
+    "text": "Rick Prime",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-066-a0029",
+    "text": "Planetina",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-066-a0030",
+    "text": "Glootie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-066-a0031",
+    "text": "Phoenixperson",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "fil-067",
+  "text": "Nenne eine Figur aus „Avatar – Der Herr der Elemente“",
+  "kategorie": "film",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "fil-067-a0001",
+    "text": "Aang",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "fil-067-a0002",
+    "text": "Katara",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "fil-067-a0003",
+    "text": "Sokka",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "fil-067-a0004",
+    "text": "Zuko",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "fil-067-a0005",
+    "text": "Toph",
+    "aliases": [
+     "Toph Beifong"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-067-a0006",
+    "text": "Iroh",
+    "aliases": [
+     "Onkel Iroh"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-067-a0007",
+    "text": "Appa",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-067-a0008",
+    "text": "Momo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-067-a0009",
+    "text": "Azula",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-067-a0010",
+    "text": "Ozai",
+    "aliases": [
+     "Feuerlord Ozai"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-067-a0011",
+    "text": "Suki",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-067-a0012",
+    "text": "Mai",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-067-a0013",
+    "text": "Ty Lee",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-067-a0014",
+    "text": "Zhao",
+    "aliases": [
+     "Admiral Zhao"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-067-a0015",
+    "text": "Jet",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-067-a0016",
+    "text": "Yue",
+    "aliases": [
+     "Prinzessin Yue"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-067-a0017",
+    "text": "Hakoda",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-067-a0018",
+    "text": "Bumi",
+    "aliases": [
+     "König Bumi"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-067-a0019",
+    "text": "Roku",
+    "aliases": [
+     "Avatar Roku"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-067-a0020",
+    "text": "Kyoshi",
+    "aliases": [
+     "Avatar Kyoshi"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-067-a0021",
+    "text": "Haru",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-067-a0022",
+    "text": "Combustion Man",
+    "aliases": [
+     "Sparky Sparky Boom Man"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-067-a0023",
+    "text": "Gyatso",
+    "aliases": [
+     "Mönch Gyatso"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-067-a0024",
+    "text": "Pakku",
+    "aliases": [
+     "Meister Pakku"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-067-a0025",
+    "text": "Long Feng",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-067-a0026",
+    "text": "Teo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-067-a0027",
+    "text": "Kohlkopfhändler",
+    "aliases": [
+     "Kohlhändler"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-067-a0028",
+    "text": "Jeong Jeong",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-067-a0029",
+    "text": "Piandao",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-067-a0030",
+    "text": "June",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-067-a0031",
+    "text": "Hama",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-067-a0032",
+    "text": "Ursa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-067-a0033",
+    "text": "Lu Ten",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-067-a0034",
+    "text": "Korra",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-067-a0035",
+    "text": "Koh",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "fil-068",
+  "text": "Nenne eine Figur aus „Peaky Blinders“",
+  "kategorie": "film",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "fil-068-a0001",
+    "text": "Thomas Shelby",
+    "aliases": [
+     "Tommy Shelby",
+     "Tommy"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-068-a0002",
+    "text": "Arthur Shelby",
+    "aliases": [
+     "Arthur"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-068-a0003",
+    "text": "Polly Gray",
+    "aliases": [
+     "Polly",
+     "Tante Polly"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-068-a0004",
+    "text": "John Shelby",
+    "aliases": [
+     "John"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-068-a0005",
+    "text": "Ada Shelby",
+    "aliases": [
+     "Ada",
+     "Ada Thorne"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-068-a0006",
+    "text": "Finn Shelby",
+    "aliases": [
+     "Finn"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-068-a0007",
+    "text": "Michael Gray",
+    "aliases": [
+     "Michael"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-068-a0008",
+    "text": "Grace Burgess",
+    "aliases": [
+     "Grace"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-068-a0009",
+    "text": "Alfie Solomons",
+    "aliases": [
+     "Alfie"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-068-a0010",
+    "text": "Chester Campbell",
+    "aliases": [
+     "Campbell"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-068-a0011",
+    "text": "Lizzie Stark",
+    "aliases": [
+     "Lizzie"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-068-a0012",
+    "text": "Johnny Dogs",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-068-a0013",
+    "text": "Luca Changretta",
+    "aliases": [
+     "Changretta"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-068-a0014",
+    "text": "May Carleton",
+    "aliases": [
+     "May"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-068-a0015",
+    "text": "Linda Shelby",
+    "aliases": [
+     "Linda"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-068-a0016",
+    "text": "Esme Shelby",
+    "aliases": [
+     "Esme"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-068-a0017",
+    "text": "Jessie Eden",
+    "aliases": [
+     "Jessie"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-068-a0018",
+    "text": "Oswald Mosley",
+    "aliases": [
+     "Mosley"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-068-a0019",
+    "text": "Gina Gray",
+    "aliases": [
+     "Gina"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-068-a0020",
+    "text": "Jack Nelson",
+    "aliases": [
+     "Nelson"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-068-a0021",
+    "text": "Billy Kimber",
+    "aliases": [
+     "Kimber"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-068-a0022",
+    "text": "Darby Sabini",
+    "aliases": [
+     "Sabini"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-068-a0023",
+    "text": "Charlie Strong",
+    "aliases": [
+     "Charlie"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-068-a0024",
+    "text": "Curly",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-068-a0025",
+    "text": "Isaiah Jesus",
+    "aliases": [
+     "Isaiah"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-068-a0026",
+    "text": "Jeremiah Jesus",
+    "aliases": [
+     "Jeremiah"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-068-a0027",
+    "text": "Ruby Shelby",
+    "aliases": [
+     "Ruby"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-068-a0028",
+    "text": "Charles Shelby",
+    "aliases": [
+     "Charles"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-068-a0029",
+    "text": "Freddie Thorne",
+    "aliases": [
+     "Freddie"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-068-a0030",
+    "text": "Aberama Gold",
+    "aliases": [
+     "Aberama"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-068-a0031",
+    "text": "Bonnie Gold",
+    "aliases": [
+     "Bonnie"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-068-a0032",
+    "text": "Hayden Stagg",
+    "aliases": [
+     "Stagg"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-068-a0033",
+    "text": "Father Hughes",
+    "aliases": [
+     "Pater Hughes"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-068-a0034",
+    "text": "Inspector Moss",
+    "aliases": [
+     "Moss"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-068-a0035",
+    "text": "Winston Churchill",
+    "aliases": [
+     "Churchill"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-068-a0036",
+    "text": "Duke Shelby",
+    "aliases": [
+     "Duke"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "fil-069",
+  "text": "Nenne eine Figur aus „The Walking Dead“",
+  "kategorie": "film",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "fil-069-a0001",
+    "text": "Rick Grimes",
+    "aliases": [
+     "Rick"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-069-a0002",
+    "text": "Daryl Dixon",
+    "aliases": [
+     "Daryl"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-069-a0003",
+    "text": "Negan",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "fil-069-a0004",
+    "text": "Michonne",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-069-a0005",
+    "text": "Glenn Rhee",
+    "aliases": [
+     "Glenn"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-069-a0006",
+    "text": "Maggie Greene",
+    "aliases": [
+     "Maggie"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-069-a0007",
+    "text": "Carl Grimes",
+    "aliases": [
+     "Carl"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-069-a0008",
+    "text": "Carol Peletier",
+    "aliases": [
+     "Carol"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-069-a0009",
+    "text": "Shane Walsh",
+    "aliases": [
+     "Shane"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-069-a0010",
+    "text": "Lori Grimes",
+    "aliases": [
+     "Lori"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-069-a0011",
+    "text": "Andrea",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-069-a0012",
+    "text": "Der Governor",
+    "aliases": [
+     "Philip Blake"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-069-a0013",
+    "text": "Merle Dixon",
+    "aliases": [
+     "Merle"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-069-a0014",
+    "text": "Hershel Greene",
+    "aliases": [
+     "Hershel"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-069-a0015",
+    "text": "Judith Grimes",
+    "aliases": [
+     "Judith"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-069-a0016",
+    "text": "Morgan Jones",
+    "aliases": [
+     "Morgan"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-069-a0017",
+    "text": "Eugene Porter",
+    "aliases": [
+     "Eugene"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-069-a0018",
+    "text": "Abraham Ford",
+    "aliases": [
+     "Abraham"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-069-a0019",
+    "text": "Rosita Espinosa",
+    "aliases": [
+     "Rosita"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-069-a0020",
+    "text": "Sasha Williams",
+    "aliases": [
+     "Sasha"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-069-a0021",
+    "text": "Tyreese Williams",
+    "aliases": [
+     "Tyreese"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-069-a0022",
+    "text": "Beth Greene",
+    "aliases": [
+     "Beth"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-069-a0023",
+    "text": "Dale Horvath",
+    "aliases": [
+     "Dale"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-069-a0024",
+    "text": "Sophia Peletier",
+    "aliases": [
+     "Sophia"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-069-a0025",
+    "text": "T-Dog",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-069-a0026",
+    "text": "Gabriel Stokes",
+    "aliases": [
+     "Gabriel"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-069-a0027",
+    "text": "Tara Chambler",
+    "aliases": [
+     "Tara"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-069-a0028",
+    "text": "Aaron",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-069-a0029",
+    "text": "Jesus",
+    "aliases": [
+     "Paul Rovia"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-069-a0030",
+    "text": "Ezekiel",
+    "aliases": [
+     "König Ezekiel"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-069-a0031",
+    "text": "Shiva",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-069-a0032",
+    "text": "Dwight",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-069-a0033",
+    "text": "Simon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-069-a0034",
+    "text": "Alpha",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-069-a0035",
+    "text": "Beta",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-069-a0036",
+    "text": "Lydia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-069-a0037",
+    "text": "Siddiq",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-069-a0038",
+    "text": "Enid",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-069-a0039",
+    "text": "Deanna Monroe",
+    "aliases": [
+     "Deanna"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-069-a0040",
+    "text": "Jadis",
+    "aliases": [
+     "Anne"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-069-a0041",
+    "text": "Gareth",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-069-a0042",
+    "text": "Noah",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-069-a0043",
+    "text": "Milton Mamet",
+    "aliases": [
+     "Milton"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-069-a0044",
+    "text": "Spencer Monroe",
+    "aliases": [
+     "Spencer"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-069-a0045",
+    "text": "Yumiko",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-069-a0046",
+    "text": "Magna",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-069-a0047",
+    "text": "Connie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-069-a0048",
+    "text": "Lance Hornsby",
+    "aliases": [
+     "Hornsby"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-069-a0049",
+    "text": "Pamela Milton",
+    "aliases": [
+     "Pamela"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-069-a0050",
+    "text": "Leah Shaw",
+    "aliases": [
+     "Leah"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "fil-070",
+  "text": "Nenne eine Figur aus „Die Tribute von Panem“",
+  "kategorie": "film",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "fil-070-a0001",
+    "text": "Katniss Everdeen",
+    "aliases": [
+     "Katniss"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-070-a0002",
+    "text": "Peeta Mellark",
+    "aliases": [
+     "Peeta"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-070-a0003",
+    "text": "Gale Hawthorne",
+    "aliases": [
+     "Gale"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-070-a0004",
+    "text": "Haymitch Abernathy",
+    "aliases": [
+     "Haymitch"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-070-a0005",
+    "text": "Effie Trinket",
+    "aliases": [
+     "Effie"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-070-a0006",
+    "text": "Präsident Snow",
+    "aliases": [
+     "Snow",
+     "Coriolanus Snow"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-070-a0007",
+    "text": "Primrose Everdeen",
+    "aliases": [
+     "Prim",
+     "Primrose"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-070-a0008",
+    "text": "Rue",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-070-a0009",
+    "text": "Cinna",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-070-a0010",
+    "text": "Finnick Odair",
+    "aliases": [
+     "Finnick"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-070-a0011",
+    "text": "Caesar Flickerman",
+    "aliases": [
+     "Caesar"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-070-a0012",
+    "text": "Präsidentin Coin",
+    "aliases": [
+     "Coin",
+     "Alma Coin"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-070-a0013",
+    "text": "Johanna Mason",
+    "aliases": [
+     "Johanna"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-070-a0014",
+    "text": "Cato",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-070-a0015",
+    "text": "Plutarch Heavensbee",
+    "aliases": [
+     "Plutarch"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-070-a0016",
+    "text": "Clove",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-070-a0017",
+    "text": "Glimmer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-070-a0018",
+    "text": "Marvel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-070-a0019",
+    "text": "Fuchsgesicht",
+    "aliases": [
+     "Foxface"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-070-a0020",
+    "text": "Thresh",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-070-a0021",
+    "text": "Seneca Crane",
+    "aliases": [
+     "Seneca"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-070-a0022",
+    "text": "Beetee",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-070-a0023",
+    "text": "Wiress",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-070-a0024",
+    "text": "Mags",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-070-a0025",
+    "text": "Annie Cresta",
+    "aliases": [
+     "Annie"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-070-a0026",
+    "text": "Boggs",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-070-a0027",
+    "text": "Cressida",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-070-a0028",
+    "text": "Castor",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-070-a0029",
+    "text": "Pollux",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-070-a0030",
+    "text": "Tigris",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-070-a0031",
+    "text": "Butterblume",
+    "aliases": [
+     "Buttercup"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-070-a0032",
+    "text": "Madge Undersee",
+    "aliases": [
+     "Madge"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-070-a0033",
+    "text": "Lucy Gray Baird",
+    "aliases": [
+     "Lucy Gray"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-070-a0034",
+    "text": "Sejanus Plinth",
+    "aliases": [
+     "Sejanus"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-070-a0035",
+    "text": "Volumnia Gaul",
+    "aliases": [
+     "Dr. Gaul"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-070-a0036",
+    "text": "Casca Highbottom",
+    "aliases": [
+     "Highbottom"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-070-a0037",
+    "text": "Lucretius Flickerman",
+    "aliases": [
+     "Lucky Flickerman"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-070-a0038",
+    "text": "Gloss",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-070-a0039",
+    "text": "Cashmere",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-070-a0040",
+    "text": "Brutus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-070-a0041",
+    "text": "Enobaria",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-070-a0042",
+    "text": "Messalla",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-070-a0043",
+    "text": "Paylor",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "fil-071",
+  "text": "Nenne eine Figur aus „Twilight“",
+  "kategorie": "film",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "fil-071-a0001",
+    "text": "Bella Swan",
+    "aliases": [
+     "Bella"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-071-a0002",
+    "text": "Edward Cullen",
+    "aliases": [
+     "Edward"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-071-a0003",
+    "text": "Jacob Black",
+    "aliases": [
+     "Jacob"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-071-a0004",
+    "text": "Carlisle Cullen",
+    "aliases": [
+     "Carlisle"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-071-a0005",
+    "text": "Esme Cullen",
+    "aliases": [
+     "Esme"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-071-a0006",
+    "text": "Alice Cullen",
+    "aliases": [
+     "Alice"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-071-a0007",
+    "text": "Jasper Hale",
+    "aliases": [
+     "Jasper"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-071-a0008",
+    "text": "Rosalie Hale",
+    "aliases": [
+     "Rosalie"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-071-a0009",
+    "text": "Emmett Cullen",
+    "aliases": [
+     "Emmett"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-071-a0010",
+    "text": "Charlie Swan",
+    "aliases": [
+     "Charlie"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-071-a0011",
+    "text": "Renesmee Cullen",
+    "aliases": [
+     "Renesmee",
+     "Nessie"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-071-a0012",
+    "text": "Victoria",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-071-a0013",
+    "text": "James",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-071-a0014",
+    "text": "Aro",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-071-a0015",
+    "text": "Laurent",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0016",
+    "text": "Renée Dwyer",
+    "aliases": [
+     "Renée"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0017",
+    "text": "Billy Black",
+    "aliases": [
+     "Billy"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0018",
+    "text": "Sam Uley",
+    "aliases": [
+     "Sam"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0019",
+    "text": "Leah Clearwater",
+    "aliases": [
+     "Leah"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0020",
+    "text": "Seth Clearwater",
+    "aliases": [
+     "Seth"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0021",
+    "text": "Jane",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0022",
+    "text": "Alec",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0023",
+    "text": "Caius",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0024",
+    "text": "Marcus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0025",
+    "text": "Riley Biers",
+    "aliases": [
+     "Riley"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0026",
+    "text": "Bree Tanner",
+    "aliases": [
+     "Bree"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0027",
+    "text": "Mike Newton",
+    "aliases": [
+     "Mike"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0028",
+    "text": "Jessica Stanley",
+    "aliases": [
+     "Jessica"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0029",
+    "text": "Angela Weber",
+    "aliases": [
+     "Angela"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0030",
+    "text": "Eric Yorkie",
+    "aliases": [
+     "Eric"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0031",
+    "text": "Embry Call",
+    "aliases": [
+     "Embry"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0032",
+    "text": "Quil Ateara",
+    "aliases": [
+     "Quil"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0033",
+    "text": "Paul Lahote",
+    "aliases": [
+     "Paul"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0034",
+    "text": "Emily Young",
+    "aliases": [
+     "Emily"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0035",
+    "text": "Tanya Denali",
+    "aliases": [
+     "Tanya"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0036",
+    "text": "Irina",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0037",
+    "text": "Garrett",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0038",
+    "text": "Benjamin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0039",
+    "text": "Zafrina",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0040",
+    "text": "Demetri",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0041",
+    "text": "Felix",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0042",
+    "text": "Heidi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0043",
+    "text": "Harry Clearwater",
+    "aliases": [
+     "Harry"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0044",
+    "text": "Phil Dwyer",
+    "aliases": [
+     "Phil"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0045",
+    "text": "Lauren Mallory",
+    "aliases": [
+     "Lauren"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-071-a0046",
+    "text": "Tyler Crowley",
+    "aliases": [
+     "Tyler"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "fil-072",
+  "text": "Nenne eine Figur aus „Ice Age“",
+  "kategorie": "film",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "fil-072-a0001",
+    "text": "Manni",
+    "aliases": [
+     "Manny"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-072-a0002",
+    "text": "Sid",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "fil-072-a0003",
+    "text": "Diego",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "fil-072-a0004",
+    "text": "Scrat",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "fil-072-a0005",
+    "text": "Ellie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-072-a0006",
+    "text": "Crash",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-072-a0007",
+    "text": "Eddie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-072-a0008",
+    "text": "Peaches",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-072-a0009",
+    "text": "Buck",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-072-a0010",
+    "text": "Shira",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-072-a0011",
+    "text": "Granny",
+    "aliases": [
+     "Oma"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-072-a0012",
+    "text": "Soto",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-072-a0013",
+    "text": "Kapitän Utan",
+    "aliases": [
+     "Captain Gutt",
+     "Gutt"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-072-a0014",
+    "text": "Louis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-072-a0015",
+    "text": "Scratte",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-072-a0016",
+    "text": "Momma Dino",
+    "aliases": [
+     "Dino-Mama"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-072-a0017",
+    "text": "Roshan",
+    "aliases": [
+     "Baby Roshan"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-072-a0018",
+    "text": "Zeke",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-072-a0019",
+    "text": "Ethan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-072-a0020",
+    "text": "Steffie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-072-a0021",
+    "text": "Julian",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-072-a0022",
+    "text": "Brooke",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-072-a0023",
+    "text": "Fast Tony",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-072-a0024",
+    "text": "Cretaceous",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-072-a0025",
+    "text": "Maelstrom",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-072-a0026",
+    "text": "Gavin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-072-a0027",
+    "text": "Gertie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-072-a0028",
+    "text": "Roger",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-072-a0029",
+    "text": "Squint",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-072-a0030",
+    "text": "Flynn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-072-a0031",
+    "text": "Raz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-072-a0032",
+    "text": "Silas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-072-a0033",
+    "text": "Precious",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-072-a0034",
+    "text": "Shangri Llama",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-072-a0035",
+    "text": "Francine",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-072-a0036",
+    "text": "Carl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-072-a0037",
+    "text": "Frank",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "fil-073",
+  "text": "Nenne eine Figur aus „Der König der Löwen“",
+  "kategorie": "film",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "fil-073-a0001",
+    "text": "Simba",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "fil-073-a0002",
+    "text": "Mufasa",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "fil-073-a0003",
+    "text": "Scar",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "fil-073-a0004",
+    "text": "Nala",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-073-a0005",
+    "text": "Timon",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-073-a0006",
+    "text": "Pumbaa",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-073-a0007",
+    "text": "Rafiki",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-073-a0008",
+    "text": "Zazu",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-073-a0009",
+    "text": "Sarabi",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-073-a0010",
+    "text": "Shenzi",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-073-a0011",
+    "text": "Banzai",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-073-a0012",
+    "text": "Ed",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-073-a0013",
+    "text": "Kiara",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-073-a0014",
+    "text": "Kovu",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-073-a0015",
+    "text": "Zira",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-073-a0016",
+    "text": "Nuka",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-073-a0017",
+    "text": "Vitani",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-073-a0018",
+    "text": "Kion",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-073-a0019",
+    "text": "Sarafina",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-073-a0020",
+    "text": "Kopa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-073-a0021",
+    "text": "Taka",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-073-a0022",
+    "text": "Ma",
+    "aliases": [
+     "Timons Mutter"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-073-a0023",
+    "text": "Onkel Max",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-073-a0024",
+    "text": "Ono",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-073-a0025",
+    "text": "Fuli",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-073-a0026",
+    "text": "Bunga",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-073-a0027",
+    "text": "Beshte",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-073-a0028",
+    "text": "Janja",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-073-a0029",
+    "text": "Ushari",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-073-a0030",
+    "text": "Kiburi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-073-a0031",
+    "text": "Makini",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "fil-074",
+  "text": "Nenne eine Figur aus „Gilmore Girls“",
+  "kategorie": "film",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "fil-074-a0001",
+    "text": "Lorelai Gilmore",
+    "aliases": [
+     "Lorelai"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-074-a0002",
+    "text": "Rory Gilmore",
+    "aliases": [
+     "Rory"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "fil-074-a0003",
+    "text": "Luke Danes",
+    "aliases": [
+     "Luke"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-074-a0004",
+    "text": "Emily Gilmore",
+    "aliases": [
+     "Emily"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-074-a0005",
+    "text": "Richard Gilmore",
+    "aliases": [
+     "Richard"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-074-a0006",
+    "text": "Sookie St. James",
+    "aliases": [
+     "Sookie"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-074-a0007",
+    "text": "Paris Geller",
+    "aliases": [
+     "Paris"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-074-a0008",
+    "text": "Lane Kim",
+    "aliases": [
+     "Lane"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-074-a0009",
+    "text": "Jess Mariano",
+    "aliases": [
+     "Jess"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-074-a0010",
+    "text": "Dean Forester",
+    "aliases": [
+     "Dean"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-074-a0011",
+    "text": "Logan Huntzberger",
+    "aliases": [
+     "Logan"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-074-a0012",
+    "text": "Kirk Gleason",
+    "aliases": [
+     "Kirk"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-074-a0013",
+    "text": "Michel Gerard",
+    "aliases": [
+     "Michel"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-074-a0014",
+    "text": "Mrs. Kim",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "fil-074-a0015",
+    "text": "Taylor Doose",
+    "aliases": [
+     "Taylor"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-074-a0016",
+    "text": "Christopher Hayden",
+    "aliases": [
+     "Christopher"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "fil-074-a0017",
+    "text": "Jackson Belleville",
+    "aliases": [
+     "Jackson"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0018",
+    "text": "Miss Patty",
+    "aliases": [
+     "Patty"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0019",
+    "text": "Babette Dell",
+    "aliases": [
+     "Babette"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0020",
+    "text": "Zack Van Gerbig",
+    "aliases": [
+     "Zack"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0021",
+    "text": "Max Medina",
+    "aliases": [
+     "Max"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0022",
+    "text": "April Nardini",
+    "aliases": [
+     "April"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0023",
+    "text": "Liz Danes",
+    "aliases": [
+     "Liz"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0024",
+    "text": "T.J.",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0025",
+    "text": "Gypsy",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0026",
+    "text": "Lulu",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0027",
+    "text": "Doyle McMaster",
+    "aliases": [
+     "Doyle"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0028",
+    "text": "Marty",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0029",
+    "text": "Sherry Tinsdale",
+    "aliases": [
+     "Sherry"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0030",
+    "text": "Gigi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0031",
+    "text": "Trix Gilmore",
+    "aliases": [
+     "Trix"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0032",
+    "text": "Mitchum Huntzberger",
+    "aliases": [
+     "Mitchum"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0033",
+    "text": "Shira Huntzberger",
+    "aliases": [
+     "Shira"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0034",
+    "text": "Honor Huntzberger",
+    "aliases": [
+     "Honor"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0035",
+    "text": "Colin McCrae",
+    "aliases": [
+     "Colin"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0036",
+    "text": "Finn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0037",
+    "text": "Brian Fuller",
+    "aliases": [
+     "Brian"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0038",
+    "text": "Gil",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0039",
+    "text": "Madeline Lynn",
+    "aliases": [
+     "Madeline"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0040",
+    "text": "Louise Grant",
+    "aliases": [
+     "Louise"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0041",
+    "text": "Tristan Dugray",
+    "aliases": [
+     "Tristan"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0042",
+    "text": "Headmaster Charleston",
+    "aliases": [
+     "Charleston"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0043",
+    "text": "Jason Stiles",
+    "aliases": [
+     "Digger"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0044",
+    "text": "Anna Nardini",
+    "aliases": [
+     "Anna"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0045",
+    "text": "Nicole Leahy",
+    "aliases": [
+     "Nicole"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0046",
+    "text": "Andrew",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0047",
+    "text": "Caesar",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "fil-074-a0048",
+    "text": "Lindsay Lister",
+    "aliases": [
+     "Lindsay"
+    ],
+    "tier": 3
+   }
+  ]
  }
 ]

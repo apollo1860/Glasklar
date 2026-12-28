@@ -1,0 +1,50 @@
+@id wis-026
+@text Nenne eine geometrische Form oder einen geometrischen Körper
+@typ geschlossen
+
+1 Kreis
+1 Dreieck
+1 Quadrat
+1 Rechteck
+2 Würfel
+2 Kugel
+2 Pyramide
+2 Kegel
+2 Zylinder
+2 Raute
+2 Trapez
+2 Parallelogramm
+2 Ellipse = Oval
+2 Fünfeck = Pentagon
+2 Sechseck = Hexagon
+2 Achteck = Oktagon
+2 Quader
+2 Prisma
+2 Stern
+2 Herz
+3 Rhombus
+3 Drachenviereck = Drachen
+3 Halbkreis
+3 Siebeneck
+3 Zehneck
+3 Vieleck = Polygon
+3 Tetraeder
+3 Oktaeder
+3 Dodekaeder
+3 Ikosaeder
+3 Torus
+3 Kegelstumpf
+3 Halbkugel
+3 Ellipsoid
+3 Parabel
+3 Hyperbel
+3 Spirale
+3 Kreuz
+3 Gleichseitiges Dreieck
+3 Rechtwinkliges Dreieck
+3 Spat = Parallelepiped
+3 Möbiusband
+3 Kreisring = Ring
+3 Sektor = Kreissektor
+3 Neuneck
+3 Zwölfeck

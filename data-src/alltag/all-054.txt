@@ -1,0 +1,41 @@
+@id all-054
+@text Nenne ein Casino- oder Glücksspiel
+@typ geschlossen
+
+1 Roulette
+1 Poker
+1 Blackjack = 17 und 4
+2 Spielautomat = Slot; Einarmiger Bandit; Slots
+2 Baccarat
+2 Lotto
+2 Rubbellos
+2 Sportwetten = Wetten
+2 Bingo
+2 Craps
+2 Texas Hold’em
+2 Keno
+2 Eurojackpot
+2 Glücksrad
+2 Pferdewetten
+2 Würfeln
+2 Toto
+2 Spiel 77
+2 Super 6
+2 Glücksspirale
+2 Tombola
+3 Omaha
+3 Seven Card Stud
+3 Punto Banco
+3 Sic Bo
+3 Pai Gow
+3 Caribbean Stud Poker = Caribbean Stud
+3 Video Poker
+3 Pachinko
+3 Mahjong
+3 Hütchenspiel
+3 Lotterie
+3 Klassenlotterie
+3 Aktion Mensch
+3 Lootbox = Lootboxen
+3 Meiern = Mäxchen
+3 Two-Up

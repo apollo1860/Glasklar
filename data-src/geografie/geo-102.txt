@@ -1,0 +1,53 @@
+@id geo-102
+@text Nenne eine Stadt in der Schweiz mit mindestens 20.000 Einwohnern
+@typ geschlossen
+
+1 Zürich
+1 Genf
+1 Basel
+1 Bern
+2 Lausanne
+2 Winterthur
+2 Luzern
+2 St. Gallen = Sankt Gallen
+2 Lugano
+2 Biel = Biel/Bienne
+2 Thun
+2 Köniz
+2 La Chaux-de-Fonds
+2 Freiburg = Fribourg
+2 Schaffhausen
+2 Chur
+2 Vernier
+2 Neuenburg = Neuchâtel
+2 Uster
+2 Sitten = Sion
+3 Lancy
+3 Emmen
+3 Yverdon-les-Bains = Yverdon
+3 Zug
+3 Kriens
+3 Rapperswil-Jona
+3 Dübendorf
+3 Dietikon
+3 Montreux
+3 Frauenfeld
+3 Wetzikon
+3 Baar
+3 Meyrin
+3 Wädenswil
+3 Carouge
+3 Riehen
+3 Allschwil
+3 Renens
+3 Wettingen
+3 Kreuzlingen
+3 Aarau
+3 Bulle
+3 Horgen
+3 Nyon
+3 Reinach
+3 Vevey
+3 Bellinzona
+3 Olten
+3 Baden

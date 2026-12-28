@@ -1,0 +1,53 @@
+@id tie-030
+@text Nenne ein Nutztier
+@typ geschlossen
+
+1 Kuh = Rind
+1 Schwein
+1 Huhn
+1 Schaf
+1 Ziege
+1 Pferd
+2 Esel
+2 Ente
+2 Gans
+2 Truthahn = Pute
+2 Kaninchen
+2 Biene = Honigbiene
+2 Lama
+2 Alpaka
+2 Büffel = Wasserbüffel
+2 Yak
+2 Kamel
+2 Dromedar
+2 Maultier
+2 Rentier
+2 Hund = Hütehund
+2 Fisch = Karpfen; Forelle
+3 Wachtel
+3 Strauß
+3 Taube
+3 Perlhuhn
+3 Seidenraupe
+3 Damhirsch = Damwild
+3 Rothirsch = Rotwild
+3 Maulesel
+3 Pony
+3 Bison
+3 Zebu
+3 Garnele = Shrimp
+3 Lachs
+3 Muschel = Miesmuschel
+3 Auster
+3 Katze
+3 Frettchen
+3 Mehlwurm
+3 Grille
+3 Schnecke = Weinbergschnecke
+3 Hirsch
+3 Elefant = Arbeitselefant
+3 Ochse
+3 Bulle = Stier
+3 Kalb
+3 Ferkel
+3 Lamm

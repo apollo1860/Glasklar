@@ -1,0 +1,83 @@
+@id mar-050
+@text Nenne eine Outdoor-Marke
+@typ geschlossen
+
+1 Jack Wolfskin
+1 The North Face = North Face
+2 Mammut
+2 Patagonia
+2 Columbia
+2 Salomon
+2 Vaude
+2 Schöffel
+2 Deuter
+2 Fjällräven
+2 Arc’teryx
+2 Helly Hansen
+2 McKinley
+2 Quechua
+2 Haglöfs
+2 Ortovox
+2 Maier Sports
+2 Meindl
+2 Lowa
+2 Hanwag
+2 Merrell
+2 Keen
+2 Scarpa
+2 La Sportiva
+2 Salewa
+2 Black Diamond
+2 Marmot
+2 Mountain Equipment
+2 Rab
+2 Bergans
+3 Norrøna = Norrona
+3 Icebreaker
+3 Odlo
+3 Ziener
+3 Leki
+3 Petzl
+3 Osprey
+3 Tatonka
+3 Gregory
+3 Millet
+3 Ternua
+3 Peak Performance
+3 Napapijri
+3 Canada Goose
+3 Moncler
+3 Timberland
+3 Craghoppers
+3 Regatta
+3 Trollkids
+3 Killtec
+3 Engelbert Strauss
+3 Mountain Hardwear
+3 Rohan
+3 Edelrid
+3 Exped
+3 Nordisk
+3 Coleman
+3 MSR
+3 Primus
+3 Trangia
+3 Hilleberg
+3 Big Agnes
+3 Sea to Summit
+3 Garmont
+3 Dynafit
+3 Ortlieb
+3 Montane
+3 Klättermusen
+3 Hoka
+3 On = On Running
+3 Brooks
+3 Rotauf
+3 Triple2
+3 Pyua
+3 Elkline
+3 Tierra
+3 Lundhags
+3 Didriksons
+3 Sherpa

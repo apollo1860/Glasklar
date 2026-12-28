@@ -1,0 +1,29 @@
+@id spo-037
+@text Nenne einen Spieler aus dem Kader des FC Bayern 2025/26
+@typ geschlossen
+
+1 Harry Kane = Kane
+1 Manuel Neuer = Neuer
+1 Joshua Kimmich = Kimmich
+1 Jamal Musiala = Musiala
+2 Leon Goretzka = Goretzka
+2 Serge Gnabry = Gnabry
+2 Michael Olise = Olise
+2 Luis Díaz = Diaz
+2 Alphonso Davies = Davies
+2 Dayot Upamecano = Upamecano
+2 Jonathan Tah = Tah
+2 Kim Min-jae = Min-jae Kim; Kim
+2 Konrad Laimer = Laimer
+2 Aleksandar Pavlović = Pavlovic
+3 Josip Stanišić = Stanisic
+3 Sacha Boey = Boey
+3 Raphaël Guerreiro = Guerreiro
+3 Hiroki Ito = Ito
+3 Nicolas Jackson = Jackson
+3 Lennart Karl = Karl
+3 Tom Bischof = Bischof
+3 Jonas Urbig = Urbig
+3 Sven Ulreich = Ulreich
+4 Leon Klanac = Klanac
+4 Wisdom Mike = Mike

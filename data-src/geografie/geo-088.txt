@@ -1,0 +1,106 @@
+@id geo-088
+@text Nenne einen Hamburger Stadtteil
+@typ geschlossen
+
+1 St. Pauli = Sankt Pauli
+1 Altona
+1 Blankenese
+1 Eppendorf
+2 Ottensen
+2 Harburg
+2 Wilhelmsburg
+2 Bergedorf
+2 Wandsbek
+2 Barmbek
+2 Winterhude
+2 Eimsbüttel
+2 HafenCity
+2 Sternschanze = Schanze
+2 St. Georg = Sankt Georg
+2 Finkenwerder
+2 Rotherbaum
+2 Uhlenhorst
+2 Hamm
+2 Billstedt
+2 Bahrenfeld
+2 Othmarschen
+2 Nienstedten
+2 Volksdorf
+2 Poppenbüttel
+2 Rahlstedt
+2 Hammerbrook
+2 Veddel
+2 Neustadt
+2 Altstadt
+3 Harvestehude
+3 Hoheluft
+3 Lokstedt
+3 Niendorf
+3 Schnelsen
+3 Eidelstedt
+3 Stellingen
+3 Lurup
+3 Osdorf
+3 Iserbrook
+3 Sülldorf
+3 Rissen
+3 Groß Flottbek
+3 Fuhlsbüttel
+3 Langenhorn
+3 Ohlsdorf
+3 Alsterdorf
+3 Groß Borstel
+3 Hummelsbüttel
+3 Wellingsbüttel
+3 Sasel
+3 Bramfeld
+3 Steilshoop
+3 Farmsen-Berne = Farmsen
+3 Jenfeld
+3 Tonndorf
+3 Marienthal
+3 Eilbek
+3 Dulsberg
+3 Hohenfelde
+3 Borgfelde
+3 Horn
+3 Rothenburgsort
+3 Billbrook
+3 Lohbrügge
+3 Allermöhe
+3 Neuallermöhe
+3 Kirchwerder
+3 Curslack
+3 Neuengamme
+3 Moorburg
+3 Altenwerder
+3 Heimfeld
+3 Eißendorf
+3 Wilstorf
+3 Rönneburg
+3 Neugraben-Fischbek = Neugraben
+3 Hausbruch
+3 Cranz
+3 Neuenfelde
+3 Steinwerder
+3 Kleiner Grasbrook
+3 Waltershof
+3 Duvenstedt
+3 Bergstedt
+3 Lemsahl-Mellingstedt = Lemsahl
+3 Wohldorf-Ohlstedt = Ohlstedt
+3 Ochsenwerder
+3 Spadenland
+3 Tatenberg
+3 Moorfleet
+3 Billwerder
+3 Reitbrook
+3 Neuland
+3 Gut Moor
+3 Langenbek
+3 Sinstorf
+3 Marmstorf
+3 Hoheluft-Ost
+3 Hoheluft-West
+3 Barmbek-Nord
+3 Barmbek-Süd

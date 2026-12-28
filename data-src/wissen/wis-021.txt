@@ -1,0 +1,39 @@
+@id wis-021
+@text Nenne ein Theaterstück von William Shakespeare
+@typ geschlossen
+
+1 Romeo und Julia
+1 Hamlet
+2 Macbeth
+2 Ein Sommernachtstraum
+2 Othello
+2 König Lear
+2 Der Kaufmann von Venedig
+2 Der Widerspenstigen Zähmung
+2 Julius Caesar
+2 Viel Lärm um nichts
+2 Was ihr wollt
+2 Der Sturm
+2 Wie es euch gefällt
+3 Richard III. = Richard der Dritte
+3 Richard II.
+3 Heinrich IV.
+3 Heinrich V.
+3 Heinrich VI.
+3 Heinrich VIII.
+3 König Johann
+3 Antonius und Cleopatra
+3 Coriolanus
+3 Titus Andronicus
+3 Timon von Athen
+3 Troilus und Cressida
+3 Die lustigen Weiber von Windsor
+3 Die Komödie der Irrungen
+3 Ende gut, alles gut
+3 Maß für Maß
+3 Ein Wintermärchen
+3 Cymbeline
+3 Perikles
+3 Die beiden Veroneser
+3 Verlorene Liebesmüh
+3 Die zwei edlen Vettern

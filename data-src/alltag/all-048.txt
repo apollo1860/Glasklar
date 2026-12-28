@@ -1,0 +1,116 @@
+@id all-048
+@text Nenne ein Teil eines Autos
+@typ geschlossen
+
+1 Reifen
+1 Lenkrad
+1 Motor
+2 Bremse = Bremsen
+2 Kupplung
+2 Gaspedal = Gas
+2 Schaltknüppel = Gangschaltung; Schaltung
+2 Handbremse
+2 Sitz = Autositz
+2 Sicherheitsgurt = Gurt
+2 Airbag
+2 Rückspiegel
+2 Seitenspiegel = Außenspiegel
+2 Scheibenwischer
+2 Windschutzscheibe = Frontscheibe
+2 Motorhaube
+2 Kofferraum
+2 Tür = Autotür
+2 Scheinwerfer
+2 Blinker
+2 Rücklicht = Bremslicht
+2 Hupe
+2 Auspuff
+2 Tank
+2 Batterie
+2 Lichtmaschine
+2 Getriebe
+2 Kühler
+2 Felge
+2 Stoßstange
+3 Kotflügel
+3 Nummernschild = Kennzeichen
+3 Radio
+3 Navi = Navigationsgerät
+3 Tacho = Tachometer
+3 Handschuhfach
+3 Zündkerze
+3 Zündschloss = Zündschlüssel
+3 Achse
+3 Stoßdämpfer
+3 Antenne
+3 Schiebedach
+3 Dachträger = Dachbox
+3 Anhängerkupplung
+3 Ersatzrad = Reserverad
+3 Wagenheber
+3 Warndreieck
+3 Verbandskasten
+3 Klimaanlage
+3 Sitzheizung
+3 Tempomat
+3 Katalysator = Kat
+3 Ölwanne
+3 Zylinderkopf
+3 Kolben
+3 Kurbelwelle
+3 Nockenwelle
+3 Zahnriemen
+3 Keilriemen
+3 Turbolader = Turbo
+3 Partikelfilter = Rußpartikelfilter
+3 Luftfilter
+3 Ölfilter
+3 Kraftstofffilter
+3 Einspritzdüse
+3 Anlasser
+3 Lenkung = Servolenkung
+3 Querlenker
+3 Bremsscheibe
+3 Bremsbelag
+3 Bremssattel
+3 ABS
+3 ESP
+3 Nebelscheinwerfer
+3 Rückfahrkamera
+3 Einparkhilfe = Parksensor
+3 Spoiler
+3 Heckklappe
+3 Kühlergrill = Grill
+3 Schweller
+3 Radkasten
+3 Fensterheber
+3 Sonnenblende
+3 Kopfstütze
+3 Armaturenbrett = Cockpit
+3 Mittelkonsole
+3 Getränkehalter
+3 Zigarettenanzünder
+3 Differenzial = Differential
+3 Kardanwelle
+3 Gelenkwelle = Antriebswelle
+3 Wasserpumpe
+3 Thermostat
+3 Ladeluftkühler
+3 AGR-Ventil = Abgasrückführung
+3 Lambdasonde
+3 Steuergerät
+3 Sicherung
+3 Spurstange
+3 Radlager
+3 Federbein
+3 Stabilisator
+3 Domlager
+3 Hauptbremszylinder
+3 Bremskraftverstärker
+3 Schwungrad
+3 Ansaugkrümmer
+3 Auspuffkrümmer
+3 Endtopf
+3 Mittelschalldämpfer
+3 AdBlue-Tank
+3 Glühkerze

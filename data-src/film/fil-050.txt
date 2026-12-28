@@ -1,0 +1,40 @@
+@id fil-050
+@text Nenne einen Film mit Tom Cruise
+@typ geschlossen
+
+1 Top Gun
+1 Mission: Impossible
+2 Top Gun: Maverick = Maverick
+2 Rain Man
+2 Jerry Maguire
+2 Eine Frage der Ehre = A Few Good Men
+2 Minority Report
+2 Krieg der Welten
+2 Edge of Tomorrow
+2 Der letzte Samurai
+2 Collateral
+2 Vanilla Sky
+2 Eyes Wide Shut
+2 Interview mit einem Vampir
+2 Cocktail
+2 Die Firma
+3 Tage des Donners
+3 In einem fernen Land
+3 Geboren am 4. Juli
+3 Magnolia
+3 Oblivion
+3 Jack Reacher
+3 Knight and Day
+3 Walküre
+3 Die Mumie
+3 Tropic Thunder
+3 Rock of Ages
+3 Barry Seal = Barry Seal – Only in America
+3 Lockere Geschäfte = Risky Business
+3 Die Farbe des Geldes
+3 Legende
+3 Mission: Impossible – Dead Reckoning = Dead Reckoning
+3 Mission: Impossible – The Final Reckoning = The Final Reckoning
+3 Mission: Impossible – Fallout = Fallout
+3 Mission: Impossible – Rogue Nation = Rogue Nation
+3 Mission: Impossible – Phantom Protokoll = Phantom Protokoll; Ghost Protocol

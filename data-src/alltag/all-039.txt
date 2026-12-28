@@ -1,0 +1,71 @@
+@id all-039
+@text Nenne ein Werkzeug
+@typ geschlossen
+
+1 Hammer
+1 Schraubenzieher = Schraubendreher
+1 Zange
+1 Säge
+2 Bohrmaschine = Bohrer
+2 Akkuschrauber
+2 Schraubenschlüssel = Maulschlüssel; Gabelschlüssel
+2 Inbusschlüssel = Inbus
+2 Wasserwaage
+2 Meterstab = Zollstock; Maßband
+2 Feile
+2 Meißel
+2 Cuttermesser = Teppichmesser; Cutter
+2 Schleifpapier = Schmirgelpapier
+2 Stichsäge
+2 Kreissäge
+2 Flex = Winkelschleifer
+2 Schraubzwinge = Zwinge
+2 Spachtel
+2 Pinsel
+2 Kelle
+2 Hobel
+2 Ratsche = Knarre
+2 Axt = Beil
+2 Spitzhacke
+2 Schaufel = Spaten
+2 Rechen = Harke
+2 Brecheisen = Brechstange
+2 Heißklebepistole = Heißkleber
+2 Lötkolben
+3 Seitenschneider
+3 Kombizange
+3 Wasserpumpenzange = Rohrzange
+3 Kettensäge
+3 Tacker
+3 Fuchsschwanz
+3 Bügelsäge
+3 Japansäge
+3 Schleifmaschine
+3 Oberfräse
+3 Bohrhammer
+3 Schlagbohrmaschine
+3 Drehmomentschlüssel
+3 Ringschlüssel
+3 Steckschlüssel = Nuss
+3 Torx
+3 Gummihammer
+3 Vorschlaghammer
+3 Körner
+3 Ahle
+3 Stemmeisen = Beitel
+3 Raspel
+3 Abisolierzange
+3 Crimpzange
+3 Multimeter = Spannungsprüfer; Phasenprüfer
+3 Laser = Kreuzlinienlaser
+3 Schraubstock
+3 Werkbank
+3 Leiter
+3 Heißluftföhn = Heißluftpistole
+3 Kartuschenpresse = Silikonpistole
+3 Multitool
+3 Taschenmesser
+3 Schubkarre
+3 Gartenschere = Rosenschere
+3 Heckenschere
+3 Rasenmäher

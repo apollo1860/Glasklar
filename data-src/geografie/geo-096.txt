@@ -1,0 +1,52 @@
+@id geo-096
+@text Nenne ein Meer oder einen Ozean
+@typ geschlossen
+
+1 Nordsee
+1 Ostsee
+1 Mittelmeer
+1 Atlantik = Atlantischer Ozean
+1 Pazifik = Pazifischer Ozean; Stiller Ozean
+2 Indischer Ozean
+2 Arktischer Ozean = Nordpolarmeer
+2 Südlicher Ozean = Südpolarmeer
+2 Schwarzes Meer
+2 Rotes Meer
+2 Karibisches Meer = Karibik
+2 Totes Meer
+2 Kaspisches Meer
+2 Adria = Adriatisches Meer
+2 Ägäis = Ägäisches Meer
+2 Tyrrhenisches Meer
+2 Ionisches Meer
+2 Ligurisches Meer
+3 Arabisches Meer
+3 Golf von Mexiko
+3 Persischer Golf
+3 Südchinesisches Meer
+3 Ostchinesisches Meer
+3 Gelbes Meer
+3 Japanisches Meer
+3 Beringmeer
+3 Barentssee
+3 Weißes Meer
+3 Nordmeer = Europäisches Nordmeer
+3 Irische See
+3 Keltische See
+3 Asowsches Meer
+3 Marmarameer
+3 Tasmansee
+3 Korallenmeer
+3 Sargassosee
+3 Labradorsee
+3 Weddellmeer
+3 Rossmeer
+3 Andamanensee
+3 Ochotskisches Meer
+3 Philippinensee
+3 Balearisches Meer
+3 Alborán-Meer = Alboransee
+3 Kretisches Meer
+3 Wattenmeer
+3 Bottnischer Meerbusen
+3 Aralsee

@@ -1,0 +1,42 @@
+@id mus-084
+@text Nenne einen Song von Miley Cyrus
+@typ geschlossen
+
+1 Flowers
+1 Wrecking Ball
+2 Party in the U.S.A.
+2 The Climb
+2 We Can’t Stop
+2 Malibu
+2 Midnight Sky
+2 See You Again
+2 7 Things
+2 Adore You
+2 Nothing Breaks Like a Heart
+2 Best of Both Worlds
+2 Hoedown Throwdown
+2 Prisoner
+2 Angels Like You
+2 Used to Be Young
+3 Can’t Be Tamed
+3 Who Owns My Heart
+3 When I Look at You
+3 Younger Now
+3 Mother’s Daughter
+3 Slide Away
+3 Plastic Hearts
+3 Jaded
+3 River
+3 Doctor (Work It Out) = Doctor
+3 Dooo It!
+3 Start All Over
+3 Fly on the Wall
+3 Butterfly Fly Away
+3 Nobody’s Perfect
+3 He Could Be the One
+3 Ready, Set, Don’t Go
+3 SMS (Bangerz) = SMS
+3 Edge of Midnight
+3 Island
+3 Handstand
+3 End of the World

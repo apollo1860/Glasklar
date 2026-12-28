@@ -1,0 +1,44 @@
+@id wor-053
+@text Nenne ein Synonym für „wütend“
+@typ geschlossen
+
+1 sauer
+1 böse
+2 zornig
+2 verärgert
+2 genervt
+2 rasend
+2 aufgebracht
+2 empört
+2 erbost
+2 fuchsteufelswild
+2 stinksauer
+2 angepisst
+2 geladen
+2 gereizt
+2 grantig
+2 grimmig
+2 aggressiv
+2 außer sich
+2 in Rage
+2 auf 180
+2 wutentbrannt
+2 entrüstet
+2 erzürnt
+2 verstimmt
+2 ungehalten
+3 indigniert
+3 mies gelaunt = schlecht gelaunt
+3 angefressen
+3 hässig
+3 grummelig
+3 fuchsig
+3 giftig
+3 tobend
+3 cholerisch
+3 explosiv
+3 kochend
+3 schäumend
+3 beleidigt
+3 pissig
+3 mürrisch

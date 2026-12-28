@@ -1,0 +1,37 @@
+@id mus-078
+@text Nenne einen Song von Whitney Houston
+@typ geschlossen
+
+1 I Will Always Love You
+1 I Wanna Dance with Somebody
+2 Greatest Love of All = The Greatest Love of All
+2 How Will I Know
+2 One Moment in Time
+2 Saving All My Love for You
+2 I Have Nothing
+2 It’s Not Right but It’s Okay
+2 My Love Is Your Love
+2 I’m Every Woman
+2 Run to You
+2 Didn’t We Almost Have It All
+2 When You Believe
+2 So Emotional
+3 Where Do Broken Hearts Go
+3 Queen of the Night
+3 Exhale (Shoop Shoop) = Exhale
+3 I’m Your Baby Tonight
+3 All the Man That I Need
+3 Love Will Save the Day
+3 You Give Good Love
+3 Heartbreak Hotel
+3 I Believe in You and Me
+3 Step by Step
+3 Million Dollar Bill
+3 I Look to You
+3 Count on Me
+3 Could I Have This Kiss Forever
+3 Higher Love
+3 The Star-Spangled Banner = Star Spangled Banner
+3 Miracle
+3 My Name Is Not Susan
+3 I Learned from the Best

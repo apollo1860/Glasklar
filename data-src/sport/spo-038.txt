@@ -1,0 +1,40 @@
+@id spo-038
+@text Nenne einen Verein aus der 1. oder 2. Fußball-Bundesliga 2025/26
+@typ geschlossen
+
+1 FC Bayern München = Bayern; FC Bayern; Bayern München
+1 Borussia Dortmund = Dortmund; BVB
+1 FC Schalke 04 = Schalke
+1 Hamburger SV = HSV; Hamburg
+2 Bayer 04 Leverkusen = Leverkusen
+2 RB Leipzig = Leipzig
+2 VfB Stuttgart = Stuttgart
+2 Eintracht Frankfurt = Frankfurt
+2 Borussia Mönchengladbach = Gladbach; Mönchengladbach
+2 SV Werder Bremen = Werder; Bremen
+2 1. FC Köln = Köln; FC Köln
+2 VfL Wolfsburg = Wolfsburg
+2 SC Freiburg = Freiburg
+2 1. FSV Mainz 05 = Mainz
+2 TSG Hoffenheim = Hoffenheim
+2 FC Augsburg = Augsburg
+2 1. FC Union Berlin = Union Berlin; Union
+2 FC St. Pauli = St Pauli; Pauli
+2 1. FC Heidenheim = Heidenheim
+2 Hertha BSC = Hertha
+2 Hannover 96 = Hannover
+2 1. FC Nürnberg = Nürnberg; Club
+2 1. FC Kaiserslautern = Kaiserslautern; FCK
+2 Fortuna Düsseldorf = Düsseldorf; Fortuna
+3 VfL Bochum = Bochum
+3 Holstein Kiel = Kiel
+3 Karlsruher SC = KSC; Karlsruhe
+3 SV Darmstadt 98 = Darmstadt
+3 SC Paderborn 07 = Paderborn
+3 Eintracht Braunschweig = Braunschweig
+3 1. FC Magdeburg = Magdeburg
+3 SpVgg Greuther Fürth = Greuther Fürth; Fürth
+3 Arminia Bielefeld = Bielefeld; Arminia
+3 Dynamo Dresden = Dresden; Dynamo
+3 Preußen Münster = Münster
+3 SV Elversberg = Elversberg

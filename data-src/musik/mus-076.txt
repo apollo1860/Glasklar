@@ -1,0 +1,35 @@
+@id mus-076
+@text Nenne einen Song von Maroon 5
+@typ geschlossen
+
+1 Moves Like Jagger
+1 Sugar
+2 This Love
+2 She Will Be Loved
+2 Payphone
+2 Memories
+2 Girls Like You
+2 Animals
+2 Maps
+2 One More Night
+2 Daylight
+2 Misery
+2 Harder to Breathe
+2 Makes Me Wonder
+2 Don’t Wanna Know
+3 Wake Up Call
+3 Sunday Morning
+3 What Lovers Do
+3 Beautiful Mistakes
+3 Cold
+3 Wait
+3 Lost
+3 Love Somebody
+3 Won’t Go Home Without You
+3 Never Gonna Leave This Bed
+3 Give a Little More
+3 Lucky Strike
+3 Middle Ground
+3 Nobody’s Love
+3 It Was Always You
+3 Stereo Hearts

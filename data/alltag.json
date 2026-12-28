@@ -37020,5 +37020,9379 @@
     "tier": 3
    }
   ]
+ },
+ {
+  "id": "all-039",
+  "text": "Nenne ein Werkzeug",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-039-a0001",
+    "text": "Hammer",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-039-a0002",
+    "text": "Schraubenzieher",
+    "aliases": [
+     "Schraubendreher"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-039-a0003",
+    "text": "Zange",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-039-a0004",
+    "text": "Säge",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-039-a0005",
+    "text": "Bohrmaschine",
+    "aliases": [
+     "Bohrer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-039-a0006",
+    "text": "Akkuschrauber",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-039-a0007",
+    "text": "Schraubenschlüssel",
+    "aliases": [
+     "Maulschlüssel",
+     "Gabelschlüssel"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-039-a0008",
+    "text": "Inbusschlüssel",
+    "aliases": [
+     "Inbus"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-039-a0009",
+    "text": "Wasserwaage",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-039-a0010",
+    "text": "Meterstab",
+    "aliases": [
+     "Zollstock",
+     "Maßband"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-039-a0011",
+    "text": "Feile",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-039-a0012",
+    "text": "Meißel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-039-a0013",
+    "text": "Cuttermesser",
+    "aliases": [
+     "Teppichmesser",
+     "Cutter"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-039-a0014",
+    "text": "Schleifpapier",
+    "aliases": [
+     "Schmirgelpapier"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-039-a0015",
+    "text": "Stichsäge",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-039-a0016",
+    "text": "Kreissäge",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-039-a0017",
+    "text": "Flex",
+    "aliases": [
+     "Winkelschleifer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-039-a0018",
+    "text": "Schraubzwinge",
+    "aliases": [
+     "Zwinge"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-039-a0019",
+    "text": "Spachtel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-039-a0020",
+    "text": "Pinsel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-039-a0021",
+    "text": "Kelle",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-039-a0022",
+    "text": "Hobel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-039-a0023",
+    "text": "Ratsche",
+    "aliases": [
+     "Knarre"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-039-a0024",
+    "text": "Axt",
+    "aliases": [
+     "Beil"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-039-a0025",
+    "text": "Spitzhacke",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-039-a0026",
+    "text": "Schaufel",
+    "aliases": [
+     "Spaten"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-039-a0027",
+    "text": "Rechen",
+    "aliases": [
+     "Harke"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-039-a0028",
+    "text": "Brecheisen",
+    "aliases": [
+     "Brechstange"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-039-a0029",
+    "text": "Heißklebepistole",
+    "aliases": [
+     "Heißkleber"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-039-a0030",
+    "text": "Lötkolben",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-039-a0031",
+    "text": "Seitenschneider",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0032",
+    "text": "Kombizange",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0033",
+    "text": "Wasserpumpenzange",
+    "aliases": [
+     "Rohrzange"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0034",
+    "text": "Kettensäge",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0035",
+    "text": "Tacker",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0036",
+    "text": "Fuchsschwanz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0037",
+    "text": "Bügelsäge",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0038",
+    "text": "Japansäge",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0039",
+    "text": "Schleifmaschine",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0040",
+    "text": "Oberfräse",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0041",
+    "text": "Bohrhammer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0042",
+    "text": "Schlagbohrmaschine",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0043",
+    "text": "Drehmomentschlüssel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0044",
+    "text": "Ringschlüssel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0045",
+    "text": "Steckschlüssel",
+    "aliases": [
+     "Nuss"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0046",
+    "text": "Torx",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0047",
+    "text": "Gummihammer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0048",
+    "text": "Vorschlaghammer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0049",
+    "text": "Körner",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0050",
+    "text": "Ahle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0051",
+    "text": "Stemmeisen",
+    "aliases": [
+     "Beitel"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0052",
+    "text": "Raspel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0053",
+    "text": "Abisolierzange",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0054",
+    "text": "Crimpzange",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0055",
+    "text": "Multimeter",
+    "aliases": [
+     "Spannungsprüfer",
+     "Phasenprüfer"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0056",
+    "text": "Laser",
+    "aliases": [
+     "Kreuzlinienlaser"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0057",
+    "text": "Schraubstock",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0058",
+    "text": "Werkbank",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0059",
+    "text": "Leiter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0060",
+    "text": "Heißluftföhn",
+    "aliases": [
+     "Heißluftpistole"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0061",
+    "text": "Kartuschenpresse",
+    "aliases": [
+     "Silikonpistole"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0062",
+    "text": "Multitool",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0063",
+    "text": "Taschenmesser",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0064",
+    "text": "Schubkarre",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0065",
+    "text": "Gartenschere",
+    "aliases": [
+     "Rosenschere"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0066",
+    "text": "Heckenschere",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-039-a0067",
+    "text": "Rasenmäher",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "all-040",
+  "text": "Nenne einen Gegenstand aus der Küche",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-040-a0001",
+    "text": "Messer",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-040-a0002",
+    "text": "Gabel",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-040-a0003",
+    "text": "Löffel",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-040-a0004",
+    "text": "Topf",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-040-a0005",
+    "text": "Pfanne",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-040-a0006",
+    "text": "Schneidebrett",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-040-a0007",
+    "text": "Schneebesen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-040-a0008",
+    "text": "Kochlöffel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-040-a0009",
+    "text": "Pfannenwender",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-040-a0010",
+    "text": "Schöpfkelle",
+    "aliases": [
+     "Kelle"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-040-a0011",
+    "text": "Sieb",
+    "aliases": [
+     "Nudelsieb"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-040-a0012",
+    "text": "Reibe",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-040-a0013",
+    "text": "Dosenöffner",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-040-a0014",
+    "text": "Flaschenöffner",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-040-a0015",
+    "text": "Korkenzieher",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-040-a0016",
+    "text": "Knoblauchpresse",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-040-a0017",
+    "text": "Sparschäler",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-040-a0018",
+    "text": "Nudelholz",
+    "aliases": [
+     "Teigrolle"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-040-a0019",
+    "text": "Teller",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-040-a0020",
+    "text": "Tasse",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-040-a0021",
+    "text": "Glas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-040-a0022",
+    "text": "Schüssel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-040-a0023",
+    "text": "Mixer",
+    "aliases": [
+     "Standmixer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-040-a0024",
+    "text": "Pürierstab",
+    "aliases": [
+     "Stabmixer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-040-a0025",
+    "text": "Toaster",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-040-a0026",
+    "text": "Wasserkocher",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-040-a0027",
+    "text": "Kaffeemaschine",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-040-a0028",
+    "text": "Mikrowelle",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-040-a0029",
+    "text": "Herd",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-040-a0030",
+    "text": "Backofen",
+    "aliases": [
+     "Ofen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-040-a0031",
+    "text": "Kühlschrank",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0032",
+    "text": "Gefrierschrank",
+    "aliases": [
+     "Gefriertruhe"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0033",
+    "text": "Spülmaschine",
+    "aliases": [
+     "Geschirrspüler"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0034",
+    "text": "Spüle",
+    "aliases": [
+     "Spülbecken"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0035",
+    "text": "Backblech",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0036",
+    "text": "Auflaufform",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0037",
+    "text": "Kuchenform",
+    "aliases": [
+     "Springform"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0038",
+    "text": "Messbecher",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0039",
+    "text": "Küchenwaage",
+    "aliases": [
+     "Waage"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0040",
+    "text": "Eieruhr",
+    "aliases": [
+     "Küchentimer"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0041",
+    "text": "Topflappen",
+    "aliases": [
+     "Ofenhandschuh"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0042",
+    "text": "Geschirrtuch",
+    "aliases": [
+     "Trockentuch"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0043",
+    "text": "Schwamm",
+    "aliases": [
+     "Spülschwamm"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0044",
+    "text": "Mülleimer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0045",
+    "text": "Zange",
+    "aliases": [
+     "Grillzange",
+     "Küchenzange"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0046",
+    "text": "Salzstreuer",
+    "aliases": [
+     "Pfefferstreuer"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0047",
+    "text": "Pfeffermühle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0048",
+    "text": "Brotkasten",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0049",
+    "text": "Brotmesser",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0050",
+    "text": "Thermomix",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0051",
+    "text": "Airfryer",
+    "aliases": [
+     "Heißluftfritteuse"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0052",
+    "text": "Wok",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0053",
+    "text": "Schnellkochtopf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0054",
+    "text": "Fritteuse",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0055",
+    "text": "Waffeleisen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0056",
+    "text": "Sandwichmaker",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0057",
+    "text": "Eierkocher",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0058",
+    "text": "Küchenmaschine",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0059",
+    "text": "Handrührgerät",
+    "aliases": [
+     "Handmixer"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0060",
+    "text": "Frischhaltefolie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0061",
+    "text": "Alufolie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0062",
+    "text": "Backpapier",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0063",
+    "text": "Tupperdose",
+    "aliases": [
+     "Tupper",
+     "Frischhaltedose"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0064",
+    "text": "Mörser",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0065",
+    "text": "Trichter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0066",
+    "text": "Salatschleuder",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0067",
+    "text": "Spätzlepresse",
+    "aliases": [
+     "Spätzlehobel"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0068",
+    "text": "Kartoffelstampfer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0069",
+    "text": "Zitruspresse",
+    "aliases": [
+     "Zitronenpresse"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0070",
+    "text": "Teigschaber",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0071",
+    "text": "Pinsel",
+    "aliases": [
+     "Backpinsel"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0072",
+    "text": "Spritzbeutel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0073",
+    "text": "Ausstechform",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0074",
+    "text": "Eisportionierer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0075",
+    "text": "Pizzaschneider",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0076",
+    "text": "Gemüsehobel",
+    "aliases": [
+     "Mandoline"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0077",
+    "text": "Nussknacker",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0078",
+    "text": "Apfelentkerner",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0079",
+    "text": "Eiswürfelform",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0080",
+    "text": "Kaffeemühle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0081",
+    "text": "French Press",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0082",
+    "text": "Espressokocher",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0083",
+    "text": "Milchaufschäumer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0084",
+    "text": "Fleischklopfer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0085",
+    "text": "Fleischwolf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0086",
+    "text": "Dampfgarer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0087",
+    "text": "Reiskocher",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0088",
+    "text": "Raclette",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0089",
+    "text": "Fondue",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0090",
+    "text": "Kochbuch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0091",
+    "text": "Untersetzer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-040-a0092",
+    "text": "Serviette",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "all-041",
+  "text": "Nenne ein Möbelstück",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-041-a0001",
+    "text": "Tisch",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-041-a0002",
+    "text": "Stuhl",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-041-a0003",
+    "text": "Bett",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-041-a0004",
+    "text": "Schrank",
+    "aliases": [
+     "Kleiderschrank"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-041-a0005",
+    "text": "Sofa",
+    "aliases": [
+     "Couch"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-041-a0006",
+    "text": "Sessel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-041-a0007",
+    "text": "Regal",
+    "aliases": [
+     "Bücherregal"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-041-a0008",
+    "text": "Kommode",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-041-a0009",
+    "text": "Hocker",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-041-a0010",
+    "text": "Bank",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-041-a0011",
+    "text": "Schreibtisch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-041-a0012",
+    "text": "Nachttisch",
+    "aliases": [
+     "Nachtkästchen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-041-a0013",
+    "text": "Couchtisch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-041-a0014",
+    "text": "Esstisch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-041-a0015",
+    "text": "Sideboard",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-041-a0016",
+    "text": "Vitrine",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-041-a0017",
+    "text": "Garderobe",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-041-a0018",
+    "text": "Schuhschrank",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-041-a0019",
+    "text": "Spiegel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-041-a0020",
+    "text": "Hochbett",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-041-a0021",
+    "text": "Etagenbett",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-041-a0022",
+    "text": "Wiege",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-041-a0023",
+    "text": "Kinderbett",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-041-a0024",
+    "text": "Schaukelstuhl",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-041-a0025",
+    "text": "Liegestuhl",
+    "aliases": [
+     "Liege"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-041-a0026",
+    "text": "Hängematte",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-041-a0027",
+    "text": "Barhocker",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-041-a0028",
+    "text": "Bürostuhl",
+    "aliases": [
+     "Drehstuhl"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-041-a0029",
+    "text": "Gamingstuhl",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-041-a0030",
+    "text": "TV-Board",
+    "aliases": [
+     "Lowboard",
+     "Fernsehschrank"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-041-a0031",
+    "text": "Badschrank",
+    "aliases": [
+     "Spiegelschrank"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0032",
+    "text": "Waschtisch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0033",
+    "text": "Küchenschrank",
+    "aliases": [
+     "Hängeschrank"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0034",
+    "text": "Kücheninsel",
+    "aliases": [
+     "Kochinsel"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0035",
+    "text": "Truhe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0036",
+    "text": "Sitzsack",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0037",
+    "text": "Schlafsofa",
+    "aliases": [
+     "Schlafcouch"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0038",
+    "text": "Ottomane",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0039",
+    "text": "Chaiselongue",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0040",
+    "text": "Récamiere",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0041",
+    "text": "Sekretär",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0042",
+    "text": "Anrichte",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0043",
+    "text": "Büfett",
+    "aliases": [
+     "Buffet"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0044",
+    "text": "Konsole",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0045",
+    "text": "Paravent",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0046",
+    "text": "Wandregal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0047",
+    "text": "Standregal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0048",
+    "text": "Eckbank",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0049",
+    "text": "Fußhocker",
+    "aliases": [
+     "Pouf"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0050",
+    "text": "Futon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0051",
+    "text": "Boxspringbett",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0052",
+    "text": "Wasserbett",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0053",
+    "text": "Himmelbett",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0054",
+    "text": "Klappbett",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0055",
+    "text": "Stehpult",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0056",
+    "text": "Rollcontainer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0057",
+    "text": "Aktenschrank",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0058",
+    "text": "Kleiderständer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0059",
+    "text": "Stummer Diener",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0060",
+    "text": "Hutablage",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0061",
+    "text": "Wickelkommode",
+    "aliases": [
+     "Wickeltisch"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0062",
+    "text": "Laufstall",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0063",
+    "text": "Hochstuhl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0064",
+    "text": "Gartenbank",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0065",
+    "text": "Strandkorb",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0066",
+    "text": "Sonnenliege",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0067",
+    "text": "Klappstuhl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0068",
+    "text": "Thron",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0069",
+    "text": "Bettkasten",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0070",
+    "text": "Vertiko",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0071",
+    "text": "Teewagen",
+    "aliases": [
+     "Servierwagen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-041-a0072",
+    "text": "Beistelltisch",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "all-042",
+  "text": "Nenne ein Kleidungsstück",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-042-a0001",
+    "text": "T-Shirt",
+    "aliases": [
+     "Shirt"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-042-a0002",
+    "text": "Hose",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-042-a0003",
+    "text": "Jeans",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-042-a0004",
+    "text": "Pullover",
+    "aliases": [
+     "Pulli"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-042-a0005",
+    "text": "Jacke",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-042-a0006",
+    "text": "Hemd",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-042-a0007",
+    "text": "Bluse",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-042-a0008",
+    "text": "Rock",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-042-a0009",
+    "text": "Kleid",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-042-a0010",
+    "text": "Socken",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-042-a0011",
+    "text": "Unterhose",
+    "aliases": [
+     "Boxershorts",
+     "Slip"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-042-a0012",
+    "text": "BH",
+    "aliases": [
+     "Büstenhalter"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-042-a0013",
+    "text": "Mantel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-042-a0014",
+    "text": "Hoodie",
+    "aliases": [
+     "Kapuzenpullover"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-042-a0015",
+    "text": "Weste",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-042-a0016",
+    "text": "Sakko",
+    "aliases": [
+     "Jackett"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-042-a0017",
+    "text": "Anzug",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-042-a0018",
+    "text": "Krawatte",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-042-a0019",
+    "text": "Schal",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-042-a0020",
+    "text": "Mütze",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-042-a0021",
+    "text": "Handschuhe",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-042-a0022",
+    "text": "Shorts",
+    "aliases": [
+     "Kurze Hose"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-042-a0023",
+    "text": "Jogginghose",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-042-a0024",
+    "text": "Leggings",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-042-a0025",
+    "text": "Strumpfhose",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-042-a0026",
+    "text": "Pyjama",
+    "aliases": [
+     "Schlafanzug"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-042-a0027",
+    "text": "Bademantel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-042-a0028",
+    "text": "Badehose",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-042-a0029",
+    "text": "Bikini",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-042-a0030",
+    "text": "Badeanzug",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-042-a0031",
+    "text": "Top",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0032",
+    "text": "Tanktop",
+    "aliases": [
+     "Unterhemd"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0033",
+    "text": "Polohemd",
+    "aliases": [
+     "Poloshirt"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0034",
+    "text": "Strickjacke",
+    "aliases": [
+     "Cardigan"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0035",
+    "text": "Daunenjacke",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0036",
+    "text": "Regenjacke",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0037",
+    "text": "Lederhose",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0038",
+    "text": "Dirndl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0039",
+    "text": "Overall",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0040",
+    "text": "Latzhose",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0041",
+    "text": "Trainingsanzug",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0042",
+    "text": "Sweatshirt",
+    "aliases": [
+     "Sweater"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0043",
+    "text": "Rollkragenpullover",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0044",
+    "text": "Blazer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0045",
+    "text": "Smoking",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0046",
+    "text": "Schürze",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0047",
+    "text": "Kappe",
+    "aliases": [
+     "Cap",
+     "Basecap"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0048",
+    "text": "Hut",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0049",
+    "text": "Gürtel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0050",
+    "text": "Fliege",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0051",
+    "text": "Poncho",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0052",
+    "text": "Parka",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0053",
+    "text": "Trenchcoat",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0054",
+    "text": "Bomberjacke",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0055",
+    "text": "Lederjacke",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0056",
+    "text": "Jeansjacke",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0057",
+    "text": "Windbreaker",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0058",
+    "text": "Fleecejacke",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0059",
+    "text": "Kimono",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0060",
+    "text": "Sari",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0061",
+    "text": "Kilt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0062",
+    "text": "Tunika",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0063",
+    "text": "Body",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0064",
+    "text": "Korsett",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0065",
+    "text": "Negligé",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0066",
+    "text": "Stringtanga",
+    "aliases": [
+     "String",
+     "Tanga"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0067",
+    "text": "Strapse",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0068",
+    "text": "Halstuch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0069",
+    "text": "Stirnband",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0070",
+    "text": "Sturmhaube",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0071",
+    "text": "Beanie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0072",
+    "text": "Baskenmütze",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0073",
+    "text": "Zylinder",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0074",
+    "text": "Kniestrümpfe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0075",
+    "text": "Overknees",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0076",
+    "text": "Hosenträger",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0077",
+    "text": "Chino",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0078",
+    "text": "Cargohose",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0079",
+    "text": "Caprihose",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0080",
+    "text": "Minirock",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0081",
+    "text": "Bleistiftrock",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0082",
+    "text": "Abendkleid",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0083",
+    "text": "Hochzeitskleid",
+    "aliases": [
+     "Brautkleid"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0084",
+    "text": "Trikot",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0085",
+    "text": "Neoprenanzug",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0086",
+    "text": "Skianzug",
+    "aliases": [
+     "Skihose",
+     "Skijacke"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0087",
+    "text": "Gilet",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0088",
+    "text": "Bolero",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0089",
+    "text": "Cape",
+    "aliases": [
+     "Umhang"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0090",
+    "text": "Jumpsuit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-042-a0091",
+    "text": "Crop Top",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "all-043",
+  "text": "Nenne eine Art von Schuh",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-043-a0001",
+    "text": "Sneaker",
+    "aliases": [
+     "Turnschuh"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-043-a0002",
+    "text": "Stiefel",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-043-a0003",
+    "text": "Sandale",
+    "aliases": [
+     "Sandalen"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-043-a0004",
+    "text": "Hausschuh",
+    "aliases": [
+     "Hausschuhe",
+     "Pantoffel",
+     "Schlappen"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-043-a0005",
+    "text": "High Heels",
+    "aliases": [
+     "Stöckelschuh",
+     "Pumps"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-043-a0006",
+    "text": "Flip-Flops",
+    "aliases": [
+     "Badelatschen",
+     "Latschen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-043-a0007",
+    "text": "Gummistiefel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-043-a0008",
+    "text": "Wanderschuh",
+    "aliases": [
+     "Wanderschuhe"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-043-a0009",
+    "text": "Laufschuh",
+    "aliases": [
+     "Laufschuhe",
+     "Joggingschuh"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-043-a0010",
+    "text": "Fußballschuh",
+    "aliases": [
+     "Stollenschuh"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-043-a0011",
+    "text": "Ballerina",
+    "aliases": [
+     "Ballerinas"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-043-a0012",
+    "text": "Chelsea Boots",
+    "aliases": [
+     "Chelsea Boot"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-043-a0013",
+    "text": "Mokassin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-043-a0014",
+    "text": "Loafer",
+    "aliases": [
+     "Slipper"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-043-a0015",
+    "text": "Halbschuh",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-043-a0016",
+    "text": "Lederschuh",
+    "aliases": [
+     "Business-Schuh",
+     "Anzugschuh"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-043-a0017",
+    "text": "Oxford",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-043-a0018",
+    "text": "Budapester",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-043-a0019",
+    "text": "Derby",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-043-a0020",
+    "text": "Clogs",
+    "aliases": [
+     "Clog",
+     "Crocs"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-043-a0021",
+    "text": "Birkenstock",
+    "aliases": [
+     "Birkenstocks"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-043-a0022",
+    "text": "Espadrilles",
+    "aliases": [
+     "Espadrille"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-043-a0023",
+    "text": "Plateauschuh",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-043-a0024",
+    "text": "Keilabsatz",
+    "aliases": [
+     "Wedges"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-043-a0025",
+    "text": "Stiletto",
+    "aliases": [
+     "Stilettos"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-043-a0026",
+    "text": "Overknee-Stiefel",
+    "aliases": [
+     "Overknees"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-043-a0027",
+    "text": "Stiefelette",
+    "aliases": [
+     "Ankle Boots"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-043-a0028",
+    "text": "Moonboots",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-043-a0029",
+    "text": "Skischuh",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-043-a0030",
+    "text": "Snowboardboots",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-043-a0031",
+    "text": "Kletterschuh",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0032",
+    "text": "Tanzschuh",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0033",
+    "text": "Ballettschuh",
+    "aliases": [
+     "Spitzenschuh"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0034",
+    "text": "Steppschuh",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0035",
+    "text": "Bowlingschuh",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0036",
+    "text": "Golfschuh",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0037",
+    "text": "Radschuh",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0038",
+    "text": "Hallenschuh",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0039",
+    "text": "Spikes",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0040",
+    "text": "Schlittschuh",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0041",
+    "text": "Inliner",
+    "aliases": [
+     "Rollschuh"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0042",
+    "text": "Sicherheitsschuh",
+    "aliases": [
+     "Arbeitsschuh"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0043",
+    "text": "Bergstiefel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0044",
+    "text": "Cowboystiefel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0045",
+    "text": "Springerstiefel",
+    "aliases": [
+     "Doc Martens"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0046",
+    "text": "Bootsschuh",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0047",
+    "text": "Pantolette",
+    "aliases": [
+     "Pantoletten",
+     "Mules"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0048",
+    "text": "Zehentrenner",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0049",
+    "text": "Barfußschuh",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0050",
+    "text": "Holzschuh",
+    "aliases": [
+     "Klompen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0051",
+    "text": "Haferlschuh",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0052",
+    "text": "Trekkingsandale",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0053",
+    "text": "Slip-on",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0054",
+    "text": "Mary Jane",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0055",
+    "text": "Peeptoe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0056",
+    "text": "Slingback",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0057",
+    "text": "Kitten Heels",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0058",
+    "text": "Brogues",
+    "aliases": [
+     "Brogue"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0059",
+    "text": "Monk",
+    "aliases": [
+     "Monk Strap"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0060",
+    "text": "Desert Boots",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0061",
+    "text": "Worker Boots",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0062",
+    "text": "Babyschuh",
+    "aliases": [
+     "Krabbelschuh"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0063",
+    "text": "Lauflernschuh",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0064",
+    "text": "Gamasche",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0065",
+    "text": "Galosche",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0066",
+    "text": "Opanke",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0067",
+    "text": "Geta",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-043-a0068",
+    "text": "Zori",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "all-044",
+  "text": "Nenne einen Raum in einer Wohnung oder einem Haus",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-044-a0001",
+    "text": "Küche",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-044-a0002",
+    "text": "Bad",
+    "aliases": [
+     "Badezimmer"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-044-a0003",
+    "text": "Schlafzimmer",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-044-a0004",
+    "text": "Wohnzimmer",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-044-a0005",
+    "text": "Kinderzimmer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-044-a0006",
+    "text": "Flur",
+    "aliases": [
+     "Diele",
+     "Gang"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-044-a0007",
+    "text": "Keller",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-044-a0008",
+    "text": "Dachboden",
+    "aliases": [
+     "Speicher"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-044-a0009",
+    "text": "Gästezimmer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-044-a0010",
+    "text": "Arbeitszimmer",
+    "aliases": [
+     "Büro"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-044-a0011",
+    "text": "Esszimmer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-044-a0012",
+    "text": "Toilette",
+    "aliases": [
+     "WC",
+     "Gäste-WC",
+     "Klo"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-044-a0013",
+    "text": "Abstellkammer",
+    "aliases": [
+     "Abstellraum"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-044-a0014",
+    "text": "Garage",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-044-a0015",
+    "text": "Waschküche",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-044-a0016",
+    "text": "Balkon",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-044-a0017",
+    "text": "Terrasse",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-044-a0018",
+    "text": "Wintergarten",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-044-a0019",
+    "text": "Ankleidezimmer",
+    "aliases": [
+     "Ankleide"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-044-a0020",
+    "text": "Speisekammer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-044-a0021",
+    "text": "Hobbyraum",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-044-a0022",
+    "text": "Partykeller",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-044-a0023",
+    "text": "Treppenhaus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-044-a0024",
+    "text": "Hauswirtschaftsraum",
+    "aliases": [
+     "HWR"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-044-a0025",
+    "text": "Heizungskeller",
+    "aliases": [
+     "Heizungsraum"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-044-a0026",
+    "text": "Loggia",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-044-a0027",
+    "text": "Sauna",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-044-a0028",
+    "text": "Fitnessraum",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-044-a0029",
+    "text": "Kino",
+    "aliases": [
+     "Heimkino"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-044-a0030",
+    "text": "Bibliothek",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-044-a0031",
+    "text": "Salon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-044-a0032",
+    "text": "Vorratsraum",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-044-a0033",
+    "text": "Windfang",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-044-a0034",
+    "text": "Galerie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-044-a0035",
+    "text": "Empore",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-044-a0036",
+    "text": "Dachterrasse",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-044-a0037",
+    "text": "Atelier",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-044-a0038",
+    "text": "Musikzimmer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-044-a0039",
+    "text": "Spielzimmer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-044-a0040",
+    "text": "Nähzimmer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-044-a0041",
+    "text": "Bügelzimmer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-044-a0042",
+    "text": "Wellnessbereich",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-044-a0043",
+    "text": "Weinkeller",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-044-a0044",
+    "text": "Schwimmbad",
+    "aliases": [
+     "Pool"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-044-a0045",
+    "text": "Lagerraum",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-044-a0046",
+    "text": "Studio",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-044-a0047",
+    "text": "Gartenhaus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-044-a0048",
+    "text": "Kammer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-044-a0049",
+    "text": "Stube",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-044-a0050",
+    "text": "Mansarde",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-044-a0051",
+    "text": "Souterrain",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-044-a0052",
+    "text": "Werkstatt",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "all-045",
+  "text": "Nenne einen gesetzlichen oder bekannten Feiertag in Deutschland",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-045-a0001",
+    "text": "Weihnachten",
+    "aliases": [
+     "Heiligabend",
+     "1. Weihnachtsfeiertag"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-045-a0002",
+    "text": "Ostern",
+    "aliases": [
+     "Ostersonntag",
+     "Ostermontag"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-045-a0003",
+    "text": "Silvester",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-045-a0004",
+    "text": "Neujahr",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-045-a0005",
+    "text": "Tag der Deutschen Einheit",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-045-a0006",
+    "text": "Karfreitag",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-045-a0007",
+    "text": "Pfingsten",
+    "aliases": [
+     "Pfingstmontag"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-045-a0008",
+    "text": "Christi Himmelfahrt",
+    "aliases": [
+     "Himmelfahrt",
+     "Vatertag"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-045-a0009",
+    "text": "Tag der Arbeit",
+    "aliases": [
+     "1. Mai",
+     "Maifeiertag"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-045-a0010",
+    "text": "Fronleichnam",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-045-a0011",
+    "text": "Allerheiligen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-045-a0012",
+    "text": "Heilige Drei Könige",
+    "aliases": [
+     "Dreikönig",
+     "Epiphanias"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-045-a0013",
+    "text": "Reformationstag",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-045-a0014",
+    "text": "Mariä Himmelfahrt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-045-a0015",
+    "text": "Buß- und Bettag",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-045-a0016",
+    "text": "Zweiter Weihnachtsfeiertag",
+    "aliases": [
+     "Stephanstag"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-045-a0017",
+    "text": "Muttertag",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-045-a0018",
+    "text": "Valentinstag",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-045-a0019",
+    "text": "Halloween",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-045-a0020",
+    "text": "Nikolaus",
+    "aliases": [
+     "Nikolaustag"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-045-a0021",
+    "text": "Rosenmontag",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-045-a0022",
+    "text": "Aschermittwoch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-045-a0023",
+    "text": "Weiberfastnacht",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-045-a0024",
+    "text": "Faschingsdienstag",
+    "aliases": [
+     "Fastnacht"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-045-a0025",
+    "text": "Gründonnerstag",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-045-a0026",
+    "text": "Karsamstag",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-045-a0027",
+    "text": "Weltfrauentag",
+    "aliases": [
+     "Frauentag",
+     "Internationaler Frauentag"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-045-a0028",
+    "text": "Weltkindertag",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-045-a0029",
+    "text": "Volkstrauertag",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-045-a0030",
+    "text": "Totensonntag",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-045-a0031",
+    "text": "Martinstag",
+    "aliases": [
+     "St. Martin"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-045-a0032",
+    "text": "Advent",
+    "aliases": [
+     "Erster Advent"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-045-a0033",
+    "text": "Erntedank",
+    "aliases": [
+     "Erntedankfest"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-045-a0034",
+    "text": "Allerseelen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-045-a0035",
+    "text": "Mariä Lichtmess",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-045-a0036",
+    "text": "Johannistag",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-045-a0037",
+    "text": "Walpurgisnacht",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-045-a0038",
+    "text": "Tag der Befreiung",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-045-a0039",
+    "text": "Pfingstsonntag",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-045-a0040",
+    "text": "Tag des Grundgesetzes",
+    "aliases": [
+     "Verfassungstag"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-045-a0041",
+    "text": "Augsburger Friedensfest",
+    "aliases": [
+     "Friedensfest"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-045-a0042",
+    "text": "Barbaratag",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-045-a0043",
+    "text": "Gedenktag 9. November",
+    "aliases": [
+     "9. November"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-045-a0044",
+    "text": "Mariä Empfängnis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-045-a0045",
+    "text": "Sankt Patrick",
+    "aliases": [
+     "St. Patrick’s Day"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "all-046",
+  "text": "Nenne etwas, das in einen Erste-Hilfe-Kasten gehört",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-046-a0001",
+    "text": "Pflaster",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-046-a0002",
+    "text": "Verband",
+    "aliases": [
+     "Mullbinde",
+     "Binde"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-046-a0003",
+    "text": "Schere",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-046-a0004",
+    "text": "Verbandpäckchen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-046-a0005",
+    "text": "Kompresse",
+    "aliases": [
+     "Wundkompresse"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-046-a0006",
+    "text": "Dreiecktuch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-046-a0007",
+    "text": "Rettungsdecke",
+    "aliases": [
+     "Rettungsfolie",
+     "Goldfolie"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-046-a0008",
+    "text": "Einmalhandschuhe",
+    "aliases": [
+     "Handschuhe"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-046-a0009",
+    "text": "Fixierbinde",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-046-a0010",
+    "text": "Elastische Binde",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-046-a0011",
+    "text": "Heftpflaster",
+    "aliases": [
+     "Rollenpflaster"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-046-a0012",
+    "text": "Desinfektionsmittel",
+    "aliases": [
+     "Desinfektionsspray"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-046-a0013",
+    "text": "Pinzette",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-046-a0014",
+    "text": "Sicherheitsnadel",
+    "aliases": [
+     "Sicherheitsnadeln"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-046-a0015",
+    "text": "Kühlpack",
+    "aliases": [
+     "Kühlkompresse"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-046-a0016",
+    "text": "Verbandtuch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-046-a0017",
+    "text": "Wundpflaster",
+    "aliases": [
+     "Pflasterstreifen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-046-a0018",
+    "text": "Mundschutz",
+    "aliases": [
+     "Maske"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-046-a0019",
+    "text": "Beatmungstuch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-046-a0020",
+    "text": "Erste-Hilfe-Broschüre",
+    "aliases": [
+     "Anleitung"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-046-a0021",
+    "text": "Fingerkuppenverband",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-046-a0022",
+    "text": "Brandsalbe",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-046-a0023",
+    "text": "Zeckenzange",
+    "aliases": [
+     "Zeckenkarte"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-046-a0024",
+    "text": "Fieberthermometer",
+    "aliases": [
+     "Thermometer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-046-a0025",
+    "text": "Schmerztabletten",
+    "aliases": [
+     "Ibuprofen",
+     "Paracetamol"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-046-a0026",
+    "text": "Vliesstofftuch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-046-a0027",
+    "text": "Augenklappe",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-046-a0028",
+    "text": "Blasenpflaster",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-046-a0029",
+    "text": "Klammerpflaster",
+    "aliases": [
+     "Wundnahtstreifen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-046-a0030",
+    "text": "Tape",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-046-a0031",
+    "text": "Taschenlampe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-046-a0032",
+    "text": "Warnweste",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-046-a0033",
+    "text": "Notfallnummern",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-046-a0034",
+    "text": "Salbe",
+    "aliases": [
+     "Wundsalbe"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-046-a0035",
+    "text": "Notizblock",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "all-047",
+  "text": "Nenne ein Verkehrszeichen",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-047-a0001",
+    "text": "Stoppschild",
+    "aliases": [
+     "Stop"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-047-a0002",
+    "text": "Vorfahrt gewähren",
+    "aliases": [
+     "Vorfahrt achten"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-047-a0003",
+    "text": "Einbahnstraße",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-047-a0004",
+    "text": "Vorfahrtsstraße",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-047-a0005",
+    "text": "Verbot der Einfahrt",
+    "aliases": [
+     "Einfahrt verboten"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-047-a0006",
+    "text": "Halteverbot",
+    "aliases": [
+     "Absolutes Halteverbot"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-047-a0007",
+    "text": "Eingeschränktes Halteverbot",
+    "aliases": [
+     "Parkverbot"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-047-a0008",
+    "text": "Geschwindigkeitsbegrenzung",
+    "aliases": [
+     "Tempolimit",
+     "Tempo 30",
+     "Tempo 50"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-047-a0009",
+    "text": "Zebrastreifen",
+    "aliases": [
+     "Fußgängerüberweg"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-047-a0010",
+    "text": "Überholverbot",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-047-a0011",
+    "text": "Parkplatz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-047-a0012",
+    "text": "Sackgasse",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-047-a0013",
+    "text": "Baustelle",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-047-a0014",
+    "text": "Achtung Kinder",
+    "aliases": [
+     "Kinder"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-047-a0015",
+    "text": "Wildwechsel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-047-a0016",
+    "text": "Gefahrstelle",
+    "aliases": [
+     "Achtung"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-047-a0017",
+    "text": "Kreisverkehr",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-047-a0018",
+    "text": "Fahrradweg",
+    "aliases": [
+     "Radweg"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-047-a0019",
+    "text": "Gehweg",
+    "aliases": [
+     "Fußweg"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-047-a0020",
+    "text": "Spielstraße",
+    "aliases": [
+     "Verkehrsberuhigter Bereich"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-047-a0021",
+    "text": "Autobahn",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-047-a0022",
+    "text": "Ende der Autobahn",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-047-a0023",
+    "text": "Kraftfahrstraße",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-047-a0024",
+    "text": "Ortsschild",
+    "aliases": [
+     "Ortstafel"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-047-a0025",
+    "text": "Bahnübergang",
+    "aliases": [
+     "Andreaskreuz"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-047-a0026",
+    "text": "Ampel",
+    "aliases": [
+     "Lichtzeichenanlage"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-047-a0027",
+    "text": "Umleitung",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-047-a0028",
+    "text": "Vorgeschriebene Fahrtrichtung",
+    "aliases": [
+     "Rechts abbiegen",
+     "Links abbiegen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-047-a0029",
+    "text": "Durchfahrt verboten",
+    "aliases": [
+     "Verbot für Fahrzeuge aller Art"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-047-a0030",
+    "text": "Schleudergefahr",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-047-a0031",
+    "text": "Steigung",
+    "aliases": [
+     "Gefälle"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0032",
+    "text": "Kurve",
+    "aliases": [
+     "Doppelkurve"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0033",
+    "text": "Fahrbahnverengung",
+    "aliases": [
+     "Verengte Fahrbahn"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0034",
+    "text": "Bushaltestelle",
+    "aliases": [
+     "Haltestelle"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0035",
+    "text": "Tempo-30-Zone",
+    "aliases": [
+     "30-Zone"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0036",
+    "text": "Fahrradstraße",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0037",
+    "text": "Anlieger frei",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0038",
+    "text": "Umweltzone",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0039",
+    "text": "Tunnel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0040",
+    "text": "Seitenwind",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0041",
+    "text": "Steinschlag",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0042",
+    "text": "Viehtrieb",
+    "aliases": [
+     "Tiere"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0043",
+    "text": "Unebene Fahrbahn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0044",
+    "text": "Splitt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0045",
+    "text": "Glätte",
+    "aliases": [
+     "Schnee- oder Eisglätte"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0046",
+    "text": "Gegenverkehr",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0047",
+    "text": "Stau",
+    "aliases": [
+     "Staugefahr"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0048",
+    "text": "Flugbetrieb",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0049",
+    "text": "Ufer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0050",
+    "text": "Bewegliche Brücke",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0051",
+    "text": "Verbot für Kraftfahrzeuge",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0052",
+    "text": "Verbot für Lkw",
+    "aliases": [
+     "Lkw-Verbot"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0053",
+    "text": "Verbot für Radfahrer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0054",
+    "text": "Verbot für Fußgänger",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0055",
+    "text": "Höhenbegrenzung",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0056",
+    "text": "Gewichtsbegrenzung",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0057",
+    "text": "Breitenbegrenzung",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0058",
+    "text": "Mindestgeschwindigkeit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0059",
+    "text": "Ende aller Streckenverbote",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0060",
+    "text": "Richtgeschwindigkeit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0061",
+    "text": "Wegweiser",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0062",
+    "text": "Pannenhilfe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0063",
+    "text": "Raststätte",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0064",
+    "text": "Notrufsäule",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0065",
+    "text": "Sonderweg Reiter",
+    "aliases": [
+     "Reitweg"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0066",
+    "text": "Gemeinsamer Geh- und Radweg",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0067",
+    "text": "Fußgängerzone",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0068",
+    "text": "Taxistand",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0069",
+    "text": "Behindertenparkplatz",
+    "aliases": [
+     "Rollstuhlfahrer"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0070",
+    "text": "Elektroauto",
+    "aliases": [
+     "Ladestation"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-047-a0071",
+    "text": "Park and Ride",
+    "aliases": [
+     "P+R"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "all-048",
+  "text": "Nenne ein Teil eines Autos",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-048-a0001",
+    "text": "Reifen",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-048-a0002",
+    "text": "Lenkrad",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-048-a0003",
+    "text": "Motor",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-048-a0004",
+    "text": "Bremse",
+    "aliases": [
+     "Bremsen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-048-a0005",
+    "text": "Kupplung",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-048-a0006",
+    "text": "Gaspedal",
+    "aliases": [
+     "Gas"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-048-a0007",
+    "text": "Schaltknüppel",
+    "aliases": [
+     "Gangschaltung",
+     "Schaltung"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-048-a0008",
+    "text": "Handbremse",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-048-a0009",
+    "text": "Sitz",
+    "aliases": [
+     "Autositz"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-048-a0010",
+    "text": "Sicherheitsgurt",
+    "aliases": [
+     "Gurt"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-048-a0011",
+    "text": "Airbag",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-048-a0012",
+    "text": "Rückspiegel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-048-a0013",
+    "text": "Seitenspiegel",
+    "aliases": [
+     "Außenspiegel"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-048-a0014",
+    "text": "Scheibenwischer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-048-a0015",
+    "text": "Windschutzscheibe",
+    "aliases": [
+     "Frontscheibe"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-048-a0016",
+    "text": "Motorhaube",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-048-a0017",
+    "text": "Kofferraum",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-048-a0018",
+    "text": "Tür",
+    "aliases": [
+     "Autotür"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-048-a0019",
+    "text": "Scheinwerfer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-048-a0020",
+    "text": "Blinker",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-048-a0021",
+    "text": "Rücklicht",
+    "aliases": [
+     "Bremslicht"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-048-a0022",
+    "text": "Hupe",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-048-a0023",
+    "text": "Auspuff",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-048-a0024",
+    "text": "Tank",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-048-a0025",
+    "text": "Batterie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-048-a0026",
+    "text": "Lichtmaschine",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-048-a0027",
+    "text": "Getriebe",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-048-a0028",
+    "text": "Kühler",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-048-a0029",
+    "text": "Felge",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-048-a0030",
+    "text": "Stoßstange",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-048-a0031",
+    "text": "Kotflügel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0032",
+    "text": "Nummernschild",
+    "aliases": [
+     "Kennzeichen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0033",
+    "text": "Radio",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0034",
+    "text": "Navi",
+    "aliases": [
+     "Navigationsgerät"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0035",
+    "text": "Tacho",
+    "aliases": [
+     "Tachometer"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0036",
+    "text": "Handschuhfach",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0037",
+    "text": "Zündkerze",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0038",
+    "text": "Zündschloss",
+    "aliases": [
+     "Zündschlüssel"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0039",
+    "text": "Achse",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0040",
+    "text": "Stoßdämpfer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0041",
+    "text": "Antenne",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0042",
+    "text": "Schiebedach",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0043",
+    "text": "Dachträger",
+    "aliases": [
+     "Dachbox"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0044",
+    "text": "Anhängerkupplung",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0045",
+    "text": "Ersatzrad",
+    "aliases": [
+     "Reserverad"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0046",
+    "text": "Wagenheber",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0047",
+    "text": "Warndreieck",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0048",
+    "text": "Verbandskasten",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0049",
+    "text": "Klimaanlage",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0050",
+    "text": "Sitzheizung",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0051",
+    "text": "Tempomat",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0052",
+    "text": "Katalysator",
+    "aliases": [
+     "Kat"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0053",
+    "text": "Ölwanne",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0054",
+    "text": "Zylinderkopf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0055",
+    "text": "Kolben",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0056",
+    "text": "Kurbelwelle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0057",
+    "text": "Nockenwelle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0058",
+    "text": "Zahnriemen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0059",
+    "text": "Keilriemen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0060",
+    "text": "Turbolader",
+    "aliases": [
+     "Turbo"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0061",
+    "text": "Partikelfilter",
+    "aliases": [
+     "Rußpartikelfilter"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0062",
+    "text": "Luftfilter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0063",
+    "text": "Ölfilter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0064",
+    "text": "Kraftstofffilter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0065",
+    "text": "Einspritzdüse",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0066",
+    "text": "Anlasser",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0067",
+    "text": "Lenkung",
+    "aliases": [
+     "Servolenkung"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0068",
+    "text": "Querlenker",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0069",
+    "text": "Bremsscheibe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0070",
+    "text": "Bremsbelag",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0071",
+    "text": "Bremssattel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0072",
+    "text": "ABS",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0073",
+    "text": "ESP",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0074",
+    "text": "Nebelscheinwerfer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0075",
+    "text": "Rückfahrkamera",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0076",
+    "text": "Einparkhilfe",
+    "aliases": [
+     "Parksensor"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0077",
+    "text": "Spoiler",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0078",
+    "text": "Heckklappe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0079",
+    "text": "Kühlergrill",
+    "aliases": [
+     "Grill"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0080",
+    "text": "Schweller",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0081",
+    "text": "Radkasten",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0082",
+    "text": "Fensterheber",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0083",
+    "text": "Sonnenblende",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0084",
+    "text": "Kopfstütze",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0085",
+    "text": "Armaturenbrett",
+    "aliases": [
+     "Cockpit"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0086",
+    "text": "Mittelkonsole",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0087",
+    "text": "Getränkehalter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0088",
+    "text": "Zigarettenanzünder",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0089",
+    "text": "Differenzial",
+    "aliases": [
+     "Differential"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0090",
+    "text": "Kardanwelle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0091",
+    "text": "Gelenkwelle",
+    "aliases": [
+     "Antriebswelle"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0092",
+    "text": "Wasserpumpe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0093",
+    "text": "Thermostat",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0094",
+    "text": "Ladeluftkühler",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0095",
+    "text": "AGR-Ventil",
+    "aliases": [
+     "Abgasrückführung"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0096",
+    "text": "Lambdasonde",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0097",
+    "text": "Steuergerät",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0098",
+    "text": "Sicherung",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0099",
+    "text": "Spurstange",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0100",
+    "text": "Radlager",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0101",
+    "text": "Federbein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0102",
+    "text": "Stabilisator",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0103",
+    "text": "Domlager",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0104",
+    "text": "Hauptbremszylinder",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0105",
+    "text": "Bremskraftverstärker",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0106",
+    "text": "Schwungrad",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0107",
+    "text": "Ansaugkrümmer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0108",
+    "text": "Auspuffkrümmer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0109",
+    "text": "Endtopf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0110",
+    "text": "Mittelschalldämpfer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0111",
+    "text": "AdBlue-Tank",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-048-a0112",
+    "text": "Glühkerze",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "all-049",
+  "text": "Nenne ein Teil eines Fahrrads",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-049-a0001",
+    "text": "Lenker",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-049-a0002",
+    "text": "Sattel",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-049-a0003",
+    "text": "Pedal",
+    "aliases": [
+     "Pedale"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-049-a0004",
+    "text": "Kette",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-049-a0005",
+    "text": "Reifen",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-049-a0006",
+    "text": "Rahmen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-049-a0007",
+    "text": "Bremse",
+    "aliases": [
+     "Bremsen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-049-a0008",
+    "text": "Klingel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-049-a0009",
+    "text": "Licht",
+    "aliases": [
+     "Lampe",
+     "Scheinwerfer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-049-a0010",
+    "text": "Rücklicht",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-049-a0011",
+    "text": "Gangschaltung",
+    "aliases": [
+     "Schaltung"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-049-a0012",
+    "text": "Felge",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-049-a0013",
+    "text": "Speiche",
+    "aliases": [
+     "Speichen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-049-a0014",
+    "text": "Schlauch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-049-a0015",
+    "text": "Ventil",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-049-a0016",
+    "text": "Gepäckträger",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-049-a0017",
+    "text": "Schutzblech",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-049-a0018",
+    "text": "Ständer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-049-a0019",
+    "text": "Korb",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-049-a0020",
+    "text": "Reflektor",
+    "aliases": [
+     "Katzenauge",
+     "Rückstrahler"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-049-a0021",
+    "text": "Dynamo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-049-a0022",
+    "text": "Kettenblatt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-049-a0023",
+    "text": "Ritzel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-049-a0024",
+    "text": "Zahnkranz",
+    "aliases": [
+     "Kassette"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-049-a0025",
+    "text": "Tretlager",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-049-a0026",
+    "text": "Kurbel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-049-a0027",
+    "text": "Nabe",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-049-a0028",
+    "text": "Gabel",
+    "aliases": [
+     "Federgabel"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-049-a0029",
+    "text": "Sattelstütze",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-049-a0030",
+    "text": "Vorbau",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-049-a0031",
+    "text": "Griffe",
+    "aliases": [
+     "Griff"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0032",
+    "text": "Bremshebel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0033",
+    "text": "Schaltwerk",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0034",
+    "text": "Umwerfer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0035",
+    "text": "Bremsscheibe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0036",
+    "text": "Bremsklotz",
+    "aliases": [
+     "Bremsbelag"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0037",
+    "text": "Kettenschutz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0038",
+    "text": "Rad",
+    "aliases": [
+     "Laufrad"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0039",
+    "text": "Akku",
+    "aliases": [
+     "E-Bike-Akku"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0040",
+    "text": "Motor",
+    "aliases": [
+     "E-Motor"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0041",
+    "text": "Display",
+    "aliases": [
+     "Tacho"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0042",
+    "text": "Trinkflaschenhalter",
+    "aliases": [
+     "Flaschenhalter"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0043",
+    "text": "Schloss",
+    "aliases": [
+     "Fahrradschloss"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0044",
+    "text": "Steuersatz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0045",
+    "text": "Hinterbau",
+    "aliases": [
+     "Dämpfer"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0046",
+    "text": "Rücktritt",
+    "aliases": [
+     "Rücktrittbremse"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0047",
+    "text": "Schnellspanner",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0048",
+    "text": "Steckachse",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0049",
+    "text": "Schaltzug",
+    "aliases": [
+     "Zug"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0050",
+    "text": "Bowdenzug",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0051",
+    "text": "Kettenstrebe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0052",
+    "text": "Sitzstrebe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0053",
+    "text": "Oberrohr",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0054",
+    "text": "Unterrohr",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0055",
+    "text": "Sitzrohr",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0056",
+    "text": "Steuerrohr",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0057",
+    "text": "Ausfallende",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0058",
+    "text": "Schaltauge",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0059",
+    "text": "Lenkerband",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0060",
+    "text": "Barends",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0061",
+    "text": "Klickpedale",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0062",
+    "text": "Speichenreflektor",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0063",
+    "text": "Pumpe",
+    "aliases": [
+     "Luftpumpe"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0064",
+    "text": "Kindersitz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0065",
+    "text": "Fahrradtasche",
+    "aliases": [
+     "Satteltasche"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0066",
+    "text": "Anhänger",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0067",
+    "text": "Kettenspanner",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-049-a0068",
+    "text": "Freilauf",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "all-050",
+  "text": "Nenne eine PC-Komponente oder ein Computerzubehör",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-050-a0001",
+    "text": "Maus",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-050-a0002",
+    "text": "Tastatur",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-050-a0003",
+    "text": "Monitor",
+    "aliases": [
+     "Bildschirm"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-050-a0004",
+    "text": "Grafikkarte",
+    "aliases": [
+     "GPU"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-050-a0005",
+    "text": "Prozessor",
+    "aliases": [
+     "CPU"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-050-a0006",
+    "text": "Arbeitsspeicher",
+    "aliases": [
+     "RAM"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-050-a0007",
+    "text": "Festplatte",
+    "aliases": [
+     "HDD"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-050-a0008",
+    "text": "SSD",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-050-a0009",
+    "text": "Mainboard",
+    "aliases": [
+     "Motherboard"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-050-a0010",
+    "text": "Netzteil",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-050-a0011",
+    "text": "Gehäuse",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-050-a0012",
+    "text": "Lüfter",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-050-a0013",
+    "text": "CPU-Kühler",
+    "aliases": [
+     "Kühler"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-050-a0014",
+    "text": "Wasserkühlung",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-050-a0015",
+    "text": "Soundkarte",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-050-a0016",
+    "text": "Netzwerkkarte",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-050-a0017",
+    "text": "WLAN-Karte",
+    "aliases": [
+     "WLAN-Stick"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-050-a0018",
+    "text": "Laufwerk",
+    "aliases": [
+     "DVD-Laufwerk",
+     "CD-Laufwerk"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-050-a0019",
+    "text": "Wärmeleitpaste",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-050-a0020",
+    "text": "Webcam",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-050-a0021",
+    "text": "Mikrofon",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-050-a0022",
+    "text": "Headset",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-050-a0023",
+    "text": "Lautsprecher",
+    "aliases": [
+     "Boxen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-050-a0024",
+    "text": "Mauspad",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-050-a0025",
+    "text": "Drucker",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-050-a0026",
+    "text": "Scanner",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-050-a0027",
+    "text": "USB-Stick",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-050-a0028",
+    "text": "Externe Festplatte",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-050-a0029",
+    "text": "Router",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-050-a0030",
+    "text": "Kabel",
+    "aliases": [
+     "HDMI-Kabel"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-050-a0031",
+    "text": "USB-Hub",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-050-a0032",
+    "text": "Docking-Station",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-050-a0033",
+    "text": "Controller",
+    "aliases": [
+     "Gamepad"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-050-a0034",
+    "text": "Joystick",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-050-a0035",
+    "text": "Grafiktablett",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-050-a0036",
+    "text": "Kartenleser",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-050-a0037",
+    "text": "BIOS",
+    "aliases": [
+     "UEFI"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-050-a0038",
+    "text": "Kühlkörper",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-050-a0039",
+    "text": "RGB-Beleuchtung",
+    "aliases": [
+     "RGB"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-050-a0040",
+    "text": "M.2",
+    "aliases": [
+     "NVMe"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-050-a0041",
+    "text": "Bluetooth-Adapter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-050-a0042",
+    "text": "KVM-Switch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-050-a0043",
+    "text": "USV",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-050-a0044",
+    "text": "Capture Card",
+    "aliases": [
+     "Capture-Karte"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-050-a0045",
+    "text": "Riser-Kabel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-050-a0046",
+    "text": "Lüftersteuerung",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-050-a0047",
+    "text": "Staubfilter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-050-a0048",
+    "text": "Handgelenkauflage",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-050-a0049",
+    "text": "Ergonomische Maus",
+    "aliases": [
+     "Vertikalmaus"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-050-a0050",
+    "text": "Trackball",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-050-a0051",
+    "text": "Touchpad",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-050-a0052",
+    "text": "Stylus",
+    "aliases": [
+     "Eingabestift"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-050-a0053",
+    "text": "Monitorarm",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-050-a0054",
+    "text": "Streamdeck",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-050-a0055",
+    "text": "Green Screen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-050-a0056",
+    "text": "Ringlicht",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-050-a0057",
+    "text": "VR-Brille",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "all-051",
+  "text": "Nenne etwas, das man zum Campen mitnimmt",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-051-a0001",
+    "text": "Zelt",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-051-a0002",
+    "text": "Schlafsack",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-051-a0003",
+    "text": "Isomatte",
+    "aliases": [
+     "Luftmatratze"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-051-a0004",
+    "text": "Taschenlampe",
+    "aliases": [
+     "Stirnlampe"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-051-a0005",
+    "text": "Campingkocher",
+    "aliases": [
+     "Gaskocher"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-051-a0006",
+    "text": "Campingstuhl",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-051-a0007",
+    "text": "Campingtisch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-051-a0008",
+    "text": "Kühlbox",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-051-a0009",
+    "text": "Grill",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-051-a0010",
+    "text": "Feuerzeug",
+    "aliases": [
+     "Streichhölzer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-051-a0011",
+    "text": "Taschenmesser",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-051-a0012",
+    "text": "Rucksack",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-051-a0013",
+    "text": "Wasserkanister",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-051-a0014",
+    "text": "Topf",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-051-a0015",
+    "text": "Geschirr",
+    "aliases": [
+     "Campinggeschirr"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-051-a0016",
+    "text": "Besteck",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-051-a0017",
+    "text": "Toilettenpapier",
+    "aliases": [
+     "Klopapier"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-051-a0018",
+    "text": "Mückenspray",
+    "aliases": [
+     "Insektenspray",
+     "Autan"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-051-a0019",
+    "text": "Sonnencreme",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-051-a0020",
+    "text": "Erste-Hilfe-Set",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-051-a0021",
+    "text": "Handtuch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-051-a0022",
+    "text": "Wechselkleidung",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-051-a0023",
+    "text": "Regenjacke",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-051-a0024",
+    "text": "Powerbank",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-051-a0025",
+    "text": "Kissen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-051-a0026",
+    "text": "Decke",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-051-a0027",
+    "text": "Hängematte",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-051-a0028",
+    "text": "Laterne",
+    "aliases": [
+     "Campinglampe"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-051-a0029",
+    "text": "Heringe",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-051-a0030",
+    "text": "Zeltplane",
+    "aliases": [
+     "Tarp"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-051-a0031",
+    "text": "Hammer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0032",
+    "text": "Seil",
+    "aliases": [
+     "Wäscheleine"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0033",
+    "text": "Müllbeutel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0034",
+    "text": "Bier",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0035",
+    "text": "Würstchen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0036",
+    "text": "Marshmallows",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0037",
+    "text": "Gitarre",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0038",
+    "text": "Kartenspiel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0039",
+    "text": "Bluetooth-Box",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0040",
+    "text": "Fernglas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0041",
+    "text": "Kompass",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0042",
+    "text": "Karte",
+    "aliases": [
+     "Landkarte"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0043",
+    "text": "Wasserfilter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0044",
+    "text": "Thermoskanne",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0045",
+    "text": "Panzertape",
+    "aliases": [
+     "Gaffa"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0046",
+    "text": "Kabelbinder",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0047",
+    "text": "Klappspaten",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0048",
+    "text": "Axt",
+    "aliases": [
+     "Beil"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0049",
+    "text": "Holz",
+    "aliases": [
+     "Feuerholz"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0050",
+    "text": "Anzünder",
+    "aliases": [
+     "Grillanzünder"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0051",
+    "text": "Pavillon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0052",
+    "text": "Moskitonetz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0053",
+    "text": "Waschtasche",
+    "aliases": [
+     "Kulturbeutel"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0054",
+    "text": "Zahnbürste",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0055",
+    "text": "Badeschlappen",
+    "aliases": [
+     "Flip-Flops"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0056",
+    "text": "Gaskartusche",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0057",
+    "text": "Kaffee",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0058",
+    "text": "Dosenravioli",
+    "aliases": [
+     "Dosenfutter",
+     "Konserven"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0059",
+    "text": "Wanderschuhe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0060",
+    "text": "Mütze",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0061",
+    "text": "Solarpanel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0062",
+    "text": "Campingdusche",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0063",
+    "text": "Campingtoilette",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0064",
+    "text": "Dosenöffner",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0065",
+    "text": "Spülschüssel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0066",
+    "text": "Biwaksack",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0067",
+    "text": "Trekkingstöcke",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0068",
+    "text": "Bärenspray",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0069",
+    "text": "Signalpfeife",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0070",
+    "text": "Notfalldecke",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0071",
+    "text": "Funkgerät",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0072",
+    "text": "Gaslaterne",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0073",
+    "text": "Spirituskocher",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-051-a0074",
+    "text": "Trangia",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "all-052",
+  "text": "Nenne etwas, das in einem Federmäppchen oder Schulranzen ist",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-052-a0001",
+    "text": "Stift",
+    "aliases": [
+     "Kugelschreiber",
+     "Kuli"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-052-a0002",
+    "text": "Bleistift",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-052-a0003",
+    "text": "Radiergummi",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-052-a0004",
+    "text": "Lineal",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-052-a0005",
+    "text": "Spitzer",
+    "aliases": [
+     "Anspitzer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-052-a0006",
+    "text": "Füller",
+    "aliases": [
+     "Füllfederhalter"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-052-a0007",
+    "text": "Buntstifte",
+    "aliases": [
+     "Buntstift"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-052-a0008",
+    "text": "Filzstifte",
+    "aliases": [
+     "Filzstift"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-052-a0009",
+    "text": "Textmarker",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-052-a0010",
+    "text": "Geodreieck",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-052-a0011",
+    "text": "Zirkel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-052-a0012",
+    "text": "Schere",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-052-a0013",
+    "text": "Kleber",
+    "aliases": [
+     "Klebestift",
+     "Uhu"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-052-a0014",
+    "text": "Tintenpatronen",
+    "aliases": [
+     "Patrone"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-052-a0015",
+    "text": "Tintenkiller",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-052-a0016",
+    "text": "Heft",
+    "aliases": [
+     "Hefte"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-052-a0017",
+    "text": "Block",
+    "aliases": [
+     "Collegeblock"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-052-a0018",
+    "text": "Buch",
+    "aliases": [
+     "Schulbuch"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-052-a0019",
+    "text": "Mappe",
+    "aliases": [
+     "Schnellhefter"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-052-a0020",
+    "text": "Hausaufgabenheft",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-052-a0021",
+    "text": "Taschenrechner",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-052-a0022",
+    "text": "Pausenbrot",
+    "aliases": [
+     "Brotdose"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-052-a0023",
+    "text": "Trinkflasche",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-052-a0024",
+    "text": "Wasserfarben",
+    "aliases": [
+     "Malkasten"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-052-a0025",
+    "text": "Pinsel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-052-a0026",
+    "text": "Tesafilm",
+    "aliases": [
+     "Klebeband"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-052-a0027",
+    "text": "Korrekturroller",
+    "aliases": [
+     "Tipp-Ex"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-052-a0028",
+    "text": "Druckbleistift",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-052-a0029",
+    "text": "Federmäppchen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-052-a0030",
+    "text": "Turnbeutel",
+    "aliases": [
+     "Sportsachen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-052-a0031",
+    "text": "Hausschuhe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-052-a0032",
+    "text": "Wachsmalstifte",
+    "aliases": [
+     "Wachsmaler"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-052-a0033",
+    "text": "Fineliner",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-052-a0034",
+    "text": "Kreide",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-052-a0035",
+    "text": "Notizblock",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-052-a0036",
+    "text": "Karteikarten",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-052-a0037",
+    "text": "Post-its",
+    "aliases": [
+     "Haftnotizen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-052-a0038",
+    "text": "Handy",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-052-a0039",
+    "text": "Kopfhörer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-052-a0040",
+    "text": "Schlüssel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-052-a0041",
+    "text": "Pausensnack",
+    "aliases": [
+     "Apfel"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-052-a0042",
+    "text": "Taschentücher",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-052-a0043",
+    "text": "Atlas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-052-a0044",
+    "text": "Wörterbuch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-052-a0045",
+    "text": "Ordner",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-052-a0046",
+    "text": "Klarsichthülle",
+    "aliases": [
+     "Klarsichtfolie"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-052-a0047",
+    "text": "Zeichenblock",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-052-a0048",
+    "text": "Stundenplan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-052-a0049",
+    "text": "Zettel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-052-a0050",
+    "text": "Lesezeichen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-052-a0051",
+    "text": "Winkelmesser",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-052-a0052",
+    "text": "Kugelschreibermine",
+    "aliases": [
+     "Mine"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-052-a0053",
+    "text": "Knete",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-052-a0054",
+    "text": "Laptop",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-052-a0055",
+    "text": "Tablet",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-052-a0056",
+    "text": "Schulranzen",
+    "aliases": [
+     "Ranzen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-052-a0057",
+    "text": "Kaugummi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-052-a0058",
+    "text": "Lippenpflege",
+    "aliases": [
+     "Labello"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "all-053",
+  "text": "Nenne ein Gerät im Fitnessstudio oder eine Fitness-Übung",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-053-a0001",
+    "text": "Laufband",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-053-a0002",
+    "text": "Hantel",
+    "aliases": [
+     "Kurzhantel",
+     "Langhantel"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-053-a0003",
+    "text": "Liegestütze",
+    "aliases": [
+     "Liegestütz"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-053-a0004",
+    "text": "Kniebeuge",
+    "aliases": [
+     "Squat",
+     "Squats"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-053-a0005",
+    "text": "Bankdrücken",
+    "aliases": [
+     "Hantelbank"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-053-a0006",
+    "text": "Kreuzheben",
+    "aliases": [
+     "Deadlift"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-053-a0007",
+    "text": "Klimmzug",
+    "aliases": [
+     "Klimmzüge",
+     "Klimmzugstange"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-053-a0008",
+    "text": "Crosstrainer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-053-a0009",
+    "text": "Ergometer",
+    "aliases": [
+     "Fahrradergometer",
+     "Spinning"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-053-a0010",
+    "text": "Rudergerät",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-053-a0011",
+    "text": "Beinpresse",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-053-a0012",
+    "text": "Latzug",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-053-a0013",
+    "text": "Kabelzug",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-053-a0014",
+    "text": "Butterfly",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-053-a0015",
+    "text": "Bizepscurl",
+    "aliases": [
+     "Curls"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-053-a0016",
+    "text": "Trizepsdrücken",
+    "aliases": [
+     "Dips"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-053-a0017",
+    "text": "Plank",
+    "aliases": [
+     "Unterarmstütz"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-053-a0018",
+    "text": "Sit-ups",
+    "aliases": [
+     "Crunches"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-053-a0019",
+    "text": "Ausfallschritt",
+    "aliases": [
+     "Lunges"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-053-a0020",
+    "text": "Burpees",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-053-a0021",
+    "text": "Kettlebell",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-053-a0022",
+    "text": "Medizinball",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-053-a0023",
+    "text": "Gymnastikball",
+    "aliases": [
+     "Pezziball"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-053-a0024",
+    "text": "Springseil",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-053-a0025",
+    "text": "Stepper",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-053-a0026",
+    "text": "Multipresse",
+    "aliases": [
+     "Smith Machine"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-053-a0027",
+    "text": "Rückenstrecker",
+    "aliases": [
+     "Hyperextension"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-053-a0028",
+    "text": "Beinstrecker",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-053-a0029",
+    "text": "Beinbeuger",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-053-a0030",
+    "text": "Schulterdrücken",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-053-a0031",
+    "text": "Rudern",
+    "aliases": [
+     "Rudern vorgebeugt"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0032",
+    "text": "Seitheben",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0033",
+    "text": "Wadenheben",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0034",
+    "text": "Hip Thrust",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0035",
+    "text": "Mountain Climber",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0036",
+    "text": "Jumping Jacks",
+    "aliases": [
+     "Hampelmann"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0037",
+    "text": "Box Jumps",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0038",
+    "text": "TRX",
+    "aliases": [
+     "Schlingentrainer"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0039",
+    "text": "Faszienrolle",
+    "aliases": [
+     "Blackroll"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0040",
+    "text": "Widerstandsband",
+    "aliases": [
+     "Fitnessband",
+     "Theraband"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0041",
+    "text": "Yogamatte",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0042",
+    "text": "Boxsack",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0043",
+    "text": "Sauna",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0044",
+    "text": "Battle Rope",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0045",
+    "text": "Sled",
+    "aliases": [
+     "Schlitten"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0046",
+    "text": "Air Bike",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0047",
+    "text": "Bulgarian Split Squat",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0048",
+    "text": "Good Morning",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0049",
+    "text": "Face Pull",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0050",
+    "text": "Russian Twist",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0051",
+    "text": "Bein heben",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0052",
+    "text": "Wall Sit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0053",
+    "text": "Thruster",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0054",
+    "text": "Clean",
+    "aliases": [
+     "Umsetzen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0055",
+    "text": "Snatch",
+    "aliases": [
+     "Reißen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0056",
+    "text": "Farmer’s Walk",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0057",
+    "text": "Abduktor",
+    "aliases": [
+     "Abduktorenmaschine"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0058",
+    "text": "Adduktor",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0059",
+    "text": "Bauchmaschine",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0060",
+    "text": "Pull-over",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0061",
+    "text": "Arnold Press",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0062",
+    "text": "Shrugs",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0063",
+    "text": "Military Press",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0064",
+    "text": "Kickback",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0065",
+    "text": "Skullcrusher",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0066",
+    "text": "Front Squat",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0067",
+    "text": "Goblet Squat",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0068",
+    "text": "Romanian Deadlift",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-053-a0069",
+    "text": "Superman",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "all-054",
+  "text": "Nenne ein Casino- oder Glücksspiel",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-054-a0001",
+    "text": "Roulette",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-054-a0002",
+    "text": "Poker",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-054-a0003",
+    "text": "Blackjack",
+    "aliases": [
+     "17 und 4"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-054-a0004",
+    "text": "Spielautomat",
+    "aliases": [
+     "Slot",
+     "Einarmiger Bandit",
+     "Slots"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-054-a0005",
+    "text": "Baccarat",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-054-a0006",
+    "text": "Lotto",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-054-a0007",
+    "text": "Rubbellos",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-054-a0008",
+    "text": "Sportwetten",
+    "aliases": [
+     "Wetten"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-054-a0009",
+    "text": "Bingo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-054-a0010",
+    "text": "Craps",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-054-a0011",
+    "text": "Texas Hold’em",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-054-a0012",
+    "text": "Keno",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-054-a0013",
+    "text": "Eurojackpot",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-054-a0014",
+    "text": "Glücksrad",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-054-a0015",
+    "text": "Pferdewetten",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-054-a0016",
+    "text": "Würfeln",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-054-a0017",
+    "text": "Toto",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-054-a0018",
+    "text": "Spiel 77",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-054-a0019",
+    "text": "Super 6",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-054-a0020",
+    "text": "Glücksspirale",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-054-a0021",
+    "text": "Tombola",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-054-a0022",
+    "text": "Omaha",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-054-a0023",
+    "text": "Seven Card Stud",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-054-a0024",
+    "text": "Punto Banco",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-054-a0025",
+    "text": "Sic Bo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-054-a0026",
+    "text": "Pai Gow",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-054-a0027",
+    "text": "Caribbean Stud Poker",
+    "aliases": [
+     "Caribbean Stud"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-054-a0028",
+    "text": "Video Poker",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-054-a0029",
+    "text": "Pachinko",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-054-a0030",
+    "text": "Mahjong",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-054-a0031",
+    "text": "Hütchenspiel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-054-a0032",
+    "text": "Lotterie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-054-a0033",
+    "text": "Klassenlotterie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-054-a0034",
+    "text": "Aktion Mensch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-054-a0035",
+    "text": "Lootbox",
+    "aliases": [
+     "Lootboxen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-054-a0036",
+    "text": "Meiern",
+    "aliases": [
+     "Mäxchen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-054-a0037",
+    "text": "Two-Up",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "all-055",
+  "text": "Nenne ein Fahrgeschäft auf dem Oktoberfest (Wiesn)",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-055-a0001",
+    "text": "Riesenrad",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-055-a0002",
+    "text": "Teufelsrad",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-055-a0003",
+    "text": "Olympia Looping",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-055-a0004",
+    "text": "Krinoline",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-055-a0005",
+    "text": "Kettenkarussell",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-055-a0006",
+    "text": "Wilde Maus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-055-a0007",
+    "text": "Schichtl",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-055-a0008",
+    "text": "Autoscooter",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-055-a0009",
+    "text": "Geisterbahn",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-055-a0010",
+    "text": "Toboggan",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-055-a0011",
+    "text": "Hexenschaukel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-055-a0012",
+    "text": "Power Tower",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-055-a0013",
+    "text": "Top Spin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-055-a0014",
+    "text": "Breakdance",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-055-a0015",
+    "text": "Wellenflug",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-055-a0016",
+    "text": "Calypso",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-055-a0017",
+    "text": "Pitt’s Wildwasserbahn",
+    "aliases": [
+     "Wildwasserbahn"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-055-a0018",
+    "text": "Alpina-Bahn",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-055-a0019",
+    "text": "Höllenblitz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-055-a0020",
+    "text": "Hau den Lukas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-055-a0021",
+    "text": "Schießbude",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-055-a0022",
+    "text": "Flohzirkus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-055-a0023",
+    "text": "Kinderkarussell",
+    "aliases": [
+     "Karussell"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-055-a0024",
+    "text": "Pferdekarussell",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-055-a0025",
+    "text": "Ponyreiten",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-055-a0026",
+    "text": "Fahrt ins Paradies",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-055-a0027",
+    "text": "Voodoo Jumper",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-055-a0028",
+    "text": "Skyfall",
+    "aliases": [
+     "Freefall"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-055-a0029",
+    "text": "Shake",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-055-a0030",
+    "text": "Jules Verne Tower",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-055-a0031",
+    "text": "Topple Tower",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-055-a0032",
+    "text": "Musik-Express",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-055-a0033",
+    "text": "Schaukel",
+    "aliases": [
+     "Schiffschaukel"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "all-056",
+  "text": "Nenne eine Frisur",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-056-a0001",
+    "text": "Glatze",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-056-a0002",
+    "text": "Pferdeschwanz",
+    "aliases": [
+     "Zopf"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-056-a0003",
+    "text": "Bob",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-056-a0004",
+    "text": "Iro",
+    "aliases": [
+     "Irokese"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-056-a0005",
+    "text": "Undercut",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0006",
+    "text": "Dutt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0007",
+    "text": "Zöpfe",
+    "aliases": [
+     "Flechtzopf",
+     "Bauernzopf"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0008",
+    "text": "Pony",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0009",
+    "text": "Locken",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0010",
+    "text": "Dreadlocks",
+    "aliases": [
+     "Dreads",
+     "Rastas"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0011",
+    "text": "Vokuhila",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0012",
+    "text": "Pixie Cut",
+    "aliases": [
+     "Pixie"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0013",
+    "text": "Afro",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0014",
+    "text": "Seitenscheitel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0015",
+    "text": "Mittelscheitel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0016",
+    "text": "Topfschnitt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0017",
+    "text": "Buzz Cut",
+    "aliases": [
+     "Stoppelschnitt"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0018",
+    "text": "Fade",
+    "aliases": [
+     "Skin Fade"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0019",
+    "text": "Sidecut",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0020",
+    "text": "Cornrows",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0021",
+    "text": "Long Bob",
+    "aliases": [
+     "Lob"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0022",
+    "text": "Stufenschnitt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0023",
+    "text": "Pagenkopf",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0024",
+    "text": "Messy Bun",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0025",
+    "text": "Space Buns",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0026",
+    "text": "Fischgrätzopf",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0027",
+    "text": "Französischer Zopf",
+    "aliases": [
+     "Französischer Zopf geflochten"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0028",
+    "text": "Hochsteckfrisur",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0029",
+    "text": "Wolf Cut",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0030",
+    "text": "Mullet",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0031",
+    "text": "Quiff",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0032",
+    "text": "Pompadour",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0033",
+    "text": "Tolle",
+    "aliases": [
+     "Elvis-Tolle"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0034",
+    "text": "Man Bun",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0035",
+    "text": "Kurzhaarschnitt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0036",
+    "text": "Bürstenschnitt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0037",
+    "text": "Dauerwelle",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0038",
+    "text": "Afro-Puffs",
+    "aliases": [
+     "Afro Puff"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0039",
+    "text": "Braids",
+    "aliases": [
+     "Box Braids"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0040",
+    "text": "Wasserwelle",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0041",
+    "text": "Beehive",
+    "aliases": [
+     "Bienenkorb"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0042",
+    "text": "Rockabilly",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0043",
+    "text": "Shag",
+    "aliases": [
+     "Shag Cut"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0044",
+    "text": "Curtain Bangs",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0045",
+    "text": "Tonsur",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0046",
+    "text": "Fransen",
+    "aliases": [
+     "Fransenschnitt"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0047",
+    "text": "Caesar Cut",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0048",
+    "text": "Crew Cut",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0049",
+    "text": "Slick Back",
+    "aliases": [
+     "Slicked Back"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-056-a0050",
+    "text": "Rattenschwanz",
+    "aliases": [
+     "Rattenschwänzchen"
+    ],
+    "tier": 2
+   }
+  ]
+ },
+ {
+  "id": "all-057",
+  "text": "Nenne ein Kinderspiel für draußen",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-057-a0001",
+    "text": "Fangen",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-057-a0002",
+    "text": "Verstecken",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-057-a0003",
+    "text": "Himmel und Hölle",
+    "aliases": [
+     "Hüpfekästchen"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-057-a0004",
+    "text": "Seilspringen",
+    "aliases": [
+     "Seilhüpfen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0005",
+    "text": "Gummitwist",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0006",
+    "text": "Völkerball",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0007",
+    "text": "Räuber und Gendarm",
+    "aliases": [
+     "Räuber und Gendarm spielen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0008",
+    "text": "Blinde Kuh",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0009",
+    "text": "Topfschlagen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0010",
+    "text": "Sackhüpfen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0011",
+    "text": "Eierlaufen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0012",
+    "text": "Murmeln",
+    "aliases": [
+     "Klickern"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0013",
+    "text": "Ochs am Berg",
+    "aliases": [
+     "Eins, zwei, drei, Ochs am Berg"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0014",
+    "text": "Fischer, Fischer, wie tief ist das Wasser",
+    "aliases": [
+     "Fischer Fischer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0015",
+    "text": "Plumpssack",
+    "aliases": [
+     "Der Plumpssack geht um"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0016",
+    "text": "Stille Post",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0017",
+    "text": "Ich sehe was, was du nicht siehst",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0018",
+    "text": "Schnitzeljagd",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0019",
+    "text": "Fußball",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0020",
+    "text": "Kreidemalen",
+    "aliases": [
+     "Straßenmalkreide"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0021",
+    "text": "Seifenblasen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0022",
+    "text": "Schaukeln",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0023",
+    "text": "Rutschen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0024",
+    "text": "Sandburgen bauen",
+    "aliases": [
+     "Sandkasten"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0025",
+    "text": "Klingelstreich",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0026",
+    "text": "Bockspringen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0027",
+    "text": "Tauziehen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0028",
+    "text": "Feuer, Wasser, Sturm",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0029",
+    "text": "Kettenfangen",
+    "aliases": [
+     "Kettchen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0030",
+    "text": "Schwarzer Mann",
+    "aliases": [
+     "Wer hat Angst vorm schwarzen Mann"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0031",
+    "text": "Dosenwerfen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0032",
+    "text": "Wasserbomben",
+    "aliases": [
+     "Wasserbombenschlacht"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0033",
+    "text": "Schneeballschlacht",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0034",
+    "text": "Schlittenfahren",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0035",
+    "text": "Drachensteigen",
+    "aliases": [
+     "Drachen steigen lassen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0036",
+    "text": "Fahrradfahren",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0037",
+    "text": "Rollschuhfahren",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0038",
+    "text": "Ticken",
+    "aliases": [
+     "Abklatschen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0039",
+    "text": "Brennball",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0040",
+    "text": "Baumhaus",
+    "aliases": [
+     "Klettern"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0041",
+    "text": "Hula-Hoop",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0042",
+    "text": "Diabolo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0043",
+    "text": "Jo-Jo",
+    "aliases": [
+     "Yoyo"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0044",
+    "text": "Frisbee",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0045",
+    "text": "Federball",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0046",
+    "text": "Wasserpistole",
+    "aliases": [
+     "Wasserschlacht"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0047",
+    "text": "Stelzenlaufen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0048",
+    "text": "Steine flitschen",
+    "aliases": [
+     "Steine hüpfen lassen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0049",
+    "text": "Ball über die Schnur",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0050",
+    "text": "Mutter, Mutter, wie weit darf ich reisen",
+    "aliases": [
+     "Mutter Mutter"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0051",
+    "text": "Ringlein, Ringlein, du musst wandern",
+    "aliases": [
+     "Ringlein Ringlein"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-057-a0052",
+    "text": "Kaiser, wie viel Schritte darf ich gehen",
+    "aliases": [
+     "Kaiser wie viel Schritte"
+    ],
+    "tier": 2
+   }
+  ]
+ },
+ {
+  "id": "all-058",
+  "text": "Nenne einen Stoff oder ein Material für Kleidung",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-058-a0001",
+    "text": "Baumwolle",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-058-a0002",
+    "text": "Polyester",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-058-a0003",
+    "text": "Leder",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-058-a0004",
+    "text": "Wolle",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-058-a0005",
+    "text": "Seide",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-058-a0006",
+    "text": "Leinen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-058-a0007",
+    "text": "Jeans",
+    "aliases": [
+     "Denim"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-058-a0008",
+    "text": "Fleece",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-058-a0009",
+    "text": "Viskose",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-058-a0010",
+    "text": "Elasthan",
+    "aliases": [
+     "Stretch",
+     "Lycra"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-058-a0011",
+    "text": "Nylon",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-058-a0012",
+    "text": "Samt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-058-a0013",
+    "text": "Cord",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-058-a0014",
+    "text": "Kaschmir",
+    "aliases": [
+     "Cashmere"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-058-a0015",
+    "text": "Merinowolle",
+    "aliases": [
+     "Merino"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-058-a0016",
+    "text": "Satin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-058-a0017",
+    "text": "Tüll",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-058-a0018",
+    "text": "Spitze",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-058-a0019",
+    "text": "Wildleder",
+    "aliases": [
+     "Veloursleder"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-058-a0020",
+    "text": "Kunstleder",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-058-a0021",
+    "text": "Pelz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-058-a0022",
+    "text": "Filz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-058-a0023",
+    "text": "Jersey",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-058-a0024",
+    "text": "Frottee",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-058-a0025",
+    "text": "Chiffon",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-058-a0026",
+    "text": "Gore-Tex",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-058-a0027",
+    "text": "Musselin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-058-a0028",
+    "text": "Flanell",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-058-a0029",
+    "text": "Tweed",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-058-a0030",
+    "text": "Acryl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0031",
+    "text": "Modal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0032",
+    "text": "Lyocell",
+    "aliases": [
+     "Tencel"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0033",
+    "text": "Mohair",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0034",
+    "text": "Alpaka",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0035",
+    "text": "Angora",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0036",
+    "text": "Loden",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0037",
+    "text": "Neopren",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0038",
+    "text": "Softshell",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0039",
+    "text": "Daune",
+    "aliases": [
+     "Daunen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0040",
+    "text": "Batist",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0041",
+    "text": "Popeline",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0042",
+    "text": "Chambray",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0043",
+    "text": "Twill",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0044",
+    "text": "Gabardine",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0045",
+    "text": "Brokat",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0046",
+    "text": "Taft",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0047",
+    "text": "Organza",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0048",
+    "text": "Georgette",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0049",
+    "text": "Crêpe",
+    "aliases": [
+     "Krepp"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0050",
+    "text": "Damast",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0051",
+    "text": "Hanf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0052",
+    "text": "Jute",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0053",
+    "text": "Bambus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0054",
+    "text": "Mikrofaser",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0055",
+    "text": "Polyamid",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0056",
+    "text": "Kunstpelz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0057",
+    "text": "Lackleder",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0058",
+    "text": "Nappaleder",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0059",
+    "text": "Teddy",
+    "aliases": [
+     "Teddyfleece"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0060",
+    "text": "Strick",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0061",
+    "text": "Sweat",
+    "aliases": [
+     "Sweatstoff"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0062",
+    "text": "Canvas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0063",
+    "text": "Seersucker",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-058-a0064",
+    "text": "Pikee",
+    "aliases": [
+     "Piqué"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "all-059",
+  "text": "Nenne etwas, das man auf den Grill legen kann",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-059-a0001",
+    "text": "Bratwurst",
+    "aliases": [
+     "Würstchen",
+     "Wurst"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-059-a0002",
+    "text": "Steak",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-059-a0003",
+    "text": "Nackensteak",
+    "aliases": [
+     "Schweinenacken"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-059-a0004",
+    "text": "Grillfackel",
+    "aliases": [
+     "Fackel"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0005",
+    "text": "Hähnchen",
+    "aliases": [
+     "Hähnchenschenkel",
+     "Hähnchenbrust"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0006",
+    "text": "Chicken Wings",
+    "aliases": [
+     "Wings"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0007",
+    "text": "Spareribs",
+    "aliases": [
+     "Ribs",
+     "Rippchen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0008",
+    "text": "Bauchspeck",
+    "aliases": [
+     "Bauchscheiben",
+     "Grillbauch"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0009",
+    "text": "Burger",
+    "aliases": [
+     "Burgerpatty",
+     "Patty"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0010",
+    "text": "Halloumi",
+    "aliases": [
+     "Grillkäse"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0011",
+    "text": "Maiskolben",
+    "aliases": [
+     "Mais"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0012",
+    "text": "Paprika",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0013",
+    "text": "Zucchini",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0014",
+    "text": "Champignons",
+    "aliases": [
+     "Pilze"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0015",
+    "text": "Aubergine",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0016",
+    "text": "Grillgemüse",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0017",
+    "text": "Folienkartoffel",
+    "aliases": [
+     "Kartoffel"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0018",
+    "text": "Lachs",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0019",
+    "text": "Garnelen",
+    "aliases": [
+     "Shrimps",
+     "Gambas"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0020",
+    "text": "Spieße",
+    "aliases": [
+     "Schaschlik",
+     "Grillspieß"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0021",
+    "text": "Feta",
+    "aliases": [
+     "Schafskäse"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0022",
+    "text": "Camembert",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0023",
+    "text": "Knoblauchbrot",
+    "aliases": [
+     "Baguette"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0024",
+    "text": "Ananas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0025",
+    "text": "Banane",
+    "aliases": [
+     "Schokobanane"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0026",
+    "text": "Marshmallows",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0027",
+    "text": "Tomaten",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0028",
+    "text": "Zwiebeln",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0029",
+    "text": "Lammkoteletts",
+    "aliases": [
+     "Lamm"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0030",
+    "text": "Cevapcici",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0031",
+    "text": "Merguez",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0032",
+    "text": "Thüringer",
+    "aliases": [
+     "Thüringer Rostbratwurst"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0033",
+    "text": "Nürnberger",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0034",
+    "text": "Käsekrakauer",
+    "aliases": [
+     "Käsewurst"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0035",
+    "text": "Tofu",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0036",
+    "text": "Vegane Wurst",
+    "aliases": [
+     "Veggie-Burger",
+     "Vegane Bratwurst"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0037",
+    "text": "Forelle",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0038",
+    "text": "Makrele",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0039",
+    "text": "Dorade",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0040",
+    "text": "Tintenfisch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0041",
+    "text": "Pulled Pork",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0042",
+    "text": "Brisket",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0043",
+    "text": "Picanha",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0044",
+    "text": "Tomahawk",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0045",
+    "text": "Rumpsteak",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0046",
+    "text": "Rinderfilet",
+    "aliases": [
+     "Filet"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0047",
+    "text": "Entrecôte",
+    "aliases": [
+     "Ribeye"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0048",
+    "text": "T-Bone-Steak",
+    "aliases": [
+     "T-Bone"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0049",
+    "text": "Flank Steak",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0050",
+    "text": "Putenbrust",
+    "aliases": [
+     "Pute"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0051",
+    "text": "Leberkäse",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0052",
+    "text": "Kotelett",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0053",
+    "text": "Pfirsich",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0054",
+    "text": "Wassermelone",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0055",
+    "text": "Pizza",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0056",
+    "text": "Flammkuchen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0057",
+    "text": "Stockbrot",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0058",
+    "text": "Beer Can Chicken",
+    "aliases": [
+     "Bierdosenhähnchen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0059",
+    "text": "Spargel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0060",
+    "text": "Süßkartoffel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0061",
+    "text": "Fenchel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0062",
+    "text": "Kürbis",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-059-a0063",
+    "text": "Grillschnecke",
+    "aliases": [
+     "Bratwurstschnecke"
+    ],
+    "tier": 2
+   }
+  ]
+ },
+ {
+  "id": "all-060",
+  "text": "Nenne ein Schmuckstück oder Accessoire",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-060-a0001",
+    "text": "Ring",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-060-a0002",
+    "text": "Kette",
+    "aliases": [
+     "Halskette"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-060-a0003",
+    "text": "Ohrringe",
+    "aliases": [
+     "Ohrring"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-060-a0004",
+    "text": "Armband",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-060-a0005",
+    "text": "Uhr",
+    "aliases": [
+     "Armbanduhr"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0006",
+    "text": "Brille",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0007",
+    "text": "Sonnenbrille",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0008",
+    "text": "Gürtel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0009",
+    "text": "Handtasche",
+    "aliases": [
+     "Tasche"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0010",
+    "text": "Rucksack",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0011",
+    "text": "Hut",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0012",
+    "text": "Mütze",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0013",
+    "text": "Cap",
+    "aliases": [
+     "Kappe",
+     "Basecap"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0014",
+    "text": "Schal",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0015",
+    "text": "Halstuch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0016",
+    "text": "Krawatte",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0017",
+    "text": "Fliege",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0018",
+    "text": "Manschettenknöpfe",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0019",
+    "text": "Krawattennadel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0020",
+    "text": "Brosche",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0021",
+    "text": "Anhänger",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0022",
+    "text": "Piercing",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0023",
+    "text": "Nasenpiercing",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0024",
+    "text": "Fußkettchen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0025",
+    "text": "Haarreif",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0026",
+    "text": "Haarspange",
+    "aliases": [
+     "Spange"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0027",
+    "text": "Haargummi",
+    "aliases": [
+     "Scrunchie"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0028",
+    "text": "Stirnband",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0029",
+    "text": "Handschuhe",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0030",
+    "text": "Geldbeutel",
+    "aliases": [
+     "Portemonnaie",
+     "Geldbörse"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0031",
+    "text": "Schlüsselanhänger",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0032",
+    "text": "Regenschirm",
+    "aliases": [
+     "Schirm"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0033",
+    "text": "Fächer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0034",
+    "text": "Diadem",
+    "aliases": [
+     "Tiara"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0035",
+    "text": "Krone",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0036",
+    "text": "Medaillon",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0037",
+    "text": "Charm-Armband",
+    "aliases": [
+     "Charms"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0038",
+    "text": "Siegelring",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0039",
+    "text": "Ehering",
+    "aliases": [
+     "Trauring"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0040",
+    "text": "Verlobungsring",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0041",
+    "text": "Perlenkette",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0042",
+    "text": "Choker",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0043",
+    "text": "Creolen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0044",
+    "text": "Ohrstecker",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0045",
+    "text": "Smartwatch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0046",
+    "text": "Fitnessarmband",
+    "aliases": [
+     "Fitnesstracker"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0047",
+    "text": "Clutch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0048",
+    "text": "Bauchtasche",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0049",
+    "text": "Einstecktuch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0050",
+    "text": "Hosenträger",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0051",
+    "text": "Brillenkette",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0052",
+    "text": "Haarnadel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0053",
+    "text": "Haarband",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0054",
+    "text": "Bandana",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0055",
+    "text": "Taschenuhr",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-060-a0056",
+    "text": "Spazierstock",
+    "aliases": [
+     "Gehstock"
+    ],
+    "tier": 2
+   }
+  ]
  }
 ]

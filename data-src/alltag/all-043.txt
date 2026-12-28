@@ -1,0 +1,72 @@
+@id all-043
+@text Nenne eine Art von Schuh
+@typ geschlossen
+
+1 Sneaker = Turnschuh
+1 Stiefel
+1 Sandale = Sandalen
+1 Hausschuh = Hausschuhe; Pantoffel; Schlappen
+2 High Heels = Stöckelschuh; Pumps
+2 Flip-Flops = Badelatschen; Latschen
+2 Gummistiefel
+2 Wanderschuh = Wanderschuhe
+2 Laufschuh = Laufschuhe; Joggingschuh
+2 Fußballschuh = Stollenschuh
+2 Ballerina = Ballerinas
+2 Chelsea Boots = Chelsea Boot
+2 Mokassin
+2 Loafer = Slipper
+2 Halbschuh
+2 Lederschuh = Business-Schuh; Anzugschuh
+2 Oxford
+2 Budapester
+2 Derby
+2 Clogs = Clog; Crocs
+2 Birkenstock = Birkenstocks
+2 Espadrilles = Espadrille
+2 Plateauschuh
+2 Keilabsatz = Wedges
+2 Stiletto = Stilettos
+2 Overknee-Stiefel = Overknees
+2 Stiefelette = Ankle Boots
+2 Moonboots
+2 Skischuh
+2 Snowboardboots
+3 Kletterschuh
+3 Tanzschuh
+3 Ballettschuh = Spitzenschuh
+3 Steppschuh
+3 Bowlingschuh
+3 Golfschuh
+3 Radschuh
+3 Hallenschuh
+3 Spikes
+3 Schlittschuh
+3 Inliner = Rollschuh
+3 Sicherheitsschuh = Arbeitsschuh
+3 Bergstiefel
+3 Cowboystiefel
+3 Springerstiefel = Doc Martens
+3 Bootsschuh
+3 Pantolette = Pantoletten; Mules
+3 Zehentrenner
+3 Barfußschuh
+3 Holzschuh = Klompen
+3 Haferlschuh
+3 Trekkingsandale
+3 Slip-on
+3 Mary Jane
+3 Peeptoe
+3 Slingback
+3 Kitten Heels
+3 Brogues = Brogue
+3 Monk = Monk Strap
+3 Desert Boots
+3 Worker Boots
+3 Babyschuh = Krabbelschuh
+3 Lauflernschuh
+3 Gamasche
+3 Galosche
+3 Opanke
+3 Geta
+3 Zori

@@ -1,0 +1,62 @@
+@id all-052
+@text Nenne etwas, das in einem Federmäppchen oder Schulranzen ist
+@typ geschlossen
+
+1 Stift = Kugelschreiber; Kuli
+1 Bleistift
+1 Radiergummi
+1 Lineal
+2 Spitzer = Anspitzer
+2 Füller = Füllfederhalter
+2 Buntstifte = Buntstift
+2 Filzstifte = Filzstift
+2 Textmarker
+2 Geodreieck
+2 Zirkel
+2 Schere
+2 Kleber = Klebestift; Uhu
+2 Tintenpatronen = Patrone
+2 Tintenkiller
+2 Heft = Hefte
+2 Block = Collegeblock
+2 Buch = Schulbuch
+2 Mappe = Schnellhefter
+2 Hausaufgabenheft
+2 Taschenrechner
+2 Pausenbrot = Brotdose
+2 Trinkflasche
+2 Wasserfarben = Malkasten
+2 Pinsel
+2 Tesafilm = Klebeband
+2 Korrekturroller = Tipp-Ex
+2 Druckbleistift
+2 Federmäppchen
+2 Turnbeutel = Sportsachen
+3 Hausschuhe
+3 Wachsmalstifte = Wachsmaler
+3 Fineliner
+3 Kreide
+3 Notizblock
+3 Karteikarten
+3 Post-its = Haftnotizen
+3 Handy
+3 Kopfhörer
+3 Schlüssel
+3 Pausensnack = Apfel
+3 Taschentücher
+3 Atlas
+3 Wörterbuch
+3 Ordner
+3 Klarsichthülle = Klarsichtfolie
+3 Zeichenblock
+3 Stundenplan
+3 Zettel
+3 Lesezeichen
+3 Winkelmesser
+3 Kugelschreibermine = Mine
+3 Knete
+3 Laptop
+3 Tablet
+3 Schulranzen = Ranzen
+3 Kaugummi
+3 Lippenpflege = Labello

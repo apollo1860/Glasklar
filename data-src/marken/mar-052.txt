@@ -1,0 +1,84 @@
+@id mar-052
+@text Nenne eine Schokoladenmarke
+@typ geschlossen
+
+1 Milka
+1 Ritter Sport
+1 Lindt
+2 Kinder = Ferrero Kinder
+2 Toblerone
+2 Ferrero
+2 Merci
+2 Sarotti
+2 Hachez
+2 Feodora
+2 Rausch
+2 Hershey’s
+2 Cadbury
+2 Côte d’Or
+2 Godiva
+2 Galaxy
+2 Leysieffer
+2 Stollwerck
+2 Trumpf
+2 Schogetten
+2 Alpia
+2 Moser Roth
+2 Choceur
+2 Tony’s Chocolonely
+2 Läderach = Laderach
+2 Hussel
+2 Zotter
+2 Frey
+2 Cailler
+2 Suchard
+3 Nestlé
+3 Mars
+3 Rapunzel
+3 GEPA
+3 Vivani
+3 Ragusa
+3 Reber
+3 Mozartkugel = Mirabell
+3 Halloren
+3 Niederegger
+3 Wawel
+3 Marabou
+3 Freia
+3 Valrhona
+3 Callebaut
+3 Neuhaus
+3 Leonidas
+3 Guylian
+3 Venchi
+3 Caffarel
+3 Perugina = Baci
+3 Novi
+3 Amedei
+3 Domori
+3 Michel Cluizel
+3 Bonnat
+3 Pralus
+3 Villars
+3 Camille Bloch
+3 Torras
+3 Simón Coll
+3 Ghirardelli
+3 Russell Stover
+3 See’s Candies
+3 Green & Black’s = Green and Blacks
+3 Montezuma’s
+3 Hotel Chocolat
+3 Thorntons
+3 Fazer
+3 Anthon Berg
+3 Friedel
+3 Viba
+3 Sawade
+3 Coppeneur
+3 Gubor
+3 Riegelein
+3 Heilemann
+3 Sprüngli
+3 Teuscher
+3 Kägi

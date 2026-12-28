@@ -1,0 +1,65 @@
+@id mar-056
+@text Nenne ein Wasch-, Spül- oder Putzmittel (Marke)
+@typ geschlossen
+
+1 Persil
+1 Ariel
+1 Fairy
+2 Lenor
+2 Weißer Riese
+2 Spee
+2 Frosch
+2 Meister Proper
+2 Domestos
+2 Sagrotan
+2 Cillit Bang
+2 Vanish
+2 Somat
+2 Finish = Calgonit
+2 Pril
+2 Ajax
+2 Viss
+2 Calgon
+2 Sidolin
+2 Der General
+2 WC-Ente
+2 Bref
+2 Glorix
+2 Dr. Beckmann = Beckmann
+2 Perwoll
+2 Coral
+2 Dash
+2 Omo
+2 Sunil
+2 Tandil
+3 Denkmit
+3 Ecover
+3 Sonett
+3 Biff
+3 Mr. Muscle
+3 Kuschelweich
+3 Softlan
+3 Vernel
+3 Rei
+3 Heitmann
+3 Antikal
+3 Mellerud
+3 Sanytol
+3 Klorix
+3 Swiffer
+3 Vileda
+3 Cif
+3 Plyte
+3 Fit
+3 Rorax
+3 Poliboy
+3 Emsal
+3 Ata
+3 Bio Presto
+3 Sil
+3 Heitmann Reine Soda = Soda
+3 Febreze
+3 Air Wick
+3 Glade
+3 W5
+3 Cleanmaxx

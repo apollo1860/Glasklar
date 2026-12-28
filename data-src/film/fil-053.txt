@@ -1,0 +1,41 @@
+@id fil-053
+@text Nenne einen Film mit Dwayne „The Rock“ Johnson
+@typ geschlossen
+
+1 Fast & Furious = Fast and Furious
+1 Jumanji
+2 Vaiana = Moana
+2 San Andreas
+2 Rampage
+2 Skyscraper
+2 Jungle Cruise
+2 Black Adam
+2 Red Notice
+2 Hobbs & Shaw = Hobbs and Shaw
+2 Baywatch
+2 Die Mumie kehrt zurück
+2 The Scorpion King
+2 Jumanji: The Next Level = The Next Level
+2 Jumanji: Willkommen im Dschungel = Willkommen im Dschungel
+3 G.I. Joe: Die Abrechnung = G.I. Joe
+3 Hercules
+3 Central Intelligence
+3 Pain & Gain
+3 Die Reise zur geheimnisvollen Insel
+3 Doom
+3 Walking Tall
+3 Snitch
+3 Faster
+3 Zahnfee auf Bewährung
+3 Daddy ohne Plan
+3 Red One
+3 DC League of Super-Pets = Super-Pets
+3 Get Smart
+3 Fast & Furious 5 = Fast Five
+3 Fast & Furious 6
+3 Fast & Furious 7
+3 Fast & Furious 8
+3 Welcome to the Jungle
+3 Southland Tales
+3 The Smashing Machine
+3 Be Cool

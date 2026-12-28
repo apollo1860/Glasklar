@@ -1,0 +1,35 @@
+@id fil-066
+@text Nenne eine Figur aus „Rick and Morty“
+@typ geschlossen
+
+1 Rick Sanchez = Rick
+1 Morty Smith = Morty
+2 Summer Smith = Summer
+2 Beth Smith = Beth
+2 Jerry Smith = Jerry
+2 Mr. Meeseeks = Meeseeks
+2 Mr. Poopybutthole = Poopybutthole
+2 Birdperson = Vogelmensch
+2 Squanchy
+2 Evil Morty = Böser Morty
+2 Pickle Rick = Gurken-Rick
+2 Unity
+3 Krombopulos Michael
+3 Scary Terry
+3 Mr. Goldenfold = Goldenfold
+3 Jessica
+3 Tammy
+3 Noob-Noob
+3 Abradolf Lincler
+3 Gearhead
+3 Snowball = Snuffles
+3 Space Beth
+3 President Curtis = Präsident
+3 Mr. Nimbus
+3 Principal Vagina = Direktor Vagina
+3 Ethan
+3 Gazorpazorpfield
+3 Rick Prime
+3 Planetina
+3 Glootie
+3 Phoenixperson

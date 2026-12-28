@@ -1,0 +1,44 @@
+@id ess-040
+@text Nenne einen essbaren Pilz
+@typ geschlossen
+
+1 Champignon
+1 Steinpilz
+1 Pfifferling = Eierschwammerl
+2 Shiitake
+2 Austernpilz = Austernseitling; Seitling
+2 Kräuterseitling
+2 Trüffel
+2 Morchel
+2 Maronenröhrling = Marone
+2 Parasol = Riesenschirmling
+2 Enoki
+2 Portobello
+2 Braunkappe
+3 Krause Glucke
+3 Hallimasch
+3 Schopftintling
+3 Birkenpilz
+3 Rotkappe
+3 Butterpilz
+3 Reizker = Edelreizker
+3 Semmelstoppelpilz
+3 Stockschwamm
+3 Totentrompete = Herbsttrompete
+3 Mu-Err = Wolkenohr
+3 Judasohr
+3 Igelstachelbart
+3 Schwefelporling
+3 Riesenbovist
+3 Nameko
+3 Maitake
+3 Kaiserling
+3 Perlpilz
+3 Frauentäubling = Täubling
+3 Mairitterling
+3 Sandröhrling
+3 Hexenröhrling
+3 Ziegenbart
+3 Leberreischling
+3 Lärchenröhrling
+3 Violetter Rötelritterling = Rötelritterling

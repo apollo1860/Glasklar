@@ -1,0 +1,41 @@
+@id mus-090
+@text Nenne einen Song von Fleetwood Mac
+@typ geschlossen
+
+1 Dreams
+1 Go Your Own Way
+2 Everywhere
+2 Little Lies
+2 Landslide
+2 Rhiannon
+2 The Chain
+2 Don’t Stop
+2 Seven Wonders
+2 Albatross
+2 Big Love
+2 Tusk
+2 Sara
+2 Gypsy
+2 Say You Love Me
+3 Black Magic Woman
+3 Man of the World
+3 Oh Well
+3 Need Your Love So Bad
+3 Songbird
+3 Hold Me
+3 Silver Springs
+3 You Make Loving Fun
+3 Never Going Back Again
+3 Second Hand News
+3 I Don’t Want to Know
+3 Gold Dust Woman
+3 Over My Head
+3 Family Man
+3 Isn’t It Midnight
+3 As Long as You Follow
+3 Save Me
+3 Paper Doll
+3 Think About Me
+3 Monday Morning
+3 Warm Ways
+3 The Green Manalishi = Green Manalishi

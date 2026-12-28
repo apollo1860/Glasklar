@@ -1,0 +1,56 @@
+@id ess-035
+@text Nenne eine Brotsorte oder ein Brötchen
+@typ geschlossen
+
+1 Vollkornbrot
+1 Brezel = Breze; Brezn
+1 Baguette
+1 Toastbrot = Toast
+2 Weißbrot
+2 Roggenbrot
+2 Mischbrot
+2 Pumpernickel
+2 Dinkelbrot
+2 Bauernbrot
+2 Sauerteigbrot
+2 Ciabatta
+2 Fladenbrot
+2 Laugenbrötchen = Laugensemmel; Laugenstange
+2 Semmel = Brötchen; Schrippe; Weckle
+2 Kürbiskernbrot
+2 Sonnenblumenkernbrot
+2 Mehrkornbrot
+2 Körnerbrot
+2 Knäckebrot
+2 Croissant
+2 Bagel
+2 Burgerbrötchen = Bun
+2 Zwiebelbrot
+3 Brioche
+3 Focaccia
+3 Naan
+3 Pita
+3 Tortilla
+3 Graubrot
+3 Schwarzbrot
+3 Kartoffelbrot
+3 Malzbrot
+3 Speckbrot
+3 Walnussbrot
+3 Olivenbrot
+3 Kaisersemmel
+3 Mohnbrötchen
+3 Sesambrötchen
+3 Schusterjunge
+3 Paarlaib = Vinschgauer
+3 Krustenbrot
+3 Buttermilchbrot
+3 Eiweißbrot
+3 Zopf = Hefezopf
+3 Chiabrot = Chiasamenbrot
+3 Hot-Dog-Brötchen
+3 Wurzelbrot
+3 Panini
+3 Pane Carasau
+3 Chapati
+3 Arepa

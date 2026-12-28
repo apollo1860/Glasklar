@@ -1,0 +1,133 @@
+@id mar-053
+@text Nenne eine deutsche Zeitung oder Zeitschrift
+@typ geschlossen
+
+1 Bild
+1 Der Spiegel
+1 Die Zeit
+1 Süddeutsche Zeitung = SZ; Süddeutsche
+2 Frankfurter Allgemeine Zeitung = FAZ; Frankfurter Allgemeine
+2 Die Welt
+2 Stern
+2 Focus
+2 Handelsblatt
+2 taz = Tageszeitung
+2 Bunte
+2 Gala
+2 Bravo
+2 Kicker
+2 Sport Bild
+2 Auto Bild
+2 Brigitte
+2 Freundin
+2 Cosmopolitan
+2 Vogue
+2 Glamour
+2 GQ
+2 Men’s Health
+2 Playboy
+2 Geo
+2 National Geographic
+2 Chip
+2 c’t
+2 Computer Bild
+2 Bild der Frau
+3 TV Spielfilm
+3 Hörzu
+3 TV Movie
+3 Titanic
+3 Eulenspiegel
+3 Abendzeitung = AZ
+3 tz
+3 Münchner Merkur = Merkur
+3 Hamburger Abendblatt = Abendblatt
+3 Berliner Morgenpost = Morgenpost
+3 Tagesspiegel
+3 Berliner Zeitung
+3 Kölner Stadt-Anzeiger = Stadt-Anzeiger
+3 Express
+3 Rheinische Post
+3 WAZ = Westdeutsche Allgemeine Zeitung
+3 Stuttgarter Zeitung
+3 Frankfurter Rundschau = FR
+3 Neues Deutschland = nd
+3 Junge Welt
+3 Cicero
+3 Capital
+3 Wirtschaftswoche = WiWo
+3 Manager Magazin
+3 Öko-Test
+3 Stiftung Warentest = test
+3 Apotheken Umschau
+3 Landlust
+3 Essen & Trinken = Essen und Trinken
+3 Chefkoch
+3 Lecker
+3 Micky Maus = Micky Maus Magazin
+3 Yps
+3 Mad
+3 Neon
+3 Dein Spiegel
+3 11 Freunde
+3 Rolling Stone
+3 Musikexpress
+3 Metal Hammer
+3 Intouch
+3 Das Neue
+3 Frau im Spiegel
+3 Neue Post
+3 Closer
+3 OK!
+3 Myway
+3 Tina
+3 Lisa
+3 Laura
+3 Für Sie
+3 Petra
+3 Elle
+3 Harper’s Bazaar
+3 Instyle
+3 Barbara
+3 Emma
+3 Eltern
+3 Psychologie Heute
+3 P.M.
+3 Spektrum der Wissenschaft
+3 Bild am Sonntag = BamS
+3 Welt am Sonntag = WamS
+3 FAS = Frankfurter Allgemeine Sonntagszeitung
+3 Augsburger Allgemeine
+3 Nürnberger Nachrichten
+3 Passauer Neue Presse
+3 Mittelbayerische
+3 Main-Post
+3 Bayernkurier
+3 Leipziger Volkszeitung = LVZ
+3 Sächsische Zeitung
+3 Freie Presse
+3 Ostsee-Zeitung
+3 Hannoversche Allgemeine
+3 Weser-Kurier
+3 Badische Zeitung
+3 Mannheimer Morgen
+3 Allgemeine Zeitung
+3 Saarbrücker Zeitung
+3 Westfälische Nachrichten
+3 Neue Westfälische
+3 General-Anzeiger
+3 Aachener Zeitung
+3 Hamburger Morgenpost = Mopo
+3 Berliner Kurier
+3 B.Z.
+3 Cinema
+3 Gamestar
+3 Brand eins
+3 Merian
+3 Mare
+3 Bike Bild
+3 Auto Motor und Sport = Auto Motor Sport
+3 ADAC Motorwelt = Motorwelt
+3 Schöner Wohnen
+3 Mein schöner Garten
+3 Wild und Hund
+3 Tempo

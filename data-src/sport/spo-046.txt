@@ -1,0 +1,56 @@
+@id spo-046
+@text Nenne eine Ballsportart
+@typ geschlossen
+
+1 Fußball
+1 Basketball
+1 Handball
+1 Volleyball
+1 Tennis
+2 Tischtennis
+2 Badminton = Federball
+2 Golf
+2 American Football = Football
+2 Rugby
+2 Baseball
+2 Eishockey = Hockey
+2 Feldhockey
+2 Wasserball
+2 Beachvolleyball
+2 Bowling = Kegeln
+2 Billard
+2 Squash
+2 Cricket
+2 Faustball
+2 Völkerball
+2 Futsal
+2 Padel
+2 Lacrosse
+2 Softball
+3 Unihockey = Floorball
+3 Prellball
+3 Korbball
+3 Sepak Takraw
+3 Gaelic Football
+3 Hurling
+3 Polo
+3 Radball
+3 Kanupolo
+3 Petanque = Boule; Boccia
+3 Torball
+3 Goalball
+3 Sitzvolleyball
+3 Footvolley
+3 Teqball
+3 Pickleball
+3 Spikeball = Roundnet
+3 Kickball
+3 Dodgeball
+3 Krocket = Croquet
+3 Minigolf
+3 Fußballtennis
+3 Australian Football
+3 Netball
+3 Pelota
+3 Racquetball
+3 Tamburello

@@ -1,0 +1,29 @@
+@id geo-099
+@text Nenne ein Nachbarland von Russland oder China
+@typ geschlossen
+
+1 Ukraine
+1 Kasachstan
+1 Mongolei
+2 Finnland
+2 Estland
+2 Lettland
+2 Litauen
+2 Polen
+2 Belarus = Weißrussland
+2 Georgien
+2 Aserbaidschan
+2 Norwegen
+2 Nordkorea
+2 Indien
+2 Pakistan
+2 Afghanistan
+2 Vietnam
+2 Nepal
+3 Laos
+3 Myanmar
+3 Bhutan
+3 Kirgisistan
+3 Tadschikistan
+3 Japan
+3 USA = Vereinigte Staaten

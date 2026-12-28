@@ -1,0 +1,43 @@
+@id wis-029
+@text Nenne ein Hormon
+@typ geschlossen
+
+1 Testosteron
+1 Östrogen
+1 Adrenalin
+1 Insulin
+2 Cortisol = Kortisol
+2 Melatonin
+2 Serotonin
+2 Dopamin
+2 Oxytocin
+2 Progesteron
+2 Endorphin = Endorphine
+2 Schilddrüsenhormon = Thyroxin; T4
+2 Wachstumshormon = Somatotropin; HGH
+2 Glukagon = Glucagon
+2 Noradrenalin
+2 Leptin
+2 Ghrelin
+2 Prolaktin
+2 HCG
+3 Triiodthyronin = T3
+3 Vasopressin = ADH; Antidiuretisches Hormon
+3 Aldosteron
+3 Calcitonin
+3 Parathormon
+3 FSH = Follikelstimulierendes Hormon
+3 LH = Luteinisierendes Hormon
+3 TSH
+3 ACTH
+3 Erythropoetin = EPO
+3 Renin
+3 Histamin
+3 DHEA
+3 Östradiol
+3 Gastrin
+3 Sekretin
+3 Somatostatin
+3 GnRH
+3 Relaxin
+3 Inhibin

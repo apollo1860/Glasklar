@@ -1,0 +1,47 @@
+@id ess-045
+@text Nenne eine Sorte Weihnachtsplätzchen oder -gebäck
+@typ geschlossen
+
+1 Vanillekipferl
+1 Lebkuchen
+1 Zimtsterne = Zimtstern
+1 Stollen = Christstollen
+2 Spekulatius
+2 Butterplätzchen = Ausstecherle
+2 Makronen = Kokosmakronen
+2 Spritzgebäck
+2 Pfeffernüsse
+2 Printen
+2 Dominosteine
+2 Nussecken
+2 Engelsaugen = Husarenkrapfen
+2 Lebkuchenherz
+2 Florentiner
+2 Linzer Plätzchen = Linzer Augen
+2 Heidesand
+2 Bethmännchen
+2 Elisenlebkuchen
+2 Spitzbuben
+2 Schwarz-Weiß-Gebäck = Schwarz-Weiß-Kekse
+3 Springerle
+3 Anisplätzchen
+3 Bärentatzen
+3 Mandelsplitter
+3 Haferflockenplätzchen
+3 Terrassenplätzchen
+3 Lebkuchenhaus = Lebkuchenhäuschen
+3 Basler Läckerli
+3 Kipferl
+3 Früchtebrot = Kletzenbrot
+3 Mailänderli
+3 Brunsli
+3 Hildabrötchen
+3 Rumkugeln
+3 Marzipankartoffeln
+3 Zimtschnecken
+3 Schokocrossies = Crossies
+3 Kokosbusserl
+3 Ochsenaugen
+3 Muskazinen
+3 Panettone
+3 Weihnachtsmann = Schokoladenweihnachtsmann

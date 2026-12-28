@@ -1,0 +1,27 @@
+@id fil-055
+@text Nenne einen Film mit Matthias Schweighöfer
+@typ geschlossen
+
+1 Keinohrhasen
+1 Der Schlussmacher
+2 What a Man
+2 Vaterfreuden
+2 Rubbeldiekatz
+2 Der Nanny
+2 Männerherzen
+2 Hot Dog
+2 Army of the Dead
+2 Army of Thieves
+2 Heart of Stone
+2 Oppenheimer
+2 Der rote Baron
+3 Soloalbum
+3 Polnische Ostern
+3 Friendship!
+3 Zweiohrküken
+3 Mitte Ende August
+3 Kalt ist der Abendhauch
+3 Das Wunder von Berlin
+3 100 Dinge
+3 Schatz, nimm du sie!
+3 You Are Wanted

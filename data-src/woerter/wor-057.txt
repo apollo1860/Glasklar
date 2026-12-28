@@ -1,0 +1,51 @@
+@id wor-057
+@text Nenne ein Synonym für „Kind“
+@typ geschlossen
+
+1 Baby
+1 Kleiner = Kleine
+2 Knirps
+2 Zwerg
+2 Gör = Göre; Gören
+2 Balg
+2 Racker
+2 Fratz
+2 Spross
+2 Nachwuchs
+2 Sprössling
+2 Kid = Kids
+2 Junge = Bub
+2 Mädchen
+2 Steppke
+2 Kurzer = Kurze
+2 Bengel
+2 Lausbub = Lausbube; Lausejunge
+2 Rotznase
+2 Pimpf
+2 Wurm = Würmchen
+2 Knopf
+2 Krümel
+2 Säugling
+2 Kleinkind
+3 Teenager = Teenie
+3 Jugendlicher
+3 Halbstarker
+3 Minderjähriger
+3 Schulkind
+3 Kindergartenkind
+3 Nesthäkchen
+3 Stammhalter
+3 Nachkomme
+3 Abkömmling
+3 Erbe
+3 Kindskopf
+3 Bambino
+3 Zögling
+3 Schützling
+3 Hosenscheißer
+3 Matz = Spatz
+3 Mäuschen = Maus
+3 Engel = Engelchen
+3 Tochter
+3 Sohn
+3 Enkel

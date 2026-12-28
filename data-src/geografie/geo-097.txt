@@ -1,0 +1,45 @@
+@id geo-097
+@text Nenne ein deutsches Mittelgebirge
+@typ geschlossen
+
+1 Harz
+1 Schwarzwald
+2 Erzgebirge
+2 Bayerischer Wald
+2 Thüringer Wald
+2 Taunus
+2 Eifel
+2 Hunsrück
+2 Odenwald
+2 Spessart
+2 Rhön
+2 Fichtelgebirge
+2 Vogelsberg
+2 Sauerland
+2 Westerwald
+2 Schwäbische Alb
+2 Fränkische Alb = Fränkische Schweiz
+2 Teutoburger Wald
+2 Elbsandsteingebirge = Sächsische Schweiz
+3 Pfälzerwald
+3 Siebengebirge
+3 Rothaargebirge
+3 Frankenwald
+3 Steigerwald
+3 Haßberge
+3 Oberpfälzer Wald
+3 Deister
+3 Solling
+3 Weserbergland
+3 Wiehengebirge
+3 Kyffhäuser
+3 Zittauer Gebirge
+3 Lausitzer Bergland
+3 Bergisches Land
+3 Knüll
+3 Kellerwald
+3 Habichtswald
+3 Kaufunger Wald
+3 Vogtland
+3 Elm
+3 Hainich

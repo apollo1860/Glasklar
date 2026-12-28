@@ -1,0 +1,34 @@
+@id wor-059
+@text Nenne ein Synonym für „Mund“
+@typ geschlossen
+
+1 Maul
+1 Klappe
+1 Schnauze
+2 Fresse
+2 Gosch = Gosche; Goschn
+2 Mundwerk
+2 Schnute
+2 Lippen
+2 Kauleiste
+2 Rachen
+2 Schlund
+2 Schnabel
+2 Babbel = Babbelschnut
+2 Futterluke
+2 Mündchen
+2 Kussmund
+2 Brotladen
+2 Rand
+2 Sabbel
+2 Gusche
+2 Muul
+2 Lefze = Lefzen
+2 Labbe
+2 Pappn
+2 Schlappmaul
+3 Mundöffnung
+3 Mundhöhle
+3 Os
+3 Kiefer
+3 Schnüss

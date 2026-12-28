@@ -1,0 +1,28 @@
+@id spo-041
+@text Nenne einen Gewinner der Tour de France seit 1980
+@typ geschlossen
+
+1 Jan Ullrich = Ullrich
+1 Lance Armstrong = Armstrong
+2 Tadej Pogačar = Pogacar
+2 Jonas Vingegaard = Vingegaard
+2 Miguel Induráin = Indurain
+2 Chris Froome = Froome
+2 Bradley Wiggins = Wiggins
+2 Marco Pantani = Pantani
+2 Greg LeMond = LeMond
+2 Bernard Hinault = Hinault
+3 Bjarne Riis = Riis
+3 Alberto Contador = Contador
+3 Vincenzo Nibali = Nibali
+3 Cadel Evans = Evans
+3 Geraint Thomas = Thomas
+3 Egan Bernal = Bernal
+3 Carlos Sastre = Sastre
+3 Óscar Pereiro = Pereiro
+3 Andy Schleck = Schleck
+3 Laurent Fignon = Fignon
+3 Pedro Delgado = Delgado
+3 Stephen Roche = Roche
+3 Joop Zoetemelk = Zoetemelk
+3 Floyd Landis = Landis

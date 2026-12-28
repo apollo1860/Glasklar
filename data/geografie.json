@@ -28503,5 +28503,6175 @@
     "tier": 5
    }
   ]
+ },
+ {
+  "id": "geo-084",
+  "text": "Nenne eine Landeshauptstadt in Deutschland oder Österreich",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-084-a0001",
+    "text": "München",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-084-a0002",
+    "text": "Berlin",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-084-a0003",
+    "text": "Hamburg",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-084-a0004",
+    "text": "Wien",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-084-a0005",
+    "text": "Stuttgart",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-084-a0006",
+    "text": "Düsseldorf",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-084-a0007",
+    "text": "Hannover",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-084-a0008",
+    "text": "Dresden",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-084-a0009",
+    "text": "Wiesbaden",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-084-a0010",
+    "text": "Mainz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-084-a0011",
+    "text": "Kiel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-084-a0012",
+    "text": "Bremen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-084-a0013",
+    "text": "Schwerin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-084-a0014",
+    "text": "Magdeburg",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-084-a0015",
+    "text": "Potsdam",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-084-a0016",
+    "text": "Erfurt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-084-a0017",
+    "text": "Saarbrücken",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-084-a0018",
+    "text": "Salzburg",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-084-a0019",
+    "text": "Innsbruck",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-084-a0020",
+    "text": "Graz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-084-a0021",
+    "text": "Linz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-084-a0022",
+    "text": "Klagenfurt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-084-a0023",
+    "text": "Bregenz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-084-a0024",
+    "text": "St. Pölten",
+    "aliases": [
+     "Sankt Pölten"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-084-a0025",
+    "text": "Eisenstadt",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "geo-085",
+  "text": "Nenne eine Hauptstadt, die mit „M“ beginnt",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-085-a0001",
+    "text": "Madrid",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-085-a0002",
+    "text": "Moskau",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-085-a0003",
+    "text": "Mexiko-Stadt",
+    "aliases": [
+     "Mexico City"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-085-a0004",
+    "text": "Minsk",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-085-a0005",
+    "text": "Monaco",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-085-a0006",
+    "text": "Manila",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-085-a0007",
+    "text": "Montevideo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-085-a0008",
+    "text": "Mogadischu",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-085-a0009",
+    "text": "Managua",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-085-a0010",
+    "text": "Maputo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-085-a0011",
+    "text": "Manama",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-085-a0012",
+    "text": "Maskat",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-085-a0013",
+    "text": "Malé",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-085-a0014",
+    "text": "Monrovia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-085-a0015",
+    "text": "Maseru",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-085-a0016",
+    "text": "Mbabane",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-085-a0017",
+    "text": "Malabo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-085-a0018",
+    "text": "Moroni",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-085-a0019",
+    "text": "Majuro",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-085-a0020",
+    "text": "Melekeok",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "geo-086",
+  "text": "Nenne eine Hauptstadt, die mit „S“ oder „T“ beginnt",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-086-a0001",
+    "text": "Stockholm",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-086-a0002",
+    "text": "Sofia",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-086-a0003",
+    "text": "Seoul",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-086-a0004",
+    "text": "Santiago",
+    "aliases": [
+     "Santiago de Chile"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-086-a0005",
+    "text": "Sarajevo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-086-a0006",
+    "text": "Skopje",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-086-a0007",
+    "text": "San Marino",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-086-a0008",
+    "text": "Singapur",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-086-a0009",
+    "text": "San José",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-086-a0010",
+    "text": "San Salvador",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-086-a0011",
+    "text": "Santo Domingo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-086-a0012",
+    "text": "Sanaa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-086-a0013",
+    "text": "Sucre",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-086-a0014",
+    "text": "Suva",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-086-a0015",
+    "text": "São Tomé",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-086-a0016",
+    "text": "St. George’s",
+    "aliases": [
+     "Saint George’s"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-086-a0017",
+    "text": "St. John’s",
+    "aliases": [
+     "Saint John’s"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-086-a0018",
+    "text": "Sri Jayawardenepura Kotte",
+    "aliases": [
+     "Kotte"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-086-a0019",
+    "text": "Tokio",
+    "aliases": [
+     "Tokyo"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "geo-086-a0020",
+    "text": "Teheran",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-086-a0021",
+    "text": "Taschkent",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-086-a0022",
+    "text": "Tiflis",
+    "aliases": [
+     "Tbilisi"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-086-a0023",
+    "text": "Tirana",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-086-a0024",
+    "text": "Tallinn",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-086-a0025",
+    "text": "Tunis",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-086-a0026",
+    "text": "Tripolis",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-086-a0027",
+    "text": "Taipeh",
+    "aliases": [
+     "Taipei"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-086-a0028",
+    "text": "Tegucigalpa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-086-a0029",
+    "text": "Thimphu",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-086-a0030",
+    "text": "Tarawa",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "geo-087",
+  "text": "Nenne einen Berliner Bezirk oder Ortsteil",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-087-a0001",
+    "text": "Kreuzberg",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-087-a0002",
+    "text": "Mitte",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-087-a0003",
+    "text": "Prenzlauer Berg",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-087-a0004",
+    "text": "Neukölln",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-087-a0005",
+    "text": "Charlottenburg",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-087-a0006",
+    "text": "Friedrichshain",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-087-a0007",
+    "text": "Schöneberg",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-087-a0008",
+    "text": "Spandau",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-087-a0009",
+    "text": "Wedding",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-087-a0010",
+    "text": "Pankow",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-087-a0011",
+    "text": "Tempelhof",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-087-a0012",
+    "text": "Steglitz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-087-a0013",
+    "text": "Zehlendorf",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-087-a0014",
+    "text": "Wilmersdorf",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-087-a0015",
+    "text": "Lichtenberg",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-087-a0016",
+    "text": "Marzahn",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-087-a0095",
+    "text": "Hellersdorf",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-087-a0018",
+    "text": "Köpenick",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-087-a0019",
+    "text": "Treptow",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-087-a0020",
+    "text": "Reinickendorf",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-087-a0021",
+    "text": "Moabit",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-087-a0022",
+    "text": "Tiergarten",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-087-a0023",
+    "text": "Wannsee",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-087-a0024",
+    "text": "Dahlem",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0025",
+    "text": "Grunewald",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0026",
+    "text": "Friedrichshagen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0027",
+    "text": "Weißensee",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0028",
+    "text": "Hohenschönhausen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0029",
+    "text": "Westend",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0030",
+    "text": "Gesundbrunnen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0031",
+    "text": "Lichterfelde",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0032",
+    "text": "Friedenau",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0033",
+    "text": "Adlershof",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0034",
+    "text": "Britz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0035",
+    "text": "Rudow",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0036",
+    "text": "Buckow",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0037",
+    "text": "Mariendorf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0038",
+    "text": "Lichtenrade",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0039",
+    "text": "Tegel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0040",
+    "text": "Frohnau",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0041",
+    "text": "Wittenau",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0042",
+    "text": "Karlshorst",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0043",
+    "text": "Rummelsburg",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0044",
+    "text": "Alt-Treptow",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0045",
+    "text": "Plänterwald",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0046",
+    "text": "Baumschulenweg",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0047",
+    "text": "Johannisthal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0048",
+    "text": "Grünau",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0049",
+    "text": "Müggelheim",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0050",
+    "text": "Buch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0051",
+    "text": "Französisch Buchholz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0052",
+    "text": "Niederschönhausen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0053",
+    "text": "Heinersdorf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0054",
+    "text": "Hansaviertel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0055",
+    "text": "Halensee",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0056",
+    "text": "Schmargendorf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0057",
+    "text": "Lankwitz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0058",
+    "text": "Mahlsdorf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0059",
+    "text": "Kaulsdorf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0060",
+    "text": "Biesdorf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0061",
+    "text": "Gatow",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0062",
+    "text": "Kladow",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0063",
+    "text": "Hakenfelde",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0064",
+    "text": "Haselhorst",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0065",
+    "text": "Siemensstadt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0066",
+    "text": "Staaken",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0067",
+    "text": "Wilhelmstadt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0068",
+    "text": "Nikolassee",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0069",
+    "text": "Gropiusstadt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0070",
+    "text": "Oberschöneweide",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0071",
+    "text": "Niederschöneweide",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0072",
+    "text": "Fennpfuhl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0073",
+    "text": "Friedrichsfelde",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0074",
+    "text": "Rahnsdorf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0075",
+    "text": "Hermsdorf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0076",
+    "text": "Heiligensee",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0077",
+    "text": "Lübars",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0078",
+    "text": "Konradshöhe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0079",
+    "text": "Waidmannslust",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0080",
+    "text": "Märkisches Viertel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0081",
+    "text": "Borsigwalde",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0082",
+    "text": "Blankenburg",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0083",
+    "text": "Blankenfelde",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0084",
+    "text": "Rosenthal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0085",
+    "text": "Wilhelmsruh",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0086",
+    "text": "Karow",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0087",
+    "text": "Malchow",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0088",
+    "text": "Falkenberg",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0089",
+    "text": "Neu-Hohenschönhausen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0090",
+    "text": "Alt-Hohenschönhausen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0091",
+    "text": "Wartenberg",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0092",
+    "text": "Altglienicke",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0093",
+    "text": "Bohnsdorf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0094",
+    "text": "Schmöckwitz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-087-a0096",
+    "text": "Marienfelde",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "geo-088",
+  "text": "Nenne einen Hamburger Stadtteil",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-088-a0001",
+    "text": "St. Pauli",
+    "aliases": [
+     "Sankt Pauli"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "geo-088-a0002",
+    "text": "Altona",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-088-a0003",
+    "text": "Blankenese",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-088-a0004",
+    "text": "Eppendorf",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-088-a0005",
+    "text": "Ottensen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-088-a0006",
+    "text": "Harburg",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-088-a0007",
+    "text": "Wilhelmsburg",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-088-a0008",
+    "text": "Bergedorf",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-088-a0009",
+    "text": "Wandsbek",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-088-a0010",
+    "text": "Barmbek",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-088-a0011",
+    "text": "Winterhude",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-088-a0012",
+    "text": "Eimsbüttel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-088-a0013",
+    "text": "HafenCity",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-088-a0014",
+    "text": "Sternschanze",
+    "aliases": [
+     "Schanze"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-088-a0015",
+    "text": "St. Georg",
+    "aliases": [
+     "Sankt Georg"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-088-a0016",
+    "text": "Finkenwerder",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-088-a0017",
+    "text": "Rotherbaum",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-088-a0018",
+    "text": "Uhlenhorst",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-088-a0019",
+    "text": "Hamm",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-088-a0020",
+    "text": "Billstedt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-088-a0021",
+    "text": "Bahrenfeld",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-088-a0022",
+    "text": "Othmarschen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-088-a0023",
+    "text": "Nienstedten",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-088-a0024",
+    "text": "Volksdorf",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-088-a0025",
+    "text": "Poppenbüttel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-088-a0026",
+    "text": "Rahlstedt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-088-a0027",
+    "text": "Hammerbrook",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-088-a0028",
+    "text": "Veddel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-088-a0029",
+    "text": "Neustadt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-088-a0030",
+    "text": "Altstadt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-088-a0031",
+    "text": "Harvestehude",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0032",
+    "text": "Hoheluft",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0033",
+    "text": "Lokstedt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0034",
+    "text": "Niendorf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0035",
+    "text": "Schnelsen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0036",
+    "text": "Eidelstedt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0037",
+    "text": "Stellingen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0038",
+    "text": "Lurup",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0039",
+    "text": "Osdorf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0040",
+    "text": "Iserbrook",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0041",
+    "text": "Sülldorf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0042",
+    "text": "Rissen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0043",
+    "text": "Groß Flottbek",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0044",
+    "text": "Fuhlsbüttel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0045",
+    "text": "Langenhorn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0046",
+    "text": "Ohlsdorf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0047",
+    "text": "Alsterdorf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0048",
+    "text": "Groß Borstel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0049",
+    "text": "Hummelsbüttel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0050",
+    "text": "Wellingsbüttel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0051",
+    "text": "Sasel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0052",
+    "text": "Bramfeld",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0053",
+    "text": "Steilshoop",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0054",
+    "text": "Farmsen-Berne",
+    "aliases": [
+     "Farmsen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0055",
+    "text": "Jenfeld",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0056",
+    "text": "Tonndorf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0057",
+    "text": "Marienthal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0058",
+    "text": "Eilbek",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0101",
+    "text": "Dulsberg",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0060",
+    "text": "Hohenfelde",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0061",
+    "text": "Borgfelde",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0062",
+    "text": "Horn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0063",
+    "text": "Rothenburgsort",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0064",
+    "text": "Billbrook",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0065",
+    "text": "Lohbrügge",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0066",
+    "text": "Allermöhe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0067",
+    "text": "Neuallermöhe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0068",
+    "text": "Kirchwerder",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0069",
+    "text": "Curslack",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0070",
+    "text": "Neuengamme",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0071",
+    "text": "Moorburg",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0072",
+    "text": "Altenwerder",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0073",
+    "text": "Heimfeld",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0074",
+    "text": "Eißendorf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0075",
+    "text": "Wilstorf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0076",
+    "text": "Rönneburg",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0077",
+    "text": "Neugraben-Fischbek",
+    "aliases": [
+     "Neugraben"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0078",
+    "text": "Hausbruch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0079",
+    "text": "Cranz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0080",
+    "text": "Neuenfelde",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0081",
+    "text": "Steinwerder",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0082",
+    "text": "Kleiner Grasbrook",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0083",
+    "text": "Waltershof",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0084",
+    "text": "Duvenstedt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0085",
+    "text": "Bergstedt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0086",
+    "text": "Lemsahl-Mellingstedt",
+    "aliases": [
+     "Lemsahl"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0087",
+    "text": "Wohldorf-Ohlstedt",
+    "aliases": [
+     "Ohlstedt"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0088",
+    "text": "Ochsenwerder",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0089",
+    "text": "Spadenland",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0090",
+    "text": "Tatenberg",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0091",
+    "text": "Moorfleet",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0092",
+    "text": "Billwerder",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0093",
+    "text": "Reitbrook",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0094",
+    "text": "Neuland",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0095",
+    "text": "Gut Moor",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0096",
+    "text": "Langenbek",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0097",
+    "text": "Sinstorf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0098",
+    "text": "Marmstorf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0099",
+    "text": "Hoheluft-Ost",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0100",
+    "text": "Hoheluft-West",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0102",
+    "text": "Barmbek-Nord",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-088-a0103",
+    "text": "Barmbek-Süd",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "geo-089",
+  "text": "Nenne eine US-Stadt mit über 500.000 Einwohnern",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-089-a0001",
+    "text": "New York",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-089-a0002",
+    "text": "Los Angeles",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-089-a0003",
+    "text": "Chicago",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-089-a0004",
+    "text": "Houston",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-089-a0005",
+    "text": "Philadelphia",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-089-a0006",
+    "text": "Phoenix",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-089-a0007",
+    "text": "San Antonio",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-089-a0008",
+    "text": "San Diego",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-089-a0009",
+    "text": "Dallas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-089-a0010",
+    "text": "San Francisco",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-089-a0011",
+    "text": "Seattle",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-089-a0012",
+    "text": "Washington",
+    "aliases": [
+     "Washington D.C."
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-089-a0013",
+    "text": "Boston",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-089-a0014",
+    "text": "Las Vegas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-089-a0015",
+    "text": "Detroit",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-089-a0016",
+    "text": "Denver",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-089-a0017",
+    "text": "Austin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-089-a0018",
+    "text": "Nashville",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-089-a0019",
+    "text": "Memphis",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-089-a0020",
+    "text": "Atlanta",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-089-a0021",
+    "text": "Jacksonville",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-089-a0022",
+    "text": "San José",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-089-a0023",
+    "text": "Fort Worth",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-089-a0024",
+    "text": "Columbus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-089-a0025",
+    "text": "Charlotte",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-089-a0026",
+    "text": "Indianapolis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-089-a0027",
+    "text": "Oklahoma City",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-089-a0028",
+    "text": "El Paso",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-089-a0029",
+    "text": "Portland",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-089-a0030",
+    "text": "Louisville",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-089-a0031",
+    "text": "Baltimore",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-089-a0032",
+    "text": "Milwaukee",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-089-a0033",
+    "text": "Albuquerque",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-089-a0034",
+    "text": "Tucson",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-089-a0035",
+    "text": "Fresno",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-089-a0036",
+    "text": "Sacramento",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-089-a0037",
+    "text": "Mesa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-089-a0038",
+    "text": "Kansas City",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "geo-090",
+  "text": "Nenne eine Stadt in den Niederlanden mit mindestens 100.000 Einwohnern",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-090-a0001",
+    "text": "Amsterdam",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-090-a0002",
+    "text": "Rotterdam",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-090-a0003",
+    "text": "Den Haag",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-090-a0004",
+    "text": "Utrecht",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-090-a0005",
+    "text": "Eindhoven",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-090-a0006",
+    "text": "Groningen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-090-a0007",
+    "text": "Maastricht",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-090-a0008",
+    "text": "Nijmegen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-090-a0009",
+    "text": "Arnheim",
+    "aliases": [
+     "Arnhem"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-090-a0010",
+    "text": "Haarlem",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-090-a0011",
+    "text": "Tilburg",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-090-a0012",
+    "text": "Breda",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-090-a0013",
+    "text": "Enschede",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-090-a0014",
+    "text": "Leiden",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-090-a0015",
+    "text": "Zwolle",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-090-a0016",
+    "text": "Almere",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-090-a0017",
+    "text": "Apeldoorn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-090-a0018",
+    "text": "Amersfoort",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-090-a0019",
+    "text": "’s-Hertogenbosch",
+    "aliases": [
+     "Den Bosch",
+     "Hertogenbosch"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-090-a0020",
+    "text": "Zaanstad",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-090-a0021",
+    "text": "Haarlemmermeer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-090-a0022",
+    "text": "Dordrecht",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-090-a0023",
+    "text": "Zoetermeer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-090-a0024",
+    "text": "Delft",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-090-a0025",
+    "text": "Alkmaar",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-090-a0026",
+    "text": "Emmen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-090-a0027",
+    "text": "Venlo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-090-a0028",
+    "text": "Leeuwarden",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-090-a0029",
+    "text": "Westland",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-090-a0030",
+    "text": "Deventer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-090-a0031",
+    "text": "Helmond",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-090-a0032",
+    "text": "Hilversum",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-090-a0033",
+    "text": "Oss",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-090-a0034",
+    "text": "Sittard-Geleen",
+    "aliases": [
+     "Sittard"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-090-a0035",
+    "text": "Ede",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-090-a0036",
+    "text": "Amstelveen",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "geo-091",
+  "text": "Nenne einen Bundesstaat bzw. eine Provinz von Kanada oder Australien",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-091-a0001",
+    "text": "Ontario",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-091-a0002",
+    "text": "Quebec",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-091-a0003",
+    "text": "British Columbia",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-091-a0004",
+    "text": "Alberta",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-091-a0005",
+    "text": "New South Wales",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-091-a0006",
+    "text": "Victoria",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-091-a0007",
+    "text": "Queensland",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-091-a0008",
+    "text": "Tasmanien",
+    "aliases": [
+     "Tasmania"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-091-a0009",
+    "text": "Western Australia",
+    "aliases": [
+     "Westaustralien"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-091-a0010",
+    "text": "South Australia",
+    "aliases": [
+     "Südaustralien"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-091-a0011",
+    "text": "Manitoba",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-091-a0012",
+    "text": "Saskatchewan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-091-a0013",
+    "text": "Nova Scotia",
+    "aliases": [
+     "Neuschottland"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-091-a0014",
+    "text": "New Brunswick",
+    "aliases": [
+     "Neubraunschweig"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-091-a0015",
+    "text": "Neufundland und Labrador",
+    "aliases": [
+     "Neufundland",
+     "Newfoundland"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-091-a0016",
+    "text": "Prince Edward Island",
+    "aliases": [
+     "Prinz-Edward-Insel"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-091-a0017",
+    "text": "Yukon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-091-a0018",
+    "text": "Nordwest-Territorien",
+    "aliases": [
+     "Northwest Territories"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-091-a0019",
+    "text": "Nunavut",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-091-a0020",
+    "text": "Northern Territory",
+    "aliases": [
+     "Nordterritorium"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-091-a0021",
+    "text": "Australian Capital Territory",
+    "aliases": [
+     "ACT"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "geo-092",
+  "text": "Nenne eine Wüste der Erde",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-092-a0001",
+    "text": "Sahara",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-092-a0002",
+    "text": "Gobi",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-092-a0003",
+    "text": "Atacama",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-092-a0004",
+    "text": "Kalahari",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-092-a0005",
+    "text": "Namib",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-092-a0006",
+    "text": "Arabische Wüste",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-092-a0007",
+    "text": "Antarktis",
+    "aliases": [
+     "Antarktische Wüste"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-092-a0008",
+    "text": "Mojave",
+    "aliases": [
+     "Mojave-Wüste"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-092-a0009",
+    "text": "Death Valley",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-092-a0010",
+    "text": "Sonora",
+    "aliases": [
+     "Sonora-Wüste"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-092-a0011",
+    "text": "Rub al-Chali",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-092-a0012",
+    "text": "Negev",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-092-a0013",
+    "text": "Sinai",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-092-a0014",
+    "text": "Taklamakan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-092-a0015",
+    "text": "Karakum",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-092-a0016",
+    "text": "Kysylkum",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-092-a0017",
+    "text": "Thar",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-092-a0018",
+    "text": "Great Victoria Desert",
+    "aliases": [
+     "Große Victoria-Wüste"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-092-a0019",
+    "text": "Große Sandwüste",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-092-a0020",
+    "text": "Gibson-Wüste",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-092-a0021",
+    "text": "Simpson-Wüste",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-092-a0022",
+    "text": "Chihuahua-Wüste",
+    "aliases": [
+     "Chihuahua"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-092-a0023",
+    "text": "Great Basin",
+    "aliases": [
+     "Großes Becken"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-092-a0024",
+    "text": "Libysche Wüste",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-092-a0025",
+    "text": "Nubische Wüste",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-092-a0026",
+    "text": "Lut",
+    "aliases": [
+     "Dascht-e Lut"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-092-a0027",
+    "text": "Dascht-e Kawir",
+    "aliases": [
+     "Kawir"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-092-a0028",
+    "text": "Syrische Wüste",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-092-a0029",
+    "text": "Arktis",
+    "aliases": [
+     "Arktische Wüste"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-092-a0030",
+    "text": "Patagonische Wüste",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-092-a0031",
+    "text": "Danakil",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-092-a0032",
+    "text": "Ténéré",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-092-a0033",
+    "text": "Wadi Rum",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "geo-093",
+  "text": "Nenne einen Nationalpark in den USA",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-093-a0001",
+    "text": "Grand Canyon",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-093-a0002",
+    "text": "Yellowstone",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-093-a0003",
+    "text": "Yosemite",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-093-a0004",
+    "text": "Zion",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-093-a0005",
+    "text": "Death Valley",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-093-a0006",
+    "text": "Everglades",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-093-a0007",
+    "text": "Grand Teton",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-093-a0008",
+    "text": "Rocky Mountain",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-093-a0009",
+    "text": "Arches",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-093-a0010",
+    "text": "Bryce Canyon",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-093-a0011",
+    "text": "Glacier",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-093-a0012",
+    "text": "Joshua Tree",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-093-a0013",
+    "text": "Sequoia",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-093-a0014",
+    "text": "Olympic",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-093-a0015",
+    "text": "Great Smoky Mountains",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-093-a0016",
+    "text": "Acadia",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-093-a0017",
+    "text": "Mount Rainier",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-093-a0018",
+    "text": "Canyonlands",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-093-a0019",
+    "text": "Denali",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0020",
+    "text": "Hawaii Volcanoes",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0021",
+    "text": "Haleakalā",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0022",
+    "text": "Kings Canyon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0023",
+    "text": "Redwood",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0024",
+    "text": "Crater Lake",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0025",
+    "text": "Badlands",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0026",
+    "text": "Mesa Verde",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0027",
+    "text": "Capitol Reef",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0028",
+    "text": "Petrified Forest",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0029",
+    "text": "White Sands",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0030",
+    "text": "Big Bend",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0031",
+    "text": "Carlsbad Caverns",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0032",
+    "text": "Mammoth Cave",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0033",
+    "text": "Saguaro",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0034",
+    "text": "Shenandoah",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0035",
+    "text": "Glacier Bay",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0036",
+    "text": "Katmai",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0037",
+    "text": "Kenai Fjords",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0038",
+    "text": "Lassen Volcanic",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0039",
+    "text": "Black Canyon of the Gunnison",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0040",
+    "text": "Great Sand Dunes",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0041",
+    "text": "Wind Cave",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0042",
+    "text": "Theodore Roosevelt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0043",
+    "text": "Voyageurs",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0044",
+    "text": "Isle Royale",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0045",
+    "text": "Biscayne",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0046",
+    "text": "Dry Tortugas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0047",
+    "text": "Channel Islands",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0048",
+    "text": "Pinnacles",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0049",
+    "text": "North Cascades",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0050",
+    "text": "Great Basin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0051",
+    "text": "Guadalupe Mountains",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0052",
+    "text": "Hot Springs",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0053",
+    "text": "Cuyahoga Valley",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0054",
+    "text": "Indiana Dunes",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0055",
+    "text": "Gateway Arch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0056",
+    "text": "New River Gorge",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0057",
+    "text": "Congaree",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0058",
+    "text": "Virgin Islands",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0059",
+    "text": "American Samoa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0060",
+    "text": "Gates of the Arctic",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0061",
+    "text": "Kobuk Valley",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0062",
+    "text": "Lake Clark",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-093-a0063",
+    "text": "Wrangell-St. Elias",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "geo-094",
+  "text": "Nenne ein UNESCO-Welterbe in Deutschland",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-094-a0001",
+    "text": "Kölner Dom",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-094-a0002",
+    "text": "Schloss Neuschwanstein",
+    "aliases": [
+     "Neuschwanstein"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "geo-094-a0003",
+    "text": "Aachener Dom",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-094-a0004",
+    "text": "Wattenmeer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-094-a0005",
+    "text": "Zeche Zollverein",
+    "aliases": [
+     "Zollverein"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-094-a0006",
+    "text": "Museumsinsel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-094-a0007",
+    "text": "Speicherstadt",
+    "aliases": [
+     "Speicherstadt und Kontorhausviertel"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-094-a0008",
+    "text": "Wartburg",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-094-a0009",
+    "text": "Sanssouci",
+    "aliases": [
+     "Schlösser und Parks von Potsdam und Berlin"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-094-a0010",
+    "text": "Altstadt von Bamberg",
+    "aliases": [
+     "Bamberg"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-094-a0011",
+    "text": "Altstadt von Regensburg",
+    "aliases": [
+     "Regensburg"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-094-a0012",
+    "text": "Würzburger Residenz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-094-a0013",
+    "text": "Oberes Mittelrheintal",
+    "aliases": [
+     "Mittelrheintal"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-094-a0014",
+    "text": "Limes",
+    "aliases": [
+     "Obergermanisch-Raetischer Limes"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-094-a0015",
+    "text": "Bauhaus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-094-a0016",
+    "text": "Klassisches Weimar",
+    "aliases": [
+     "Weimar"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-094-a0017",
+    "text": "Lübecker Altstadt",
+    "aliases": [
+     "Lübeck"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-094-a0018",
+    "text": "Trier",
+    "aliases": [
+     "Römische Baudenkmäler in Trier",
+     "Porta Nigra"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-094-a0019",
+    "text": "Wieskirche",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-094-a0020",
+    "text": "Speyerer Dom",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-094-a0021",
+    "text": "Hildesheimer Dom",
+    "aliases": [
+     "Dom und Michaeliskirche Hildesheim"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0022",
+    "text": "Kloster Lorsch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0023",
+    "text": "Kloster Maulbronn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0024",
+    "text": "Klosterinsel Reichenau",
+    "aliases": [
+     "Reichenau"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0025",
+    "text": "Grube Messel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0026",
+    "text": "Quedlinburg",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0027",
+    "text": "Goslar",
+    "aliases": [
+     "Rammelsberg"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0028",
+    "text": "Wismar und Stralsund",
+    "aliases": [
+     "Stralsund",
+     "Wismar"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0029",
+    "text": "Völklinger Hütte",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0030",
+    "text": "Dresdner Elbtal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0031",
+    "text": "Muskauer Park",
+    "aliases": [
+     "Fürst-Pückler-Park"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0032",
+    "text": "Dessau-Wörlitzer Gartenreich",
+    "aliases": [
+     "Wörlitz"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0033",
+    "text": "Luthergedenkstätten",
+    "aliases": [
+     "Wittenberg",
+     "Eisleben"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0034",
+    "text": "Schlösser Augustusburg und Falkenlust",
+    "aliases": [
+     "Brühl"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0035",
+    "text": "Bergpark Wilhelmshöhe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0036",
+    "text": "Fagus-Werk",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0037",
+    "text": "Markgräfliches Opernhaus Bayreuth",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0038",
+    "text": "Naumburger Dom",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0039",
+    "text": "Haithabu und Danewerk",
+    "aliases": [
+     "Haithabu"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0040",
+    "text": "Erzgebirge",
+    "aliases": [
+     "Montanregion Erzgebirge"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0041",
+    "text": "Augsburger Wassermanagement",
+    "aliases": [
+     "Augsburg"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0042",
+    "text": "Mathildenhöhe Darmstadt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0043",
+    "text": "Siedlungen der Berliner Moderne",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0044",
+    "text": "Höhlen der Schwäbischen Alb",
+    "aliases": [
+     "Schwäbische Alb"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0045",
+    "text": "Bremer Rathaus und Roland",
+    "aliases": [
+     "Bremer Roland"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0046",
+    "text": "Pfahlbauten",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0047",
+    "text": "Buchenwälder",
+    "aliases": [
+     "Alte Buchenwälder"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0048",
+    "text": "Schweriner Residenzensemble",
+    "aliases": [
+     "Schweriner Schloss"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0049",
+    "text": "SchUM-Stätten",
+    "aliases": [
+     "Speyer Worms Mainz"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0050",
+    "text": "Bad Ems",
+    "aliases": [
+     "Bedeutende Kurstädte Europas",
+     "Baden-Baden"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0051",
+    "text": "Königsschlösser Ludwigs II.",
+    "aliases": [
+     "Linderhof",
+     "Herrenchiemsee"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-094-a0052",
+    "text": "Jüdisch-mittelalterliches Erbe in Erfurt",
+    "aliases": [
+     "Erfurt"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "geo-095",
+  "text": "Nenne einen Bezirk von London",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-095-a0001",
+    "text": "Westminster",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-095-a0002",
+    "text": "Camden",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-095-a0003",
+    "text": "Greenwich",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-095-a0004",
+    "text": "Kensington and Chelsea",
+    "aliases": [
+     "Kensington",
+     "Chelsea"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-095-a0005",
+    "text": "Hackney",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-095-a0006",
+    "text": "Islington",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-095-a0007",
+    "text": "Tower Hamlets",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-095-a0008",
+    "text": "Southwark",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-095-a0009",
+    "text": "Lambeth",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-095-a0010",
+    "text": "Wandsworth",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-095-a0011",
+    "text": "Hammersmith and Fulham",
+    "aliases": [
+     "Hammersmith",
+     "Fulham"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-095-a0012",
+    "text": "City of London",
+    "aliases": [
+     "The City"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-095-a0013",
+    "text": "Richmond upon Thames",
+    "aliases": [
+     "Richmond"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-095-a0014",
+    "text": "Wimbledon",
+    "aliases": [
+     "Merton"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-095-a0015",
+    "text": "Croydon",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-095-a0016",
+    "text": "Brent",
+    "aliases": [
+     "Wembley"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-095-a0017",
+    "text": "Newham",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-095-a0018",
+    "text": "Lewisham",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-095-a0019",
+    "text": "Haringey",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-095-a0020",
+    "text": "Ealing",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-095-a0021",
+    "text": "Hounslow",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-095-a0022",
+    "text": "Hillingdon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-095-a0023",
+    "text": "Harrow",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-095-a0024",
+    "text": "Barnet",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-095-a0025",
+    "text": "Enfield",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-095-a0026",
+    "text": "Waltham Forest",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-095-a0027",
+    "text": "Redbridge",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-095-a0028",
+    "text": "Havering",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-095-a0029",
+    "text": "Barking and Dagenham",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-095-a0030",
+    "text": "Bexley",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-095-a0031",
+    "text": "Bromley",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-095-a0032",
+    "text": "Sutton",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-095-a0033",
+    "text": "Kingston upon Thames",
+    "aliases": [
+     "Kingston"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "geo-096",
+  "text": "Nenne ein Meer oder einen Ozean",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-096-a0001",
+    "text": "Nordsee",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-096-a0002",
+    "text": "Ostsee",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-096-a0003",
+    "text": "Mittelmeer",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-096-a0004",
+    "text": "Atlantik",
+    "aliases": [
+     "Atlantischer Ozean"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "geo-096-a0005",
+    "text": "Pazifik",
+    "aliases": [
+     "Pazifischer Ozean",
+     "Stiller Ozean"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "geo-096-a0006",
+    "text": "Indischer Ozean",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-096-a0007",
+    "text": "Arktischer Ozean",
+    "aliases": [
+     "Nordpolarmeer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-096-a0008",
+    "text": "Südlicher Ozean",
+    "aliases": [
+     "Südpolarmeer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-096-a0009",
+    "text": "Schwarzes Meer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-096-a0010",
+    "text": "Rotes Meer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-096-a0011",
+    "text": "Karibisches Meer",
+    "aliases": [
+     "Karibik"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-096-a0012",
+    "text": "Totes Meer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-096-a0013",
+    "text": "Kaspisches Meer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-096-a0014",
+    "text": "Adria",
+    "aliases": [
+     "Adriatisches Meer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-096-a0015",
+    "text": "Ägäis",
+    "aliases": [
+     "Ägäisches Meer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-096-a0016",
+    "text": "Tyrrhenisches Meer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-096-a0017",
+    "text": "Ionisches Meer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-096-a0018",
+    "text": "Ligurisches Meer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-096-a0019",
+    "text": "Arabisches Meer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-096-a0020",
+    "text": "Golf von Mexiko",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-096-a0021",
+    "text": "Persischer Golf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-096-a0022",
+    "text": "Südchinesisches Meer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-096-a0023",
+    "text": "Ostchinesisches Meer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-096-a0024",
+    "text": "Gelbes Meer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-096-a0025",
+    "text": "Japanisches Meer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-096-a0026",
+    "text": "Beringmeer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-096-a0027",
+    "text": "Barentssee",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-096-a0028",
+    "text": "Weißes Meer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-096-a0029",
+    "text": "Nordmeer",
+    "aliases": [
+     "Europäisches Nordmeer"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-096-a0030",
+    "text": "Irische See",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-096-a0031",
+    "text": "Keltische See",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-096-a0032",
+    "text": "Asowsches Meer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-096-a0033",
+    "text": "Marmarameer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-096-a0034",
+    "text": "Tasmansee",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-096-a0035",
+    "text": "Korallenmeer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-096-a0036",
+    "text": "Sargassosee",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-096-a0037",
+    "text": "Labradorsee",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-096-a0038",
+    "text": "Weddellmeer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-096-a0039",
+    "text": "Rossmeer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-096-a0040",
+    "text": "Andamanensee",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-096-a0041",
+    "text": "Ochotskisches Meer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-096-a0042",
+    "text": "Philippinensee",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-096-a0043",
+    "text": "Balearisches Meer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-096-a0044",
+    "text": "Alborán-Meer",
+    "aliases": [
+     "Alboransee"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-096-a0045",
+    "text": "Kretisches Meer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-096-a0046",
+    "text": "Wattenmeer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-096-a0047",
+    "text": "Bottnischer Meerbusen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-096-a0048",
+    "text": "Aralsee",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "geo-097",
+  "text": "Nenne ein deutsches Mittelgebirge",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-097-a0001",
+    "text": "Harz",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-097-a0002",
+    "text": "Schwarzwald",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-097-a0003",
+    "text": "Erzgebirge",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-097-a0004",
+    "text": "Bayerischer Wald",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-097-a0005",
+    "text": "Thüringer Wald",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-097-a0006",
+    "text": "Taunus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-097-a0007",
+    "text": "Eifel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-097-a0008",
+    "text": "Hunsrück",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-097-a0009",
+    "text": "Odenwald",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-097-a0010",
+    "text": "Spessart",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-097-a0011",
+    "text": "Rhön",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-097-a0012",
+    "text": "Fichtelgebirge",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-097-a0013",
+    "text": "Vogelsberg",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-097-a0014",
+    "text": "Sauerland",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-097-a0015",
+    "text": "Westerwald",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-097-a0016",
+    "text": "Schwäbische Alb",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-097-a0017",
+    "text": "Fränkische Alb",
+    "aliases": [
+     "Fränkische Schweiz"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-097-a0018",
+    "text": "Teutoburger Wald",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-097-a0019",
+    "text": "Elbsandsteingebirge",
+    "aliases": [
+     "Sächsische Schweiz"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-097-a0020",
+    "text": "Pfälzerwald",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-097-a0021",
+    "text": "Siebengebirge",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-097-a0022",
+    "text": "Rothaargebirge",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-097-a0023",
+    "text": "Frankenwald",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-097-a0024",
+    "text": "Steigerwald",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-097-a0025",
+    "text": "Haßberge",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-097-a0026",
+    "text": "Oberpfälzer Wald",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-097-a0027",
+    "text": "Deister",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-097-a0028",
+    "text": "Solling",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-097-a0029",
+    "text": "Weserbergland",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-097-a0030",
+    "text": "Wiehengebirge",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-097-a0031",
+    "text": "Kyffhäuser",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-097-a0032",
+    "text": "Zittauer Gebirge",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-097-a0033",
+    "text": "Lausitzer Bergland",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-097-a0034",
+    "text": "Bergisches Land",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-097-a0035",
+    "text": "Knüll",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-097-a0036",
+    "text": "Kellerwald",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-097-a0037",
+    "text": "Habichtswald",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-097-a0038",
+    "text": "Kaufunger Wald",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-097-a0039",
+    "text": "Vogtland",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-097-a0040",
+    "text": "Elm",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-097-a0041",
+    "text": "Hainich",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "geo-098",
+  "text": "Nenne ein Land mit Linksverkehr",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-098-a0001",
+    "text": "Großbritannien",
+    "aliases": [
+     "Vereinigtes Königreich",
+     "England",
+     "UK"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "geo-098-a0002",
+    "text": "Australien",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-098-a0003",
+    "text": "Japan",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-098-a0004",
+    "text": "Irland",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-098-a0005",
+    "text": "Indien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-098-a0006",
+    "text": "Neuseeland",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-098-a0007",
+    "text": "Südafrika",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-098-a0008",
+    "text": "Thailand",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-098-a0009",
+    "text": "Malta",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-098-a0010",
+    "text": "Zypern",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-098-a0011",
+    "text": "Indonesien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-098-a0012",
+    "text": "Malaysia",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-098-a0013",
+    "text": "Singapur",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-098-a0014",
+    "text": "Jamaika",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-098-a0015",
+    "text": "Kenia",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-098-a0016",
+    "text": "Pakistan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0017",
+    "text": "Bangladesch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0018",
+    "text": "Sri Lanka",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0019",
+    "text": "Nepal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0020",
+    "text": "Bhutan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0021",
+    "text": "Brunei",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0022",
+    "text": "Osttimor",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0023",
+    "text": "Papua-Neuguinea",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0024",
+    "text": "Fidschi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0025",
+    "text": "Samoa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0026",
+    "text": "Tonga",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0027",
+    "text": "Salomonen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0028",
+    "text": "Tansania",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0029",
+    "text": "Uganda",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0030",
+    "text": "Sambia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0031",
+    "text": "Simbabwe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0032",
+    "text": "Mosambik",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0033",
+    "text": "Malawi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0034",
+    "text": "Botswana",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0035",
+    "text": "Namibia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0036",
+    "text": "Lesotho",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0037",
+    "text": "Eswatini",
+    "aliases": [
+     "Swasiland"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0038",
+    "text": "Mauritius",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0039",
+    "text": "Seychellen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0040",
+    "text": "Malediven",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0041",
+    "text": "Guyana",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0042",
+    "text": "Suriname",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0043",
+    "text": "Trinidad und Tobago",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0044",
+    "text": "Barbados",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0045",
+    "text": "Bahamas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0046",
+    "text": "Antigua und Barbuda",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0047",
+    "text": "St. Lucia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0048",
+    "text": "Grenada",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0049",
+    "text": "Dominica",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0050",
+    "text": "St. Kitts und Nevis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0051",
+    "text": "St. Vincent und die Grenadinen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0052",
+    "text": "Kiribati",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0053",
+    "text": "Tuvalu",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-098-a0054",
+    "text": "Nauru",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "geo-099",
+  "text": "Nenne ein Nachbarland von Russland oder China",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-099-a0001",
+    "text": "Ukraine",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-099-a0002",
+    "text": "Kasachstan",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-099-a0003",
+    "text": "Mongolei",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-099-a0004",
+    "text": "Finnland",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-099-a0005",
+    "text": "Estland",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-099-a0006",
+    "text": "Lettland",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-099-a0007",
+    "text": "Litauen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-099-a0008",
+    "text": "Polen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-099-a0009",
+    "text": "Belarus",
+    "aliases": [
+     "Weißrussland"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-099-a0010",
+    "text": "Georgien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-099-a0011",
+    "text": "Aserbaidschan",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-099-a0012",
+    "text": "Norwegen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-099-a0013",
+    "text": "Nordkorea",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-099-a0014",
+    "text": "Indien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-099-a0015",
+    "text": "Pakistan",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-099-a0016",
+    "text": "Afghanistan",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-099-a0017",
+    "text": "Vietnam",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-099-a0018",
+    "text": "Nepal",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-099-a0019",
+    "text": "Laos",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-099-a0020",
+    "text": "Myanmar",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-099-a0021",
+    "text": "Bhutan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-099-a0022",
+    "text": "Kirgisistan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-099-a0023",
+    "text": "Tadschikistan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-099-a0024",
+    "text": "Japan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-099-a0025",
+    "text": "USA",
+    "aliases": [
+     "Vereinigte Staaten"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "geo-100",
+  "text": "Nenne eine kroatische Insel",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-100-a0001",
+    "text": "Krk",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-100-a0002",
+    "text": "Hvar",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-100-a0003",
+    "text": "Brač",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-100-a0004",
+    "text": "Pag",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-100-a0005",
+    "text": "Korčula",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-100-a0006",
+    "text": "Rab",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-100-a0007",
+    "text": "Cres",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-100-a0008",
+    "text": "Lošinj",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-100-a0009",
+    "text": "Vis",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-100-a0010",
+    "text": "Mljet",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-100-a0011",
+    "text": "Lastovo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-100-a0012",
+    "text": "Šolta",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-100-a0013",
+    "text": "Čiovo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-100-a0014",
+    "text": "Dugi Otok",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-100-a0015",
+    "text": "Ugljan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-100-a0016",
+    "text": "Pašman",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-100-a0017",
+    "text": "Murter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-100-a0018",
+    "text": "Kornaten",
+    "aliases": [
+     "Kornati"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-100-a0019",
+    "text": "Brijuni",
+    "aliases": [
+     "Brioni"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-100-a0020",
+    "text": "Lopud",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-100-a0021",
+    "text": "Koločep",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-100-a0022",
+    "text": "Šipan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-100-a0023",
+    "text": "Silba",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-100-a0024",
+    "text": "Olib",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-100-a0025",
+    "text": "Susak",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-100-a0026",
+    "text": "Ilovik",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-100-a0027",
+    "text": "Unije",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-100-a0028",
+    "text": "Molat",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-100-a0029",
+    "text": "Iž",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-100-a0030",
+    "text": "Zlarin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-100-a0031",
+    "text": "Prvić",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-100-a0032",
+    "text": "Kaprije",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-100-a0033",
+    "text": "Žirje",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-100-a0034",
+    "text": "Krapanj",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-100-a0035",
+    "text": "Vir",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-100-a0036",
+    "text": "Biševo",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "geo-101",
+  "text": "Nenne eine Stadt in Österreich mit mindestens 20.000 Einwohnern",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-101-a0001",
+    "text": "Wien",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-101-a0002",
+    "text": "Graz",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-101-a0003",
+    "text": "Salzburg",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-101-a0004",
+    "text": "Innsbruck",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-101-a0005",
+    "text": "Linz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-101-a0006",
+    "text": "Klagenfurt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-101-a0007",
+    "text": "Villach",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-101-a0008",
+    "text": "Wels",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-101-a0009",
+    "text": "St. Pölten",
+    "aliases": [
+     "Sankt Pölten"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-101-a0010",
+    "text": "Dornbirn",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-101-a0011",
+    "text": "Wiener Neustadt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-101-a0012",
+    "text": "Steyr",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-101-a0013",
+    "text": "Feldkirch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-101-a0014",
+    "text": "Bregenz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-101-a0015",
+    "text": "Leonding",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-101-a0016",
+    "text": "Klosterneuburg",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-101-a0017",
+    "text": "Baden",
+    "aliases": [
+     "Baden bei Wien"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-101-a0018",
+    "text": "Wolfsberg",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-101-a0019",
+    "text": "Leoben",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-101-a0020",
+    "text": "Krems",
+    "aliases": [
+     "Krems an der Donau"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-101-a0021",
+    "text": "Traun",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-101-a0022",
+    "text": "Amstetten",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-101-a0023",
+    "text": "Lustenau",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-101-a0024",
+    "text": "Kapfenberg",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "geo-102",
+  "text": "Nenne eine Stadt in der Schweiz mit mindestens 20.000 Einwohnern",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-102-a0001",
+    "text": "Zürich",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-102-a0002",
+    "text": "Genf",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-102-a0003",
+    "text": "Basel",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-102-a0004",
+    "text": "Bern",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-102-a0005",
+    "text": "Lausanne",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-102-a0006",
+    "text": "Winterthur",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-102-a0007",
+    "text": "Luzern",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-102-a0008",
+    "text": "St. Gallen",
+    "aliases": [
+     "Sankt Gallen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-102-a0009",
+    "text": "Lugano",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-102-a0010",
+    "text": "Biel",
+    "aliases": [
+     "Biel/Bienne"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-102-a0011",
+    "text": "Thun",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-102-a0012",
+    "text": "Köniz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-102-a0013",
+    "text": "La Chaux-de-Fonds",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-102-a0014",
+    "text": "Freiburg",
+    "aliases": [
+     "Fribourg"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-102-a0015",
+    "text": "Schaffhausen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-102-a0016",
+    "text": "Chur",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-102-a0017",
+    "text": "Vernier",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-102-a0018",
+    "text": "Neuenburg",
+    "aliases": [
+     "Neuchâtel"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-102-a0019",
+    "text": "Uster",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-102-a0020",
+    "text": "Sitten",
+    "aliases": [
+     "Sion"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-102-a0021",
+    "text": "Lancy",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-102-a0022",
+    "text": "Emmen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-102-a0023",
+    "text": "Yverdon-les-Bains",
+    "aliases": [
+     "Yverdon"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-102-a0024",
+    "text": "Zug",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-102-a0025",
+    "text": "Kriens",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-102-a0026",
+    "text": "Rapperswil-Jona",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-102-a0027",
+    "text": "Dübendorf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-102-a0028",
+    "text": "Dietikon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-102-a0029",
+    "text": "Montreux",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-102-a0030",
+    "text": "Frauenfeld",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-102-a0031",
+    "text": "Wetzikon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-102-a0032",
+    "text": "Baar",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-102-a0033",
+    "text": "Meyrin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-102-a0034",
+    "text": "Wädenswil",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-102-a0035",
+    "text": "Carouge",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-102-a0036",
+    "text": "Riehen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-102-a0037",
+    "text": "Allschwil",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-102-a0038",
+    "text": "Renens",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-102-a0039",
+    "text": "Wettingen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-102-a0040",
+    "text": "Kreuzlingen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-102-a0041",
+    "text": "Aarau",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-102-a0042",
+    "text": "Bulle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-102-a0043",
+    "text": "Horgen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-102-a0044",
+    "text": "Nyon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-102-a0045",
+    "text": "Reinach",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-102-a0046",
+    "text": "Vevey",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-102-a0047",
+    "text": "Bellinzona",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-102-a0048",
+    "text": "Olten",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-102-a0049",
+    "text": "Baden",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "geo-103",
+  "text": "Nenne einen Alpengipfel mit mindestens 4.000 m Höhe",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-103-a0001",
+    "text": "Mont Blanc",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-103-a0002",
+    "text": "Matterhorn",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-103-a0003",
+    "text": "Dufourspitze",
+    "aliases": [
+     "Monte Rosa"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-103-a0004",
+    "text": "Jungfrau",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-103-a0005",
+    "text": "Mönch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-103-a0006",
+    "text": "Finsteraarhorn",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-103-a0007",
+    "text": "Weisshorn",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-103-a0008",
+    "text": "Dom",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-103-a0009",
+    "text": "Piz Bernina",
+    "aliases": [
+     "Bernina"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-103-a0010",
+    "text": "Gran Paradiso",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-103-a0011",
+    "text": "Grandes Jorasses",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-103-a0012",
+    "text": "Breithorn",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-103-a0013",
+    "text": "Lyskamm",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-103-a0014",
+    "text": "Barre des Écrins",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-103-a0015",
+    "text": "Dent Blanche",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-103-a0016",
+    "text": "Aletschhorn",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-103-a0017",
+    "text": "Grand Combin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-103-a0018",
+    "text": "Weissmies",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0019",
+    "text": "Lagginhorn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0020",
+    "text": "Allalinhorn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0021",
+    "text": "Alphubel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0022",
+    "text": "Rimpfischhorn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0023",
+    "text": "Strahlhorn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0024",
+    "text": "Täschhorn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0025",
+    "text": "Nadelhorn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0026",
+    "text": "Lenzspitze",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0027",
+    "text": "Obergabelhorn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0028",
+    "text": "Zinalrothorn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0029",
+    "text": "Bishorn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0030",
+    "text": "Dent d’Hérens",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0031",
+    "text": "Schreckhorn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0032",
+    "text": "Lauteraarhorn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0033",
+    "text": "Gross Fiescherhorn",
+    "aliases": [
+     "Großes Fiescherhorn"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0034",
+    "text": "Gross Grünhorn",
+    "aliases": [
+     "Großes Grünhorn"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0035",
+    "text": "Aiguille Verte",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0036",
+    "text": "Dôme du Goûter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0037",
+    "text": "Mont Blanc du Tacul",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0038",
+    "text": "Mont Maudit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0039",
+    "text": "Aiguille de Bionnassay",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0040",
+    "text": "Dent du Géant",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0041",
+    "text": "Castor",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0042",
+    "text": "Pollux",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0043",
+    "text": "Signalkuppe",
+    "aliases": [
+     "Punta Gnifetti"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0044",
+    "text": "Zumsteinspitze",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0045",
+    "text": "Nordend",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0046",
+    "text": "Les Droites",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0047",
+    "text": "Aiguille du Jardin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0048",
+    "text": "Hohberghorn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0049",
+    "text": "Dürrenhorn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0050",
+    "text": "Stecknadelhorn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-103-a0051",
+    "text": "Ludwigshöhe",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "geo-104",
+  "text": "Nenne eine Stadt am Rhein",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-104-a0001",
+    "text": "Köln",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-104-a0002",
+    "text": "Düsseldorf",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-104-a0003",
+    "text": "Basel",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-104-a0004",
+    "text": "Mainz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-104-a0005",
+    "text": "Bonn",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-104-a0006",
+    "text": "Koblenz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-104-a0007",
+    "text": "Mannheim",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-104-a0008",
+    "text": "Ludwigshafen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-104-a0009",
+    "text": "Duisburg",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-104-a0010",
+    "text": "Straßburg",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-104-a0011",
+    "text": "Wiesbaden",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-104-a0012",
+    "text": "Worms",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-104-a0013",
+    "text": "Speyer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-104-a0014",
+    "text": "Leverkusen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-104-a0015",
+    "text": "Neuss",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-104-a0016",
+    "text": "Konstanz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-104-a0017",
+    "text": "Schaffhausen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-104-a0018",
+    "text": "Rüdesheim",
+    "aliases": [
+     "Rüdesheim am Rhein"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-104-a0019",
+    "text": "Bingen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-104-a0020",
+    "text": "Arnheim",
+    "aliases": [
+     "Arnhem"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-104-a0021",
+    "text": "Boppard",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0022",
+    "text": "St. Goar",
+    "aliases": [
+     "Sankt Goar"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0023",
+    "text": "Bacharach",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0024",
+    "text": "Oberwesel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0025",
+    "text": "Lahnstein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0026",
+    "text": "Andernach",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0027",
+    "text": "Neuwied",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0028",
+    "text": "Remagen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0029",
+    "text": "Königswinter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0030",
+    "text": "Bad Honnef",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0031",
+    "text": "Monheim",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0032",
+    "text": "Dormagen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0033",
+    "text": "Krefeld",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0034",
+    "text": "Wesel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0035",
+    "text": "Rees",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0036",
+    "text": "Emmerich",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0037",
+    "text": "Breisach",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0038",
+    "text": "Rheinfelden",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0039",
+    "text": "Bad Säckingen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0040",
+    "text": "Waldshut-Tiengen",
+    "aliases": [
+     "Waldshut"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0041",
+    "text": "Stein am Rhein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0042",
+    "text": "Chur",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0043",
+    "text": "Vaduz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0044",
+    "text": "Kehl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0045",
+    "text": "Germersheim",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0046",
+    "text": "Eltville",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0047",
+    "text": "Lorch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0048",
+    "text": "Assmannshausen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0049",
+    "text": "Kaub",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0050",
+    "text": "Sankt Goarshausen",
+    "aliases": [
+     "St. Goarshausen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0051",
+    "text": "Linz am Rhein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0052",
+    "text": "Unkel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0053",
+    "text": "Wesseling",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0054",
+    "text": "Rotterdam",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0055",
+    "text": "Leiden",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0056",
+    "text": "Katwijk",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0057",
+    "text": "Wageningen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-104-a0058",
+    "text": "Wijk bij Duurstede",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "geo-105",
+  "text": "Nenne ein Bundesland in Deutschland oder Österreich",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-105-a0001",
+    "text": "Bayern",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-105-a0002",
+    "text": "Berlin",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-105-a0003",
+    "text": "Hamburg",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-105-a0004",
+    "text": "Nordrhein-Westfalen",
+    "aliases": [
+     "NRW"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "geo-105-a0005",
+    "text": "Baden-Württemberg",
+    "aliases": [
+     "BW"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "geo-105-a0006",
+    "text": "Niedersachsen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-105-a0007",
+    "text": "Hessen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-105-a0008",
+    "text": "Sachsen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-105-a0009",
+    "text": "Rheinland-Pfalz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-105-a0010",
+    "text": "Schleswig-Holstein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-105-a0011",
+    "text": "Brandenburg",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-105-a0012",
+    "text": "Thüringen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-105-a0013",
+    "text": "Sachsen-Anhalt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-105-a0014",
+    "text": "Mecklenburg-Vorpommern",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-105-a0015",
+    "text": "Saarland",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-105-a0016",
+    "text": "Bremen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-105-a0017",
+    "text": "Tirol",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-105-a0018",
+    "text": "Wien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-105-a0019",
+    "text": "Salzburg",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-105-a0020",
+    "text": "Steiermark",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-105-a0021",
+    "text": "Kärnten",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-105-a0022",
+    "text": "Vorarlberg",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-105-a0023",
+    "text": "Oberösterreich",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-105-a0024",
+    "text": "Niederösterreich",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-105-a0025",
+    "text": "Burgenland",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
  }
 ]

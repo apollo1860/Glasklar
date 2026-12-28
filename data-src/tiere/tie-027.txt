@@ -1,0 +1,54 @@
+@id tie-027
+@text Nenne einen Greifvogel oder eine Eule
+@typ geschlossen
+
+1 Adler = Steinadler
+1 Falke = Wanderfalke
+1 Eule
+2 Bussard = Mäusebussard
+2 Habicht
+2 Sperber
+2 Uhu
+2 Geier
+2 Weißkopfseeadler
+2 Seeadler
+2 Turmfalke
+2 Milan = Rotmilan
+2 Schleiereule
+2 Waldkauz
+2 Kondor
+2 Schneeeule
+2 Fischadler
+3 Steinkauz
+3 Waldohreule
+3 Sumpfohreule
+3 Sperlingskauz
+3 Raufußkauz
+3 Habichtskauz
+3 Bartgeier
+3 Gänsegeier
+3 Mönchsgeier
+3 Schmutzgeier
+3 Schwarzmilan
+3 Wespenbussard
+3 Raufußbussard
+3 Rohrweihe = Weihe
+3 Kornweihe
+3 Wiesenweihe
+3 Baumfalke
+3 Merlin
+3 Gerfalke
+3 Sakerfalke
+3 Rötelfalke
+3 Harpyie
+3 Kaiseradler
+3 Schreiadler
+3 Habichtsadler
+3 Zwergadler
+3 Schlangenadler
+3 Sekretär
+3 Gaukler
+3 Königsgeier
+3 Truthahngeier
+3 Kalifornischer Kondor
+3 Weißkopfgeier

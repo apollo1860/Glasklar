@@ -1,0 +1,34 @@
+@id spo-042
+@text Nenne eine Spielposition oder Rolle im Fußball
+@typ geschlossen
+
+1 Torwart = Torhüter; Keeper
+1 Stürmer
+1 Verteidiger
+1 Mittelfeldspieler = Mittelfeld
+2 Innenverteidiger
+2 Außenverteidiger
+2 Linksverteidiger
+2 Rechtsverteidiger
+2 Libero
+2 Mittelstürmer
+2 Flügelspieler = Flügelstürmer
+2 Linksaußen
+2 Rechtsaußen
+2 Sechser = Defensives Mittelfeld
+2 Zehner = Offensives Mittelfeld; Spielmacher
+2 Kapitän
+3 Achter
+3 Neuner = Falsche Neun
+3 Abwehrchef
+3 Manndecker
+3 Vorstopper
+3 Außenbahnspieler = Schienenspieler
+3 Sturmspitze = Stoßstürmer
+3 Ersatzspieler = Joker; Einwechselspieler
+3 Schiedsrichter = Schiri
+3 Linienrichter = Schiedsrichterassistent
+3 Trainer
+4 Box-to-Box-Spieler
+4 Wingback
+4 Ausputzer

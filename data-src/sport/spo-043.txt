@@ -1,0 +1,50 @@
+@id spo-043
+@text Nenne einen Gewinner des Ballon d’Or (Männer)
+@typ geschlossen
+
+1 Lionel Messi = Messi
+1 Cristiano Ronaldo = Ronaldo; CR7
+2 Luka Modrić = Modric
+2 Karim Benzema = Benzema
+2 Rodri
+2 Ousmane Dembélé = Dembele
+2 Zinédine Zidane = Zidane
+2 Ronaldinho
+2 Kaká
+2 Ronaldo Nazário
+2 Franz Beckenbauer = Beckenbauer
+2 Gerd Müller
+2 Lothar Matthäus = Matthäus
+2 Karl-Heinz Rummenigge = Rummenigge
+2 Matthias Sammer = Sammer
+2 Johan Cruyff = Cruyff
+2 Marco van Basten = van Basten
+2 Michel Platini = Platini
+3 Fabio Cannavaro = Cannavaro
+3 Andrij Schewtschenko = Schewtschenko; Shevchenko
+3 Pavel Nedvěd = Nedved
+3 Michael Owen = Owen
+3 Luís Figo = Figo
+3 Rivaldo
+3 George Weah = Weah
+3 Roberto Baggio = Baggio
+3 Jean-Pierre Papin = Papin
+3 Ruud Gullit = Gullit
+3 Igor Belanow = Belanow
+3 Paolo Rossi = Rossi
+3 Kevin Keegan = Keegan
+3 Allan Simonsen = Simonsen
+3 Oleg Blochin = Blochin
+3 George Best = Best
+3 Gianni Rivera = Rivera
+3 Bobby Charlton = Charlton
+3 Eusébio
+3 Denis Law = Law
+3 Lew Jaschin = Jaschin
+3 Alfredo Di Stéfano = Di Stefano
+3 Raymond Kopa = Kopa
+3 Stanley Matthews = Matthews
+3 Florian Albert = Albert
+3 Omar Sívori = Sivori
+3 Josef Masopust = Masopust
+3 Luis Suárez Miramontes

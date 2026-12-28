@@ -1,0 +1,70 @@
+@id mar-057
+@text Nenne eine Marke für Kopfhörer oder Lautsprecher
+@typ geschlossen
+
+1 Bose
+1 Sony
+1 JBL
+1 Apple = AirPods
+2 Sennheiser
+2 Beats = Beats by Dre
+2 Marshall
+2 Bang & Olufsen = B&O
+2 Samsung = Galaxy Buds
+2 Teufel
+2 Sonos
+2 Ultimate Ears = UE Boom
+2 Bowers & Wilkins = B&W
+2 Beyerdynamic
+2 AKG
+2 Jabra
+2 Skullcandy
+2 Audio-Technica
+2 Shure
+2 Harman Kardon
+2 Philips
+2 Anker = Soundcore
+2 Huawei
+2 Xiaomi
+2 Nothing
+2 Google = Pixel Buds
+2 Logitech
+2 Razer
+2 HyperX
+2 Steelseries
+3 Corsair
+3 Turtle Beach
+3 Canton
+3 Nubert
+3 Klipsch
+3 Denon
+3 Yamaha
+3 Pioneer
+3 Onkyo
+3 Technics
+3 KEF
+3 Bluesound
+3 Libratone
+3 Urbanears
+3 Panasonic
+3 LG
+3 Grado
+3 Focal
+3 Audeze
+3 Koss
+3 Magnat
+3 Heco
+3 Elac
+3 Quadral
+3 Dali
+3 Dynaudio
+3 Genelec
+3 Tribit
+3 Edifier
+3 Creative
+3 Plantronics = Poly
+3 Shokz = Aftershokz
+3 Fresh ’n Rebel
+3 Jays
+3 Hama
+3 Intenso

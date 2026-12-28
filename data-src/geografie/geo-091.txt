@@ -1,0 +1,25 @@
+@id geo-091
+@text Nenne einen Bundesstaat bzw. eine Provinz von Kanada oder Australien
+@typ geschlossen
+
+1 Ontario
+1 Quebec
+2 British Columbia
+2 Alberta
+2 New South Wales
+2 Victoria
+2 Queensland
+2 Tasmanien = Tasmania
+2 Western Australia = Westaustralien
+2 South Australia = Südaustralien
+3 Manitoba
+3 Saskatchewan
+3 Nova Scotia = Neuschottland
+3 New Brunswick = Neubraunschweig
+3 Neufundland und Labrador = Neufundland; Newfoundland
+3 Prince Edward Island = Prinz-Edward-Insel
+3 Yukon
+3 Nordwest-Territorien = Northwest Territories
+3 Nunavut
+3 Northern Territory = Nordterritorium
+3 Australian Capital Territory = ACT

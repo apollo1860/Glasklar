@@ -1,0 +1,32 @@
+@id fil-064
+@text Nenne eine Figur aus „Modern Family“
+@typ geschlossen
+
+1 Phil Dunphy = Phil
+1 Claire Dunphy = Claire
+1 Jay Pritchett = Jay
+1 Gloria Pritchett = Gloria
+2 Mitchell Pritchett = Mitchell
+2 Cameron Tucker = Cameron; Cam
+2 Haley Dunphy = Haley
+2 Alex Dunphy = Alex
+2 Luke Dunphy = Luke
+2 Manny Delgado = Manny
+2 Lily Tucker-Pritchett = Lily
+2 Joe Pritchett = Joe
+3 Dylan Marshall = Dylan
+3 Javier Delgado = Javier
+3 Dede Pritchett = Dede
+3 Frank Dunphy = Frank
+3 Pepper Saltzman = Pepper
+3 Andy Bailey = Andy
+3 Sal
+3 Rainer Shine = Rainer
+3 Arvin Fennerman = Arvin
+3 Gil Thorpe = Gil
+3 Ronaldo
+3 Stella
+3 Shorty
+3 Barb Tucker = Barb
+3 Merle Tucker = Merle
+3 Pameron Tucker = Pam

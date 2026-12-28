@@ -1,0 +1,46 @@
+@id wor-054
+@text Nenne ein Synonym für „kaputt“
+@typ geschlossen
+
+1 defekt
+1 hinüber
+2 zerbrochen
+2 beschädigt
+2 im Eimer
+2 futsch
+2 hin
+2 zerstört
+2 ramponiert
+2 Schrott = schrottreif
+2 entzwei
+2 außer Betrieb
+2 funktionsunfähig
+2 marode
+2 morsch
+2 zerschlagen
+2 zersplittert
+2 im Arsch
+2 verreckt
+2 geschrottet
+2 lädiert
+2 abgenutzt
+2 verschlissen
+2 ausgeleiert
+2 durch
+3 platt
+3 erledigt
+3 tot
+3 Totalschaden
+3 erschöpft
+3 fertig
+3 groggy
+3 ausgelaugt
+3 am Ende
+3 down
+3 zerrissen
+3 gerissen
+3 gebrochen
+3 verbeult
+3 angeschlagen
+3 lahm
+3 dysfunktional

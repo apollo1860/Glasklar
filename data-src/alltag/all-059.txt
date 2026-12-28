@@ -1,0 +1,67 @@
+@id all-059
+@text Nenne etwas, das man auf den Grill legen kann
+@typ geschlossen
+
+1 Bratwurst = Würstchen; Wurst
+1 Steak
+1 Nackensteak = Schweinenacken
+2 Grillfackel = Fackel
+2 Hähnchen = Hähnchenschenkel; Hähnchenbrust
+2 Chicken Wings = Wings
+2 Spareribs = Ribs; Rippchen
+2 Bauchspeck = Bauchscheiben; Grillbauch
+2 Burger = Burgerpatty; Patty
+2 Halloumi = Grillkäse
+2 Maiskolben = Mais
+2 Paprika
+2 Zucchini
+2 Champignons = Pilze
+2 Aubergine
+2 Grillgemüse
+2 Folienkartoffel = Kartoffel
+2 Lachs
+2 Garnelen = Shrimps; Gambas
+2 Spieße = Schaschlik; Grillspieß
+2 Feta = Schafskäse
+2 Camembert
+2 Knoblauchbrot = Baguette
+2 Ananas
+2 Banane = Schokobanane
+2 Marshmallows
+2 Tomaten
+2 Zwiebeln
+2 Lammkoteletts = Lamm
+2 Cevapcici
+2 Merguez
+2 Thüringer = Thüringer Rostbratwurst
+2 Nürnberger
+2 Käsekrakauer = Käsewurst
+2 Tofu
+2 Vegane Wurst = Veggie-Burger; Vegane Bratwurst
+2 Forelle
+2 Makrele
+2 Dorade
+2 Tintenfisch
+2 Pulled Pork
+2 Brisket
+2 Picanha
+2 Tomahawk
+2 Rumpsteak
+2 Rinderfilet = Filet
+2 Entrecôte = Ribeye
+2 T-Bone-Steak = T-Bone
+2 Flank Steak
+2 Putenbrust = Pute
+2 Leberkäse
+2 Kotelett
+2 Pfirsich
+2 Wassermelone
+2 Pizza
+2 Flammkuchen
+2 Stockbrot
+2 Beer Can Chicken = Bierdosenhähnchen
+2 Spargel
+2 Süßkartoffel
+2 Fenchel
+2 Kürbis
+2 Grillschnecke = Bratwurstschnecke

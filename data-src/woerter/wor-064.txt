@@ -1,0 +1,101 @@
+@id wor-064
+@text Nenne ein typisch bayerisches Wort
+@typ geschlossen
+
+1 Servus
+1 Grüß Gott
+1 Brezn
+1 Semmel
+2 Oachkatzlschwoaf = Oachkatzlschwanz
+2 Gaudi
+2 fesch
+2 Bua
+2 Madl = Madel; Dirndl
+2 Schmarrn
+2 Habedere = Habe die Ehre
+2 Pfiat di = Pfiadi; Pfiat eich
+2 Griaß di = Griaß God
+2 Maß
+2 Radler
+2 Obatzda = Obazda
+2 Brotzeit
+2 Biergarten
+2 Wiesn
+2 Hendl
+2 Haxn
+2 Weißwurscht = Weißwurst
+2 Leberkas
+2 Kaiserschmarrn
+2 Schmankerl
+3 gell = gä; gelle
+3 fei
+3 mei
+3 a so
+3 Oida = Alter
+3 Kini
+3 Bazi
+3 Depp
+3 Hundling
+3 Gschwerl
+3 Grattler
+3 Breznsalzer
+3 Zuagroaster = Zugereister
+3 Preiß = Preuße; Saupreiß
+3 Spezl
+3 Hoiz = Holz
+3 Gaudiwurm
+3 Schuahplattler = Schuhplattler
+3 Bussi
+3 Busserl
+3 Schatzi
+3 Hackn = Hackl
+3 Kruzifix
+3 Himmiherrgott = Himmelherrgott
+3 Sakra
+3 Zefix
+3 Herrgottsakra
+3 Kreizbirnbaum = Kruzitürken
+3 Wurscht = wurst
+3 Gschmarri = Gschmarre
+3 Gwand = Gewand
+3 Tracht
+3 Lederhosn = Lederhose
+3 Hoibe = Halbe
+3 Stamperl
+3 Schnapserl
+3 Kaas = Käse
+3 Erdäpfel
+3 Radi
+3 Gelbe Rübe
+3 Schwammerl
+3 Topfen
+3 Datschi
+3 Krapfen
+3 Auszogne
+3 Dampfnudl
+3 Knödel
+3 boarisch = bairisch
+3 ned = nicht
+3 nix
+3 a bisserl = bisserl
+3 ois = alles
+3 gscheid
+3 damisch
+3 narrisch
+3 grantig
+3 Grantler
+3 Wampn = Wampe
+3 Watschn
+3 Bams
+3 Fuchtl
+3 Dult
+3 Gamsbart
+3 Lüftlmalerei
+3 Fensterln
+3 Maibaum
+3 Kirta = Kirchweih
+3 Fasching
+3 Hutschn
+3 Häusl
+3 Glump
+3 Graffl

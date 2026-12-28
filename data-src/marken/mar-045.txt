@@ -1,0 +1,48 @@
+@id mar-045
+@text Nenne einen Computer- oder Laptop-Hersteller
+@typ geschlossen
+
+1 Apple
+1 HP = Hewlett-Packard
+1 Lenovo
+1 Dell
+2 Asus
+2 Acer
+2 Microsoft = Surface
+2 Samsung
+2 MSI
+2 Toshiba
+2 Sony = Vaio
+2 Medion
+2 Fujitsu
+2 Huawei
+2 Razer
+2 Alienware
+2 LG
+3 Gigabyte
+3 Xiaomi
+3 Chuwi
+3 Framework
+3 Tuxedo
+3 Schenker
+3 Wortmann = Terra
+3 Packard Bell
+3 Gateway
+3 Compaq
+3 IBM
+3 Siemens = Siemens Nixdorf
+3 Commodore
+3 Atari
+3 Sharp = Dynabook
+3 Panasonic = Toughbook
+3 Getac
+3 Clevo
+3 Honor
+3 Vobis
+3 Peacock
+3 Maingear
+3 Origin PC
+3 System76
+3 Google = Pixelbook; Chromebook
+3 Intel = NUC
+3 Raspberry Pi = Raspberry

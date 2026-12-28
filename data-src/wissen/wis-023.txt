@@ -1,0 +1,62 @@
+@id wis-023
+@text Nenne ein Buch von Stephen King
+@typ geschlossen
+
+1 Es
+1 Shining
+2 Friedhof der Kuscheltiere
+2 Carrie
+2 Misery = Sie
+2 The Green Mile = Green Mile
+2 Der dunkle Turm
+2 Stand by Me = Die Leiche
+2 Christine
+2 Cujo
+2 Brennen muss Salem
+2 The Stand = Das letzte Gefecht
+2 Die Verurteilten = Pin-up; Rita Hayworth and Shawshank Redemption
+2 Der Nebel
+2 Feuerkind
+2 Dead Zone
+2 Das Spiel = Gerald’s Game
+2 Dolores
+2 Der Anschlag = 11/22/63
+2 Doctor Sleep
+2 Die Arena = Under the Dome
+2 Duddits = Dreamcatcher
+3 Puls
+3 Das Institut
+3 Billy Summers
+3 Holly
+3 Mr. Mercedes
+3 Der Outsider
+3 Revival
+3 Love = Lisey’s Story
+3 Sara
+3 Schlaflos
+3 Das Mädchen
+3 Atlantis
+3 Sunset
+3 Joyland
+3 Wahn = Duma Key
+3 Todesmarsch
+3 Menschenjagd = Running Man
+3 Sprengstoff
+3 Der Talisman
+3 Das schwarze Haus
+3 Schwarz
+3 Drei
+3 Tot
+3 Glas
+3 Wolfsmond
+3 Susannah
+3 Der Turm
+3 Achterbahn
+3 Desperation
+3 Regulator
+3 Das Bild = Rose Madder
+3 Der Buick
+3 Fairy Tale
+3 Später
+3 Blut = If It Bleeds
+3 Nachtschicht

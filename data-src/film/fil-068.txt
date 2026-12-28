@@ -1,0 +1,40 @@
+@id fil-068
+@text Nenne eine Figur aus „Peaky Blinders“
+@typ geschlossen
+
+1 Thomas Shelby = Tommy Shelby; Tommy
+1 Arthur Shelby = Arthur
+2 Polly Gray = Polly; Tante Polly
+2 John Shelby = John
+2 Ada Shelby = Ada; Ada Thorne
+2 Finn Shelby = Finn
+2 Michael Gray = Michael
+2 Grace Burgess = Grace
+2 Alfie Solomons = Alfie
+2 Chester Campbell = Campbell
+2 Lizzie Stark = Lizzie
+2 Johnny Dogs
+3 Luca Changretta = Changretta
+3 May Carleton = May
+3 Linda Shelby = Linda
+3 Esme Shelby = Esme
+3 Jessie Eden = Jessie
+3 Oswald Mosley = Mosley
+3 Gina Gray = Gina
+3 Jack Nelson = Nelson
+3 Billy Kimber = Kimber
+3 Darby Sabini = Sabini
+3 Charlie Strong = Charlie
+3 Curly
+3 Isaiah Jesus = Isaiah
+3 Jeremiah Jesus = Jeremiah
+3 Ruby Shelby = Ruby
+3 Charles Shelby = Charles
+3 Freddie Thorne = Freddie
+3 Aberama Gold = Aberama
+3 Bonnie Gold = Bonnie
+3 Hayden Stagg = Stagg
+3 Father Hughes = Pater Hughes
+3 Inspector Moss = Moss
+3 Winston Churchill = Churchill
+3 Duke Shelby = Duke

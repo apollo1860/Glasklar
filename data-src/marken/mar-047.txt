@@ -1,0 +1,75 @@
+@id mar-047
+@text Nenne einen Hersteller von Haushaltsgeräten
+@typ geschlossen
+
+1 Miele
+1 Bosch
+1 Siemens
+2 AEG
+2 Samsung
+2 LG
+2 Bauknecht
+2 Whirlpool
+2 Liebherr
+2 Neff
+2 Gorenje
+2 Beko
+2 Electrolux
+2 Haier
+2 Grundig
+2 Gaggenau
+2 Privileg
+2 Constructa
+2 Smeg
+2 Severin
+2 WMF
+2 Philips
+2 Dyson
+2 Vorwerk = Thermomix
+2 Kärcher
+2 Krups
+2 De’Longhi
+2 Tefal
+2 Braun
+2 KitchenAid
+3 Rowenta
+3 Russell Hobbs
+3 Clatronic
+3 Bomann
+3 Amica
+3 Exquisit
+3 Indesit
+3 Hotpoint
+3 Candy
+3 Hoover
+3 Zanussi
+3 Sharp
+3 Panasonic
+3 Rommelsbacher
+3 Graef
+3 Kenwood
+3 Melitta
+3 Jura
+3 iRobot = Roomba
+3 Roborock
+3 Ecovacs
+3 Xiaomi
+3 Moulinex
+3 Ninja
+3 Cosori
+3 Bork
+3 Kuppersbusch
+3 V-Zug
+3 Sage
+3 Unold
+3 Klarstein
+3 Princess
+3 Profi Cook
+3 Steba
+3 Tristar
+3 Leifheit
+3 Vileda
+3 Fakir
+3 Nilfisk
+3 Thomas
+3 Morphy Richards

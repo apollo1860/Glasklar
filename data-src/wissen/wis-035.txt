@@ -1,0 +1,34 @@
+@id wis-035
+@text Nenne eine Krankheit, gegen die man in Deutschland impfen kann
+@typ geschlossen
+
+1 Grippe = Influenza
+1 Corona = Covid-19; Covid; Coronavirus
+1 Masern
+1 Tetanus = Wundstarrkrampf
+2 Mumps
+2 Röteln
+2 Windpocken = Varizellen
+2 Keuchhusten = Pertussis
+2 Diphtherie
+2 Kinderlähmung = Polio; Poliomyelitis
+2 Hepatitis B
+2 Hepatitis A
+2 FSME = Zeckenimpfung; Frühsommer-Meningoenzephalitis
+2 Tollwut
+2 HPV = Humane Papillomviren; Gebärmutterhalskrebs
+2 Gürtelrose = Herpes Zoster
+2 Pneumokokken = Lungenentzündung
+2 Meningokokken = Hirnhautentzündung
+2 Rotaviren = Rotavirus
+2 Gelbfieber
+2 Typhus
+3 Cholera
+3 Japanische Enzephalitis
+3 Haemophilus influenzae Typ b = Hib
+3 RSV = Respiratorisches Synzytial-Virus
+3 Tuberkulose
+3 Dengue = Dengue-Fieber
+3 Mpox = Affenpocken
+3 Pocken
+3 Chikungunya

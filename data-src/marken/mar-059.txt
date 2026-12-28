@@ -1,0 +1,112 @@
+@id mar-059
+@text Nenne eine Spirituosen-Marke
+@typ geschlossen
+
+1 Jägermeister
+1 Absolut
+1 Smirnoff
+1 Bacardi
+2 Jack Daniel’s
+2 Johnnie Walker
+2 Jim Beam
+2 Captain Morgan
+2 Havana Club
+2 Gorbatschow
+2 Bombay Sapphire = Bombay
+2 Hendrick’s
+2 Gordon’s
+2 Tanqueray
+2 Beefeater
+2 Monkey 47
+2 Grey Goose
+2 Belvedere
+2 Puschkin
+2 Ramazzotti
+2 Aperol
+2 Campari
+2 Baileys
+2 Malibu
+2 Kahlúa
+2 Licor 43
+2 Sierra Tequila = Sierra
+2 José Cuervo
+2 Patrón
+2 Ballantine’s
+3 Chivas Regal = Chivas
+3 Jameson
+3 Glenfiddich
+3 Lagavulin
+3 Laphroaig
+3 Talisker
+3 Maker’s Mark
+3 Southern Comfort
+3 Fireball
+3 Berliner Luft
+3 Kleiner Feigling
+3 Ficken = Ficken Partyschnaps
+3 Asbach
+3 Mariacron
+3 Hennessy
+3 Rémy Martin
+3 Martell
+3 Courvoisier
+3 Metaxa
+3 Ouzo 12
+3 Pernod
+3 Ricard
+3 Sambuca Molinari = Molinari
+3 Averna
+3 Fernet-Branca = Fernet
+3 Underberg
+3 Killepitsch
+3 Kümmerling
+3 Schierker Feuerstein
+3 Pfeffi
+3 Russian Standard
+3 Danzka
+3 Eristoff
+3 Three Sixty = 3Sixty
+3 Ketel One
+3 Sky = Skyy
+3 Cîroc
+3 Bumbu
+3 Kraken
+3 Sailor Jerry
+3 Diplomático
+3 Don Papa
+3 Zacapa = Ron Zacapa
+3 Plantation
+3 Brugal
+3 Pott = Pott Rum
+3 Strohrum = Stroh
+3 Tullamore Dew = Tullamore
+3 Bushmills
+3 Glenmorangie
+3 Macallan = The Macallan
+3 Woodford Reserve
+3 Bulleit
+3 Wild Turkey
+3 Four Roses
+3 Nordhäuser
+3 Doornkaat
+3 Bommerlunder
+3 Malteserkreuz = Malteser
+3 Linie Aquavit = Linie
+3 Raki = Yeni Raki
+3 Bols
+3 Cointreau
+3 Grand Marnier
+3 Disaronno
+3 Frangelico
+3 Midori
+3 Pitú
+3 51 = Cachaça 51
+3 Olmeca
+3 Don Julio
+3 Tequila Rose
+3 Amarula
+3 Sheridan’s
+3 Mozart Likör = Mozart
+3 Eckes Edelkirsch = Edelkirsch
+3 Verpoorten
+3 Batida de Côco = Batida

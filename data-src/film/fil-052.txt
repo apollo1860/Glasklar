@@ -1,0 +1,37 @@
+@id fil-052
+@text Nenne einen Film mit Julia Roberts
+@typ geschlossen
+
+1 Pretty Woman
+1 Notting Hill
+2 Erin Brockovich
+2 Die Braut, die sich nicht traut
+2 Die Hochzeit meines besten Freundes
+2 Ocean’s Eleven
+2 Ocean’s Twelve
+2 Eat Pray Love
+2 Hautnah = Closer
+2 Magnolien aus Stahl
+2 Flatliners
+2 Der Feind in meinem Bett
+2 Hook
+2 Mona Lisas Lächeln
+2 Wunder = Wonder
+3 Ticket ins Paradies
+3 Der Pelikan
+3 Fletchers Visionen
+3 Seite an Seite
+3 Mystic Pizza
+3 Valentinstag
+3 Spieglein Spieglein
+3 Im August in Osage County = August: Osage County
+3 Money Monster
+3 Larry Crowne
+3 Duplicity
+3 Der Krieg des Charlie Wilson
+3 Die Mexikanerin = The Mexican
+3 Leave the World Behind
+3 Ben Is Back
+3 America’s Sweethearts
+3 Michael Collins
+3 Entscheidung aus Liebe = Dying Young

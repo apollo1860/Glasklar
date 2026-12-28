@@ -1,0 +1,64 @@
+@id ess-044
+@text Nenne eine bayerische Biermarke
+@typ geschlossen
+
+1 Augustiner
+1 Paulaner
+1 Hofbräu = HB; Hofbräuhaus
+1 Löwenbräu
+2 Spaten
+2 Hacker-Pschorr
+2 Erdinger
+2 Weihenstephaner
+2 Tegernseer
+2 Andechser
+2 Schneider Weisse = Schneider
+2 Franziskaner
+2 Ayinger
+2 Giesinger
+2 Kaltenberg = König Ludwig
+2 Kulmbacher
+2 Unertl
+2 Maisel’s
+2 Wieninger
+2 Arcobräu = Graf Arco; Arco
+2 Tucher
+2 Riegele
+2 Benediktiner
+2 Aldersbacher
+2 Herrnbräu
+2 Klosterbrauerei Ettal = Ettaler
+3 Grünbacher
+3 Mönchshof
+3 Schlenkerla
+3 Zötler
+3 Allgäuer Büble = Büble
+3 Rhaner
+3 Thurn und Taxis
+3 Bischofshof
+3 Spalter
+3 Kneitinger
+3 Weltenburger
+3 Hacklberg
+3 Flötzinger
+3 Schönramer
+3 Wildbräu
+3 Hofbräuhaus Traunstein = Traunsteiner
+3 Wochinger
+3 Karg
+3 Hofbrauhaus Freising = Freisinger
+3 Bürgerbräu
+3 Kühbacher
+3 Oettinger
+3 Zirndorfer
+3 Lammsbräu = Neumarkter Lammsbräu
+3 Gutmann
+3 Kuchlbauer
+3 Riedenburger
+3 Ustersbacher
+3 Schweiger
+3 Camba
+3 Tilmans
+3 Crew Republic
+3 Bayreuther = Bayreuther Hell
+3 Kapuziner

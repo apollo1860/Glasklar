@@ -1,0 +1,57 @@
+@id tie-037
+@text Nenne eine Schmetterlingsart (auch Nachtfalter)
+@typ geschlossen
+
+1 Zitronenfalter
+1 Tagpfauenauge
+1 Kohlweißling
+2 Admiral
+2 Schwalbenschwanz
+2 Distelfalter
+2 Kleiner Fuchs
+2 Bläuling
+2 Monarchfalter
+2 Aurorafalter
+2 Trauermantel
+2 Segelfalter
+2 Apollofalter
+2 Motte = Kleidermotte
+2 Seidenspinner
+2 Schwärmer = Taubenschwanz
+2 Atlasspinner
+2 Ochsenauge
+3 Großer Fuchs
+3 C-Falter
+3 Landkärtchen
+3 Kaisermantel
+3 Schachbrett = Schachbrettfalter
+3 Waldbrettspiel
+3 Perlmuttfalter
+3 Feuerfalter
+3 Dickkopffalter
+3 Schillerfalter
+3 Eisvogel = Kleiner Eisvogel
+3 Totenkopfschwärmer
+3 Ligusterschwärmer
+3 Abendpfauenauge
+3 Nachtpfauenauge
+3 Bärenspinner
+3 Brauner Bär
+3 Gespinstmotte
+3 Eichenprozessionsspinner
+3 Buchsbaumzünsler
+3 Mehlmotte
+3 Lebensmittelmotte
+3 Morphofalter
+3 Glasflügelfalter
+3 Kometenfalter
+3 Birkenspanner
+3 Frostspanner
+3 Wolfsmilchschwärmer
+3 Weinschwärmer
+3 Hummelschwärmer
+3 Rapsweißling
+3 Baumweißling
+3 Senfweißling
+3 Mauerfuchs
+3 Wiesenvögelchen

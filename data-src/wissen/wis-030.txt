@@ -1,0 +1,64 @@
+@id wis-030
+@text Nenne einen äußerlich sichtbaren Körperteil
+@typ geschlossen
+
+1 Kopf
+1 Arm
+1 Bein
+1 Hand
+1 Fuß
+2 Auge
+2 Nase
+2 Mund
+2 Ohr
+2 Finger
+2 Zeh = Zehe
+2 Knie
+2 Ellbogen = Ellenbogen
+2 Schulter
+2 Hals
+2 Bauch
+2 Rücken
+2 Brust
+2 Po = Hintern; Gesäß
+2 Haare = Haar
+2 Lippe = Lippen
+2 Kinn
+2 Stirn
+2 Wange
+2 Daumen
+2 Nacken
+2 Ferse
+2 Wade
+2 Oberschenkel
+2 Hüfte
+2 Bauchnabel = Nabel
+3 Augenbraue
+3 Wimper = Wimpern
+3 Augenlid = Lid
+3 Nasenloch
+3 Ohrläppchen
+3 Kiefer
+3 Schläfe
+3 Handgelenk
+3 Knöchel
+3 Fingernagel = Nagel
+3 Handfläche
+3 Handrücken
+3 Unterarm
+3 Oberarm
+3 Achsel = Achselhöhle
+3 Schienbein
+3 Kniekehle
+3 Fußsohle = Sohle
+3 Taille
+3 Brustwarze = Nippel
+3 Zunge
+3 Zahn = Zähne
+3 Penis
+3 Vulva
+3 Hoden
+3 Leiste
+3 Kehle = Kehlkopf
+3 Grübchen
+3 Fußrücken = Rist; Spann

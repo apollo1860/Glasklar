@@ -1,0 +1,31 @@
+@id mus-077
+@text Nenne einen Song der Backstreet Boys
+@typ geschlossen
+
+1 Everybody (Backstreet’s Back) = Everybody; Backstreet’s Back
+1 I Want It That Way
+2 As Long as You Love Me
+2 Larger than Life
+2 Show Me the Meaning of Being Lonely
+2 Quit Playing Games (with My Heart) = Quit Playing Games
+2 Shape of My Heart
+2 We’ve Got It Goin’ On
+2 I’ll Never Break Your Heart
+2 Get Down (You’re the One for Me) = Get Down
+2 All I Have to Give
+2 The One
+2 Incomplete
+2 Drowning
+2 Anywhere for You
+2 The Call
+3 Inconsolable
+3 Straight Through My Heart
+3 Bigger
+3 Don’t Go Breaking My Heart
+3 Chances
+3 Just Want You to Know
+3 Helpless When She Smiles
+3 In a World Like This
+3 No Place
+3 Spanish Eyes
+3 Christmas Time

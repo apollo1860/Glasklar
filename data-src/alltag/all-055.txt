@@ -1,0 +1,37 @@
+@id all-055
+@text Nenne ein Fahrgeschäft auf dem Oktoberfest (Wiesn)
+@typ geschlossen
+
+1 Riesenrad
+1 Teufelsrad
+2 Olympia Looping
+2 Krinoline
+2 Kettenkarussell
+2 Wilde Maus
+2 Schichtl
+2 Autoscooter
+2 Geisterbahn
+2 Toboggan
+2 Hexenschaukel
+2 Power Tower
+2 Top Spin
+2 Breakdance
+2 Wellenflug
+2 Calypso
+2 Pitt’s Wildwasserbahn = Wildwasserbahn
+2 Alpina-Bahn
+2 Höllenblitz
+2 Hau den Lukas
+2 Schießbude
+2 Flohzirkus
+2 Kinderkarussell = Karussell
+2 Pferdekarussell
+2 Ponyreiten
+2 Fahrt ins Paradies
+2 Voodoo Jumper
+2 Skyfall = Freefall
+2 Shake
+2 Jules Verne Tower
+3 Topple Tower
+3 Musik-Express
+3 Schaukel = Schiffschaukel

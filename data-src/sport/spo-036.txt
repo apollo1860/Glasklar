@@ -1,0 +1,25 @@
+@id spo-036
+@text Nenne einen Formel-1-Fahrer aus der Saison 2025
+@typ geschlossen
+
+1 Max Verstappen = Verstappen
+1 Lewis Hamilton = Hamilton
+2 Charles Leclerc = Leclerc
+2 Lando Norris = Norris
+2 Oscar Piastri = Piastri
+2 Fernando Alonso = Alonso
+2 George Russell = Russell
+2 Carlos Sainz = Sainz
+2 Nico Hülkenberg = Hülkenberg; Hulkenberg
+3 Andrea Kimi Antonelli = Antonelli; Kimi Antonelli
+3 Lance Stroll = Stroll
+3 Pierre Gasly = Gasly
+3 Esteban Ocon = Ocon
+3 Yuki Tsunoda = Tsunoda
+3 Liam Lawson = Lawson
+3 Alexander Albon = Albon; Alex Albon
+3 Isack Hadjar = Hadjar
+3 Oliver Bearman = Bearman
+3 Gabriel Bortoleto = Bortoleto
+3 Franco Colapinto = Colapinto
+4 Jack Doohan = Doohan

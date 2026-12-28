@@ -1,0 +1,41 @@
+@id fil-072
+@text Nenne eine Figur aus „Ice Age“
+@typ geschlossen
+
+1 Manni = Manny
+1 Sid
+1 Diego
+1 Scrat
+2 Ellie
+2 Crash
+2 Eddie
+2 Peaches
+2 Buck
+2 Shira
+2 Granny = Oma
+2 Soto
+2 Kapitän Utan = Captain Gutt; Gutt
+3 Louis
+3 Scratte
+3 Momma Dino = Dino-Mama
+3 Roshan = Baby Roshan
+3 Zeke
+3 Ethan
+3 Steffie
+3 Julian
+3 Brooke
+3 Fast Tony
+3 Cretaceous
+3 Maelstrom
+3 Gavin
+3 Gertie
+3 Roger
+3 Squint
+3 Flynn
+3 Raz
+3 Silas
+3 Precious
+3 Shangri Llama
+3 Francine
+3 Carl
+3 Frank

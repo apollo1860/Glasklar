@@ -1,0 +1,48 @@
+@id ess-043
+@text Nenne einen Schokoriegel
+@typ geschlossen
+
+1 Snickers
+1 Mars
+1 Twix
+1 KitKat
+2 Bounty
+2 Milky Way
+2 Duplo
+2 Hanuta
+2 Kinder Riegel
+2 Kinder Bueno = Bueno
+2 Kinder Country
+2 Balisto
+2 Lion
+2 Nuts
+2 Knoppers
+2 Yogurette
+2 Corny
+2 Topic
+2 Toblerone
+2 Kinder Maxi King = Maxi King
+2 Kinder Pingui = Pingui
+2 Raider
+3 Banjo
+3 Lila Pause
+3 Kinder Happy Hippo = Happy Hippo
+3 Galaxy
+3 Picnic
+3 Wunderbar
+3 Double Decker
+3 Crunchie
+3 Aero
+3 Mr. Tom
+3 Kinder Delice
+3 Leibniz Pick up! = Pick up
+3 Butterfinger
+3 Reese’s
+3 3 Musketeers
+3 Baby Ruth
+3 Kinder Cards
+3 Milka Tender = Tender
+3 Snickers Crisper
+3 Daim
+3 Ragusa
+3 Nippon

@@ -1,0 +1,44 @@
+@id wor-058
+@text Nenne ein Synonym für „sterben“
+@typ geschlossen
+
+1 abkratzen
+1 draufgehen
+2 umkommen
+2 verrecken
+2 entschlafen
+2 ableben
+2 verscheiden
+2 hinscheiden
+2 dahinscheiden
+2 heimgehen
+2 von uns gehen
+2 ins Gras beißen
+2 den Löffel abgeben
+2 abtreten
+2 abnippeln
+2 krepieren
+2 verenden
+2 erliegen
+2 fallen
+2 einschlafen
+2 hopsgehen
+2 über den Jordan gehen
+2 das Zeitliche segnen
+2 die Radieschen von unten ansehen
+2 dahingehen
+3 in die ewigen Jagdgründe eingehen
+3 die Augen für immer schließen
+3 seinen letzten Atemzug tun
+3 tot sein
+3 verhungern
+3 verdursten
+3 ertrinken
+3 erfrieren
+3 Exitus
+3 versterben
+3 abberufen werden
+3 vor den Herrn treten
+3 abschmieren
+3 verröcheln
+3 dran glauben

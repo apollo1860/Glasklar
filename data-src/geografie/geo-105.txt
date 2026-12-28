@@ -1,0 +1,29 @@
+@id geo-105
+@text Nenne ein Bundesland in Deutschland oder Österreich
+@typ geschlossen
+
+1 Bayern
+1 Berlin
+1 Hamburg
+1 Nordrhein-Westfalen = NRW
+1 Baden-Württemberg = BW
+2 Niedersachsen
+2 Hessen
+2 Sachsen
+2 Rheinland-Pfalz
+2 Schleswig-Holstein
+2 Brandenburg
+2 Thüringen
+2 Sachsen-Anhalt
+2 Mecklenburg-Vorpommern
+2 Saarland
+2 Bremen
+2 Tirol
+2 Wien
+2 Salzburg
+2 Steiermark
+3 Kärnten
+3 Vorarlberg
+3 Oberösterreich
+3 Niederösterreich
+3 Burgenland

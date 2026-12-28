@@ -1,0 +1,68 @@
+@id mar-058
+@text Nenne eine Zigarettenmarke
+@typ geschlossen
+
+1 Marlboro
+1 Lucky Strike
+1 Camel
+2 Pall Mall
+2 L&M = L und M
+2 Gauloises
+2 Winston
+2 Chesterfield
+2 West
+2 Davidoff
+2 John Player Special = JPS; John Player
+2 Parisienne
+2 Philip Morris
+2 Benson & Hedges = Benson and Hedges
+2 Lord Extra = Lord
+2 Peter Stuyvesant = Stuyvesant
+2 HB
+2 Ernte 23
+2 Reval
+2 Kent
+2 Dunhill
+2 Vogue
+2 Gitanes
+2 Mark Adams = Mark Adams No. 1
+2 R1
+3 Cabinet
+3 Overstolz
+3 Juwel
+3 Club
+3 Karo
+3 Roth-Händle
+3 F6
+3 Golden Gate
+3 Jin Ling
+3 Newport
+3 Kool
+3 Salem
+3 Virginia Slims
+3 Captain Black
+3 Rothmans
+3 Sobranie
+3 Treasurer
+3 Natural American Spirit = American Spirit
+3 Manitou
+3 Pueblo
+3 Javaanse Jongens
+3 Drum
+3 Golden Virginia
+3 Samson
+3 Van Nelle
+3 Black Devil
+3 Smart
+3 Fortuna
+3 Ducal
+3 Nil
+3 Elixyr
+3 Burton
+3 Prince
+3 Sterling
+3 Superkings
+3 Mayfair
+3 Embassy
+3 Regal
+3 Lambert & Butler

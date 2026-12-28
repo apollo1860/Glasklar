@@ -1,0 +1,73 @@
+@id mus-091
+@text Nenne ein Musical
+@typ geschlossen
+
+1 König der Löwen
+1 Mamma Mia!
+2 Cats
+2 Das Phantom der Oper
+2 Tarzan
+2 Starlight Express
+2 Grease
+2 Les Misérables
+2 Hamilton
+2 Wicked
+2 We Will Rock You
+2 Tanz der Vampire
+2 Elisabeth
+2 Hair
+2 West Side Story
+2 Chicago
+2 Mary Poppins
+2 Aladdin
+2 Die Eiskönigin = Frozen
+2 Dirty Dancing
+2 Hinterm Horizont
+2 Rocky Horror Show = The Rocky Horror Show
+2 Jesus Christ Superstar
+2 Evita
+2 Sister Act
+2 Ich war noch niemals in New York
+2 Moulin Rouge
+2 Harry Potter und das verfluchte Kind = Harry Potter
+3 Miss Saigon
+3 Cabaret
+3 My Fair Lady
+3 The Sound of Music = Meine Lieder, meine Träume
+3 Rent
+3 Book of Mormon = The Book of Mormon
+3 Hairspray
+3 Kinky Boots
+3 Rebecca
+3 Mozart!
+3 Ludwig²
+3 Hercules
+3 Die Schöne und das Biest
+3 Pretty Woman
+3 Bodyguard
+3 Ghost
+3 Rocky
+3 Back to the Future = Zurück in die Zukunft
+3 Saturday Night Fever
+3 Joseph and the Amazing Technicolor Dreamcoat = Joseph
+3 Anything Goes
+3 Kiss Me, Kate
+3 Annie
+3 Oliver!
+3 Fame
+3 Footloose
+3 Linie 1
+3 Der Schuh des Manitu
+3 Die Päpstin
+3 Monty Python’s Spamalot = Spamalot
+3 Dear Evan Hansen
+3 Six
+3 Shrek – Das Musical = Shrek
+3 Der Glöckner von Notre Dame
+3 Matilda
+3 Charlie und die Schokoladenfabrik
+3 Bat Out of Hell
+3 Tina
+3 MJ
+3 Thriller
+3 Blue Man Group

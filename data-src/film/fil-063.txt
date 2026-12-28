@@ -1,0 +1,32 @@
+@id fil-063
+@text Nenne eine Figur aus „Two and a Half Men“
+@typ geschlossen
+
+1 Charlie Harper = Charlie
+1 Alan Harper = Alan
+1 Jake Harper = Jake
+2 Berta
+2 Evelyn Harper = Evelyn
+2 Walden Schmidt = Walden
+2 Judith Harper = Judith
+2 Rose
+2 Herb Melnick = Herb
+2 Chelsea
+2 Kandi
+3 Jenny Harper = Jenny
+3 Lyndsey McElroy = Lyndsey
+3 Zoey
+3 Bridget Schmidt = Bridget
+3 Mia
+3 Louis
+3 Gordon
+3 Jerome Burnett = Jerome
+3 Celeste
+3 Larry
+3 Eldridge McElroy = Eldridge
+3 Nikki
+3 Missi
+3 Kate
+3 Teddy Leopold = Teddy
+3 Dr. Linda Freeman = Dr. Freeman
+3 Frankie

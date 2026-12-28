@@ -1,0 +1,51 @@
+@id ess-050
+@text Nenne eine Limonaden- oder Softdrink-Marke
+@typ geschlossen
+
+1 Coca-Cola = Cola
+1 Fanta
+1 Sprite
+2 Pepsi
+2 Mezzo Mix
+2 7 Up = Seven Up
+2 Schweppes
+2 Spezi
+2 Bionade
+2 Afri Cola
+2 Fritz-Kola = Fritz
+2 Mirinda
+2 Lift
+2 Club-Mate = Mate
+2 Almdudler
+2 Capri-Sun = Capri Sonne
+2 Dr Pepper
+2 Mountain Dew
+2 Lipton Ice Tea = Lipton; Ice Tea
+2 Fuze Tea
+2 Schwip Schwap
+2 Bluna
+2 Sinalco
+2 Orangina
+3 Mio Mio
+3 Lemonaid
+3 Thomas Henry
+3 Vita Cola
+3 Proviant
+3 Kinley
+3 Canada Dry
+3 Libella
+3 Frucade
+3 Punica
+3 Aquarius
+3 Rivella
+3 Arizona
+3 Snapple
+3 Fever-Tree
+3 Sanpellegrino
+3 ChariTea
+3 Ahoj-Brause
+3 Tönissteiner
+3 Wostok
+3 Vio
+3 Nestea
+3 Kas

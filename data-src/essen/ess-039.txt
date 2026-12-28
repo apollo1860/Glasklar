@@ -1,0 +1,31 @@
+@id ess-039
+@text Nenne eine Nusssorte
+@typ geschlossen
+
+1 Walnuss
+1 Haselnuss
+1 Erdnuss
+2 Mandel
+2 Cashew = Cashewnuss; Cashewkerne
+2 Pistazie
+2 Macadamia = Macadamianuss
+2 Paranuss
+2 Pekannuss
+2 Kokosnuss
+2 Pinienkerne = Pinienkern
+2 Maronen = Marone; Esskastanie; Kastanie
+3 Muskatnuss
+3 Erdmandel
+3 Sheanuss
+3 Kolanuss
+3 Butternuss
+3 Hickorynuss
+3 Bucheckern = Buchecker
+3 Zirbelnuss
+3 Sonnenblumenkerne
+3 Kürbiskerne
+3 Tigernuss
+3 Betelnuss
+3 Ginkgo-Nuss
+3 Candlenut = Kerzennuss
+3 Baru-Nuss = Baru

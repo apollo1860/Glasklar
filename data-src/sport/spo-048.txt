@@ -1,0 +1,49 @@
+@id spo-048
+@text Nenne eine Fun- oder Extremsportart
+@typ geschlossen
+
+1 Skateboarden = Skaten
+1 Fallschirmspringen = Skydiving
+1 Bungee-Jumping = Bungee
+2 Klettern
+2 Bouldern
+2 Paragliding = Gleitschirmfliegen
+2 Snowboarden
+2 Parkour
+2 BMX
+2 Mountainbiken = Mountainbike; MTB
+2 Inlineskaten = Inliner
+2 Base-Jumping
+2 Wingsuit = Wingsuit-Fliegen
+2 Freeclimbing
+2 Kitesurfen
+2 Surfen
+2 Wakeboarden
+2 Rafting
+2 Canyoning
+2 Freeriden = Freeride
+2 Slackline = Slacklinen
+2 Trampolin
+2 Downhill
+2 Motocross
+2 Paintball
+2 Lasertag
+3 Speedriding
+3 Highlining = Highline
+3 Eisklettern
+3 Hängegleiten = Drachenfliegen
+3 Zorbing
+3 Sandboarding
+3 Freerunning
+3 Scooter = Stuntscooter
+3 Longboarden
+3 Dirtjump
+3 Höhlentauchen
+3 Apnoetauchen
+3 Ultramarathon
+3 Via Ferrata = Klettersteig
+3 Skitouren = Skitour
+3 Heliskiing
+3 Free Solo
+3 Cliff Diving = Klippenspringen
+3 Quad = Quadfahren

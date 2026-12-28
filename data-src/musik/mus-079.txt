@@ -1,0 +1,42 @@
+@id mus-079
+@text Nenne einen Song von Mariah Carey
+@typ geschlossen
+
+1 All I Want for Christmas Is You
+1 Hero
+2 We Belong Together
+2 Without You
+2 Fantasy
+2 Always Be My Baby
+2 Vision of Love
+2 One Sweet Day
+2 Emotions
+2 Honey
+2 My All
+2 Dreamlover
+2 Heartbreaker
+2 Touch My Body
+2 Obsessed
+2 When You Believe
+3 Someday
+3 Love Takes Time
+3 I’ll Be There
+3 Endless Love
+3 Butterfly
+3 Thank God I Found You
+3 I Still Believe
+3 Breakdown
+3 Shake It Off
+3 Don’t Forget About Us
+3 It’s Like That
+3 Can’t Let Go
+3 Anytime You Need a Friend
+3 Make It Happen
+3 Loverboy
+3 Through the Rain
+3 Bye Bye
+3 I Don’t
+3 Infinity
+3 Oh Santa!
+3 Open Arms
+3 Never Too Far

@@ -1,0 +1,37 @@
+@id wis-033
+@text Nenne eine Währung, die es vor dem Euro gab
+@typ geschlossen
+
+1 D-Mark = Deutsche Mark; Mark
+1 Lira = Italienische Lira
+1 Franc = Französischer Franc
+2 Schilling = Österreichischer Schilling
+2 Peseta = Spanische Peseta
+2 Gulden = Niederländischer Gulden
+2 Drachme = Griechische Drachme
+2 Escudo = Portugiesischer Escudo
+2 Belgischer Franc
+2 Luxemburgischer Franc
+2 Irisches Pfund = Irish Pound; Punt
+2 Finnmark = Markka
+2 Ecu
+3 Tolar = Slowenischer Tolar
+3 Slowakische Krone
+3 Estnische Krone
+3 Lats = Lettischer Lats
+3 Litas = Litauischer Litas
+3 Maltesische Lira
+3 Zypern-Pfund = Zypriotisches Pfund
+3 Kuna = Kroatische Kuna
+3 Monegassischer Franc
+3 Vatikanische Lira
+3 Mark der DDR = Ostmark; DDR-Mark
+3 Reichsmark
+3 Goldmark
+3 Rentenmark
+3 Taler
+3 Kreuzer
+3 Groschen
+3 Pfennig
+3 Heller
+3 Dukaten

@@ -1,0 +1,42 @@
+@id mar-046
+@text Nenne einen Kamerahersteller
+@typ geschlossen
+
+1 Canon
+1 Nikon
+1 Sony
+2 Fujifilm = Fuji
+2 GoPro
+2 Leica
+2 Panasonic = Lumix
+2 Olympus = OM System
+2 Pentax
+2 Polaroid
+2 Kodak
+2 Hasselblad
+2 Ricoh
+2 DJI
+2 Samsung
+2 Sigma
+3 Zeiss = Carl Zeiss
+3 Minolta = Konica Minolta
+3 Casio
+3 Rollei
+3 Voigtländer
+3 Agfa
+3 Lomography
+3 Insta360
+3 Phase One
+3 Blackmagic
+3 Red
+3 Arri
+3 Mamiya
+3 Contax
+3 Yashica
+3 Praktica
+3 Exakta
+3 Linhof
+3 Bronica
+3 Ilford
+3 Garmin
+3 Akaso

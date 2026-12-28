@@ -1,0 +1,56 @@
+@id all-057
+@text Nenne ein Kinderspiel für draußen
+@typ geschlossen
+
+1 Fangen
+1 Verstecken
+1 Himmel und Hölle = Hüpfekästchen
+2 Seilspringen = Seilhüpfen
+2 Gummitwist
+2 Völkerball
+2 Räuber und Gendarm = Räuber und Gendarm spielen
+2 Blinde Kuh
+2 Topfschlagen
+2 Sackhüpfen
+2 Eierlaufen
+2 Murmeln = Klickern
+2 Ochs am Berg = Eins, zwei, drei, Ochs am Berg
+2 Fischer, Fischer, wie tief ist das Wasser = Fischer Fischer
+2 Plumpssack = Der Plumpssack geht um
+2 Stille Post
+2 Ich sehe was, was du nicht siehst
+2 Schnitzeljagd
+2 Fußball
+2 Kreidemalen = Straßenmalkreide
+2 Seifenblasen
+2 Schaukeln
+2 Rutschen
+2 Sandburgen bauen = Sandkasten
+2 Klingelstreich
+2 Bockspringen
+2 Tauziehen
+2 Feuer, Wasser, Sturm
+2 Kettenfangen = Kettchen
+2 Schwarzer Mann = Wer hat Angst vorm schwarzen Mann
+2 Dosenwerfen
+2 Wasserbomben = Wasserbombenschlacht
+2 Schneeballschlacht
+2 Schlittenfahren
+2 Drachensteigen = Drachen steigen lassen
+2 Fahrradfahren
+2 Rollschuhfahren
+2 Ticken = Abklatschen
+2 Brennball
+2 Baumhaus = Klettern
+2 Hula-Hoop
+2 Diabolo
+2 Jo-Jo = Yoyo
+2 Frisbee
+2 Federball
+2 Wasserpistole = Wasserschlacht
+2 Stelzenlaufen
+2 Steine flitschen = Steine hüpfen lassen
+2 Ball über die Schnur
+2 Mutter, Mutter, wie weit darf ich reisen = Mutter Mutter
+2 Ringlein, Ringlein, du musst wandern = Ringlein Ringlein
+2 Kaiser, wie viel Schritte darf ich gehen = Kaiser wie viel Schritte

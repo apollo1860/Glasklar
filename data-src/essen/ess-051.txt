@@ -1,0 +1,34 @@
+@id ess-051
+@text Nenne eine Getreideart oder ein Pseudogetreide
+@typ geschlossen
+
+1 Weizen
+1 Roggen
+1 Hafer
+1 Gerste
+1 Reis
+1 Mais
+2 Dinkel
+2 Hirse
+2 Quinoa
+2 Buchweizen
+2 Amaranth
+2 Grünkern
+2 Emmer
+2 Einkorn
+2 Kamut = Khorasan-Weizen
+2 Triticale
+2 Sorghum
+2 Teff
+2 Chia
+3 Wildreis
+3 Hartweizen = Durum
+3 Bulgur
+3 Couscous
+3 Grieß
+3 Fonio
+3 Kanihua = Canihua
+3 Weichweizen
+3 Waldstaudenroggen
+3 Polenta
+3 Popcornmais = Puffmais

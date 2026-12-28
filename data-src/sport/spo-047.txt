@@ -1,0 +1,44 @@
+@id spo-047
+@text Nenne eine Wassersportart
+@typ geschlossen
+
+1 Schwimmen
+1 Surfen
+2 Segeln
+2 Tauchen
+2 Rudern
+2 Kanu = Kanufahren; Kajak
+2 Wasserski
+2 Wakeboarden = Wakeboard
+2 Kitesurfen = Kiten
+2 Windsurfen
+2 Stand-Up-Paddling = SUP
+2 Wasserball
+2 Synchronschwimmen = Kunstschwimmen
+2 Turmspringen = Wasserspringen
+2 Schnorcheln
+2 Rafting
+2 Jetski
+2 Apnoetauchen = Freediving
+2 Bodyboarden
+2 Triathlon
+2 Freiwasserschwimmen
+3 Drachenboot
+3 Kanupolo
+3 Flossenschwimmen
+3 Unterwasserrugby
+3 Unterwasserhockey
+3 Canyoning
+3 Wildwasser = Wildwasserkajak
+3 Wingfoil = Wingfoilen
+3 Foilen = Hydrofoil
+3 Tubing
+3 Parasailing
+3 Flyboard
+3 Eisschwimmen
+3 Rettungsschwimmen
+3 Motorbootrennen
+3 Klippenspringen = Cliff Diving
+3 Kanuslalom
+3 Kanurennsport
+3 Bodysurfen

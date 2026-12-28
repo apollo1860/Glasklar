@@ -1,0 +1,39 @@
+@id wis-028
+@text Nenne ein Vitamin oder einen Mineralstoff
+@typ geschlossen
+
+1 Vitamin C
+1 Vitamin D
+1 Magnesium
+1 Eisen
+2 Vitamin A
+2 Vitamin B12
+2 Vitamin E
+2 Vitamin K
+2 Calcium = Kalzium
+2 Zink
+2 Kalium
+2 Natrium
+2 Jod
+2 Folsäure = Vitamin B9; Folat
+2 Selen
+2 Biotin = Vitamin B7; Vitamin H
+2 Vitamin B6
+2 Vitamin B1 = Thiamin
+2 Vitamin B2 = Riboflavin
+2 Vitamin B3 = Niacin
+2 Vitamin B5 = Pantothensäure
+3 Phosphor
+3 Chlorid
+3 Kupfer
+3 Mangan
+3 Fluorid = Fluor
+3 Chrom
+3 Molybdän
+3 Schwefel
+3 Kobalt
+3 Silizium
+3 Bor
+3 Vitamin D3
+3 Vitamin K2
+3 Beta-Carotin

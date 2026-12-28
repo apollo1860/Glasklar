@@ -1,0 +1,68 @@
+@id all-058
+@text Nenne einen Stoff oder ein Material für Kleidung
+@typ geschlossen
+
+1 Baumwolle
+1 Polyester
+1 Leder
+1 Wolle
+2 Seide
+2 Leinen
+2 Jeans = Denim
+2 Fleece
+2 Viskose
+2 Elasthan = Stretch; Lycra
+2 Nylon
+2 Samt
+2 Cord
+2 Kaschmir = Cashmere
+2 Merinowolle = Merino
+2 Satin
+2 Tüll
+2 Spitze
+2 Wildleder = Veloursleder
+2 Kunstleder
+2 Pelz
+2 Filz
+2 Jersey
+2 Frottee
+2 Chiffon
+2 Gore-Tex
+2 Musselin
+2 Flanell
+2 Tweed
+3 Acryl
+3 Modal
+3 Lyocell = Tencel
+3 Mohair
+3 Alpaka
+3 Angora
+3 Loden
+3 Neopren
+3 Softshell
+3 Daune = Daunen
+3 Batist
+3 Popeline
+3 Chambray
+3 Twill
+3 Gabardine
+3 Brokat
+3 Taft
+3 Organza
+3 Georgette
+3 Crêpe = Krepp
+3 Damast
+3 Hanf
+3 Jute
+3 Bambus
+3 Mikrofaser
+3 Polyamid
+3 Kunstpelz
+3 Lackleder
+3 Nappaleder
+3 Teddy = Teddyfleece
+3 Strick
+3 Sweat = Sweatstoff
+3 Canvas
+3 Seersucker
+3 Pikee = Piqué

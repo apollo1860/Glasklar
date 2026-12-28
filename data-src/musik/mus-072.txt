@@ -1,0 +1,34 @@
+@id mus-072
+@text Nenne einen Song von Modern Talking
+@typ geschlossen
+
+1 You’re My Heart, You’re My Soul
+1 Cheri Cheri Lady
+2 Brother Louie
+2 Atlantis Is Calling (S.O.S. for Love) = Atlantis Is Calling
+2 Geronimo’s Cadillac
+2 You Can Win If You Want
+2 Jet Airliner
+2 Sexy Sexy Lover
+2 Win the Race
+2 China in Her Eyes
+2 Don’t Give Up
+3 Lady Lai
+3 Give Me Peace on Earth
+3 Heaven Will Know
+3 There’s Too Much Blue in Missing You
+3 Just We Two (Mona Lisa) = Just We Two
+3 Do You Wanna
+3 Diamonds Never Made a Lady
+3 One in a Million
+3 Ready for the Victory
+3 Angie’s Heart
+3 Ready for Romance
+3 Sweet Little Sheila
+3 Lonely Tears in Chinatown
+3 Romantic Warriors
+3 Riding on a White Swan
+3 Who Will Love You Like I Do
+3 Like a Hero
+3 TV Makes the Superstar
+3 Ten Thousand Lonely Drums

@@ -1,0 +1,49 @@
+@id all-045
+@text Nenne einen gesetzlichen oder bekannten Feiertag in Deutschland
+@typ geschlossen
+
+1 Weihnachten = Heiligabend; 1. Weihnachtsfeiertag
+1 Ostern = Ostersonntag; Ostermontag
+1 Silvester
+1 Neujahr
+2 Tag der Deutschen Einheit
+2 Karfreitag
+2 Pfingsten = Pfingstmontag
+2 Christi Himmelfahrt = Himmelfahrt; Vatertag
+2 Tag der Arbeit = 1. Mai; Maifeiertag
+2 Fronleichnam
+2 Allerheiligen
+2 Heilige Drei Könige = Dreikönig; Epiphanias
+2 Reformationstag
+2 Mariä Himmelfahrt
+2 Buß- und Bettag
+2 Zweiter Weihnachtsfeiertag = Stephanstag
+2 Muttertag
+2 Valentinstag
+2 Halloween
+2 Nikolaus = Nikolaustag
+2 Rosenmontag
+2 Aschermittwoch
+2 Weiberfastnacht
+2 Faschingsdienstag = Fastnacht
+2 Gründonnerstag
+2 Karsamstag
+3 Weltfrauentag = Frauentag; Internationaler Frauentag
+3 Weltkindertag
+3 Volkstrauertag
+3 Totensonntag
+3 Martinstag = St. Martin
+3 Advent = Erster Advent
+3 Erntedank = Erntedankfest
+3 Allerseelen
+3 Mariä Lichtmess
+3 Johannistag
+3 Walpurgisnacht
+3 Tag der Befreiung
+3 Pfingstsonntag
+3 Tag des Grundgesetzes = Verfassungstag
+3 Augsburger Friedensfest = Friedensfest
+3 Barbaratag
+3 Gedenktag 9. November = 9. November
+3 Mariä Empfängnis
+3 Sankt Patrick = St. Patrick’s Day

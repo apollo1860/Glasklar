@@ -1,0 +1,32 @@
+@id tie-039
+@text Nenne einen Pinguin oder einen anderen flugunfähigen Vogel
+@typ geschlossen
+
+1 Pinguin
+1 Strauß = Vogel Strauß
+2 Emu
+2 Kiwi
+2 Kaiserpinguin
+2 Königspinguin
+2 Dodo
+2 Nandu
+2 Kasuar
+2 Adeliepinguin
+2 Humboldtpinguin
+2 Eselspinguin
+2 Brillenpinguin
+2 Zwergpinguin
+3 Zügelpinguin
+3 Felsenpinguin
+3 Goldschopfpinguin
+3 Galápagos-Pinguin
+3 Magellanpinguin
+3 Gelbaugenpinguin
+3 Kakapo
+3 Takahe
+3 Moa
+3 Riesenalk
+3 Dampfschiffente
+3 Stutzflügelkormoran = Galápagos-Kormoran
+3 Weka
+3 Elefantenvogel = Aepyornis

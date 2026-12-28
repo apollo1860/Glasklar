@@ -1,0 +1,45 @@
+@id mar-044
+@text Nenne eine Kaffeemarke
+@typ geschlossen
+
+1 Jacobs
+1 Tchibo
+1 Nescafé
+2 Dallmayr
+2 Lavazza
+2 Melitta
+2 Eduscho
+2 Starbucks
+2 Nespresso
+2 Senseo
+2 Segafredo
+2 Illy
+2 Onko
+2 Mövenpick
+2 Krönung = Jacobs Krönung
+2 Kaffee Hag = Hag
+2 Café Royal
+2 Kimbo
+2 Gala = Eduscho Gala
+3 Darboven = J. J. Darboven
+3 Idee Kaffee
+3 Coffee Circle
+3 J. Hornig = Hornig
+3 Julius Meinl = Meinl
+3 Kenco
+3 Douwe Egberts
+3 Carte Noire
+3 Löfbergs
+3 Gevalia
+3 Paulig
+3 Costa Coffee = Costa
+3 Tim Hortons
+3 Dunkin’ = Dunkin Donuts
+3 Barcaffè
+3 Bellarom
+3 Westcliff
+3 Cafissimo
+3 Dolce Gusto = Nescafé Dolce Gusto
+3 Tassimo
+3 Caro = Caro Kaffee
+3 Martella

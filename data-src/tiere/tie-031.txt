@@ -1,0 +1,52 @@
+@id tie-031
+@text Nenne ein Tier, das in der Arktis oder Antarktis lebt
+@typ geschlossen
+
+1 Eisbär
+1 Pinguin
+2 Robbe = Seehund
+2 Walross
+2 Polarfuchs = Eisfuchs
+2 Rentier = Karibu
+2 Schneehase
+2 Schneeeule
+2 Kaiserpinguin
+2 Königspinguin
+2 Orca = Schwertwal
+2 Narwal
+2 Belugawal = Beluga; Weißwal
+2 Moschusochse
+2 Seeleopard
+2 Polarwolf
+2 Krill
+2 Grönlandwal
+2 Lemming
+3 Adeliepinguin
+3 Eselspinguin
+3 Zügelpinguin
+3 Felsenpinguin
+3 Goldschopfpinguin = Makkaronipinguin
+3 Weddellrobbe
+3 Krabbenfresser
+3 Ross-Robbe
+3 See-Elefant = Südlicher See-Elefant
+3 Ringelrobbe
+3 Bartrobbe
+3 Sattelrobbe
+3 Klappmütze
+3 Albatros
+3 Sturmvogel
+3 Raubmöwe = Skua
+3 Papageitaucher
+3 Küstenseeschwalbe
+3 Schneehuhn
+3 Vielfraß
+3 Hermelin
+3 Polarhase
+3 Eiderente
+3 Krabbe
+3 Eisfisch
+3 Grönlandhai
+3 Blauwal
+3 Buckelwal
+3 Kabeljau = Polardorsch

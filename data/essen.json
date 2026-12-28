@@ -16934,5 +16934,5278 @@
     "tier": 4
    }
   ]
+ },
+ {
+  "id": "ess-035",
+  "text": "Nenne eine Brotsorte oder ein Brötchen",
+  "kategorie": "essen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "ess-035-a0001",
+    "text": "Vollkornbrot",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-035-a0002",
+    "text": "Brezel",
+    "aliases": [
+     "Breze",
+     "Brezn"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "ess-035-a0003",
+    "text": "Baguette",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-035-a0004",
+    "text": "Toastbrot",
+    "aliases": [
+     "Toast"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "ess-035-a0005",
+    "text": "Weißbrot",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-035-a0006",
+    "text": "Roggenbrot",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-035-a0007",
+    "text": "Mischbrot",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-035-a0008",
+    "text": "Pumpernickel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-035-a0009",
+    "text": "Dinkelbrot",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-035-a0010",
+    "text": "Bauernbrot",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-035-a0011",
+    "text": "Sauerteigbrot",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-035-a0012",
+    "text": "Ciabatta",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-035-a0013",
+    "text": "Fladenbrot",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-035-a0014",
+    "text": "Laugenbrötchen",
+    "aliases": [
+     "Laugensemmel",
+     "Laugenstange"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-035-a0015",
+    "text": "Semmel",
+    "aliases": [
+     "Brötchen",
+     "Schrippe",
+     "Weckle"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-035-a0016",
+    "text": "Kürbiskernbrot",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-035-a0017",
+    "text": "Sonnenblumenkernbrot",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-035-a0018",
+    "text": "Mehrkornbrot",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-035-a0019",
+    "text": "Körnerbrot",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-035-a0020",
+    "text": "Knäckebrot",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-035-a0021",
+    "text": "Croissant",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-035-a0022",
+    "text": "Bagel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-035-a0023",
+    "text": "Burgerbrötchen",
+    "aliases": [
+     "Bun"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-035-a0024",
+    "text": "Zwiebelbrot",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-035-a0025",
+    "text": "Brioche",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-035-a0026",
+    "text": "Focaccia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-035-a0027",
+    "text": "Naan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-035-a0028",
+    "text": "Pita",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-035-a0029",
+    "text": "Tortilla",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-035-a0030",
+    "text": "Graubrot",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-035-a0031",
+    "text": "Schwarzbrot",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-035-a0032",
+    "text": "Kartoffelbrot",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-035-a0033",
+    "text": "Malzbrot",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-035-a0034",
+    "text": "Speckbrot",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-035-a0035",
+    "text": "Walnussbrot",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-035-a0036",
+    "text": "Olivenbrot",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-035-a0037",
+    "text": "Kaisersemmel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-035-a0038",
+    "text": "Mohnbrötchen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-035-a0039",
+    "text": "Sesambrötchen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-035-a0040",
+    "text": "Schusterjunge",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-035-a0041",
+    "text": "Paarlaib",
+    "aliases": [
+     "Vinschgauer"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-035-a0042",
+    "text": "Krustenbrot",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-035-a0043",
+    "text": "Buttermilchbrot",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-035-a0044",
+    "text": "Eiweißbrot",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-035-a0045",
+    "text": "Zopf",
+    "aliases": [
+     "Hefezopf"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-035-a0046",
+    "text": "Chiabrot",
+    "aliases": [
+     "Chiasamenbrot"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-035-a0047",
+    "text": "Hot-Dog-Brötchen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-035-a0048",
+    "text": "Wurzelbrot",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-035-a0049",
+    "text": "Panini",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-035-a0050",
+    "text": "Pane Carasau",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-035-a0051",
+    "text": "Chapati",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-035-a0052",
+    "text": "Arepa",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "ess-036",
+  "text": "Nenne eine Wurstsorte",
+  "kategorie": "essen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "ess-036-a0001",
+    "text": "Bratwurst",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-036-a0002",
+    "text": "Weißwurst",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-036-a0003",
+    "text": "Currywurst",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-036-a0004",
+    "text": "Salami",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-036-a0005",
+    "text": "Leberwurst",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-036-a0006",
+    "text": "Blutwurst",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-036-a0007",
+    "text": "Wiener",
+    "aliases": [
+     "Wiener Würstchen",
+     "Wienerle",
+     "Frankfurter"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-036-a0008",
+    "text": "Fleischwurst",
+    "aliases": [
+     "Lyoner"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-036-a0009",
+    "text": "Bierschinken",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-036-a0010",
+    "text": "Teewurst",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-036-a0011",
+    "text": "Mettwurst",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-036-a0012",
+    "text": "Cervelatwurst",
+    "aliases": [
+     "Zervelatwurst"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-036-a0013",
+    "text": "Landjäger",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-036-a0014",
+    "text": "Bockwurst",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-036-a0015",
+    "text": "Knackwurst",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-036-a0016",
+    "text": "Thüringer Rostbratwurst",
+    "aliases": [
+     "Thüringer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-036-a0017",
+    "text": "Nürnberger Rostbratwurst",
+    "aliases": [
+     "Nürnberger"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-036-a0018",
+    "text": "Krakauer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-036-a0019",
+    "text": "Debreziner",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-036-a0020",
+    "text": "Chorizo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-036-a0021",
+    "text": "Leberkäse",
+    "aliases": [
+     "Fleischkäse"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-036-a0022",
+    "text": "Mortadella",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-036-a0023",
+    "text": "Käsekrainer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-036-a0024",
+    "text": "Pinkel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-036-a0025",
+    "text": "Saumagen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-036-a0026",
+    "text": "Presssack",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-036-a0027",
+    "text": "Sülze",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-036-a0028",
+    "text": "Gelbwurst",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-036-a0029",
+    "text": "Regensburger",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-036-a0030",
+    "text": "Bierwurst",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-036-a0031",
+    "text": "Jagdwurst",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-036-a0032",
+    "text": "Pfefferbeißer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-036-a0033",
+    "text": "Kabanossi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-036-a0034",
+    "text": "Merguez",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-036-a0035",
+    "text": "Salsiccia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-036-a0036",
+    "text": "Pfälzer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-036-a0037",
+    "text": "Grützwurst",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-036-a0038",
+    "text": "Zungenwurst",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-036-a0039",
+    "text": "Schinkenwurst",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-036-a0040",
+    "text": "Rindswurst",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-036-a0041",
+    "text": "Wollwurst",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-036-a0042",
+    "text": "Stockwurst",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-036-a0043",
+    "text": "Grillwurst",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-036-a0044",
+    "text": "Pepperoni",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-036-a0045",
+    "text": "Hot Dog",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-036-a0046",
+    "text": "Kaminwurz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-036-a0047",
+    "text": "Sucuk",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-036-a0048",
+    "text": "Bregenwurst",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-036-a0049",
+    "text": "Ahle Wurscht",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "ess-037",
+  "text": "Nenne ein Küchenkraut",
+  "kategorie": "essen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "ess-037-a0001",
+    "text": "Petersilie",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-037-a0002",
+    "text": "Basilikum",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-037-a0003",
+    "text": "Schnittlauch",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-037-a0004",
+    "text": "Dill",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-037-a0005",
+    "text": "Rosmarin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-037-a0006",
+    "text": "Thymian",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-037-a0007",
+    "text": "Oregano",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-037-a0008",
+    "text": "Minze",
+    "aliases": [
+     "Pfefferminze"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-037-a0009",
+    "text": "Koriander",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-037-a0010",
+    "text": "Salbei",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-037-a0011",
+    "text": "Majoran",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-037-a0012",
+    "text": "Estragon",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-037-a0013",
+    "text": "Bärlauch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-037-a0014",
+    "text": "Liebstöckel",
+    "aliases": [
+     "Maggikraut"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-037-a0015",
+    "text": "Kerbel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-037-a0016",
+    "text": "Zitronenmelisse",
+    "aliases": [
+     "Melisse"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-037-a0017",
+    "text": "Lorbeer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-037-a0018",
+    "text": "Bohnenkraut",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-037-a0019",
+    "text": "Borretsch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-037-a0020",
+    "text": "Kresse",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-037-a0021",
+    "text": "Sauerampfer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-037-a0022",
+    "text": "Pimpinelle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-037-a0023",
+    "text": "Ysop",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-037-a0024",
+    "text": "Lavendel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-037-a0025",
+    "text": "Brunnenkresse",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-037-a0026",
+    "text": "Zitronengras",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-037-a0027",
+    "text": "Thai-Basilikum",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-037-a0028",
+    "text": "Kapuzinerkresse",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-037-a0029",
+    "text": "Waldmeister",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-037-a0030",
+    "text": "Rucola",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-037-a0031",
+    "text": "Löwenzahn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-037-a0032",
+    "text": "Brennnessel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-037-a0033",
+    "text": "Fenchelgrün",
+    "aliases": [
+     "Fenchelkraut"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-037-a0034",
+    "text": "Curryblatt",
+    "aliases": [
+     "Curryblätter"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-037-a0035",
+    "text": "Kaffirlimettenblätter",
+    "aliases": [
+     "Kaffirlimette"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-037-a0036",
+    "text": "Gänseblümchen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-037-a0037",
+    "text": "Beifuß",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-037-a0038",
+    "text": "Wermut",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-037-a0039",
+    "text": "Shiso",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-037-a0040",
+    "text": "Stevia",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "ess-038",
+  "text": "Nenne ein Gemüse",
+  "kategorie": "essen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "ess-038-a0001",
+    "text": "Karotte",
+    "aliases": [
+     "Möhre",
+     "Mohrrübe",
+     "Gelbe Rübe"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "ess-038-a0002",
+    "text": "Tomate",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-038-a0003",
+    "text": "Gurke",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-038-a0004",
+    "text": "Paprika",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-038-a0005",
+    "text": "Kartoffel",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-038-a0006",
+    "text": "Brokkoli",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-038-a0007",
+    "text": "Zwiebel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-038-a0008",
+    "text": "Zucchini",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-038-a0009",
+    "text": "Aubergine",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-038-a0010",
+    "text": "Blumenkohl",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-038-a0011",
+    "text": "Spinat",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-038-a0012",
+    "text": "Erbse",
+    "aliases": [
+     "Erbsen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-038-a0013",
+    "text": "Bohne",
+    "aliases": [
+     "Bohnen",
+     "Grüne Bohnen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-038-a0014",
+    "text": "Mais",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-038-a0015",
+    "text": "Kürbis",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-038-a0016",
+    "text": "Lauch",
+    "aliases": [
+     "Porree"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-038-a0017",
+    "text": "Sellerie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-038-a0018",
+    "text": "Kohlrabi",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-038-a0019",
+    "text": "Rosenkohl",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-038-a0020",
+    "text": "Rotkohl",
+    "aliases": [
+     "Blaukraut",
+     "Rotkraut"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-038-a0021",
+    "text": "Weißkohl",
+    "aliases": [
+     "Weißkraut"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-038-a0022",
+    "text": "Grünkohl",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-038-a0023",
+    "text": "Spargel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-038-a0024",
+    "text": "Radieschen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-038-a0025",
+    "text": "Rote Bete",
+    "aliases": [
+     "Rote Beete"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-038-a0026",
+    "text": "Knoblauch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-038-a0027",
+    "text": "Salat",
+    "aliases": [
+     "Kopfsalat"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-038-a0028",
+    "text": "Champignon",
+    "aliases": [
+     "Pilze"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-038-a0029",
+    "text": "Süßkartoffel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-038-a0030",
+    "text": "Fenchel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-038-a0031",
+    "text": "Wirsing",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-038-a0032",
+    "text": "Pastinake",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-038-a0033",
+    "text": "Rettich",
+    "aliases": [
+     "Radi"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-038-a0034",
+    "text": "Artischocke",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-038-a0035",
+    "text": "Chinakohl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0036",
+    "text": "Pak Choi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0037",
+    "text": "Okra",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0038",
+    "text": "Mangold",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0039",
+    "text": "Schwarzwurzel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0040",
+    "text": "Topinambur",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0041",
+    "text": "Steckrübe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0042",
+    "text": "Rübe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0043",
+    "text": "Meerrettich",
+    "aliases": [
+     "Kren"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0044",
+    "text": "Frühlingszwiebel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0045",
+    "text": "Schalotte",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0046",
+    "text": "Kichererbse",
+    "aliases": [
+     "Kichererbsen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0047",
+    "text": "Linse",
+    "aliases": [
+     "Linsen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0048",
+    "text": "Edamame",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0049",
+    "text": "Zuckerschote",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0050",
+    "text": "Avocado",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0051",
+    "text": "Chili",
+    "aliases": [
+     "Peperoni"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0052",
+    "text": "Ingwer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0053",
+    "text": "Bambussprossen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0054",
+    "text": "Sojasprossen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0055",
+    "text": "Romanesco",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0056",
+    "text": "Butternut",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0057",
+    "text": "Hokkaido",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0058",
+    "text": "Rucola",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0059",
+    "text": "Feldsalat",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0060",
+    "text": "Eisbergsalat",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0061",
+    "text": "Endivie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0062",
+    "text": "Chicorée",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0063",
+    "text": "Radicchio",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0064",
+    "text": "Maniok",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0065",
+    "text": "Yamswurzel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0066",
+    "text": "Kohl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0067",
+    "text": "Spitzkohl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0068",
+    "text": "Oliven",
+    "aliases": [
+     "Olive"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-038-a0069",
+    "text": "Cornichon",
+    "aliases": [
+     "Gewürzgurke"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "ess-039",
+  "text": "Nenne eine Nusssorte",
+  "kategorie": "essen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "ess-039-a0001",
+    "text": "Walnuss",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-039-a0002",
+    "text": "Haselnuss",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-039-a0003",
+    "text": "Erdnuss",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-039-a0004",
+    "text": "Mandel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-039-a0005",
+    "text": "Cashew",
+    "aliases": [
+     "Cashewnuss",
+     "Cashewkerne"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-039-a0006",
+    "text": "Pistazie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-039-a0007",
+    "text": "Macadamia",
+    "aliases": [
+     "Macadamianuss"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-039-a0008",
+    "text": "Paranuss",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-039-a0009",
+    "text": "Pekannuss",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-039-a0010",
+    "text": "Kokosnuss",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-039-a0011",
+    "text": "Pinienkerne",
+    "aliases": [
+     "Pinienkern"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-039-a0012",
+    "text": "Maronen",
+    "aliases": [
+     "Marone",
+     "Esskastanie",
+     "Kastanie"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-039-a0013",
+    "text": "Muskatnuss",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-039-a0014",
+    "text": "Erdmandel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-039-a0015",
+    "text": "Sheanuss",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-039-a0016",
+    "text": "Kolanuss",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-039-a0017",
+    "text": "Butternuss",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-039-a0018",
+    "text": "Hickorynuss",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-039-a0019",
+    "text": "Bucheckern",
+    "aliases": [
+     "Buchecker"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-039-a0020",
+    "text": "Zirbelnuss",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-039-a0021",
+    "text": "Sonnenblumenkerne",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-039-a0022",
+    "text": "Kürbiskerne",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-039-a0023",
+    "text": "Tigernuss",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-039-a0024",
+    "text": "Betelnuss",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-039-a0025",
+    "text": "Ginkgo-Nuss",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-039-a0026",
+    "text": "Candlenut",
+    "aliases": [
+     "Kerzennuss"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-039-a0027",
+    "text": "Baru-Nuss",
+    "aliases": [
+     "Baru"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "ess-040",
+  "text": "Nenne einen essbaren Pilz",
+  "kategorie": "essen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "ess-040-a0001",
+    "text": "Champignon",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-040-a0002",
+    "text": "Steinpilz",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-040-a0003",
+    "text": "Pfifferling",
+    "aliases": [
+     "Eierschwammerl"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "ess-040-a0004",
+    "text": "Shiitake",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-040-a0005",
+    "text": "Austernpilz",
+    "aliases": [
+     "Austernseitling",
+     "Seitling"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-040-a0006",
+    "text": "Kräuterseitling",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-040-a0007",
+    "text": "Trüffel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-040-a0008",
+    "text": "Morchel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-040-a0009",
+    "text": "Maronenröhrling",
+    "aliases": [
+     "Marone"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-040-a0010",
+    "text": "Parasol",
+    "aliases": [
+     "Riesenschirmling"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-040-a0011",
+    "text": "Enoki",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-040-a0012",
+    "text": "Portobello",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-040-a0013",
+    "text": "Braunkappe",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-040-a0014",
+    "text": "Krause Glucke",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-040-a0015",
+    "text": "Hallimasch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-040-a0016",
+    "text": "Schopftintling",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-040-a0017",
+    "text": "Birkenpilz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-040-a0018",
+    "text": "Rotkappe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-040-a0019",
+    "text": "Butterpilz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-040-a0020",
+    "text": "Reizker",
+    "aliases": [
+     "Edelreizker"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-040-a0021",
+    "text": "Semmelstoppelpilz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-040-a0022",
+    "text": "Stockschwamm",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-040-a0023",
+    "text": "Totentrompete",
+    "aliases": [
+     "Herbsttrompete"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-040-a0024",
+    "text": "Mu-Err",
+    "aliases": [
+     "Wolkenohr"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-040-a0025",
+    "text": "Judasohr",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-040-a0026",
+    "text": "Igelstachelbart",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-040-a0027",
+    "text": "Schwefelporling",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-040-a0028",
+    "text": "Riesenbovist",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-040-a0029",
+    "text": "Nameko",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-040-a0030",
+    "text": "Maitake",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-040-a0031",
+    "text": "Kaiserling",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-040-a0032",
+    "text": "Perlpilz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-040-a0033",
+    "text": "Frauentäubling",
+    "aliases": [
+     "Täubling"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-040-a0034",
+    "text": "Mairitterling",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-040-a0035",
+    "text": "Sandröhrling",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-040-a0036",
+    "text": "Hexenröhrling",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-040-a0037",
+    "text": "Ziegenbart",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-040-a0038",
+    "text": "Leberreischling",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-040-a0039",
+    "text": "Lärchenröhrling",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-040-a0040",
+    "text": "Violetter Rötelritterling",
+    "aliases": [
+     "Rötelritterling"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "ess-041",
+  "text": "Nenne ein typisch bayerisches Gericht",
+  "kategorie": "essen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "ess-041-a0001",
+    "text": "Weißwurst",
+    "aliases": [
+     "Weißwürste"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "ess-041-a0002",
+    "text": "Schweinsbraten",
+    "aliases": [
+     "Schweinebraten"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "ess-041-a0003",
+    "text": "Brezn",
+    "aliases": [
+     "Brezel",
+     "Breze"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "ess-041-a0004",
+    "text": "Obatzda",
+    "aliases": [
+     "Obazda"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "ess-041-a0005",
+    "text": "Leberkäse",
+    "aliases": [
+     "Leberkas"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-041-a0006",
+    "text": "Haxn",
+    "aliases": [
+     "Schweinshaxe",
+     "Haxe"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-041-a0007",
+    "text": "Knödel",
+    "aliases": [
+     "Semmelknödel",
+     "Kartoffelknödel",
+     "Kloß"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-041-a0008",
+    "text": "Kaiserschmarrn",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-041-a0009",
+    "text": "Dampfnudeln",
+    "aliases": [
+     "Dampfnudel"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-041-a0010",
+    "text": "Leberknödelsuppe",
+    "aliases": [
+     "Leberknödel"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-041-a0011",
+    "text": "Brathendl",
+    "aliases": [
+     "Hendl"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-041-a0012",
+    "text": "Krustenbraten",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-041-a0013",
+    "text": "Kässpatzn",
+    "aliases": [
+     "Käsespätzle",
+     "Kasspatzn"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-041-a0014",
+    "text": "Wurstsalat",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-041-a0015",
+    "text": "Steckerlfisch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-041-a0016",
+    "text": "Radi",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-041-a0017",
+    "text": "Apfelstrudel",
+    "aliases": [
+     "Strudel"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-041-a0018",
+    "text": "Auszogne",
+    "aliases": [
+     "Auszogene",
+     "Ausgezogene"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-041-a0019",
+    "text": "Rohrnudeln",
+    "aliases": [
+     "Rohrnudel"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-041-a0020",
+    "text": "Fleischpflanzerl",
+    "aliases": [
+     "Fleischpflanzl"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-041-a0021",
+    "text": "Schupfnudeln",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-041-a0022",
+    "text": "Krautsalat",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-041-a0023",
+    "text": "Sauerkraut",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-041-a0024",
+    "text": "Bayerisch Creme",
+    "aliases": [
+     "Bayerische Creme"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-041-a0025",
+    "text": "Pichelsteiner",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-041-a0026",
+    "text": "Saures Lüngerl",
+    "aliases": [
+     "Lüngerl"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-041-a0027",
+    "text": "Tellerfleisch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-041-a0028",
+    "text": "Kronfleisch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-041-a0029",
+    "text": "Milzwurst",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-041-a0030",
+    "text": "Presssack",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-041-a0031",
+    "text": "Schmalznudel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-041-a0032",
+    "text": "Zwetschgendatschi",
+    "aliases": [
+     "Datschi"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-041-a0033",
+    "text": "Germknödel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-041-a0034",
+    "text": "Kalbsvögerl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-041-a0035",
+    "text": "Schäufele",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-041-a0036",
+    "text": "Fingernudeln",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-041-a0037",
+    "text": "Rahmschwammerl",
+    "aliases": [
+     "Schwammerl"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-041-a0038",
+    "text": "Brotzeit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-041-a0039",
+    "text": "Wammerl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-041-a0040",
+    "text": "Zwiebelrostbraten",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-041-a0041",
+    "text": "Kartoffelsalat",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-041-a0042",
+    "text": "Grießnockerlsuppe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-041-a0043",
+    "text": "Schweinsbratwürstl",
+    "aliases": [
+     "Schweinswürstl"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-041-a0044",
+    "text": "Ofenschlupfer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-041-a0045",
+    "text": "Krautwickerl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-041-a0046",
+    "text": "Kalbshaxe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-041-a0047",
+    "text": "Spanferkel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-041-a0048",
+    "text": "Ente",
+    "aliases": [
+     "Bayerische Ente"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "ess-042",
+  "text": "Nenne eine Sushi-Art oder Sushi-Zutat",
+  "kategorie": "essen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "ess-042-a0001",
+    "text": "Maki",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-042-a0002",
+    "text": "Nigiri",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-042-a0003",
+    "text": "California Roll",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-042-a0004",
+    "text": "Sashimi",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-042-a0005",
+    "text": "Inside Out",
+    "aliases": [
+     "Uramaki"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-042-a0006",
+    "text": "Temaki",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-042-a0007",
+    "text": "Lachs",
+    "aliases": [
+     "Sake"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-042-a0008",
+    "text": "Thunfisch",
+    "aliases": [
+     "Maguro",
+     "Thun"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-042-a0009",
+    "text": "Avocado",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-042-a0010",
+    "text": "Gurke",
+    "aliases": [
+     "Kappa"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-042-a0011",
+    "text": "Wasabi",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-042-a0012",
+    "text": "Ingwer",
+    "aliases": [
+     "Gari"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-042-a0013",
+    "text": "Sojasauce",
+    "aliases": [
+     "Sojasoße"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-042-a0014",
+    "text": "Nori",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-042-a0015",
+    "text": "Reis",
+    "aliases": [
+     "Sushi-Reis"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-042-a0016",
+    "text": "Garnele",
+    "aliases": [
+     "Ebi"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-042-a0017",
+    "text": "Philadelphia Roll",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-042-a0018",
+    "text": "Crunchy Roll",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-042-a0019",
+    "text": "Futomaki",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-042-a0020",
+    "text": "Hosomaki",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-042-a0021",
+    "text": "Gunkan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-042-a0022",
+    "text": "Chirashi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-042-a0023",
+    "text": "Inari",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-042-a0024",
+    "text": "Oshi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-042-a0025",
+    "text": "Aal",
+    "aliases": [
+     "Unagi"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-042-a0026",
+    "text": "Tamago",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-042-a0027",
+    "text": "Surimi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-042-a0028",
+    "text": "Sesam",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-042-a0029",
+    "text": "Lachsrogen",
+    "aliases": [
+     "Ikura"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-042-a0030",
+    "text": "Tobiko",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-042-a0031",
+    "text": "Gelbschwanzmakrele",
+    "aliases": [
+     "Hamachi"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-042-a0032",
+    "text": "Tintenfisch",
+    "aliases": [
+     "Ika"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-042-a0033",
+    "text": "Oktopus",
+    "aliases": [
+     "Tako"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-042-a0034",
+    "text": "Jakobsmuschel",
+    "aliases": [
+     "Hotate"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-042-a0035",
+    "text": "Seeigel",
+    "aliases": [
+     "Uni"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-042-a0036",
+    "text": "Dragon Roll",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-042-a0037",
+    "text": "Rainbow Roll",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-042-a0038",
+    "text": "Spicy Tuna",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-042-a0039",
+    "text": "Mayo",
+    "aliases": [
+     "Mayonnaise"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-042-a0040",
+    "text": "Teriyaki",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-042-a0041",
+    "text": "Frischkäse",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-042-a0042",
+    "text": "Edamame",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-042-a0043",
+    "text": "Miso",
+    "aliases": [
+     "Misosuppe"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-042-a0044",
+    "text": "Makrele",
+    "aliases": [
+     "Saba"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-042-a0045",
+    "text": "Wakame",
+    "aliases": [
+     "Algensalat"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-042-a0046",
+    "text": "Tempura",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-042-a0047",
+    "text": "Rettich",
+    "aliases": [
+     "Daikon"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "ess-043",
+  "text": "Nenne einen Schokoriegel",
+  "kategorie": "essen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "ess-043-a0001",
+    "text": "Snickers",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-043-a0002",
+    "text": "Mars",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-043-a0003",
+    "text": "Twix",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-043-a0004",
+    "text": "KitKat",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-043-a0005",
+    "text": "Bounty",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-043-a0006",
+    "text": "Milky Way",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-043-a0007",
+    "text": "Duplo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-043-a0008",
+    "text": "Hanuta",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-043-a0009",
+    "text": "Kinder Riegel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-043-a0010",
+    "text": "Kinder Bueno",
+    "aliases": [
+     "Bueno"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-043-a0011",
+    "text": "Kinder Country",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-043-a0012",
+    "text": "Balisto",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-043-a0013",
+    "text": "Lion",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-043-a0014",
+    "text": "Nuts",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-043-a0015",
+    "text": "Knoppers",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-043-a0016",
+    "text": "Yogurette",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-043-a0017",
+    "text": "Corny",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-043-a0018",
+    "text": "Topic",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-043-a0019",
+    "text": "Toblerone",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-043-a0020",
+    "text": "Kinder Maxi King",
+    "aliases": [
+     "Maxi King"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-043-a0021",
+    "text": "Kinder Pingui",
+    "aliases": [
+     "Pingui"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-043-a0022",
+    "text": "Raider",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-043-a0023",
+    "text": "Banjo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-043-a0024",
+    "text": "Lila Pause",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-043-a0025",
+    "text": "Kinder Happy Hippo",
+    "aliases": [
+     "Happy Hippo"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-043-a0026",
+    "text": "Galaxy",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-043-a0027",
+    "text": "Picnic",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-043-a0028",
+    "text": "Wunderbar",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-043-a0029",
+    "text": "Double Decker",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-043-a0030",
+    "text": "Crunchie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-043-a0031",
+    "text": "Aero",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-043-a0032",
+    "text": "Mr. Tom",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-043-a0033",
+    "text": "Kinder Delice",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-043-a0034",
+    "text": "Leibniz Pick up!",
+    "aliases": [
+     "Pick up"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-043-a0035",
+    "text": "Butterfinger",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-043-a0036",
+    "text": "Reese’s",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-043-a0037",
+    "text": "3 Musketeers",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-043-a0038",
+    "text": "Baby Ruth",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-043-a0039",
+    "text": "Kinder Cards",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-043-a0040",
+    "text": "Milka Tender",
+    "aliases": [
+     "Tender"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-043-a0041",
+    "text": "Snickers Crisper",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-043-a0042",
+    "text": "Daim",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-043-a0043",
+    "text": "Ragusa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-043-a0044",
+    "text": "Nippon",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "ess-044",
+  "text": "Nenne eine bayerische Biermarke",
+  "kategorie": "essen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "ess-044-a0001",
+    "text": "Augustiner",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-044-a0002",
+    "text": "Paulaner",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-044-a0003",
+    "text": "Hofbräu",
+    "aliases": [
+     "HB",
+     "Hofbräuhaus"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "ess-044-a0004",
+    "text": "Löwenbräu",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-044-a0005",
+    "text": "Spaten",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-044-a0006",
+    "text": "Hacker-Pschorr",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-044-a0007",
+    "text": "Erdinger",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-044-a0008",
+    "text": "Weihenstephaner",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-044-a0009",
+    "text": "Tegernseer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-044-a0010",
+    "text": "Andechser",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-044-a0011",
+    "text": "Schneider Weisse",
+    "aliases": [
+     "Schneider"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-044-a0012",
+    "text": "Franziskaner",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-044-a0013",
+    "text": "Ayinger",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-044-a0014",
+    "text": "Giesinger",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-044-a0015",
+    "text": "Kaltenberg",
+    "aliases": [
+     "König Ludwig"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-044-a0016",
+    "text": "Kulmbacher",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-044-a0017",
+    "text": "Unertl",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-044-a0018",
+    "text": "Maisel’s",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-044-a0019",
+    "text": "Wieninger",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-044-a0020",
+    "text": "Arcobräu",
+    "aliases": [
+     "Graf Arco",
+     "Arco"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-044-a0021",
+    "text": "Tucher",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-044-a0022",
+    "text": "Riegele",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-044-a0023",
+    "text": "Benediktiner",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-044-a0024",
+    "text": "Aldersbacher",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-044-a0025",
+    "text": "Herrnbräu",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-044-a0026",
+    "text": "Klosterbrauerei Ettal",
+    "aliases": [
+     "Ettaler"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-044-a0027",
+    "text": "Grünbacher",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0028",
+    "text": "Mönchshof",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0029",
+    "text": "Schlenkerla",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0030",
+    "text": "Zötler",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0031",
+    "text": "Allgäuer Büble",
+    "aliases": [
+     "Büble"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0032",
+    "text": "Rhaner",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0033",
+    "text": "Thurn und Taxis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0034",
+    "text": "Bischofshof",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0035",
+    "text": "Spalter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0036",
+    "text": "Kneitinger",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0037",
+    "text": "Weltenburger",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0038",
+    "text": "Hacklberg",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0039",
+    "text": "Flötzinger",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0040",
+    "text": "Schönramer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0041",
+    "text": "Wildbräu",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0042",
+    "text": "Hofbräuhaus Traunstein",
+    "aliases": [
+     "Traunsteiner"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0043",
+    "text": "Wochinger",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0044",
+    "text": "Karg",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0045",
+    "text": "Hofbrauhaus Freising",
+    "aliases": [
+     "Freisinger"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0046",
+    "text": "Bürgerbräu",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0047",
+    "text": "Kühbacher",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0048",
+    "text": "Oettinger",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0049",
+    "text": "Zirndorfer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0050",
+    "text": "Lammsbräu",
+    "aliases": [
+     "Neumarkter Lammsbräu"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0051",
+    "text": "Gutmann",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0052",
+    "text": "Kuchlbauer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0053",
+    "text": "Riedenburger",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0054",
+    "text": "Ustersbacher",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0055",
+    "text": "Schweiger",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0056",
+    "text": "Camba",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0057",
+    "text": "Tilmans",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0058",
+    "text": "Crew Republic",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0059",
+    "text": "Bayreuther",
+    "aliases": [
+     "Bayreuther Hell"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-044-a0060",
+    "text": "Kapuziner",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "ess-045",
+  "text": "Nenne eine Sorte Weihnachtsplätzchen oder -gebäck",
+  "kategorie": "essen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "ess-045-a0001",
+    "text": "Vanillekipferl",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-045-a0002",
+    "text": "Lebkuchen",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-045-a0003",
+    "text": "Zimtsterne",
+    "aliases": [
+     "Zimtstern"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "ess-045-a0004",
+    "text": "Stollen",
+    "aliases": [
+     "Christstollen"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "ess-045-a0005",
+    "text": "Spekulatius",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-045-a0006",
+    "text": "Butterplätzchen",
+    "aliases": [
+     "Ausstecherle"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-045-a0007",
+    "text": "Makronen",
+    "aliases": [
+     "Kokosmakronen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-045-a0008",
+    "text": "Spritzgebäck",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-045-a0009",
+    "text": "Pfeffernüsse",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-045-a0010",
+    "text": "Printen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-045-a0011",
+    "text": "Dominosteine",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-045-a0012",
+    "text": "Nussecken",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-045-a0013",
+    "text": "Engelsaugen",
+    "aliases": [
+     "Husarenkrapfen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-045-a0014",
+    "text": "Lebkuchenherz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-045-a0015",
+    "text": "Florentiner",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-045-a0016",
+    "text": "Linzer Plätzchen",
+    "aliases": [
+     "Linzer Augen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-045-a0017",
+    "text": "Heidesand",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-045-a0018",
+    "text": "Bethmännchen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-045-a0019",
+    "text": "Elisenlebkuchen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-045-a0020",
+    "text": "Spitzbuben",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-045-a0021",
+    "text": "Schwarz-Weiß-Gebäck",
+    "aliases": [
+     "Schwarz-Weiß-Kekse"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-045-a0022",
+    "text": "Springerle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-045-a0023",
+    "text": "Anisplätzchen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-045-a0024",
+    "text": "Bärentatzen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-045-a0025",
+    "text": "Mandelsplitter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-045-a0026",
+    "text": "Haferflockenplätzchen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-045-a0027",
+    "text": "Terrassenplätzchen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-045-a0028",
+    "text": "Lebkuchenhaus",
+    "aliases": [
+     "Lebkuchenhäuschen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-045-a0029",
+    "text": "Basler Läckerli",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-045-a0030",
+    "text": "Kipferl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-045-a0031",
+    "text": "Früchtebrot",
+    "aliases": [
+     "Kletzenbrot"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-045-a0032",
+    "text": "Mailänderli",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-045-a0033",
+    "text": "Brunsli",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-045-a0034",
+    "text": "Hildabrötchen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-045-a0035",
+    "text": "Rumkugeln",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-045-a0036",
+    "text": "Marzipankartoffeln",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-045-a0037",
+    "text": "Zimtschnecken",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-045-a0038",
+    "text": "Schokocrossies",
+    "aliases": [
+     "Crossies"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-045-a0039",
+    "text": "Kokosbusserl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-045-a0040",
+    "text": "Ochsenaugen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-045-a0041",
+    "text": "Muskazinen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-045-a0042",
+    "text": "Panettone",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-045-a0043",
+    "text": "Weihnachtsmann",
+    "aliases": [
+     "Schokoladenweihnachtsmann"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "ess-046",
+  "text": "Nenne ein mexikanisches Gericht",
+  "kategorie": "essen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "ess-046-a0001",
+    "text": "Tacos",
+    "aliases": [
+     "Taco"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "ess-046-a0002",
+    "text": "Burrito",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-046-a0003",
+    "text": "Nachos",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-046-a0004",
+    "text": "Quesadilla",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-046-a0005",
+    "text": "Enchiladas",
+    "aliases": [
+     "Enchilada"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-046-a0006",
+    "text": "Fajitas",
+    "aliases": [
+     "Fajita"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-046-a0007",
+    "text": "Guacamole",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-046-a0008",
+    "text": "Chili con Carne",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-046-a0009",
+    "text": "Tortilla",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-046-a0010",
+    "text": "Salsa",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-046-a0011",
+    "text": "Chimichanga",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-046-a0012",
+    "text": "Tamales",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-046-a0013",
+    "text": "Churros",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-046-a0014",
+    "text": "Pico de Gallo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-046-a0015",
+    "text": "Tostadas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-046-a0016",
+    "text": "Taco Salad",
+    "aliases": [
+     "Tacosalat"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-046-a0017",
+    "text": "Mole",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-046-a0018",
+    "text": "Pozole",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-046-a0019",
+    "text": "Ceviche",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-046-a0020",
+    "text": "Elote",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-046-a0021",
+    "text": "Chilaquiles",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-046-a0022",
+    "text": "Huevos Rancheros",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-046-a0023",
+    "text": "Carnitas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-046-a0024",
+    "text": "Barbacoa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-046-a0025",
+    "text": "Cochinita Pibil",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-046-a0026",
+    "text": "Tacos al Pastor",
+    "aliases": [
+     "Al Pastor"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-046-a0027",
+    "text": "Birria",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-046-a0028",
+    "text": "Sopes",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-046-a0029",
+    "text": "Gorditas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-046-a0030",
+    "text": "Flautas",
+    "aliases": [
+     "Taquitos"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-046-a0031",
+    "text": "Frijoles",
+    "aliases": [
+     "Bohnenmus",
+     "Refried Beans"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-046-a0032",
+    "text": "Arroz",
+    "aliases": [
+     "Mexikanischer Reis"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-046-a0033",
+    "text": "Tres Leches",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-046-a0034",
+    "text": "Flan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-046-a0035",
+    "text": "Chili sin Carne",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-046-a0036",
+    "text": "Chiles en Nogada",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-046-a0037",
+    "text": "Menudo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-046-a0038",
+    "text": "Tlayuda",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-046-a0039",
+    "text": "Sopa de Tortilla",
+    "aliases": [
+     "Tortillasuppe"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-046-a0040",
+    "text": "Queso",
+    "aliases": [
+     "Chili con Queso"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-046-a0041",
+    "text": "Jalapeños",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-046-a0042",
+    "text": "Burrito Bowl",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "ess-047",
+  "text": "Nenne ein Gericht, das man beim Griechen bestellen kann",
+  "kategorie": "essen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "ess-047-a0001",
+    "text": "Gyros",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-047-a0002",
+    "text": "Bauernsalat",
+    "aliases": [
+     "Griechischer Salat",
+     "Choriatiki"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "ess-047-a0003",
+    "text": "Souvlaki",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-047-a0004",
+    "text": "Tzatziki",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-047-a0005",
+    "text": "Moussaka",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-047-a0006",
+    "text": "Bifteki",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-047-a0007",
+    "text": "Suzuki",
+    "aliases": [
+     "Soutzoukakia"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-047-a0008",
+    "text": "Pita",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-047-a0009",
+    "text": "Feta",
+    "aliases": [
+     "Schafskäse"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-047-a0010",
+    "text": "Saganaki",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-047-a0011",
+    "text": "Dolmades",
+    "aliases": [
+     "Dolmadakia",
+     "Gefüllte Weinblätter"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-047-a0012",
+    "text": "Calamari",
+    "aliases": [
+     "Kalamari",
+     "Tintenfisch"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-047-a0013",
+    "text": "Gigantes",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-047-a0014",
+    "text": "Pastitsio",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-047-a0015",
+    "text": "Metaxa-Sauce",
+    "aliases": [
+     "Metaxasoße"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-047-a0016",
+    "text": "Taramas",
+    "aliases": [
+     "Taramosalata"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-047-a0017",
+    "text": "Spanakopita",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-047-a0018",
+    "text": "Keftedes",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-047-a0019",
+    "text": "Kotopoulo",
+    "aliases": [
+     "Hähnchen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-047-a0020",
+    "text": "Lammkotelett",
+    "aliases": [
+     "Paidakia"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-047-a0021",
+    "text": "Gyros-Teller",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-047-a0022",
+    "text": "Ouzo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-047-a0023",
+    "text": "Baklava",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-047-a0024",
+    "text": "Pommes",
+    "aliases": [
+     "Pommes frites"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-047-a0025",
+    "text": "Reis",
+    "aliases": [
+     "Tomatenreis"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-047-a0026",
+    "text": "Krautsalat",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-047-a0027",
+    "text": "Kalamata-Oliven",
+    "aliases": [
+     "Oliven"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-047-a0028",
+    "text": "Stifado",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-047-a0029",
+    "text": "Kleftiko",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-047-a0030",
+    "text": "Gemista",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-047-a0031",
+    "text": "Fava",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-047-a0032",
+    "text": "Melitzanosalata",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-047-a0033",
+    "text": "Tirokafteri",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-047-a0034",
+    "text": "Loukoumades",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-047-a0035",
+    "text": "Galaktoboureko",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-047-a0036",
+    "text": "Kokoretsi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-047-a0037",
+    "text": "Spetsofai",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-047-a0038",
+    "text": "Tyropita",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-047-a0039",
+    "text": "Fasolada",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-047-a0040",
+    "text": "Avgolemono",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-047-a0041",
+    "text": "Bougatsa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-047-a0042",
+    "text": "Grillteller",
+    "aliases": [
+     "Gemischter Grillteller"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-047-a0043",
+    "text": "Zeus-Platte",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-047-a0044",
+    "text": "Kokkinisto",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-047-a0045",
+    "text": "Giouvetsi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-047-a0046",
+    "text": "Briam",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-047-a0047",
+    "text": "Dakos",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "ess-048",
+  "text": "Nenne ein Kartoffelgericht oder eine Kartoffelbeilage",
+  "kategorie": "essen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "ess-048-a0001",
+    "text": "Pommes",
+    "aliases": [
+     "Pommes frites"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "ess-048-a0002",
+    "text": "Kartoffelpüree",
+    "aliases": [
+     "Kartoffelbrei",
+     "Stampf"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "ess-048-a0003",
+    "text": "Bratkartoffeln",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-048-a0004",
+    "text": "Kartoffelsalat",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-048-a0005",
+    "text": "Kroketten",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-048-a0006",
+    "text": "Rösti",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-048-a0007",
+    "text": "Kartoffelpuffer",
+    "aliases": [
+     "Reibekuchen",
+     "Reiberdatschi"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-048-a0008",
+    "text": "Salzkartoffeln",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-048-a0009",
+    "text": "Pellkartoffeln",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-048-a0010",
+    "text": "Gratin",
+    "aliases": [
+     "Kartoffelgratin"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-048-a0011",
+    "text": "Ofenkartoffel",
+    "aliases": [
+     "Folienkartoffel"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-048-a0012",
+    "text": "Kartoffelknödel",
+    "aliases": [
+     "Kartoffelklöße"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-048-a0013",
+    "text": "Kartoffelsuppe",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-048-a0014",
+    "text": "Wedges",
+    "aliases": [
+     "Kartoffelecken"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-048-a0015",
+    "text": "Chips",
+    "aliases": [
+     "Kartoffelchips"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-048-a0016",
+    "text": "Gnocchi",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-048-a0017",
+    "text": "Kartoffelauflauf",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-048-a0018",
+    "text": "Rosmarinkartoffeln",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-048-a0019",
+    "text": "Schupfnudeln",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-048-a0020",
+    "text": "Hash Browns",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-048-a0021",
+    "text": "Herzoginkartoffeln",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-048-a0022",
+    "text": "Pommes Anna",
+    "aliases": [
+     "Kartoffeltorte"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-048-a0023",
+    "text": "Kartoffelgulasch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-048-a0024",
+    "text": "Tortilla",
+    "aliases": [
+     "Tortilla de patatas"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-048-a0025",
+    "text": "Patatas bravas",
+    "aliases": [
+     "Bravas"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-048-a0026",
+    "text": "Dauphinoise",
+    "aliases": [
+     "Gratin dauphinois"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-048-a0027",
+    "text": "Himmel und Ääd",
+    "aliases": [
+     "Himmel und Erde"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-048-a0028",
+    "text": "Bauernfrühstück",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-048-a0029",
+    "text": "Kartoffelpizza",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-048-a0030",
+    "text": "Hasselback-Kartoffeln",
+    "aliases": [
+     "Fächerkartoffeln"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-048-a0031",
+    "text": "Kartoffelkäs",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-048-a0032",
+    "text": "Kartoffelbrot",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-048-a0033",
+    "text": "Kartoffelwaffeln",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-048-a0034",
+    "text": "Shepherd’s Pie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-048-a0035",
+    "text": "Bubble and Squeak",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-048-a0036",
+    "text": "Poutine",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-048-a0037",
+    "text": "Curly Fries",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-048-a0038",
+    "text": "Süßkartoffelpommes",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-048-a0039",
+    "text": "Kartoffelstrudel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-048-a0040",
+    "text": "Kartoffelnudeln",
+    "aliases": [
+     "Fingernudeln"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-048-a0041",
+    "text": "Kartoffeltaschen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-048-a0042",
+    "text": "Twister",
+    "aliases": [
+     "Spiralkartoffel"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "ess-049",
+  "text": "Nenne eine Soße oder einen Dip",
+  "kategorie": "essen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "ess-049-a0001",
+    "text": "Ketchup",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-049-a0002",
+    "text": "Mayonnaise",
+    "aliases": [
+     "Mayo"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "ess-049-a0003",
+    "text": "Senf",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-049-a0004",
+    "text": "Barbecue-Sauce",
+    "aliases": [
+     "BBQ-Soße",
+     "BBQ"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-049-a0005",
+    "text": "Currysauce",
+    "aliases": [
+     "Currysoße"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-049-a0006",
+    "text": "Knoblauchsauce",
+    "aliases": [
+     "Knoblauchsoße"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-049-a0007",
+    "text": "Aioli",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-049-a0008",
+    "text": "Tzatziki",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-049-a0009",
+    "text": "Hollandaise",
+    "aliases": [
+     "Sauce Hollandaise"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-049-a0010",
+    "text": "Bolognese",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-049-a0011",
+    "text": "Pesto",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-049-a0012",
+    "text": "Sojasauce",
+    "aliases": [
+     "Sojasoße"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-049-a0013",
+    "text": "Sweet Chili",
+    "aliases": [
+     "Süß-sauer",
+     "Sweet and Sour"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-049-a0014",
+    "text": "Guacamole",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-049-a0015",
+    "text": "Salsa",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-049-a0016",
+    "text": "Remoulade",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-049-a0017",
+    "text": "Cocktailsauce",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-049-a0018",
+    "text": "Bratensoße",
+    "aliases": [
+     "Bratensauce",
+     "Jus"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-049-a0019",
+    "text": "Béchamel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-049-a0020",
+    "text": "Ranch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-049-a0021",
+    "text": "Burgersauce",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-049-a0022",
+    "text": "Samurai-Sauce",
+    "aliases": [
+     "Samurai"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-049-a0023",
+    "text": "Sriracha",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-049-a0024",
+    "text": "Tabasco",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-049-a0025",
+    "text": "Hummus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-049-a0026",
+    "text": "Hot Sauce",
+    "aliases": [
+     "Chilisoße"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-049-a0027",
+    "text": "Teriyaki",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-049-a0028",
+    "text": "Pommes-Soße",
+    "aliases": [
+     "Pommessauce"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-049-a0029",
+    "text": "Frankfurter Grüne Soße",
+    "aliases": [
+     "Grüne Soße"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0030",
+    "text": "Sauce Tartare",
+    "aliases": [
+     "Tartar"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0031",
+    "text": "Worcestershire",
+    "aliases": [
+     "Worcestersauce"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0032",
+    "text": "Chimichurri",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0033",
+    "text": "Carbonara",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0034",
+    "text": "Napoli",
+    "aliases": [
+     "Tomatensoße"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0035",
+    "text": "Rahmsoße",
+    "aliases": [
+     "Sahnesoße"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0036",
+    "text": "Pfeffersoße",
+    "aliases": [
+     "Pfeffersauce"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0037",
+    "text": "Champignonsoße",
+    "aliases": [
+     "Pilzsoße"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0038",
+    "text": "Käsesoße",
+    "aliases": [
+     "Käsesauce"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0039",
+    "text": "Joghurtsoße",
+    "aliases": [
+     "Joghurt-Dip"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0040",
+    "text": "Andalouse",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0041",
+    "text": "Honig-Senf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0042",
+    "text": "Hoisin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0043",
+    "text": "Austernsauce",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0044",
+    "text": "Fischsauce",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0045",
+    "text": "Erdnusssauce",
+    "aliases": [
+     "Satay"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0046",
+    "text": "Mojo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0047",
+    "text": "Sauce Béarnaise",
+    "aliases": [
+     "Bearnaise"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0048",
+    "text": "Vinaigrette",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0049",
+    "text": "Baba Ganoush",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0050",
+    "text": "Harissa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0051",
+    "text": "Ajvar",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0052",
+    "text": "Tahin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0053",
+    "text": "Gravy",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0054",
+    "text": "Brown Sauce",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0055",
+    "text": "Salsa Verde",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0056",
+    "text": "Kräuterbutter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0057",
+    "text": "Sour Cream",
+    "aliases": [
+     "Sauerrahm-Dip"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0058",
+    "text": "Zigeunersauce",
+    "aliases": [
+     "Paprikasoße"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-049-a0059",
+    "text": "Mango-Chutney",
+    "aliases": [
+     "Chutney"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "ess-050",
+  "text": "Nenne eine Limonaden- oder Softdrink-Marke",
+  "kategorie": "essen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "ess-050-a0001",
+    "text": "Coca-Cola",
+    "aliases": [
+     "Cola"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "ess-050-a0002",
+    "text": "Fanta",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-050-a0003",
+    "text": "Sprite",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-050-a0004",
+    "text": "Pepsi",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-050-a0005",
+    "text": "Mezzo Mix",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-050-a0006",
+    "text": "7 Up",
+    "aliases": [
+     "Seven Up"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-050-a0007",
+    "text": "Schweppes",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-050-a0008",
+    "text": "Spezi",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-050-a0009",
+    "text": "Bionade",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-050-a0010",
+    "text": "Afri Cola",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-050-a0011",
+    "text": "Fritz-Kola",
+    "aliases": [
+     "Fritz"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-050-a0012",
+    "text": "Mirinda",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-050-a0013",
+    "text": "Lift",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-050-a0014",
+    "text": "Club-Mate",
+    "aliases": [
+     "Mate"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-050-a0015",
+    "text": "Almdudler",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-050-a0016",
+    "text": "Capri-Sun",
+    "aliases": [
+     "Capri Sonne"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-050-a0017",
+    "text": "Dr Pepper",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-050-a0018",
+    "text": "Mountain Dew",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-050-a0019",
+    "text": "Lipton Ice Tea",
+    "aliases": [
+     "Lipton",
+     "Ice Tea"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-050-a0020",
+    "text": "Fuze Tea",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-050-a0021",
+    "text": "Schwip Schwap",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-050-a0022",
+    "text": "Bluna",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-050-a0023",
+    "text": "Sinalco",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-050-a0024",
+    "text": "Orangina",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-050-a0025",
+    "text": "Mio Mio",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-050-a0026",
+    "text": "Lemonaid",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-050-a0027",
+    "text": "Thomas Henry",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-050-a0028",
+    "text": "Vita Cola",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-050-a0029",
+    "text": "Proviant",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-050-a0030",
+    "text": "Kinley",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-050-a0031",
+    "text": "Canada Dry",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-050-a0032",
+    "text": "Libella",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-050-a0033",
+    "text": "Frucade",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-050-a0034",
+    "text": "Punica",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-050-a0035",
+    "text": "Aquarius",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-050-a0036",
+    "text": "Rivella",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-050-a0037",
+    "text": "Arizona",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-050-a0038",
+    "text": "Snapple",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-050-a0039",
+    "text": "Fever-Tree",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-050-a0040",
+    "text": "Sanpellegrino",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-050-a0041",
+    "text": "ChariTea",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-050-a0042",
+    "text": "Ahoj-Brause",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-050-a0043",
+    "text": "Tönissteiner",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-050-a0044",
+    "text": "Wostok",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-050-a0045",
+    "text": "Vio",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-050-a0046",
+    "text": "Nestea",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-050-a0047",
+    "text": "Kas",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "ess-051",
+  "text": "Nenne eine Getreideart oder ein Pseudogetreide",
+  "kategorie": "essen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "ess-051-a0001",
+    "text": "Weizen",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-051-a0002",
+    "text": "Roggen",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-051-a0003",
+    "text": "Hafer",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-051-a0004",
+    "text": "Gerste",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-051-a0005",
+    "text": "Reis",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-051-a0006",
+    "text": "Mais",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-051-a0007",
+    "text": "Dinkel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-051-a0008",
+    "text": "Hirse",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-051-a0009",
+    "text": "Quinoa",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-051-a0010",
+    "text": "Buchweizen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-051-a0011",
+    "text": "Amaranth",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-051-a0012",
+    "text": "Grünkern",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-051-a0013",
+    "text": "Emmer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-051-a0014",
+    "text": "Einkorn",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-051-a0015",
+    "text": "Kamut",
+    "aliases": [
+     "Khorasan-Weizen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-051-a0016",
+    "text": "Triticale",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-051-a0017",
+    "text": "Sorghum",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-051-a0018",
+    "text": "Teff",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-051-a0019",
+    "text": "Chia",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-051-a0020",
+    "text": "Wildreis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-051-a0021",
+    "text": "Hartweizen",
+    "aliases": [
+     "Durum"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-051-a0022",
+    "text": "Bulgur",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-051-a0023",
+    "text": "Couscous",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-051-a0024",
+    "text": "Grieß",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-051-a0025",
+    "text": "Fonio",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-051-a0026",
+    "text": "Kanihua",
+    "aliases": [
+     "Canihua"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-051-a0027",
+    "text": "Weichweizen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-051-a0028",
+    "text": "Waldstaudenroggen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-051-a0029",
+    "text": "Polenta",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-051-a0030",
+    "text": "Popcornmais",
+    "aliases": [
+     "Puffmais"
+    ],
+    "tier": 3
+   }
+  ]
  }
 ]

@@ -1,0 +1,75 @@
+@id all-047
+@text Nenne ein Verkehrszeichen
+@typ geschlossen
+
+1 Stoppschild = Stop
+1 Vorfahrt gewähren = Vorfahrt achten
+1 Einbahnstraße
+2 Vorfahrtsstraße
+2 Verbot der Einfahrt = Einfahrt verboten
+2 Halteverbot = Absolutes Halteverbot
+2 Eingeschränktes Halteverbot = Parkverbot
+2 Geschwindigkeitsbegrenzung = Tempolimit; Tempo 30; Tempo 50
+2 Zebrastreifen = Fußgängerüberweg
+2 Überholverbot
+2 Parkplatz
+2 Sackgasse
+2 Baustelle
+2 Achtung Kinder = Kinder
+2 Wildwechsel
+2 Gefahrstelle = Achtung
+2 Kreisverkehr
+2 Fahrradweg = Radweg
+2 Gehweg = Fußweg
+2 Spielstraße = Verkehrsberuhigter Bereich
+2 Autobahn
+2 Ende der Autobahn
+2 Kraftfahrstraße
+2 Ortsschild = Ortstafel
+2 Bahnübergang = Andreaskreuz
+2 Ampel = Lichtzeichenanlage
+2 Umleitung
+2 Vorgeschriebene Fahrtrichtung = Rechts abbiegen; Links abbiegen
+2 Durchfahrt verboten = Verbot für Fahrzeuge aller Art
+2 Schleudergefahr
+3 Steigung = Gefälle
+3 Kurve = Doppelkurve
+3 Fahrbahnverengung = Verengte Fahrbahn
+3 Bushaltestelle = Haltestelle
+3 Tempo-30-Zone = 30-Zone
+3 Fahrradstraße
+3 Anlieger frei
+3 Umweltzone
+3 Tunnel
+3 Seitenwind
+3 Steinschlag
+3 Viehtrieb = Tiere
+3 Unebene Fahrbahn
+3 Splitt
+3 Glätte = Schnee- oder Eisglätte
+3 Gegenverkehr
+3 Stau = Staugefahr
+3 Flugbetrieb
+3 Ufer
+3 Bewegliche Brücke
+3 Verbot für Kraftfahrzeuge
+3 Verbot für Lkw = Lkw-Verbot
+3 Verbot für Radfahrer
+3 Verbot für Fußgänger
+3 Höhenbegrenzung
+3 Gewichtsbegrenzung
+3 Breitenbegrenzung
+3 Mindestgeschwindigkeit
+3 Ende aller Streckenverbote
+3 Richtgeschwindigkeit
+3 Wegweiser
+3 Pannenhilfe
+3 Raststätte
+3 Notrufsäule
+3 Sonderweg Reiter = Reitweg
+3 Gemeinsamer Geh- und Radweg
+3 Fußgängerzone
+3 Taxistand
+3 Behindertenparkplatz = Rollstuhlfahrer
+3 Elektroauto = Ladestation
+3 Park and Ride = P+R

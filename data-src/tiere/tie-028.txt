@@ -1,0 +1,49 @@
+@id tie-028
+@text Nenne ein Nagetier
+@typ geschlossen
+
+1 Maus
+1 Ratte
+1 Hamster
+1 Meerschweinchen
+1 Eichhörnchen
+2 Biber
+2 Murmeltier
+2 Chinchilla
+2 Stachelschwein
+2 Wüstenrennmaus = Rennmaus
+2 Degu
+2 Präriehund
+2 Lemming
+2 Siebenschläfer
+2 Haselmaus
+2 Wühlmaus
+2 Streifenhörnchen
+2 Capybara = Wasserschwein
+2 Bisamratte
+2 Nutria
+2 Feldmaus
+3 Hausmaus
+3 Waldmaus
+3 Springmaus
+3 Gleithörnchen = Flughörnchen
+3 Ziesel
+3 Gartenschläfer
+3 Feldhamster
+3 Goldhamster
+3 Zwerghamster
+3 Nacktmull
+3 Mara = Pampashase
+3 Aguti
+3 Paka
+3 Viscacha
+3 Bilche = Bilch
+3 Erdhörnchen
+3 Rötelmaus
+3 Schermaus
+3 Wanderratte
+3 Hausratte
+3 Riesenhamsterratte
+3 Kängururatte
+3 Taschenratte
+3 Stachelmaus

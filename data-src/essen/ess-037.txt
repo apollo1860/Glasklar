@@ -1,0 +1,44 @@
+@id ess-037
+@text Nenne ein Küchenkraut
+@typ geschlossen
+
+1 Petersilie
+1 Basilikum
+1 Schnittlauch
+2 Dill
+2 Rosmarin
+2 Thymian
+2 Oregano
+2 Minze = Pfefferminze
+2 Koriander
+2 Salbei
+2 Majoran
+2 Estragon
+2 Bärlauch
+2 Liebstöckel = Maggikraut
+2 Kerbel
+2 Zitronenmelisse = Melisse
+2 Lorbeer
+3 Bohnenkraut
+3 Borretsch
+3 Kresse
+3 Sauerampfer
+3 Pimpinelle
+3 Ysop
+3 Lavendel
+3 Brunnenkresse
+3 Zitronengras
+3 Thai-Basilikum
+3 Kapuzinerkresse
+3 Waldmeister
+3 Rucola
+3 Löwenzahn
+3 Brennnessel
+3 Fenchelgrün = Fenchelkraut
+3 Curryblatt = Curryblätter
+3 Kaffirlimettenblätter = Kaffirlimette
+3 Gänseblümchen
+3 Beifuß
+3 Wermut
+3 Shiso
+3 Stevia

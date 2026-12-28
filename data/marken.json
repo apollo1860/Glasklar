@@ -19143,5 +19143,9244 @@
     "tier": 4
    }
   ]
+ },
+ {
+  "id": "mar-042",
+  "text": "Nenne eine Motorradmarke",
+  "kategorie": "marken",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mar-042-a0001",
+    "text": "Harley-Davidson",
+    "aliases": [
+     "Harley"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "mar-042-a0002",
+    "text": "BMW",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-042-a0003",
+    "text": "Ducati",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-042-a0004",
+    "text": "Honda",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-042-a0005",
+    "text": "Yamaha",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-042-a0006",
+    "text": "Kawasaki",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-042-a0007",
+    "text": "Suzuki",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-042-a0008",
+    "text": "KTM",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-042-a0009",
+    "text": "Triumph",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-042-a0010",
+    "text": "Aprilia",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-042-a0011",
+    "text": "Vespa",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-042-a0012",
+    "text": "MV Agusta",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-042-a0013",
+    "text": "Moto Guzzi",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-042-a0014",
+    "text": "Indian",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-042-a0015",
+    "text": "Royal Enfield",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-042-a0016",
+    "text": "Husqvarna",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-042-a0017",
+    "text": "Piaggio",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-042-a0018",
+    "text": "Benelli",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-042-a0019",
+    "text": "Simson",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-042-a0020",
+    "text": "Kreidler",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-042-a0021",
+    "text": "Zündapp",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-042-a0022",
+    "text": "MZ",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-042-a0023",
+    "text": "Buell",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0024",
+    "text": "Bimota",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0025",
+    "text": "Norton",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0026",
+    "text": "BSA",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0027",
+    "text": "Gilera",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0028",
+    "text": "Cagiva",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0029",
+    "text": "Beta",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0030",
+    "text": "GasGas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0031",
+    "text": "Sherco",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0032",
+    "text": "Husaberg",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0033",
+    "text": "Victory",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0034",
+    "text": "Hercules",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0035",
+    "text": "NSU",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0036",
+    "text": "Horex",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0037",
+    "text": "Puch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0038",
+    "text": "Peugeot",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0039",
+    "text": "Kymco",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0040",
+    "text": "SYM",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0041",
+    "text": "CFMoto",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0042",
+    "text": "Zero",
+    "aliases": [
+     "Zero Motorcycles"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0043",
+    "text": "Energica",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0044",
+    "text": "Bajaj",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0045",
+    "text": "Hero",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0046",
+    "text": "TVS",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0047",
+    "text": "Laverda",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0048",
+    "text": "Brough Superior",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0049",
+    "text": "Vincent",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0050",
+    "text": "Ural",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0051",
+    "text": "Jawa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0052",
+    "text": "Sachs",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0053",
+    "text": "Rieju",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0054",
+    "text": "Fantic",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0055",
+    "text": "Mash",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0056",
+    "text": "Swm",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0057",
+    "text": "Voge",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0058",
+    "text": "Brixton",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0059",
+    "text": "Mondial",
+    "aliases": [
+     "FB Mondial"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0060",
+    "text": "Derbi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-042-a0061",
+    "text": "Moto Morini",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mar-043",
+  "text": "Nenne eine Reifenmarke",
+  "kategorie": "marken",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mar-043-a0001",
+    "text": "Michelin",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-043-a0002",
+    "text": "Continental",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-043-a0003",
+    "text": "Pirelli",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-043-a0004",
+    "text": "Bridgestone",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-043-a0005",
+    "text": "Goodyear",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-043-a0006",
+    "text": "Dunlop",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-043-a0007",
+    "text": "Hankook",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-043-a0008",
+    "text": "Firestone",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-043-a0009",
+    "text": "Vredestein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-043-a0010",
+    "text": "Nokian",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-043-a0011",
+    "text": "Falken",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-043-a0012",
+    "text": "Yokohama",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-043-a0013",
+    "text": "Uniroyal",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-043-a0014",
+    "text": "Semperit",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-043-a0015",
+    "text": "Fulda",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-043-a0016",
+    "text": "Barum",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-043-a0017",
+    "text": "BFGoodrich",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-043-a0018",
+    "text": "Kumho",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-043-a0019",
+    "text": "Toyo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-043-a0020",
+    "text": "Nexen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-043-a0021",
+    "text": "Cooper",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-043-a0022",
+    "text": "Maxxis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-043-a0023",
+    "text": "Kleber",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-043-a0024",
+    "text": "General Tire",
+    "aliases": [
+     "General"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-043-a0025",
+    "text": "GT Radial",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-043-a0026",
+    "text": "Sava",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-043-a0027",
+    "text": "Kormoran",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-043-a0028",
+    "text": "Matador",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-043-a0029",
+    "text": "Debica",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-043-a0030",
+    "text": "Avon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-043-a0031",
+    "text": "Laufenn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-043-a0032",
+    "text": "Linglong",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-043-a0033",
+    "text": "Sailun",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-043-a0034",
+    "text": "Nankang",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-043-a0035",
+    "text": "Apollo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-043-a0036",
+    "text": "Giti",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-043-a0037",
+    "text": "Westlake",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-043-a0038",
+    "text": "Triangle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-043-a0039",
+    "text": "Federal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-043-a0040",
+    "text": "Mickey Thompson",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-043-a0041",
+    "text": "Schwalbe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-043-a0042",
+    "text": "Metzeler",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mar-044",
+  "text": "Nenne eine Kaffeemarke",
+  "kategorie": "marken",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mar-044-a0001",
+    "text": "Jacobs",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-044-a0002",
+    "text": "Tchibo",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-044-a0003",
+    "text": "Nescafé",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-044-a0004",
+    "text": "Dallmayr",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-044-a0005",
+    "text": "Lavazza",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-044-a0006",
+    "text": "Melitta",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-044-a0007",
+    "text": "Eduscho",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-044-a0008",
+    "text": "Starbucks",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-044-a0009",
+    "text": "Nespresso",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-044-a0010",
+    "text": "Senseo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-044-a0011",
+    "text": "Segafredo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-044-a0012",
+    "text": "Illy",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-044-a0013",
+    "text": "Onko",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-044-a0014",
+    "text": "Mövenpick",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-044-a0015",
+    "text": "Krönung",
+    "aliases": [
+     "Jacobs Krönung"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-044-a0016",
+    "text": "Kaffee Hag",
+    "aliases": [
+     "Hag"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-044-a0017",
+    "text": "Café Royal",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-044-a0018",
+    "text": "Kimbo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-044-a0019",
+    "text": "Gala",
+    "aliases": [
+     "Eduscho Gala"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-044-a0020",
+    "text": "Darboven",
+    "aliases": [
+     "J. J. Darboven"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-044-a0021",
+    "text": "Idee Kaffee",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-044-a0022",
+    "text": "Coffee Circle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-044-a0023",
+    "text": "J. Hornig",
+    "aliases": [
+     "Hornig"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-044-a0024",
+    "text": "Julius Meinl",
+    "aliases": [
+     "Meinl"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-044-a0025",
+    "text": "Kenco",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-044-a0026",
+    "text": "Douwe Egberts",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-044-a0027",
+    "text": "Carte Noire",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-044-a0028",
+    "text": "Löfbergs",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-044-a0029",
+    "text": "Gevalia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-044-a0030",
+    "text": "Paulig",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-044-a0031",
+    "text": "Costa Coffee",
+    "aliases": [
+     "Costa"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-044-a0032",
+    "text": "Tim Hortons",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-044-a0033",
+    "text": "Dunkin’",
+    "aliases": [
+     "Dunkin Donuts"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-044-a0034",
+    "text": "Barcaffè",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-044-a0035",
+    "text": "Bellarom",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-044-a0036",
+    "text": "Westcliff",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-044-a0037",
+    "text": "Cafissimo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-044-a0038",
+    "text": "Dolce Gusto",
+    "aliases": [
+     "Nescafé Dolce Gusto"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-044-a0039",
+    "text": "Tassimo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-044-a0040",
+    "text": "Caro",
+    "aliases": [
+     "Caro Kaffee"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-044-a0041",
+    "text": "Martella",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mar-045",
+  "text": "Nenne einen Computer- oder Laptop-Hersteller",
+  "kategorie": "marken",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mar-045-a0001",
+    "text": "Apple",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-045-a0002",
+    "text": "HP",
+    "aliases": [
+     "Hewlett-Packard"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "mar-045-a0003",
+    "text": "Lenovo",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-045-a0004",
+    "text": "Dell",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-045-a0005",
+    "text": "Asus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-045-a0006",
+    "text": "Acer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-045-a0007",
+    "text": "Microsoft",
+    "aliases": [
+     "Surface"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-045-a0008",
+    "text": "Samsung",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-045-a0009",
+    "text": "MSI",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-045-a0010",
+    "text": "Toshiba",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-045-a0011",
+    "text": "Sony",
+    "aliases": [
+     "Vaio"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-045-a0012",
+    "text": "Medion",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-045-a0013",
+    "text": "Fujitsu",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-045-a0014",
+    "text": "Huawei",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-045-a0015",
+    "text": "Razer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-045-a0016",
+    "text": "Alienware",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-045-a0017",
+    "text": "LG",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-045-a0018",
+    "text": "Gigabyte",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-045-a0019",
+    "text": "Xiaomi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-045-a0020",
+    "text": "Chuwi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-045-a0021",
+    "text": "Framework",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-045-a0022",
+    "text": "Tuxedo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-045-a0023",
+    "text": "Schenker",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-045-a0024",
+    "text": "Wortmann",
+    "aliases": [
+     "Terra"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-045-a0025",
+    "text": "Packard Bell",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-045-a0026",
+    "text": "Gateway",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-045-a0027",
+    "text": "Compaq",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-045-a0028",
+    "text": "IBM",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-045-a0029",
+    "text": "Siemens",
+    "aliases": [
+     "Siemens Nixdorf"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-045-a0030",
+    "text": "Commodore",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-045-a0031",
+    "text": "Atari",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-045-a0032",
+    "text": "Sharp",
+    "aliases": [
+     "Dynabook"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-045-a0033",
+    "text": "Panasonic",
+    "aliases": [
+     "Toughbook"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-045-a0034",
+    "text": "Getac",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-045-a0035",
+    "text": "Clevo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-045-a0036",
+    "text": "Honor",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-045-a0037",
+    "text": "Vobis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-045-a0038",
+    "text": "Peacock",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-045-a0039",
+    "text": "Maingear",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-045-a0040",
+    "text": "Origin PC",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-045-a0041",
+    "text": "System76",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-045-a0042",
+    "text": "Google",
+    "aliases": [
+     "Pixelbook",
+     "Chromebook"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-045-a0043",
+    "text": "Intel",
+    "aliases": [
+     "NUC"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-045-a0044",
+    "text": "Raspberry Pi",
+    "aliases": [
+     "Raspberry"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mar-046",
+  "text": "Nenne einen Kamerahersteller",
+  "kategorie": "marken",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mar-046-a0001",
+    "text": "Canon",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-046-a0002",
+    "text": "Nikon",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-046-a0003",
+    "text": "Sony",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-046-a0004",
+    "text": "Fujifilm",
+    "aliases": [
+     "Fuji"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-046-a0005",
+    "text": "GoPro",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-046-a0006",
+    "text": "Leica",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-046-a0007",
+    "text": "Panasonic",
+    "aliases": [
+     "Lumix"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-046-a0008",
+    "text": "Olympus",
+    "aliases": [
+     "OM System"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-046-a0009",
+    "text": "Pentax",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-046-a0010",
+    "text": "Polaroid",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-046-a0011",
+    "text": "Kodak",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-046-a0012",
+    "text": "Hasselblad",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-046-a0013",
+    "text": "Ricoh",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-046-a0014",
+    "text": "DJI",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-046-a0015",
+    "text": "Samsung",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-046-a0016",
+    "text": "Sigma",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-046-a0017",
+    "text": "Zeiss",
+    "aliases": [
+     "Carl Zeiss"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-046-a0018",
+    "text": "Minolta",
+    "aliases": [
+     "Konica Minolta"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-046-a0019",
+    "text": "Casio",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-046-a0020",
+    "text": "Rollei",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-046-a0021",
+    "text": "Voigtländer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-046-a0022",
+    "text": "Agfa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-046-a0023",
+    "text": "Lomography",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-046-a0024",
+    "text": "Insta360",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-046-a0025",
+    "text": "Phase One",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-046-a0026",
+    "text": "Blackmagic",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-046-a0027",
+    "text": "Red",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-046-a0028",
+    "text": "Arri",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-046-a0029",
+    "text": "Mamiya",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-046-a0030",
+    "text": "Contax",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-046-a0031",
+    "text": "Yashica",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-046-a0032",
+    "text": "Praktica",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-046-a0033",
+    "text": "Exakta",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-046-a0034",
+    "text": "Linhof",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-046-a0035",
+    "text": "Bronica",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-046-a0036",
+    "text": "Ilford",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-046-a0037",
+    "text": "Garmin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-046-a0038",
+    "text": "Akaso",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mar-047",
+  "text": "Nenne einen Hersteller von Haushaltsgeräten",
+  "kategorie": "marken",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mar-047-a0001",
+    "text": "Miele",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-047-a0002",
+    "text": "Bosch",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-047-a0003",
+    "text": "Siemens",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-047-a0004",
+    "text": "AEG",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-047-a0005",
+    "text": "Samsung",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-047-a0006",
+    "text": "LG",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-047-a0007",
+    "text": "Bauknecht",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-047-a0008",
+    "text": "Whirlpool",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-047-a0009",
+    "text": "Liebherr",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-047-a0010",
+    "text": "Neff",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-047-a0011",
+    "text": "Gorenje",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-047-a0012",
+    "text": "Beko",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-047-a0013",
+    "text": "Electrolux",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-047-a0014",
+    "text": "Haier",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-047-a0015",
+    "text": "Grundig",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-047-a0016",
+    "text": "Gaggenau",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-047-a0017",
+    "text": "Privileg",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-047-a0018",
+    "text": "Constructa",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-047-a0019",
+    "text": "Smeg",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-047-a0020",
+    "text": "Severin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-047-a0021",
+    "text": "WMF",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-047-a0022",
+    "text": "Philips",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-047-a0023",
+    "text": "Dyson",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-047-a0024",
+    "text": "Vorwerk",
+    "aliases": [
+     "Thermomix"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-047-a0025",
+    "text": "Kärcher",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-047-a0026",
+    "text": "Krups",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-047-a0027",
+    "text": "De’Longhi",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-047-a0028",
+    "text": "Tefal",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-047-a0029",
+    "text": "Braun",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-047-a0030",
+    "text": "KitchenAid",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-047-a0031",
+    "text": "Rowenta",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0032",
+    "text": "Russell Hobbs",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0033",
+    "text": "Clatronic",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0034",
+    "text": "Bomann",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0035",
+    "text": "Amica",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0036",
+    "text": "Exquisit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0037",
+    "text": "Indesit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0038",
+    "text": "Hotpoint",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0039",
+    "text": "Candy",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0040",
+    "text": "Hoover",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0041",
+    "text": "Zanussi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0042",
+    "text": "Sharp",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0043",
+    "text": "Panasonic",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0044",
+    "text": "Rommelsbacher",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0045",
+    "text": "Graef",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0046",
+    "text": "Kenwood",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0047",
+    "text": "Melitta",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0048",
+    "text": "Jura",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0049",
+    "text": "iRobot",
+    "aliases": [
+     "Roomba"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0050",
+    "text": "Roborock",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0051",
+    "text": "Ecovacs",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0052",
+    "text": "Xiaomi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0053",
+    "text": "Moulinex",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0054",
+    "text": "Ninja",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0055",
+    "text": "Cosori",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0056",
+    "text": "Bork",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0057",
+    "text": "Kuppersbusch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0058",
+    "text": "V-Zug",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0059",
+    "text": "Sage",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0060",
+    "text": "Unold",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0061",
+    "text": "Klarstein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0062",
+    "text": "Princess",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0063",
+    "text": "Profi Cook",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0064",
+    "text": "Steba",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0065",
+    "text": "Tristar",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0066",
+    "text": "Leifheit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0067",
+    "text": "Vileda",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0068",
+    "text": "Fakir",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0069",
+    "text": "Nilfisk",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0070",
+    "text": "Thomas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-047-a0071",
+    "text": "Morphy Richards",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mar-048",
+  "text": "Nenne eine Kosmetik- oder Körperpflegemarke",
+  "kategorie": "marken",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mar-048-a0001",
+    "text": "Nivea",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-048-a0002",
+    "text": "L’Oréal",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-048-a0003",
+    "text": "Dove",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-048-a0004",
+    "text": "Balea",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-048-a0005",
+    "text": "Garnier",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-048-a0006",
+    "text": "Maybelline",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-048-a0007",
+    "text": "Rimmel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-048-a0008",
+    "text": "Essence",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-048-a0009",
+    "text": "Catrice",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-048-a0010",
+    "text": "Astor",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-048-a0011",
+    "text": "MAC",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-048-a0012",
+    "text": "Clinique",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-048-a0013",
+    "text": "Estée Lauder",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-048-a0014",
+    "text": "Lancôme",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-048-a0015",
+    "text": "Lush",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-048-a0016",
+    "text": "The Body Shop",
+    "aliases": [
+     "Body Shop"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-048-a0017",
+    "text": "Weleda",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-048-a0018",
+    "text": "Sebamed",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-048-a0019",
+    "text": "Eucerin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-048-a0020",
+    "text": "La Roche-Posay",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-048-a0021",
+    "text": "Vichy",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-048-a0022",
+    "text": "Neutrogena",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-048-a0023",
+    "text": "CeraVe",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-048-a0024",
+    "text": "The Ordinary",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-048-a0025",
+    "text": "Rituals",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-048-a0026",
+    "text": "Kiko",
+    "aliases": [
+     "Kiko Milano"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-048-a0027",
+    "text": "NYX",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-048-a0028",
+    "text": "Benefit",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-048-a0029",
+    "text": "Urban Decay",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-048-a0030",
+    "text": "Too Faced",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-048-a0031",
+    "text": "Fenty Beauty",
+    "aliases": [
+     "Fenty"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0032",
+    "text": "Rare Beauty",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0033",
+    "text": "Bebe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0034",
+    "text": "Penaten",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0035",
+    "text": "Schwarzkopf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0036",
+    "text": "Pantene",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0037",
+    "text": "Head & Shoulders",
+    "aliases": [
+     "Head and Shoulders"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0038",
+    "text": "Herbal Essences",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0039",
+    "text": "Gliss Kur",
+    "aliases": [
+     "Gliss"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0040",
+    "text": "Syoss",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0041",
+    "text": "Guhl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0042",
+    "text": "Wella",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0043",
+    "text": "Axe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0044",
+    "text": "Old Spice",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0045",
+    "text": "Gillette",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0046",
+    "text": "Wilkinson",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0047",
+    "text": "Rexona",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0048",
+    "text": "Fa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0049",
+    "text": "Duschdas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0050",
+    "text": "Palmolive",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0051",
+    "text": "Alverde",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0052",
+    "text": "Lavera",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0053",
+    "text": "Sante",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0054",
+    "text": "Isana",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0055",
+    "text": "Bioderma",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0056",
+    "text": "Avène",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0057",
+    "text": "Kiehl’s",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0058",
+    "text": "Biotherm",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0059",
+    "text": "Shiseido",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0060",
+    "text": "Clarins",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0061",
+    "text": "Sisley",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0062",
+    "text": "Dr. Hauschka",
+    "aliases": [
+     "Hauschka"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0063",
+    "text": "Annemarie Börlind",
+    "aliases": [
+     "Börlind"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0064",
+    "text": "Babor",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0065",
+    "text": "Artdeco",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0066",
+    "text": "Manhattan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0067",
+    "text": "Max Factor",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0068",
+    "text": "Revlon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0069",
+    "text": "Covergirl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0070",
+    "text": "Bourjois",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0071",
+    "text": "Rival de Loop",
+    "aliases": [
+     "Rival"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0072",
+    "text": "Trend It Up",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0073",
+    "text": "Misslyn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0074",
+    "text": "Anastasia Beverly Hills",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0075",
+    "text": "Huda Beauty",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0076",
+    "text": "Charlotte Tilbury",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0077",
+    "text": "Glossier",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0078",
+    "text": "Paula’s Choice",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0079",
+    "text": "Drunk Elephant",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0080",
+    "text": "Sol de Janeiro",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0081",
+    "text": "Olaplex",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0082",
+    "text": "Kérastase",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0083",
+    "text": "Redken",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0084",
+    "text": "Bulldog",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0085",
+    "text": "Cien",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0086",
+    "text": "Florena",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0087",
+    "text": "Kneipp",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0088",
+    "text": "Tetesept",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0089",
+    "text": "Bübchen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0090",
+    "text": "Mixa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0091",
+    "text": "Ebelin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0092",
+    "text": "Labello",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0093",
+    "text": "Blistex",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0094",
+    "text": "Carmex",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-048-a0095",
+    "text": "Burt’s Bees",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mar-049",
+  "text": "Nenne eine Jeansmarke",
+  "kategorie": "marken",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mar-049-a0001",
+    "text": "Levi’s",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-049-a0002",
+    "text": "Wrangler",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-049-a0003",
+    "text": "Lee",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-049-a0004",
+    "text": "Diesel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-049-a0005",
+    "text": "Tommy Hilfiger",
+    "aliases": [
+     "Hilfiger"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-049-a0006",
+    "text": "G-Star",
+    "aliases": [
+     "G-Star Raw"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-049-a0007",
+    "text": "Mustang",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-049-a0008",
+    "text": "Pepe Jeans",
+    "aliases": [
+     "Pepe"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-049-a0009",
+    "text": "Replay",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-049-a0010",
+    "text": "Jack & Jones",
+    "aliases": [
+     "Jack and Jones"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-049-a0011",
+    "text": "Calvin Klein",
+    "aliases": [
+     "Calvin Klein Jeans"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-049-a0012",
+    "text": "Guess",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-049-a0013",
+    "text": "Edwin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-049-a0014",
+    "text": "Only",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-049-a0015",
+    "text": "Camel Active",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-049-a0016",
+    "text": "Mavi",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-049-a0017",
+    "text": "Lee Cooper",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-049-a0018",
+    "text": "Tom Tailor",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-049-a0019",
+    "text": "Cross",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-049-a0020",
+    "text": "Brax",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-049-a0021",
+    "text": "Mac",
+    "aliases": [
+     "MAC Jeans"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-049-a0022",
+    "text": "Hollister",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-049-a0023",
+    "text": "Abercrombie & Fitch",
+    "aliases": [
+     "Abercrombie"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-049-a0024",
+    "text": "True Religion",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-049-a0025",
+    "text": "Gap",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-049-a0026",
+    "text": "H&M",
+    "aliases": [
+     "H und M"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-049-a0027",
+    "text": "Zara",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-049-a0028",
+    "text": "Closed",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0029",
+    "text": "Nudie Jeans",
+    "aliases": [
+     "Nudie"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0030",
+    "text": "Acne Studios",
+    "aliases": [
+     "Acne"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0031",
+    "text": "A.P.C.",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0032",
+    "text": "Cheap Monday",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0033",
+    "text": "Dr. Denim",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0034",
+    "text": "Evisu",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0035",
+    "text": "7 for All Mankind",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0036",
+    "text": "Citizens of Humanity",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0037",
+    "text": "AG Jeans",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0038",
+    "text": "Paige",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0039",
+    "text": "Frame",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0040",
+    "text": "Mother",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0041",
+    "text": "Weekday",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0042",
+    "text": "Carhartt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0043",
+    "text": "Dickies",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0044",
+    "text": "Kuyichi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0045",
+    "text": "Armedangels",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0046",
+    "text": "Lois",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0047",
+    "text": "Big Star",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0048",
+    "text": "Colorado Denim",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0049",
+    "text": "Garcia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0050",
+    "text": "Timezone",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0051",
+    "text": "Herrlicher",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0052",
+    "text": "Angels",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0053",
+    "text": "Joker",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0054",
+    "text": "Pioneer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0055",
+    "text": "Stooker",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0056",
+    "text": "Buena Vista",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0057",
+    "text": "Cambio",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-049-a0058",
+    "text": "Pierre Cardin",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mar-050",
+  "text": "Nenne eine Outdoor-Marke",
+  "kategorie": "marken",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mar-050-a0001",
+    "text": "Jack Wolfskin",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-050-a0002",
+    "text": "The North Face",
+    "aliases": [
+     "North Face"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "mar-050-a0003",
+    "text": "Mammut",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-050-a0004",
+    "text": "Patagonia",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-050-a0005",
+    "text": "Columbia",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-050-a0006",
+    "text": "Salomon",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-050-a0007",
+    "text": "Vaude",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-050-a0008",
+    "text": "Schöffel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-050-a0009",
+    "text": "Deuter",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-050-a0010",
+    "text": "Fjällräven",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-050-a0011",
+    "text": "Arc’teryx",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-050-a0012",
+    "text": "Helly Hansen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-050-a0013",
+    "text": "McKinley",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-050-a0014",
+    "text": "Quechua",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-050-a0015",
+    "text": "Haglöfs",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-050-a0016",
+    "text": "Ortovox",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-050-a0017",
+    "text": "Maier Sports",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-050-a0018",
+    "text": "Meindl",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-050-a0019",
+    "text": "Lowa",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-050-a0020",
+    "text": "Hanwag",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-050-a0021",
+    "text": "Merrell",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-050-a0022",
+    "text": "Keen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-050-a0023",
+    "text": "Scarpa",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-050-a0024",
+    "text": "La Sportiva",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-050-a0025",
+    "text": "Salewa",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-050-a0026",
+    "text": "Black Diamond",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-050-a0027",
+    "text": "Marmot",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-050-a0028",
+    "text": "Mountain Equipment",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-050-a0029",
+    "text": "Rab",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-050-a0030",
+    "text": "Bergans",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-050-a0031",
+    "text": "Norrøna",
+    "aliases": [
+     "Norrona"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0032",
+    "text": "Icebreaker",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0033",
+    "text": "Odlo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0034",
+    "text": "Ziener",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0035",
+    "text": "Leki",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0036",
+    "text": "Petzl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0037",
+    "text": "Osprey",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0038",
+    "text": "Tatonka",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0039",
+    "text": "Gregory",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0040",
+    "text": "Millet",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0041",
+    "text": "Ternua",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0042",
+    "text": "Peak Performance",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0043",
+    "text": "Napapijri",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0044",
+    "text": "Canada Goose",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0045",
+    "text": "Moncler",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0046",
+    "text": "Timberland",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0047",
+    "text": "Craghoppers",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0048",
+    "text": "Regatta",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0049",
+    "text": "Trollkids",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0050",
+    "text": "Killtec",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0051",
+    "text": "Engelbert Strauss",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0052",
+    "text": "Mountain Hardwear",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0053",
+    "text": "Rohan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0054",
+    "text": "Edelrid",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0055",
+    "text": "Exped",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0056",
+    "text": "Nordisk",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0057",
+    "text": "Coleman",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0058",
+    "text": "MSR",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0059",
+    "text": "Primus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0060",
+    "text": "Trangia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0061",
+    "text": "Hilleberg",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0062",
+    "text": "Big Agnes",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0063",
+    "text": "Sea to Summit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0064",
+    "text": "Garmont",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0065",
+    "text": "Dynafit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0066",
+    "text": "Ortlieb",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0067",
+    "text": "Montane",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0068",
+    "text": "Klättermusen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0069",
+    "text": "Hoka",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0070",
+    "text": "On",
+    "aliases": [
+     "On Running"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0071",
+    "text": "Brooks",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0072",
+    "text": "Rotauf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0073",
+    "text": "Triple2",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0074",
+    "text": "Pyua",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0075",
+    "text": "Elkline",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0076",
+    "text": "Tierra",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0077",
+    "text": "Lundhags",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0078",
+    "text": "Didriksons",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-050-a0079",
+    "text": "Sherpa",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mar-051",
+  "text": "Nenne einen Videospiel-Publisher oder ein Entwicklerstudio",
+  "kategorie": "marken",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mar-051-a0001",
+    "text": "Nintendo",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-051-a0002",
+    "text": "EA",
+    "aliases": [
+     "Electronic Arts"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "mar-051-a0003",
+    "text": "Ubisoft",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-051-a0004",
+    "text": "Activision",
+    "aliases": [
+     "Activision Blizzard"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-051-a0005",
+    "text": "Blizzard",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-051-a0006",
+    "text": "Rockstar Games",
+    "aliases": [
+     "Rockstar"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-051-a0007",
+    "text": "Take-Two",
+    "aliases": [
+     "2K"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-051-a0008",
+    "text": "Sony",
+    "aliases": [
+     "PlayStation Studios"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-051-a0009",
+    "text": "Microsoft",
+    "aliases": [
+     "Xbox Game Studios"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-051-a0010",
+    "text": "Bethesda",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-051-a0011",
+    "text": "Epic Games",
+    "aliases": [
+     "Epic"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-051-a0012",
+    "text": "Valve",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-051-a0013",
+    "text": "Square Enix",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-051-a0014",
+    "text": "Capcom",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-051-a0015",
+    "text": "Konami",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-051-a0016",
+    "text": "Sega",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-051-a0017",
+    "text": "Bandai Namco",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-051-a0018",
+    "text": "CD Projekt Red",
+    "aliases": [
+     "CD Projekt"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-051-a0019",
+    "text": "Riot Games",
+    "aliases": [
+     "Riot"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-051-a0020",
+    "text": "Mojang",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-051-a0021",
+    "text": "Naughty Dog",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-051-a0022",
+    "text": "FromSoftware",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-051-a0023",
+    "text": "Insomniac",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-051-a0024",
+    "text": "Bungie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-051-a0025",
+    "text": "BioWare",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-051-a0026",
+    "text": "Treyarch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-051-a0027",
+    "text": "Infinity Ward",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-051-a0028",
+    "text": "Game Freak",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-051-a0029",
+    "text": "Supercell",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-051-a0030",
+    "text": "Tencent",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-051-a0031",
+    "text": "Mihoyo",
+    "aliases": [
+     "HoYoverse"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0032",
+    "text": "Paradox",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0033",
+    "text": "Crytek",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0034",
+    "text": "Deep Silver",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0035",
+    "text": "THQ Nordic",
+    "aliases": [
+     "THQ"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0036",
+    "text": "Remedy",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0037",
+    "text": "Kojima Productions",
+    "aliases": [
+     "Kojima"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0038",
+    "text": "Santa Monica Studio",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0039",
+    "text": "Guerrilla Games",
+    "aliases": [
+     "Guerrilla"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0040",
+    "text": "Sucker Punch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0041",
+    "text": "Media Molecule",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0042",
+    "text": "Polyphony Digital",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0043",
+    "text": "Retro Studios",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0044",
+    "text": "Monolith Soft",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0045",
+    "text": "HAL Laboratory",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0046",
+    "text": "Intelligent Systems",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0047",
+    "text": "Rare",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0048",
+    "text": "Ninja Theory",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0049",
+    "text": "Obsidian",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0050",
+    "text": "Double Fine",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0051",
+    "text": "Playground Games",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0052",
+    "text": "343 Industries",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0053",
+    "text": "Arkane",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0054",
+    "text": "id Software",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0055",
+    "text": "MachineGames",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0056",
+    "text": "ZeniMax",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0057",
+    "text": "DICE",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0058",
+    "text": "Respawn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0059",
+    "text": "Criterion",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0060",
+    "text": "Codemasters",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0061",
+    "text": "Maxis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0062",
+    "text": "Motive",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0063",
+    "text": "EA Sports",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0064",
+    "text": "Ubisoft Montreal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0065",
+    "text": "Massive Entertainment",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0066",
+    "text": "Rocksteady",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0067",
+    "text": "NetherRealm",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0068",
+    "text": "Warner Bros. Games",
+    "aliases": [
+     "WB Games"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0069",
+    "text": "Atlus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0070",
+    "text": "Platinum Games",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0071",
+    "text": "Level-5",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0072",
+    "text": "Koei Tecmo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0073",
+    "text": "Spike Chunsoft",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0074",
+    "text": "SNK",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0075",
+    "text": "Larian",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0076",
+    "text": "Supergiant",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0077",
+    "text": "Team Cherry",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0078",
+    "text": "ConcernedApe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0079",
+    "text": "Annapurna",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0080",
+    "text": "Devolver Digital",
+    "aliases": [
+     "Devolver"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0081",
+    "text": "Focus Entertainment",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0082",
+    "text": "Nacon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0083",
+    "text": "Embracer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0084",
+    "text": "Krafton",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0085",
+    "text": "Nexon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0086",
+    "text": "NCSoft",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0087",
+    "text": "Pearl Abyss",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0088",
+    "text": "Gearbox",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0089",
+    "text": "Firaxis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0090",
+    "text": "Relic",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0091",
+    "text": "Creative Assembly",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0092",
+    "text": "Frontier",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0093",
+    "text": "Hello Games",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0094",
+    "text": "Mimimi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0095",
+    "text": "Daedalic",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0096",
+    "text": "King",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0097",
+    "text": "Rovio",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0098",
+    "text": "Zynga",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0099",
+    "text": "Innersloth",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0100",
+    "text": "Re-Logic",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0101",
+    "text": "Psyonix",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0102",
+    "text": "Unknown Worlds",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0103",
+    "text": "Facepunch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0104",
+    "text": "Avalanche",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0105",
+    "text": "IO Interactive",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0106",
+    "text": "Eidos",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-051-a0107",
+    "text": "Crystal Dynamics",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mar-052",
+  "text": "Nenne eine Schokoladenmarke",
+  "kategorie": "marken",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mar-052-a0001",
+    "text": "Milka",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-052-a0002",
+    "text": "Ritter Sport",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-052-a0003",
+    "text": "Lindt",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-052-a0004",
+    "text": "Kinder",
+    "aliases": [
+     "Ferrero Kinder"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-052-a0005",
+    "text": "Toblerone",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-052-a0006",
+    "text": "Ferrero",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-052-a0007",
+    "text": "Merci",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-052-a0008",
+    "text": "Sarotti",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-052-a0009",
+    "text": "Hachez",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-052-a0010",
+    "text": "Feodora",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-052-a0011",
+    "text": "Rausch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-052-a0012",
+    "text": "Hershey’s",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-052-a0013",
+    "text": "Cadbury",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-052-a0014",
+    "text": "Côte d’Or",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-052-a0015",
+    "text": "Godiva",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-052-a0016",
+    "text": "Galaxy",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-052-a0017",
+    "text": "Leysieffer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-052-a0018",
+    "text": "Stollwerck",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-052-a0019",
+    "text": "Trumpf",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-052-a0020",
+    "text": "Schogetten",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-052-a0021",
+    "text": "Alpia",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-052-a0022",
+    "text": "Moser Roth",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-052-a0023",
+    "text": "Choceur",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-052-a0024",
+    "text": "Tony’s Chocolonely",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-052-a0025",
+    "text": "Läderach",
+    "aliases": [
+     "Laderach"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-052-a0026",
+    "text": "Hussel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-052-a0027",
+    "text": "Zotter",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-052-a0028",
+    "text": "Frey",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-052-a0029",
+    "text": "Cailler",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-052-a0030",
+    "text": "Suchard",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-052-a0031",
+    "text": "Nestlé",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0032",
+    "text": "Mars",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0033",
+    "text": "Rapunzel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0034",
+    "text": "GEPA",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0035",
+    "text": "Vivani",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0036",
+    "text": "Ragusa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0037",
+    "text": "Reber",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0038",
+    "text": "Mozartkugel",
+    "aliases": [
+     "Mirabell"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0039",
+    "text": "Halloren",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0040",
+    "text": "Niederegger",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0041",
+    "text": "Wawel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0042",
+    "text": "Marabou",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0043",
+    "text": "Freia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0044",
+    "text": "Valrhona",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0045",
+    "text": "Callebaut",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0046",
+    "text": "Neuhaus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0047",
+    "text": "Leonidas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0048",
+    "text": "Guylian",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0049",
+    "text": "Venchi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0050",
+    "text": "Caffarel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0051",
+    "text": "Perugina",
+    "aliases": [
+     "Baci"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0052",
+    "text": "Novi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0053",
+    "text": "Amedei",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0054",
+    "text": "Domori",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0055",
+    "text": "Michel Cluizel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0056",
+    "text": "Bonnat",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0057",
+    "text": "Pralus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0058",
+    "text": "Villars",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0059",
+    "text": "Camille Bloch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0060",
+    "text": "Torras",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0061",
+    "text": "Simón Coll",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0062",
+    "text": "Ghirardelli",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0063",
+    "text": "Russell Stover",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0064",
+    "text": "See’s Candies",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0065",
+    "text": "Green & Black’s",
+    "aliases": [
+     "Green and Blacks"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0066",
+    "text": "Montezuma’s",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0067",
+    "text": "Hotel Chocolat",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0068",
+    "text": "Thorntons",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0069",
+    "text": "Fazer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0070",
+    "text": "Anthon Berg",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0071",
+    "text": "Friedel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0072",
+    "text": "Viba",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0073",
+    "text": "Sawade",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0074",
+    "text": "Coppeneur",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0075",
+    "text": "Gubor",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0076",
+    "text": "Riegelein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0077",
+    "text": "Heilemann",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0078",
+    "text": "Sprüngli",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0079",
+    "text": "Teuscher",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-052-a0080",
+    "text": "Kägi",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mar-053",
+  "text": "Nenne eine deutsche Zeitung oder Zeitschrift",
+  "kategorie": "marken",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mar-053-a0001",
+    "text": "Bild",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-053-a0002",
+    "text": "Der Spiegel",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-053-a0003",
+    "text": "Die Zeit",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-053-a0004",
+    "text": "Süddeutsche Zeitung",
+    "aliases": [
+     "SZ",
+     "Süddeutsche"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "mar-053-a0005",
+    "text": "Frankfurter Allgemeine Zeitung",
+    "aliases": [
+     "FAZ",
+     "Frankfurter Allgemeine"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-053-a0006",
+    "text": "Die Welt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-053-a0007",
+    "text": "Stern",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-053-a0008",
+    "text": "Focus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-053-a0009",
+    "text": "Handelsblatt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-053-a0010",
+    "text": "taz",
+    "aliases": [
+     "Tageszeitung"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-053-a0011",
+    "text": "Bunte",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-053-a0012",
+    "text": "Gala",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-053-a0013",
+    "text": "Bravo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-053-a0014",
+    "text": "Kicker",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-053-a0015",
+    "text": "Sport Bild",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-053-a0016",
+    "text": "Auto Bild",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-053-a0017",
+    "text": "Brigitte",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-053-a0018",
+    "text": "Freundin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-053-a0019",
+    "text": "Cosmopolitan",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-053-a0020",
+    "text": "Vogue",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-053-a0021",
+    "text": "Glamour",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-053-a0022",
+    "text": "GQ",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-053-a0023",
+    "text": "Men’s Health",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-053-a0024",
+    "text": "Playboy",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-053-a0025",
+    "text": "Geo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-053-a0026",
+    "text": "National Geographic",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-053-a0027",
+    "text": "Chip",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-053-a0028",
+    "text": "c’t",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-053-a0029",
+    "text": "Computer Bild",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-053-a0030",
+    "text": "Bild der Frau",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-053-a0031",
+    "text": "TV Spielfilm",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0032",
+    "text": "Hörzu",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0033",
+    "text": "TV Movie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0034",
+    "text": "Titanic",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0035",
+    "text": "Eulenspiegel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0036",
+    "text": "Abendzeitung",
+    "aliases": [
+     "AZ"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0037",
+    "text": "tz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0038",
+    "text": "Münchner Merkur",
+    "aliases": [
+     "Merkur"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0039",
+    "text": "Hamburger Abendblatt",
+    "aliases": [
+     "Abendblatt"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0040",
+    "text": "Berliner Morgenpost",
+    "aliases": [
+     "Morgenpost"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0041",
+    "text": "Tagesspiegel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0042",
+    "text": "Berliner Zeitung",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0043",
+    "text": "Kölner Stadt-Anzeiger",
+    "aliases": [
+     "Stadt-Anzeiger"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0044",
+    "text": "Express",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0045",
+    "text": "Rheinische Post",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0046",
+    "text": "WAZ",
+    "aliases": [
+     "Westdeutsche Allgemeine Zeitung"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0047",
+    "text": "Stuttgarter Zeitung",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0048",
+    "text": "Frankfurter Rundschau",
+    "aliases": [
+     "FR"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0049",
+    "text": "Neues Deutschland",
+    "aliases": [
+     "nd"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0050",
+    "text": "Junge Welt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0051",
+    "text": "Cicero",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0052",
+    "text": "Capital",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0053",
+    "text": "Wirtschaftswoche",
+    "aliases": [
+     "WiWo"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0054",
+    "text": "Manager Magazin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0055",
+    "text": "Öko-Test",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0056",
+    "text": "Stiftung Warentest",
+    "aliases": [
+     "test"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0057",
+    "text": "Apotheken Umschau",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0058",
+    "text": "Landlust",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0059",
+    "text": "Essen & Trinken",
+    "aliases": [
+     "Essen und Trinken"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0060",
+    "text": "Chefkoch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0061",
+    "text": "Lecker",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0062",
+    "text": "Micky Maus",
+    "aliases": [
+     "Micky Maus Magazin"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0063",
+    "text": "Yps",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0064",
+    "text": "Mad",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0065",
+    "text": "Neon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0066",
+    "text": "Dein Spiegel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0067",
+    "text": "11 Freunde",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0068",
+    "text": "Rolling Stone",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0069",
+    "text": "Musikexpress",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0070",
+    "text": "Metal Hammer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0071",
+    "text": "Intouch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0072",
+    "text": "Das Neue",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0073",
+    "text": "Frau im Spiegel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0074",
+    "text": "Neue Post",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0075",
+    "text": "Closer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0076",
+    "text": "OK!",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0077",
+    "text": "Myway",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0078",
+    "text": "Tina",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0079",
+    "text": "Lisa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0080",
+    "text": "Laura",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0081",
+    "text": "Für Sie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0082",
+    "text": "Petra",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0083",
+    "text": "Elle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0084",
+    "text": "Harper’s Bazaar",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0085",
+    "text": "Instyle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0086",
+    "text": "Barbara",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0087",
+    "text": "Emma",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0088",
+    "text": "Eltern",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0089",
+    "text": "Psychologie Heute",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0090",
+    "text": "P.M.",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0091",
+    "text": "Spektrum der Wissenschaft",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0092",
+    "text": "Bild am Sonntag",
+    "aliases": [
+     "BamS"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0093",
+    "text": "Welt am Sonntag",
+    "aliases": [
+     "WamS"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0094",
+    "text": "FAS",
+    "aliases": [
+     "Frankfurter Allgemeine Sonntagszeitung"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0095",
+    "text": "Augsburger Allgemeine",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0096",
+    "text": "Nürnberger Nachrichten",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0097",
+    "text": "Passauer Neue Presse",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0098",
+    "text": "Mittelbayerische",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0099",
+    "text": "Main-Post",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0100",
+    "text": "Bayernkurier",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0101",
+    "text": "Leipziger Volkszeitung",
+    "aliases": [
+     "LVZ"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0102",
+    "text": "Sächsische Zeitung",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0103",
+    "text": "Freie Presse",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0104",
+    "text": "Ostsee-Zeitung",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0105",
+    "text": "Hannoversche Allgemeine",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0106",
+    "text": "Weser-Kurier",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0107",
+    "text": "Badische Zeitung",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0108",
+    "text": "Mannheimer Morgen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0109",
+    "text": "Allgemeine Zeitung",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0110",
+    "text": "Saarbrücker Zeitung",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0111",
+    "text": "Westfälische Nachrichten",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0112",
+    "text": "Neue Westfälische",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0113",
+    "text": "General-Anzeiger",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0114",
+    "text": "Aachener Zeitung",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0115",
+    "text": "Hamburger Morgenpost",
+    "aliases": [
+     "Mopo"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0116",
+    "text": "Berliner Kurier",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0117",
+    "text": "B.Z.",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0118",
+    "text": "Cinema",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0119",
+    "text": "Gamestar",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0120",
+    "text": "Brand eins",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0121",
+    "text": "Merian",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0122",
+    "text": "Mare",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0123",
+    "text": "Bike Bild",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0124",
+    "text": "Auto Motor und Sport",
+    "aliases": [
+     "Auto Motor Sport"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0125",
+    "text": "ADAC Motorwelt",
+    "aliases": [
+     "Motorwelt"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0126",
+    "text": "Schöner Wohnen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0127",
+    "text": "Mein schöner Garten",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0128",
+    "text": "Wild und Hund",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-053-a0129",
+    "text": "Tempo",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mar-054",
+  "text": "Nenne eine Spielzeugmarke",
+  "kategorie": "marken",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mar-054-a0001",
+    "text": "LEGO",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-054-a0002",
+    "text": "Playmobil",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-054-a0003",
+    "text": "Barbie",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-054-a0004",
+    "text": "Hot Wheels",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-054-a0005",
+    "text": "Matchbox",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-054-a0006",
+    "text": "Hasbro",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-054-a0007",
+    "text": "Mattel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-054-a0008",
+    "text": "Ravensburger",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-054-a0009",
+    "text": "Schleich",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-054-a0010",
+    "text": "Fisher-Price",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-054-a0011",
+    "text": "Haba",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-054-a0012",
+    "text": "Carrera",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-054-a0013",
+    "text": "Märklin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-054-a0014",
+    "text": "Nerf",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-054-a0015",
+    "text": "Brio",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-054-a0016",
+    "text": "Steiff",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-054-a0017",
+    "text": "Siku",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-054-a0018",
+    "text": "Bruder",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-054-a0019",
+    "text": "Tonies",
+    "aliases": [
+     "Toniebox"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-054-a0020",
+    "text": "Tiptoi",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-054-a0021",
+    "text": "VTech",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-054-a0022",
+    "text": "Kosmos",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-054-a0023",
+    "text": "Schmidt Spiele",
+    "aliases": [
+     "Schmidt"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-054-a0024",
+    "text": "Polly Pocket",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-054-a0025",
+    "text": "Furby",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-054-a0026",
+    "text": "Tamagotchi",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-054-a0027",
+    "text": "My Little Pony",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-054-a0028",
+    "text": "Transformers",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-054-a0029",
+    "text": "Bandai",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-054-a0030",
+    "text": "Mega Bloks",
+    "aliases": [
+     "Mega"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-054-a0031",
+    "text": "Duplo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0032",
+    "text": "Bobby Car",
+    "aliases": [
+     "Big"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0033",
+    "text": "Revell",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0034",
+    "text": "Fischertechnik",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0035",
+    "text": "Sylvanian Families",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0036",
+    "text": "L.O.L. Surprise",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0037",
+    "text": "Hexbug",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0038",
+    "text": "Play-Doh",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0039",
+    "text": "Smoby",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0040",
+    "text": "Little Tikes",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0041",
+    "text": "Simba",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0042",
+    "text": "Dickie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0043",
+    "text": "Majorette",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0044",
+    "text": "Faller",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0045",
+    "text": "Piko",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0046",
+    "text": "Roco",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0047",
+    "text": "Fleischmann",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0048",
+    "text": "Lionel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0049",
+    "text": "Tamiya",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0050",
+    "text": "Kapla",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0051",
+    "text": "Plus-Plus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0052",
+    "text": "Geomag",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0053",
+    "text": "Spin Master",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0054",
+    "text": "Zapf Creation",
+    "aliases": [
+     "Baby Born"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0055",
+    "text": "Käthe Kruse",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0056",
+    "text": "Goki",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0057",
+    "text": "Eichhorn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0058",
+    "text": "Hape",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0059",
+    "text": "Janod",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0060",
+    "text": "Djeco",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0061",
+    "text": "Melissa & Doug",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0062",
+    "text": "Clementoni",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0063",
+    "text": "Jumbo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0064",
+    "text": "Hama",
+    "aliases": [
+     "Hama-Perlen",
+     "Bügelperlen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0065",
+    "text": "Crayola",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0066",
+    "text": "Funko",
+    "aliases": [
+     "Funko Pop"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0067",
+    "text": "Squishmallows",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0068",
+    "text": "Beanie Babies",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0069",
+    "text": "Bratz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0070",
+    "text": "Monster High",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0071",
+    "text": "He-Man",
+    "aliases": [
+     "Masters of the Universe"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0072",
+    "text": "G.I. Joe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-054-a0073",
+    "text": "Action Man",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mar-055",
+  "text": "Nenne einen Online-Shop oder Online-Marktplatz",
+  "kategorie": "marken",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mar-055-a0001",
+    "text": "Amazon",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-055-a0002",
+    "text": "Zalando",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-055-a0003",
+    "text": "eBay",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-055-a0004",
+    "text": "Otto",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-055-a0005",
+    "text": "Temu",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-055-a0006",
+    "text": "Shein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-055-a0007",
+    "text": "AliExpress",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-055-a0008",
+    "text": "Etsy",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-055-a0009",
+    "text": "About You",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-055-a0010",
+    "text": "Kleinanzeigen",
+    "aliases": [
+     "eBay Kleinanzeigen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-055-a0011",
+    "text": "Vinted",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-055-a0012",
+    "text": "Wish",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-055-a0013",
+    "text": "MediaMarkt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-055-a0014",
+    "text": "Saturn",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-055-a0015",
+    "text": "Notebooksbilliger",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-055-a0016",
+    "text": "Alternate",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-055-a0017",
+    "text": "Mindfactory",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-055-a0018",
+    "text": "Cyberport",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-055-a0019",
+    "text": "Galaxus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-055-a0020",
+    "text": "Kaufland",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-055-a0021",
+    "text": "Lidl",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-055-a0022",
+    "text": "IKEA",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-055-a0023",
+    "text": "Home24",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-055-a0024",
+    "text": "Wayfair",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-055-a0025",
+    "text": "Westwing",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-055-a0026",
+    "text": "Bonprix",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-055-a0027",
+    "text": "Tchibo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-055-a0028",
+    "text": "Douglas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-055-a0029",
+    "text": "Flaconi",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-055-a0030",
+    "text": "dm",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-055-a0031",
+    "text": "Rossmann",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0032",
+    "text": "Shop Apotheke",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0033",
+    "text": "DocMorris",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0034",
+    "text": "Zooplus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0035",
+    "text": "Fressnapf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0036",
+    "text": "Thalia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0037",
+    "text": "Hugendubel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0038",
+    "text": "Bücher.de",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0039",
+    "text": "Weltbild",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0040",
+    "text": "Rebuy",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0041",
+    "text": "Momox",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0042",
+    "text": "Back Market",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0043",
+    "text": "Asos",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0044",
+    "text": "Mytheresa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0045",
+    "text": "Breuninger",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0046",
+    "text": "Galeria",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0047",
+    "text": "Baur",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0048",
+    "text": "Quelle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0049",
+    "text": "Neckermann",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0050",
+    "text": "Conrad",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0051",
+    "text": "Pollin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0052",
+    "text": "Reichelt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0053",
+    "text": "Thomann",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0054",
+    "text": "Musicstore",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0055",
+    "text": "Bergfreunde",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0056",
+    "text": "Globetrotter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0057",
+    "text": "Bike24",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0058",
+    "text": "Rose",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0059",
+    "text": "Decathlon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0060",
+    "text": "Snipes",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0061",
+    "text": "Footlocker",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0062",
+    "text": "Sportscheck",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0063",
+    "text": "Planet Sports",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0064",
+    "text": "Hood.de",
+    "aliases": [
+     "Hood"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0065",
+    "text": "Rakuten",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0066",
+    "text": "Real",
+    "aliases": [
+     "real.de"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0067",
+    "text": "Check24",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0068",
+    "text": "Idealo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0069",
+    "text": "Booking",
+    "aliases": [
+     "Booking.com"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0070",
+    "text": "Airbnb",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0071",
+    "text": "Lieferando",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0072",
+    "text": "Wolt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0073",
+    "text": "Uber Eats",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0074",
+    "text": "Flink",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0075",
+    "text": "Knuspr",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0076",
+    "text": "Rewe Lieferservice",
+    "aliases": [
+     "Rewe"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0077",
+    "text": "Picnic",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0078",
+    "text": "HelloFresh",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0079",
+    "text": "Mytoys",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0080",
+    "text": "Smyths Toys",
+    "aliases": [
+     "Smyths"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0081",
+    "text": "Apple Store",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0082",
+    "text": "Google Play",
+    "aliases": [
+     "Play Store"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-055-a0083",
+    "text": "Steam",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mar-056",
+  "text": "Nenne ein Wasch-, Spül- oder Putzmittel (Marke)",
+  "kategorie": "marken",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mar-056-a0001",
+    "text": "Persil",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-056-a0002",
+    "text": "Ariel",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-056-a0003",
+    "text": "Fairy",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-056-a0004",
+    "text": "Lenor",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-056-a0005",
+    "text": "Weißer Riese",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-056-a0006",
+    "text": "Spee",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-056-a0007",
+    "text": "Frosch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-056-a0008",
+    "text": "Meister Proper",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-056-a0009",
+    "text": "Domestos",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-056-a0010",
+    "text": "Sagrotan",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-056-a0011",
+    "text": "Cillit Bang",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-056-a0012",
+    "text": "Vanish",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-056-a0013",
+    "text": "Somat",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-056-a0014",
+    "text": "Finish",
+    "aliases": [
+     "Calgonit"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-056-a0015",
+    "text": "Pril",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-056-a0016",
+    "text": "Ajax",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-056-a0017",
+    "text": "Viss",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-056-a0018",
+    "text": "Calgon",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-056-a0019",
+    "text": "Sidolin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-056-a0020",
+    "text": "Der General",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-056-a0021",
+    "text": "WC-Ente",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-056-a0022",
+    "text": "Bref",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-056-a0023",
+    "text": "Glorix",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-056-a0024",
+    "text": "Dr. Beckmann",
+    "aliases": [
+     "Beckmann"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-056-a0025",
+    "text": "Perwoll",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-056-a0026",
+    "text": "Coral",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-056-a0027",
+    "text": "Dash",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-056-a0028",
+    "text": "Omo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-056-a0029",
+    "text": "Sunil",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-056-a0030",
+    "text": "Tandil",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-056-a0031",
+    "text": "Denkmit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0032",
+    "text": "Ecover",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0033",
+    "text": "Sonett",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0034",
+    "text": "Biff",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0035",
+    "text": "Mr. Muscle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0036",
+    "text": "Kuschelweich",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0037",
+    "text": "Softlan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0038",
+    "text": "Vernel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0039",
+    "text": "Rei",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0040",
+    "text": "Heitmann",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0041",
+    "text": "Antikal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0042",
+    "text": "Mellerud",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0043",
+    "text": "Sanytol",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0044",
+    "text": "Klorix",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0045",
+    "text": "Swiffer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0046",
+    "text": "Vileda",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0047",
+    "text": "Cif",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0048",
+    "text": "Plyte",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0049",
+    "text": "Fit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0050",
+    "text": "Rorax",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0051",
+    "text": "Poliboy",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0052",
+    "text": "Emsal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0053",
+    "text": "Ata",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0054",
+    "text": "Bio Presto",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0055",
+    "text": "Sil",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0056",
+    "text": "Heitmann Reine Soda",
+    "aliases": [
+     "Soda"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0057",
+    "text": "Febreze",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0058",
+    "text": "Air Wick",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0059",
+    "text": "Glade",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0060",
+    "text": "W5",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-056-a0061",
+    "text": "Cleanmaxx",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mar-057",
+  "text": "Nenne eine Marke für Kopfhörer oder Lautsprecher",
+  "kategorie": "marken",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mar-057-a0001",
+    "text": "Bose",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-057-a0002",
+    "text": "Sony",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-057-a0003",
+    "text": "JBL",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-057-a0004",
+    "text": "Apple",
+    "aliases": [
+     "AirPods"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "mar-057-a0005",
+    "text": "Sennheiser",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-057-a0006",
+    "text": "Beats",
+    "aliases": [
+     "Beats by Dre"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-057-a0007",
+    "text": "Marshall",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-057-a0008",
+    "text": "Bang & Olufsen",
+    "aliases": [
+     "B&O"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-057-a0009",
+    "text": "Samsung",
+    "aliases": [
+     "Galaxy Buds"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-057-a0010",
+    "text": "Teufel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-057-a0011",
+    "text": "Sonos",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-057-a0012",
+    "text": "Ultimate Ears",
+    "aliases": [
+     "UE Boom"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-057-a0013",
+    "text": "Bowers & Wilkins",
+    "aliases": [
+     "B&W"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-057-a0014",
+    "text": "Beyerdynamic",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-057-a0015",
+    "text": "AKG",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-057-a0016",
+    "text": "Jabra",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-057-a0017",
+    "text": "Skullcandy",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-057-a0018",
+    "text": "Audio-Technica",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-057-a0019",
+    "text": "Shure",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-057-a0020",
+    "text": "Harman Kardon",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-057-a0021",
+    "text": "Philips",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-057-a0022",
+    "text": "Anker",
+    "aliases": [
+     "Soundcore"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-057-a0023",
+    "text": "Huawei",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-057-a0024",
+    "text": "Xiaomi",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-057-a0025",
+    "text": "Nothing",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-057-a0026",
+    "text": "Google",
+    "aliases": [
+     "Pixel Buds"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-057-a0027",
+    "text": "Logitech",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-057-a0028",
+    "text": "Razer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-057-a0029",
+    "text": "HyperX",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-057-a0030",
+    "text": "Steelseries",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-057-a0031",
+    "text": "Corsair",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0032",
+    "text": "Turtle Beach",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0033",
+    "text": "Canton",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0034",
+    "text": "Nubert",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0035",
+    "text": "Klipsch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0036",
+    "text": "Denon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0037",
+    "text": "Yamaha",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0038",
+    "text": "Pioneer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0039",
+    "text": "Onkyo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0040",
+    "text": "Technics",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0041",
+    "text": "KEF",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0042",
+    "text": "Bluesound",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0043",
+    "text": "Libratone",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0044",
+    "text": "Urbanears",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0045",
+    "text": "Panasonic",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0046",
+    "text": "LG",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0047",
+    "text": "Grado",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0048",
+    "text": "Focal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0049",
+    "text": "Audeze",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0050",
+    "text": "Koss",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0051",
+    "text": "Magnat",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0052",
+    "text": "Heco",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0053",
+    "text": "Elac",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0054",
+    "text": "Quadral",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0055",
+    "text": "Dali",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0056",
+    "text": "Dynaudio",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0057",
+    "text": "Genelec",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0058",
+    "text": "Tribit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0059",
+    "text": "Edifier",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0060",
+    "text": "Creative",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0061",
+    "text": "Plantronics",
+    "aliases": [
+     "Poly"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0062",
+    "text": "Shokz",
+    "aliases": [
+     "Aftershokz"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0063",
+    "text": "Fresh ’n Rebel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0064",
+    "text": "Jays",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0065",
+    "text": "Hama",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-057-a0066",
+    "text": "Intenso",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mar-058",
+  "text": "Nenne eine Zigarettenmarke",
+  "kategorie": "marken",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mar-058-a0001",
+    "text": "Marlboro",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-058-a0002",
+    "text": "Lucky Strike",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-058-a0003",
+    "text": "Camel",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-058-a0004",
+    "text": "Pall Mall",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-058-a0005",
+    "text": "L&M",
+    "aliases": [
+     "L und M"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-058-a0006",
+    "text": "Gauloises",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-058-a0007",
+    "text": "Winston",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-058-a0008",
+    "text": "Chesterfield",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-058-a0009",
+    "text": "West",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-058-a0010",
+    "text": "Davidoff",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-058-a0011",
+    "text": "John Player Special",
+    "aliases": [
+     "JPS",
+     "John Player"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-058-a0012",
+    "text": "Parisienne",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-058-a0013",
+    "text": "Philip Morris",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-058-a0014",
+    "text": "Benson & Hedges",
+    "aliases": [
+     "Benson and Hedges"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-058-a0015",
+    "text": "Lord Extra",
+    "aliases": [
+     "Lord"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-058-a0016",
+    "text": "Peter Stuyvesant",
+    "aliases": [
+     "Stuyvesant"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-058-a0017",
+    "text": "HB",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-058-a0018",
+    "text": "Ernte 23",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-058-a0019",
+    "text": "Reval",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-058-a0020",
+    "text": "Kent",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-058-a0021",
+    "text": "Dunhill",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-058-a0022",
+    "text": "Vogue",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-058-a0023",
+    "text": "Gitanes",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-058-a0024",
+    "text": "Mark Adams",
+    "aliases": [
+     "Mark Adams No. 1"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-058-a0025",
+    "text": "R1",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-058-a0026",
+    "text": "Cabinet",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0027",
+    "text": "Overstolz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0028",
+    "text": "Juwel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0029",
+    "text": "Club",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0030",
+    "text": "Karo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0031",
+    "text": "Roth-Händle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0032",
+    "text": "F6",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0033",
+    "text": "Golden Gate",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0034",
+    "text": "Jin Ling",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0035",
+    "text": "Newport",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0036",
+    "text": "Kool",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0037",
+    "text": "Salem",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0038",
+    "text": "Virginia Slims",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0039",
+    "text": "Captain Black",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0040",
+    "text": "Rothmans",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0041",
+    "text": "Sobranie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0042",
+    "text": "Treasurer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0043",
+    "text": "Natural American Spirit",
+    "aliases": [
+     "American Spirit"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0044",
+    "text": "Manitou",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0045",
+    "text": "Pueblo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0046",
+    "text": "Javaanse Jongens",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0047",
+    "text": "Drum",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0048",
+    "text": "Golden Virginia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0049",
+    "text": "Samson",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0050",
+    "text": "Van Nelle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0051",
+    "text": "Black Devil",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0052",
+    "text": "Smart",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0053",
+    "text": "Fortuna",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0054",
+    "text": "Ducal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0055",
+    "text": "Nil",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0056",
+    "text": "Elixyr",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0057",
+    "text": "Burton",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0058",
+    "text": "Prince",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0059",
+    "text": "Sterling",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0060",
+    "text": "Superkings",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0061",
+    "text": "Mayfair",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0062",
+    "text": "Embassy",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0063",
+    "text": "Regal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-058-a0064",
+    "text": "Lambert & Butler",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mar-059",
+  "text": "Nenne eine Spirituosen-Marke",
+  "kategorie": "marken",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mar-059-a0001",
+    "text": "Jägermeister",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-059-a0002",
+    "text": "Absolut",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-059-a0003",
+    "text": "Smirnoff",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-059-a0004",
+    "text": "Bacardi",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-059-a0005",
+    "text": "Jack Daniel’s",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-059-a0006",
+    "text": "Johnnie Walker",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-059-a0007",
+    "text": "Jim Beam",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-059-a0008",
+    "text": "Captain Morgan",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-059-a0009",
+    "text": "Havana Club",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-059-a0010",
+    "text": "Gorbatschow",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-059-a0011",
+    "text": "Bombay Sapphire",
+    "aliases": [
+     "Bombay"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-059-a0012",
+    "text": "Hendrick’s",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-059-a0013",
+    "text": "Gordon’s",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-059-a0014",
+    "text": "Tanqueray",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-059-a0015",
+    "text": "Beefeater",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-059-a0016",
+    "text": "Monkey 47",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-059-a0017",
+    "text": "Grey Goose",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-059-a0018",
+    "text": "Belvedere",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-059-a0019",
+    "text": "Puschkin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-059-a0020",
+    "text": "Ramazzotti",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-059-a0021",
+    "text": "Aperol",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-059-a0022",
+    "text": "Campari",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-059-a0023",
+    "text": "Baileys",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-059-a0024",
+    "text": "Malibu",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-059-a0025",
+    "text": "Kahlúa",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-059-a0026",
+    "text": "Licor 43",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-059-a0027",
+    "text": "Sierra Tequila",
+    "aliases": [
+     "Sierra"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-059-a0028",
+    "text": "José Cuervo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-059-a0029",
+    "text": "Patrón",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-059-a0030",
+    "text": "Ballantine’s",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-059-a0031",
+    "text": "Chivas Regal",
+    "aliases": [
+     "Chivas"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0032",
+    "text": "Jameson",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0033",
+    "text": "Glenfiddich",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0034",
+    "text": "Lagavulin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0035",
+    "text": "Laphroaig",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0036",
+    "text": "Talisker",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0037",
+    "text": "Maker’s Mark",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0038",
+    "text": "Southern Comfort",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0039",
+    "text": "Fireball",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0040",
+    "text": "Berliner Luft",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0041",
+    "text": "Kleiner Feigling",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0042",
+    "text": "Ficken",
+    "aliases": [
+     "Ficken Partyschnaps"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0043",
+    "text": "Asbach",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0044",
+    "text": "Mariacron",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0045",
+    "text": "Hennessy",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0046",
+    "text": "Rémy Martin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0047",
+    "text": "Martell",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0048",
+    "text": "Courvoisier",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0049",
+    "text": "Metaxa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0050",
+    "text": "Ouzo 12",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0051",
+    "text": "Pernod",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0052",
+    "text": "Ricard",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0053",
+    "text": "Sambuca Molinari",
+    "aliases": [
+     "Molinari"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0054",
+    "text": "Averna",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0055",
+    "text": "Fernet-Branca",
+    "aliases": [
+     "Fernet"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0056",
+    "text": "Underberg",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0057",
+    "text": "Killepitsch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0058",
+    "text": "Kümmerling",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0059",
+    "text": "Schierker Feuerstein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0060",
+    "text": "Pfeffi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0061",
+    "text": "Russian Standard",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0062",
+    "text": "Danzka",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0063",
+    "text": "Eristoff",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0064",
+    "text": "Three Sixty",
+    "aliases": [
+     "3Sixty"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0065",
+    "text": "Ketel One",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0066",
+    "text": "Sky",
+    "aliases": [
+     "Skyy"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0067",
+    "text": "Cîroc",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0068",
+    "text": "Bumbu",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0069",
+    "text": "Kraken",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0070",
+    "text": "Sailor Jerry",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0071",
+    "text": "Diplomático",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0072",
+    "text": "Don Papa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0073",
+    "text": "Zacapa",
+    "aliases": [
+     "Ron Zacapa"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0074",
+    "text": "Plantation",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0075",
+    "text": "Brugal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0076",
+    "text": "Pott",
+    "aliases": [
+     "Pott Rum"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0077",
+    "text": "Strohrum",
+    "aliases": [
+     "Stroh"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0078",
+    "text": "Tullamore Dew",
+    "aliases": [
+     "Tullamore"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0079",
+    "text": "Bushmills",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0080",
+    "text": "Glenmorangie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0081",
+    "text": "Macallan",
+    "aliases": [
+     "The Macallan"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0082",
+    "text": "Woodford Reserve",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0083",
+    "text": "Bulleit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0084",
+    "text": "Wild Turkey",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0085",
+    "text": "Four Roses",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0086",
+    "text": "Nordhäuser",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0087",
+    "text": "Doornkaat",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0088",
+    "text": "Bommerlunder",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0089",
+    "text": "Malteserkreuz",
+    "aliases": [
+     "Malteser"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0090",
+    "text": "Linie Aquavit",
+    "aliases": [
+     "Linie"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0091",
+    "text": "Raki",
+    "aliases": [
+     "Yeni Raki"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0092",
+    "text": "Bols",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0093",
+    "text": "Cointreau",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0094",
+    "text": "Grand Marnier",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0095",
+    "text": "Disaronno",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0096",
+    "text": "Frangelico",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0097",
+    "text": "Midori",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0098",
+    "text": "Pitú",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0099",
+    "text": "51",
+    "aliases": [
+     "Cachaça 51"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0100",
+    "text": "Olmeca",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0101",
+    "text": "Don Julio",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0102",
+    "text": "Tequila Rose",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0103",
+    "text": "Amarula",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0104",
+    "text": "Sheridan’s",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0105",
+    "text": "Mozart Likör",
+    "aliases": [
+     "Mozart"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0106",
+    "text": "Eckes Edelkirsch",
+    "aliases": [
+     "Edelkirsch"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0107",
+    "text": "Verpoorten",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-059-a0108",
+    "text": "Batida de Côco",
+    "aliases": [
+     "Batida"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mar-060",
+  "text": "Nenne ein Sneaker-Modell",
+  "kategorie": "marken",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mar-060-a0001",
+    "text": "Air Force 1",
+    "aliases": [
+     "Air Force One",
+     "AF1"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "mar-060-a0002",
+    "text": "Air Max",
+    "aliases": [
+     "Nike Air Max"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "mar-060-a0003",
+    "text": "Stan Smith",
+    "aliases": [
+     "Adidas Stan Smith"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "mar-060-a0004",
+    "text": "Air Jordan",
+    "aliases": [
+     "Jordan",
+     "Jordan 1"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-060-a0005",
+    "text": "Superstar",
+    "aliases": [
+     "Adidas Superstar"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-060-a0006",
+    "text": "Chuck Taylor",
+    "aliases": [
+     "Converse Chucks",
+     "Chucks",
+     "All Star"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-060-a0007",
+    "text": "Old Skool",
+    "aliases": [
+     "Vans Old Skool"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-060-a0008",
+    "text": "Samba",
+    "aliases": [
+     "Adidas Samba"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-060-a0009",
+    "text": "Gazelle",
+    "aliases": [
+     "Adidas Gazelle"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-060-a0010",
+    "text": "Yeezy",
+    "aliases": [
+     "Yeezy Boost"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-060-a0011",
+    "text": "Dunk",
+    "aliases": [
+     "Nike Dunk"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-060-a0012",
+    "text": "Blazer",
+    "aliases": [
+     "Nike Blazer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-060-a0013",
+    "text": "Cortez",
+    "aliases": [
+     "Nike Cortez"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-060-a0014",
+    "text": "Air Max 90",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-060-a0015",
+    "text": "Air Max 95",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-060-a0016",
+    "text": "Air Max 97",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-060-a0017",
+    "text": "Air Max Plus",
+    "aliases": [
+     "TN"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-060-a0018",
+    "text": "New Balance 550",
+    "aliases": [
+     "550"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-060-a0019",
+    "text": "New Balance 574",
+    "aliases": [
+     "574"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-060-a0020",
+    "text": "New Balance 990",
+    "aliases": [
+     "990"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-060-a0021",
+    "text": "Suede",
+    "aliases": [
+     "Puma Suede"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-060-a0022",
+    "text": "Club C",
+    "aliases": [
+     "Reebok Club C"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-060-a0023",
+    "text": "Classic Leather",
+    "aliases": [
+     "Reebok Classic"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-060-a0024",
+    "text": "Ultraboost",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-060-a0025",
+    "text": "NMD",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-060-a0026",
+    "text": "Continental 80",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-060-a0027",
+    "text": "Spezial",
+    "aliases": [
+     "Adidas Spezial",
+     "Handball Spezial"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-060-a0028",
+    "text": "Campus",
+    "aliases": [
+     "Adidas Campus"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-060-a0029",
+    "text": "Forum",
+    "aliases": [
+     "Adidas Forum"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-060-a0030",
+    "text": "Sk8-Hi",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-060-a0031",
+    "text": "Authentic",
+    "aliases": [
+     "Vans Authentic"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0032",
+    "text": "Slip-On",
+    "aliases": [
+     "Vans Slip-On"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0033",
+    "text": "Gel-Lyte",
+    "aliases": [
+     "Asics Gel Lyte"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0034",
+    "text": "Onitsuka Tiger Mexico 66",
+    "aliases": [
+     "Mexico 66"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0035",
+    "text": "Air Huarache",
+    "aliases": [
+     "Huarache"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0036",
+    "text": "Air Presto",
+    "aliases": [
+     "Presto"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0037",
+    "text": "Air Max 1",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0038",
+    "text": "Shox",
+    "aliases": [
+     "Nike Shox"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0039",
+    "text": "Free Run",
+    "aliases": [
+     "Nike Free"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0040",
+    "text": "VaporMax",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0041",
+    "text": "Pegasus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0042",
+    "text": "Zoom",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0043",
+    "text": "Speedcat",
+    "aliases": [
+     "Puma Speedcat"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0044",
+    "text": "Palermo",
+    "aliases": [
+     "Puma Palermo"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0045",
+    "text": "RS-X",
+    "aliases": [
+     "Puma RS-X"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0046",
+    "text": "Cali",
+    "aliases": [
+     "Puma Cali"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0047",
+    "text": "Clyde",
+    "aliases": [
+     "Puma Clyde"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0048",
+    "text": "Run Star Hike",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0049",
+    "text": "One Star",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0050",
+    "text": "Jack Purcell",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0051",
+    "text": "Chuck 70",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0052",
+    "text": "Ozweego",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0053",
+    "text": "Ozelia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0054",
+    "text": "ZX Flux",
+    "aliases": [
+     "ZX"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0055",
+    "text": "Gel-Kayano",
+    "aliases": [
+     "Kayano"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0056",
+    "text": "Gel-1130",
+    "aliases": [
+     "1130"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0057",
+    "text": "327",
+    "aliases": [
+     "New Balance 327"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0058",
+    "text": "2002R",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0059",
+    "text": "9060",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0060",
+    "text": "530",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0061",
+    "text": "XT-6",
+    "aliases": [
+     "Salomon XT-6"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0062",
+    "text": "Clifton",
+    "aliases": [
+     "Hoka Clifton"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0063",
+    "text": "Bondi",
+    "aliases": [
+     "Hoka Bondi"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0064",
+    "text": "Cloud",
+    "aliases": [
+     "On Cloud"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0065",
+    "text": "Triple S",
+    "aliases": [
+     "Balenciaga Triple S"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0066",
+    "text": "Achilles Low",
+    "aliases": [
+     "Common Projects"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-060-a0067",
+    "text": "Veja V-10",
+    "aliases": [
+     "V-10"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "mar-061",
+  "text": "Nenne eine Fahrradmarke",
+  "kategorie": "marken",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "mar-061-a0001",
+    "text": "Cube",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-061-a0002",
+    "text": "Canyon",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "mar-061-a0003",
+    "text": "Specialized",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-061-a0004",
+    "text": "Trek",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-061-a0005",
+    "text": "Giant",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-061-a0006",
+    "text": "Scott",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-061-a0007",
+    "text": "Bulls",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-061-a0008",
+    "text": "KTM",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-061-a0009",
+    "text": "Ghost",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-061-a0010",
+    "text": "Haibike",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-061-a0011",
+    "text": "Gazelle",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-061-a0012",
+    "text": "Kalkhoff",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-061-a0013",
+    "text": "Riese & Müller",
+    "aliases": [
+     "Riese und Müller"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "mar-061-a0014",
+    "text": "Stevens",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-061-a0015",
+    "text": "Focus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-061-a0016",
+    "text": "Rose",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-061-a0017",
+    "text": "Radon",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-061-a0018",
+    "text": "Merida",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-061-a0019",
+    "text": "Bianchi",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-061-a0020",
+    "text": "Cannondale",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-061-a0021",
+    "text": "Pinarello",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-061-a0022",
+    "text": "Santa Cruz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-061-a0023",
+    "text": "Orbea",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-061-a0024",
+    "text": "Diamant",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-061-a0025",
+    "text": "Hercules",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-061-a0026",
+    "text": "Pegasus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-061-a0027",
+    "text": "Kettler",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-061-a0028",
+    "text": "VanMoof",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-061-a0029",
+    "text": "Brompton",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-061-a0030",
+    "text": "BMC",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "mar-061-a0031",
+    "text": "Colnago",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0032",
+    "text": "Cervélo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0033",
+    "text": "Lapierre",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0034",
+    "text": "Fuji",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0035",
+    "text": "Felt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0036",
+    "text": "Kona",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0037",
+    "text": "YT Industries",
+    "aliases": [
+     "YT"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0038",
+    "text": "Commencal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0039",
+    "text": "Rocky Mountain",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0040",
+    "text": "Yeti",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0041",
+    "text": "Pivot",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0042",
+    "text": "Liv",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0043",
+    "text": "Look",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0044",
+    "text": "Wilier",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0045",
+    "text": "De Rosa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0046",
+    "text": "Ridley",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0047",
+    "text": "Factor",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0048",
+    "text": "Rotwild",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0049",
+    "text": "Simplon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0050",
+    "text": "Corratec",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0051",
+    "text": "Centurion",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0052",
+    "text": "Conway",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0053",
+    "text": "Fischer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0054",
+    "text": "Prophete",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0055",
+    "text": "Zündapp",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0056",
+    "text": "Puky",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0057",
+    "text": "Woom",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0058",
+    "text": "Early Rider",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0059",
+    "text": "Babboe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0060",
+    "text": "Urban Arrow",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0061",
+    "text": "Tern",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0062",
+    "text": "Moustache",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0063",
+    "text": "Flyer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0064",
+    "text": "Velo de Ville",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0065",
+    "text": "Schindelhauer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0066",
+    "text": "Fixie Inc.",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0067",
+    "text": "Raleigh",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0068",
+    "text": "Batavus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0069",
+    "text": "Sparta",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0070",
+    "text": "Cortina",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0071",
+    "text": "Victoria",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0072",
+    "text": "Rixe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0073",
+    "text": "Winora",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0074",
+    "text": "Staiger",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0075",
+    "text": "Kreidler",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0076",
+    "text": "Peugeot",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0077",
+    "text": "Decathlon",
+    "aliases": [
+     "Btwin",
+     "Rockrider"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "mar-061-a0078",
+    "text": "Bergamont",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
  }
 ]

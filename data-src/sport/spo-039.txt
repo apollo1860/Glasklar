@@ -1,0 +1,27 @@
+@id spo-039
+@text Nenne einen Spieler aus dem deutschen Europameister-Kader 1996
+@typ geschlossen
+
+1 Jürgen Klinsmann = Klinsmann
+1 Oliver Bierhoff = Bierhoff
+1 Matthias Sammer = Sammer
+2 Andreas Köpke = Köpke
+2 Andreas Möller = Möller
+2 Thomas Häßler = Häßler
+2 Mehmet Scholl = Scholl
+2 Christian Ziege = Ziege
+2 Dieter Eilts = Eilts
+2 Thomas Helmer = Helmer
+2 Jürgen Kohler = Kohler
+2 Markus Babbel = Babbel
+2 Stefan Kuntz = Kuntz
+2 Oliver Kahn = Kahn
+2 Fredi Bobic = Bobic
+3 Thomas Strunz = Strunz
+3 Steffen Freund = Freund
+3 Stefan Reuter = Reuter
+3 Marco Bode = Bode
+3 René Schneider = Schneider
+3 Oliver Reck = Reck
+3 Jens Todt = Todt
+3 Mario Basler = Basler

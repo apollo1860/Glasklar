@@ -1,0 +1,28 @@
+@id geo-101
+@text Nenne eine Stadt in Österreich mit mindestens 20.000 Einwohnern
+@typ geschlossen
+
+1 Wien
+1 Graz
+1 Salzburg
+1 Innsbruck
+2 Linz
+2 Klagenfurt
+2 Villach
+2 Wels
+2 St. Pölten = Sankt Pölten
+2 Dornbirn
+2 Wiener Neustadt
+2 Steyr
+2 Feldkirch
+2 Bregenz
+3 Leonding
+3 Klosterneuburg
+3 Baden = Baden bei Wien
+3 Wolfsberg
+3 Leoben
+3 Krems = Krems an der Donau
+3 Traun
+3 Amstetten
+3 Lustenau
+3 Kapfenberg

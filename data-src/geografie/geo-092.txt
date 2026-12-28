@@ -1,0 +1,37 @@
+@id geo-092
+@text Nenne eine Wüste der Erde
+@typ geschlossen
+
+1 Sahara
+1 Gobi
+2 Atacama
+2 Kalahari
+2 Namib
+2 Arabische Wüste
+2 Antarktis = Antarktische Wüste
+2 Mojave = Mojave-Wüste
+2 Death Valley
+2 Sonora = Sonora-Wüste
+2 Rub al-Chali
+2 Negev
+2 Sinai
+3 Taklamakan
+3 Karakum
+3 Kysylkum
+3 Thar
+3 Great Victoria Desert = Große Victoria-Wüste
+3 Große Sandwüste
+3 Gibson-Wüste
+3 Simpson-Wüste
+3 Chihuahua-Wüste = Chihuahua
+3 Great Basin = Großes Becken
+3 Libysche Wüste
+3 Nubische Wüste
+3 Lut = Dascht-e Lut
+3 Dascht-e Kawir = Kawir
+3 Syrische Wüste
+3 Arktis = Arktische Wüste
+3 Patagonische Wüste
+3 Danakil
+3 Ténéré
+3 Wadi Rum

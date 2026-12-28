@@ -1,0 +1,40 @@
+@id wor-050
+@text Nenne ein Synonym für „Polizei“
+@typ geschlossen
+
+1 Bullen = Bulle
+1 Cops = Cop
+2 Polizisten = Polizist
+2 Schmiere
+2 Gesetzeshüter
+2 Staatsmacht
+2 Ordnungshüter
+2 Grüne = Grünen
+2 Freund und Helfer = Dein Freund und Helfer
+2 Trachtengruppe
+2 Sheriff
+2 Wachtmeister
+2 Schutzmann
+2 Schupo
+2 Gendarm = Gendarmerie
+2 Kripo = Kriminalpolizei
+2 Streife
+2 Bereitschaftspolizei
+2 Blaulicht
+2 Polente
+2 Udel
+2 Bobby
+2 Flics = Flic
+2 Carabinieri
+2 Guardia Civil
+3 Rennleitung
+3 Bullerei
+3 Staatsgewalt
+3 Ordnungsamt
+3 Law Enforcement
+3 Exekutive
+3 Wache = Polizeiwache
+3 Revier = Polizeirevier
+3 Uniformierte
+3 Schergen
+3 Feds

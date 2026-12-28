@@ -1,0 +1,56 @@
+@id wis-031
+@text Nenne eine Kunstepoche oder einen Kunststil
+@typ geschlossen
+
+1 Barock
+1 Renaissance
+1 Impressionismus
+2 Romantik
+2 Gotik
+2 Expressionismus
+2 Kubismus
+2 Surrealismus
+2 Pop-Art
+2 Klassizismus
+2 Jugendstil = Art nouveau
+2 Rokoko
+2 Romanik
+2 Moderne
+2 Realismus
+2 Dadaismus = Dada
+2 Bauhaus
+2 Art déco
+2 Abstrakte Kunst = Abstraktion
+2 Antike
+3 Biedermeier
+3 Manierismus
+3 Futurismus
+3 Fauvismus
+3 Pointillismus
+3 Postimpressionismus
+3 Symbolismus
+3 Minimalismus
+3 Konzeptkunst
+3 Abstrakter Expressionismus
+3 Op-Art
+3 Fotorealismus
+3 Neue Sachlichkeit
+3 Historismus
+3 Klassik
+3 Naturalismus
+3 Streetart
+3 Graffiti
+3 Brutalismus
+3 Byzantinische Kunst
+3 Präraffaeliten
+3 Der Blaue Reiter = Blauer Reiter
+3 Die Brücke
+3 Fluxus
+3 Informel
+3 Zero
+3 Suprematismus
+3 Konstruktivismus
+3 De Stijl
+3 Art brut
+3 Land Art
+3 Performance = Performancekunst

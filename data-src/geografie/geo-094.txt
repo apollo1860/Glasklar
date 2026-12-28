@@ -1,0 +1,56 @@
+@id geo-094
+@text Nenne ein UNESCO-Welterbe in Deutschland
+@typ geschlossen
+
+1 Kölner Dom
+1 Schloss Neuschwanstein = Neuschwanstein
+2 Aachener Dom
+2 Wattenmeer
+2 Zeche Zollverein = Zollverein
+2 Museumsinsel
+2 Speicherstadt = Speicherstadt und Kontorhausviertel
+2 Wartburg
+2 Sanssouci = Schlösser und Parks von Potsdam und Berlin
+2 Altstadt von Bamberg = Bamberg
+2 Altstadt von Regensburg = Regensburg
+2 Würzburger Residenz
+2 Oberes Mittelrheintal = Mittelrheintal
+2 Limes = Obergermanisch-Raetischer Limes
+2 Bauhaus
+2 Klassisches Weimar = Weimar
+2 Lübecker Altstadt = Lübeck
+2 Trier = Römische Baudenkmäler in Trier; Porta Nigra
+2 Wieskirche
+2 Speyerer Dom
+3 Hildesheimer Dom = Dom und Michaeliskirche Hildesheim
+3 Kloster Lorsch
+3 Kloster Maulbronn
+3 Klosterinsel Reichenau = Reichenau
+3 Grube Messel
+3 Quedlinburg
+3 Goslar = Rammelsberg
+3 Wismar und Stralsund = Stralsund; Wismar
+3 Völklinger Hütte
+3 Dresdner Elbtal
+3 Muskauer Park = Fürst-Pückler-Park
+3 Dessau-Wörlitzer Gartenreich = Wörlitz
+3 Luthergedenkstätten = Wittenberg; Eisleben
+3 Schlösser Augustusburg und Falkenlust = Brühl
+3 Bergpark Wilhelmshöhe
+3 Fagus-Werk
+3 Markgräfliches Opernhaus Bayreuth
+3 Naumburger Dom
+3 Haithabu und Danewerk = Haithabu
+3 Erzgebirge = Montanregion Erzgebirge
+3 Augsburger Wassermanagement = Augsburg
+3 Mathildenhöhe Darmstadt
+3 Siedlungen der Berliner Moderne
+3 Höhlen der Schwäbischen Alb = Schwäbische Alb
+3 Bremer Rathaus und Roland = Bremer Roland
+3 Pfahlbauten
+3 Buchenwälder = Alte Buchenwälder
+3 Schweriner Residenzensemble = Schweriner Schloss
+3 SchUM-Stätten = Speyer Worms Mainz
+3 Bad Ems = Bedeutende Kurstädte Europas; Baden-Baden
+3 Königsschlösser Ludwigs II. = Linderhof; Herrenchiemsee
+3 Jüdisch-mittelalterliches Erbe in Erfurt = Erfurt

@@ -1,0 +1,58 @@
+@id geo-098
+@text Nenne ein Land mit Linksverkehr
+@typ geschlossen
+
+1 Großbritannien = Vereinigtes Königreich; England; UK
+1 Australien
+1 Japan
+2 Irland
+2 Indien
+2 Neuseeland
+2 Südafrika
+2 Thailand
+2 Malta
+2 Zypern
+2 Indonesien
+2 Malaysia
+2 Singapur
+2 Jamaika
+2 Kenia
+3 Pakistan
+3 Bangladesch
+3 Sri Lanka
+3 Nepal
+3 Bhutan
+3 Brunei
+3 Osttimor
+3 Papua-Neuguinea
+3 Fidschi
+3 Samoa
+3 Tonga
+3 Salomonen
+3 Tansania
+3 Uganda
+3 Sambia
+3 Simbabwe
+3 Mosambik
+3 Malawi
+3 Botswana
+3 Namibia
+3 Lesotho
+3 Eswatini = Swasiland
+3 Mauritius
+3 Seychellen
+3 Malediven
+3 Guyana
+3 Suriname
+3 Trinidad und Tobago
+3 Barbados
+3 Bahamas
+3 Antigua und Barbuda
+3 St. Lucia
+3 Grenada
+3 Dominica
+3 St. Kitts und Nevis
+3 St. Vincent und die Grenadinen
+3 Kiribati
+3 Tuvalu
+3 Nauru

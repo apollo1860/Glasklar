@@ -1,0 +1,55 @@
+@id geo-103
+@text Nenne einen Alpengipfel mit mindestens 4.000 m Höhe
+@typ geschlossen
+
+1 Mont Blanc
+1 Matterhorn
+2 Dufourspitze = Monte Rosa
+2 Jungfrau
+2 Mönch
+2 Finsteraarhorn
+2 Weisshorn
+2 Dom
+2 Piz Bernina = Bernina
+2 Gran Paradiso
+2 Grandes Jorasses
+2 Breithorn
+2 Lyskamm
+2 Barre des Écrins
+2 Dent Blanche
+2 Aletschhorn
+2 Grand Combin
+3 Weissmies
+3 Lagginhorn
+3 Allalinhorn
+3 Alphubel
+3 Rimpfischhorn
+3 Strahlhorn
+3 Täschhorn
+3 Nadelhorn
+3 Lenzspitze
+3 Obergabelhorn
+3 Zinalrothorn
+3 Bishorn
+3 Dent d’Hérens
+3 Schreckhorn
+3 Lauteraarhorn
+3 Gross Fiescherhorn = Großes Fiescherhorn
+3 Gross Grünhorn = Großes Grünhorn
+3 Aiguille Verte
+3 Dôme du Goûter
+3 Mont Blanc du Tacul
+3 Mont Maudit
+3 Aiguille de Bionnassay
+3 Dent du Géant
+3 Castor
+3 Pollux
+3 Signalkuppe = Punta Gnifetti
+3 Zumsteinspitze
+3 Nordend
+3 Les Droites
+3 Aiguille du Jardin
+3 Hohberghorn
+3 Dürrenhorn
+3 Stecknadelhorn
+3 Ludwigshöhe

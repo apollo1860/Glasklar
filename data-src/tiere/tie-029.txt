@@ -1,0 +1,34 @@
+@id tie-029
+@text Nenne ein Beuteltier
+@typ geschlossen
+
+1 Känguru
+1 Koala
+2 Wombat
+2 Opossum
+2 Beutelteufel = Tasmanischer Teufel
+2 Wallaby
+2 Quokka
+2 Beutelratte
+2 Kuskus
+2 Gleitbeutler = Kurzkopfgleitbeutler; Sugar Glider
+2 Beutelwolf
+2 Baumkänguru
+3 Numbat = Ameisenbeutler
+3 Bilby = Kaninchennasenbeutler
+3 Beutelmaus
+3 Rattenkänguru
+3 Fuchskusu
+3 Ringbeutler
+3 Honigbeutler
+3 Beutelmull
+3 Beutelmarder
+3 Wallaroo
+3 Pademelon = Filander
+3 Bandikut = Nasenbeutler
+3 Riesenkänguru = Graues Riesenkänguru
+3 Rotes Riesenkänguru
+3 Zwerggleitbeutler
+3 Schwimmbeutelratte = Yapok
+3 Dunnart = Schmalfußbeutelmaus
+3 Kowari

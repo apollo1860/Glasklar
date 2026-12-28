@@ -1,0 +1,43 @@
+@id mus-089
+@text Nenne einen Song von Stevie Wonder
+@typ geschlossen
+
+1 I Just Called to Say I Love You
+1 Superstition
+2 Isn’t She Lovely
+2 Sir Duke
+2 Signed, Sealed, Delivered (I’m Yours) = Signed Sealed Delivered
+2 You Are the Sunshine of My Life
+2 Part-Time Lover
+2 Happy Birthday
+2 Higher Ground
+2 Living for the City
+2 My Cherie Amour
+2 Master Blaster (Jammin’) = Master Blaster
+2 I Wish
+2 Uptight (Everything’s Alright) = Uptight
+2 For Once in My Life
+2 Ebony and Ivory
+3 Fingertips
+3 Overjoyed
+3 Lately
+3 Ribbon in the Sky
+3 That Girl
+3 Don’t You Worry ’bout a Thing
+3 Boogie On Reggae Woman
+3 You Haven’t Done Nothin’
+3 As
+3 Knocks Me Off My Feet
+3 Send One Your Love
+3 Yester-Me, Yester-You, Yesterday
+3 Never Had a Dream Come True
+3 Golden Lady
+3 Too High
+3 Pastime Paradise
+3 Love’s in Need of Love Today
+3 I Was Made to Love Her
+3 Hey Love
+3 Go Home
+3 Skeletons
+3 That’s What Friends Are For
+3 We Are the World
