@@ -13,7 +13,7 @@ import {
 } from './ui.js';
 import {
   settings, played, requestWake, releaseWake, Countdown,
-  revealKind, showRevealMsg, fillGlass, renderQuestionCard,
+  revealKind, showRevealMsg, fillGlass, renderQuestionCard, renderQuestionStepper,
 } from './common.js';
 import { createMultiplayer } from './mp.js';
 
@@ -41,7 +41,8 @@ const S = {
   mode: 'single',
   enabled: [],
   round: 0,
-  qNum: 0, // gewertete Frage in der Runde (1..3)
+  qNum: 0, // gewertete Frage in der Runde (1..qpr)
+  qpr: CONFIG.questionsPerRound, // Fragen bis zur Abrechnung
   fills: [],
   roundQIds: new Set(),
   lastCat: null,
@@ -92,7 +93,19 @@ function openSetup() {
     $('#setup-hint').hidden = !!list.length;
   });
   $('#btn-start-round').disabled = !S.enabled.length;
+  S.qpr = s.questions;
+  renderSetupRules();
+  renderQuestionStepper($('#setup-questions'), S.qpr, (n) => {
+    S.qpr = n;
+    settings.set({ questions: n });
+    renderSetupRules();
+  });
   showScreen('setup');
+}
+
+function renderSetupRules() {
+  const n = S.qpr;
+  $('#setup-rules').textContent = `${n} ${n === 1 ? 'Frage' : 'Fragen'} pro Runde · seltene Antworten halten dein Glas leer · danach trinkst du, was drin ist (max. ${CONFIG.maxSipsPerRound} Schlücke).`;
 }
 
 async function startSingle() {
@@ -138,7 +151,7 @@ async function showNewQuestion() {
     S.lastCat = pick.kategorie;
     const question = await getQuestion(pick.id, pick.kategorie);
     S.question = question;
-    renderQuestionCard(question, { cat: catName(question.kategorie), round: S.round, qNum: S.qNum, canSkip: true });
+    renderQuestionCard(question, { cat: catName(question.kategorie), round: S.round, qNum: S.qNum, total: S.qpr, canSkip: true });
     setPhase('frage');
     answerInput.setQuestion(question, getSearchIndex(question));
     $('#game-timer').hidden = true; // Singleplayer ohne Zeitlimit
@@ -204,7 +217,7 @@ async function reveal(sub) {
   }
   if (total > CONFIG.maxSipsPerRound) gameGlass.overflow(true);
 
-  const last = S.qNum >= CONFIG.questionsPerRound;
+  const last = S.qNum >= S.qpr;
   const next = $('#btn-next');
   next.textContent = last ? 'Zur Abrechnung' : 'Nächste Frage';
   next.hidden = false;
@@ -213,7 +226,7 @@ async function reveal(sub) {
 
 function onNext() {
   if (S.phase !== 'reveal') return;
-  if (S.qNum >= CONFIG.questionsPerRound) showResult();
+  if (S.qNum >= S.qpr) showResult();
   else nextQuestion();
 }
 
@@ -372,7 +385,7 @@ function howTo() {
       <li>Tippe deine Antwort als <b>ganzes Wort</b>. Erst dann erscheint sie zum Antippen – nur Einträge aus der Liste zählen, kleine Tippfehler werden erkannt.</li>
       <li><b>Je offensichtlicher</b> die Antwort, desto <b>voller</b> das Glas. Seltene Antworten halten es leer.</li>
       <li>„Nichts passt" oder keine Antwort füllt das Glas auch.</li>
-      <li>Nach 3 Fragen trinkst du so viele Schlücke, wie dein Glas voll ist (max. ${CONFIG.maxSipsPerRound}). Seltene Antworten geben auch mal 0,3 – abgerechnet wird gerundet (ab ,5 auf), unter 0,5 gibt es nur einen Mini-Schluck.</li>
+      <li>Zu Spielbeginn legt ihr fest, nach wie vielen Fragen abgerechnet wird (Standard: ${CONFIG.questionsPerRound}). Dann trinkst du so viele Schlücke, wie dein Glas voll ist (max. ${CONFIG.maxSipsPerRound}). Seltene Antworten geben auch mal 0,3 – abgerechnet wird gerundet (ab ,5 auf), unter 0,5 gibt es nur einen Mini-Schluck.</li>
     </ol>`,
     buttons: [{ label: 'Alles klar', value: true, kind: 'primary' }],
   });

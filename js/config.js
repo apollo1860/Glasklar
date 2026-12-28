@@ -1,7 +1,7 @@
 // Glasklar – zentrale Spielwerte. Hier anpassen, alles andere liest von hier.
 export const CONFIG = {
   // Füllung pro Frage nach tier der gewählten Antwort
-  // Dezimalwerte erlaubt (z. B. 0,3) – gerundet wird erst bei der Abrechnung nach 3 Fragen
+  // Dezimalwerte erlaubt (z. B. 0,3) – gerundet wird erst bei der Abrechnung nach der letzten Frage einer Runde
   fillByTier: { 1: 3, 2: 2, 3: 1, 4: 0.3, 5: 0 },
   // "Nichts passt" und keine Antwort bis Timer-Ende
   fillNothing: 3,
@@ -13,7 +13,9 @@ export const CONFIG = {
 
   // Schlücke pro Runde sind hierauf gekappt (= Füllstufen des Glases)
   maxSipsPerRound: 10,
-  questionsPerRound: 3,
+  questionsPerRound: 3, // Standard; zu Spielbeginn wählbar
+  questionsPerRoundMin: 1,
+  questionsPerRoundMax: 10,
 
   // Kein Zeitlimit – nur im Multiplayer: Sobald alle bis auf einen geantwortet haben,
   // bleiben dem letzten Spieler noch so viele Sekunden.

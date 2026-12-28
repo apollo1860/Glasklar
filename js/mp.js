@@ -15,6 +15,7 @@ import { confetti, sparkle, splash, vibrate, wait, reducedMotion, flyInto } from
 import { $, esc, showScreen, modal, toast, renderCategoryChips, sipsLabel, drinkLabel } from './ui.js';
 import {
   settings, played, requestWake, releaseWake, revealKind, assessment, showRevealMsg, fillGlass, renderQuestionCard,
+  renderQuestionStepper, clampQuestions,
 } from './common.js';
 import {
   getBackend, backendMode, roomPath, session, createRoom, joinRoom, startPresence, leaveRoom,
@@ -112,7 +113,7 @@ export function createMultiplayer(ctx) {
       const s = settings.get();
       const all = allCategories();
       const cats = (s.categories || all).filter((id) => all.includes(id));
-      const code = await createRoom(be, { name, categories: cats.length ? cats : all });
+      const code = await createRoom(be, { name, categories: cats.length ? cats : all, questions: s.questions });
       await enter(be, code);
     });
   }
@@ -284,6 +285,9 @@ export function createMultiplayer(ctx) {
   /* Lobby                                                             */
   /* ---------------------------------------------------------------- */
 
+  /** Fragen bis zur Abrechnung (vom Host zu Spielbeginn gewählt). */
+  const qpr = () => clampQuestions(M.meta?.questions ?? CONFIG.questionsPerRound);
+
   function renderLobby() {
     if (document.body.dataset.screen !== 'lobby') {
       showScreen('lobby');
@@ -299,17 +303,22 @@ export function createMultiplayer(ctx) {
     const cats = M.meta.categories?.length ? M.meta.categories : allCategories();
     $('#lobby-host-settings').hidden = !host;
     $('#lobby-guest-settings').hidden = host;
-    const key = `${host}|${cats.join(',')}`;
+    const nq = qpr();
+    const key = `${host}|${cats.join(',')}|${nq}`;
     if (key !== M.lobbySettingsKey) {
       M.lobbySettingsKey = key;
       if (host) {
+        renderQuestionStepper($('#lobby-questions'), nq, (n) => {
+          M.be.update(R('meta'), { questions: n }).catch(() => {});
+          settings.set({ questions: n });
+        });
         renderCategoryChips($('#lobby-categories'), ctx.getIndex().categories, cats, (list) => {
           M.be.update(R('meta'), { categories: list.length ? list : null }).catch(() => {});
           settings.set({ categories: list });
         });
       } else {
         const names = ctx.getIndex().categories.filter((c) => cats.includes(c.id)).map((c) => c.name);
-        $('#lobby-settings-text').innerHTML = `<b>Kategorien:</b> ${esc(names.join(', '))}`;
+        $('#lobby-settings-text').innerHTML = `<b>Fragen bis zur Abrechnung:</b> ${nq}<br><b>Kategorien:</b> ${esc(names.join(', '))}`;
       }
     }
 
@@ -444,7 +453,7 @@ export function createMultiplayer(ctx) {
     ctx.gameGlass.overflow(prior > CONFIG.maxSipsPerRound);
     ctx.gameGlass.setLevel(Math.min(prior, CONFIG.maxSipsPerRound), { animate: false });
     if (document.body.dataset.screen !== 'game') showScreen('game');
-    renderQuestionCard(data, { cat: ctx.catName(qs.kategorie), round: M.meta.round, qNum: M.meta.qNum, canSkip: isHost() });
+    renderQuestionCard(data, { cat: ctx.catName(qs.kategorie), round: M.meta.round, qNum: M.meta.qNum, total: qpr(), canSkip: isHost() });
     ctx.answerInput.setQuestion(data, getSearchIndex(data));
     if (M.submitted) ctx.answerInput.lock('Warte auf die anderen …');
     return true;
@@ -567,7 +576,7 @@ export function createMultiplayer(ctx) {
     const ready = $('#reveal-panel').dataset.done === '1';
     const host = isHost();
     const next = $('#btn-next');
-    next.textContent = M.meta.qNum >= CONFIG.questionsPerRound ? 'Zur Abrechnung' : 'Nächste Frage';
+    next.textContent = M.meta.qNum >= qpr() ? 'Zur Abrechnung' : 'Nächste Frage';
     next.hidden = !(ready && host);
     next.disabled = isPaused();
     $('#reveal-wait').hidden = !(ready && !host);
@@ -685,7 +694,7 @@ export function createMultiplayer(ctx) {
   function onNext() {
     if (!isHost() || M.meta?.phase !== 'reveal' || isPaused()) return;
     if ($('#reveal-panel').dataset.done !== '1') return;
-    if (M.meta.qNum >= CONFIG.questionsPerRound) toResult();
+    if (M.meta.qNum >= qpr()) toResult();
     else drawAndStart({ round: M.meta.round, qNum: M.meta.qNum + 1, newRound: false });
   }
 

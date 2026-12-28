@@ -1,8 +1,8 @@
 # Glasklar 🍺
 
-Trinkspiel als Webapp: Alle bekommen dieselbe „Nenne ein …"-Frage. Je offensichtlicher die Antwort, desto voller das Glas – seltene Antworten halten es leer. Nach 3 Fragen trinkt jede:r so viele Schlücke, wie das Glas voll ist (max. 10).
+Trinkspiel als Webapp: Alle bekommen dieselbe „Nenne ein …"-Frage. Je offensichtlicher die Antwort, desto voller das Glas – seltene Antworten halten es leer. Nach jeder Runde trinkt jede:r so viele Schlücke, wie das Glas voll ist (max. 10). Wie viele Fragen eine Runde hat, wird zu Spielbeginn gewählt (1–10, Standard 3; im Multiplayer legt das der Host in der Lobby fest).
 
-Füllung pro Antwort: tier1 = 3, tier2 = 2, tier3 = 1, tier4 = 0,3, tier5 = 0, „Nichts passt" = 3 (`CONFIG.fillByTier`, Dezimalwerte erlaubt). Gerundet wird erst bei der Abrechnung nach 3 Fragen: ab ,5 auf, darunter ab. Liegt die Runde über 0 und unter 0,5, heißt es nur „Mini-Schluck trinken" – ohne Zahl.
+Füllung pro Antwort: tier1 = 3, tier2 = 2, tier3 = 1, tier4 = 0,3, tier5 = 0, „Nichts passt" = 3 (`CONFIG.fillByTier`, Dezimalwerte erlaubt). Gerundet wird erst bei der Abrechnung am Ende der Runde: ab ,5 auf, darunter ab. Liegt die Runde über 0 und unter 0,5, heißt es nur „Mini-Schluck trinken" – ohne Zahl.
 
 🔞 Ab 18 · Verantwortungsvoll trinken · Alkoholfrei ist völlig ok.
 

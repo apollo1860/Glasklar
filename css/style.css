@@ -211,6 +211,10 @@ button { font: inherit; color: inherit; }
 
 /* ---------- Kategorien-Chips ---------- */
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.stepper { display: flex; align-items: center; gap: 14px; }
+.step-btn { font-size: 1.4rem; line-height: 1; }
+.step-btn:disabled { opacity: .35; cursor: default; transform: none; }
+.step-value { min-width: 8ch; text-align: center; font-weight: 700; font-size: 1.15rem; font-variant-numeric: tabular-nums; }
 .chip-toggle {
   display: inline-flex; align-items: center; gap: 8px;
   padding: 9px 14px; border-radius: 10px; cursor: pointer;

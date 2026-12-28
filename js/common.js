@@ -9,12 +9,42 @@ import { $ } from './ui.js';
 /* Einstellungen                                                       */
 /* ------------------------------------------------------------------ */
 
+/** Fragen pro Runde (bis zur Schluck-Abrechnung) auf den erlaubten Bereich begrenzen. */
+export function clampQuestions(n) {
+  const v = Math.round(Number(n));
+  if (!Number.isFinite(v)) return CONFIG.questionsPerRound;
+  return Math.min(CONFIG.questionsPerRoundMax, Math.max(CONFIG.questionsPerRoundMin, v));
+}
+
+/** Plus/Minus-Auswahl für die Anzahl Fragen pro Runde. */
+export function renderQuestionStepper(el, value, onChange) {
+  let v = clampQuestions(value);
+  el.innerHTML = `<div class="stepper" role="group" aria-label="Fragen bis zur Abrechnung">
+      <button type="button" class="icon-btn step-btn" data-step="-1" aria-label="Weniger Fragen">−</button>
+      <output class="step-value" aria-live="polite"></output>
+      <button type="button" class="icon-btn step-btn" data-step="1" aria-label="Mehr Fragen">+</button>
+    </div>`;
+  const out = el.querySelector('.step-value');
+  const paint = () => {
+    out.textContent = `${v} ${v === 1 ? 'Frage' : 'Fragen'}`;
+    el.querySelector('[data-step="-1"]').disabled = v <= CONFIG.questionsPerRoundMin;
+    el.querySelector('[data-step="1"]').disabled = v >= CONFIG.questionsPerRoundMax;
+  };
+  el.querySelectorAll('.step-btn').forEach((b) => b.addEventListener('click', () => {
+    const nv = clampQuestions(v + Number(b.dataset.step));
+    if (nv === v) return;
+    v = nv; paint(); onChange(v);
+  }));
+  paint();
+}
+
 export const settings = {
   get() {
     const s = store.get('settings', {});
     return {
       vibrate: s.vibrate !== false,
       categories: Array.isArray(s.categories) ? s.categories : null,
+      questions: clampQuestions(s.questions),
     };
   },
   set(patch) { store.set('settings', { ...this.get(), ...patch }); },
@@ -167,10 +197,10 @@ export async function fillGlass(glass, from, to, { stepMs = 420, sound = true } 
 }
 
 /** Fragenkarte, Fortschritt und Spielbildschirm für eine neue Frage vorbereiten. */
-export function renderQuestionCard(q, { cat, round, qNum, canSkip }) {
+export function renderQuestionCard(q, { cat, round, qNum, total, canSkip }) {
   $('#q-cat').textContent = cat?.name ?? q.kategorie;
   $('#q-text').textContent = q.text;
-  $('#q-progress').innerHTML = Array.from({ length: CONFIG.questionsPerRound }, (_, i) =>
+  $('#q-progress').innerHTML = Array.from({ length: clampQuestions(total ?? CONFIG.questionsPerRound) }, (_, i) =>
     `<span class="dot ${i < qNum - 1 ? 'done' : i === qNum - 1 ? 'now' : ''}"></span>`).join('');
   $('#round-label').textContent = `Runde ${round}`;
   $('#reveal-panel').hidden = true;
