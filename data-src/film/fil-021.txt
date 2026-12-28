@@ -1,0 +1,33 @@
+@id fil-021
+@text Nenne einen Pixar-Film
+@typ geschlossen
+
+1 Toy Story
+1 Findet Nemo = Finding Nemo
+2 Cars
+2 Die Monster AG = Monsters Inc
+2 Ratatouille
+2 Oben = Up
+2 Alles steht Kopf = Inside Out
+2 Die Unglaublichen = Die Unglaublichen – The Incredibles; The Incredibles
+2 WALL·E
+2 Coco = Coco – Lebendiger als das Leben
+3 Toy Story 2
+3 Toy Story 3
+3 Toy Story 4
+3 Findet Dorie = Finding Dory
+3 Cars 2
+3 Cars 3 = Cars 3: Evolution
+3 Die Monster Uni
+3 Merida = Merida – Legende der Highlands; Brave
+3 Die Unglaublichen 2
+3 Alles steht Kopf 2 = Inside Out 2
+3 Das große Krabbeln = A Bug’s Life
+3 Soul
+3 Luca
+4 Arlo & Spot = Good Dinosaur
+4 Onward = Onward: Keine halben Sachen
+4 Rot = Turning Red
+4 Lightyear
+4 Elemental
+5 Elio

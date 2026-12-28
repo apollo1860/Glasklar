@@ -1,0 +1,33 @@
+@id geo-072
+@text Nenne eine bewohnte deutsche Nord- oder Ostseeinsel
+@typ geschlossen
+
+1 Sylt
+1 Rügen
+2 Usedom
+2 Fehmarn
+2 Helgoland
+2 Norderney
+2 Borkum
+2 Föhr
+2 Amrum
+3 Juist
+3 Langeoog
+3 Spiekeroog
+3 Wangerooge
+3 Baltrum
+3 Pellworm
+3 Hiddensee
+3 Poel
+4 Neuwerk
+4 Hallig Hooge = Hooge
+4 Hallig Langeneß = Langeneß
+4 Ummanz
+4 Nordstrand
+4 Hallig Gröde = Gröde
+4 Hallig Oland = Oland
+4 Riems
+5 Vilm
+5 Hallig Nordstrandischmoor = Nordstrandischmoor
+5 Hallig Süderoog = Süderoog
+5 Greifswalder Oie = Oie

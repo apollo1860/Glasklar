@@ -1,0 +1,90 @@
+@id wis-013
+@text Nenne eine physikalische Einheit
+@typ geschlossen
+
+1 Meter
+1 Kilogramm = Kilo
+1 Sekunde
+2 Ampere
+2 Volt
+2 Watt
+2 Kelvin
+2 Grad Celsius = Celsius
+2 Newton
+2 Joule
+2 Liter
+2 Gramm
+2 Kilometer
+2 Stunde
+2 Minute
+2 Hertz
+2 Ohm
+2 Kalorie = Kilokalorie
+2 Pascal
+2 Bar
+3 Mol
+3 Candela
+3 Coulomb
+3 Farad
+3 Tesla
+3 Henry
+3 Weber
+3 Siemens
+3 Becquerel
+3 Gray
+3 Sievert
+3 Lux
+4 Lumen
+3 Kilowattstunde
+3 Tonne
+3 Zentimeter
+3 Millimeter
+3 Mikrometer
+3 Nanometer
+3 Lichtjahr
+4 Astronomische Einheit
+4 Parsec
+3 Grad Fahrenheit = Fahrenheit
+3 Pferdestärke = PS
+4 Elektronenvolt
+3 Dezibel
+3 Knoten
+3 Seemeile
+3 Meile
+3 Zoll = Inch
+3 Fuß
+4 Yard
+3 Pfund
+4 Unze
+3 Hektar
+4 Ar
+4 Grad = Winkelgrad
+4 Radiant
+4 Steradiant
+4 Atmosphäre
+4 Torr
+4 Millibar
+4 Angström
+4 Karat
+4 Barrel
+4 Gallone
+4 Erg
+4 Dyn
+4 Gauß
+4 Curie
+4 Rem
+4 Röntgen
+4 Kilopond
+3 Tag
+3 Jahr
+3 Hektopascal
+3 Kubikmeter
+3 Quadratmeter
+4 Festmeter
+4 Pint
+4 Rankine
+4 Dioptrie
+4 Katal
+4 Phon
+3 Bit
+3 Byte

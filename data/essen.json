@@ -13786,5 +13786,3153 @@
     "tier": 5
    }
   ]
+ },
+ {
+  "id": "ess-026",
+  "text": "Nenne einen Cocktail von der offiziellen IBA-Cocktail-Liste",
+  "kategorie": "essen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "ess-026-a0001",
+    "text": "Mojito",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-026-a0002",
+    "text": "Caipirinha",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-026-a0003",
+    "text": "Aperol Spritz",
+    "aliases": [
+     "Spritz",
+     "Spritz Veneziano"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "ess-026-a0004",
+    "text": "Piña Colada",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-026-a0005",
+    "text": "Margarita",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-026-a0006",
+    "text": "Cosmopolitan",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-026-a0007",
+    "text": "Long Island Iced Tea",
+    "aliases": [
+     "Long Island"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-026-a0008",
+    "text": "Moscow Mule",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-026-a0009",
+    "text": "Sex on the Beach",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-026-a0010",
+    "text": "Tequila Sunrise",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-026-a0011",
+    "text": "Cuba Libre",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-026-a0012",
+    "text": "Espresso Martini",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-026-a0013",
+    "text": "Negroni",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-026-a0014",
+    "text": "Old Fashioned",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-026-a0015",
+    "text": "Whiskey Sour",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-026-a0016",
+    "text": "Mai Tai",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-026-a0017",
+    "text": "Daiquiri",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-026-a0018",
+    "text": "Bloody Mary",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-026-a0019",
+    "text": "Dry Martini",
+    "aliases": [
+     "Martini"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-026-a0020",
+    "text": "Manhattan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-026-a0021",
+    "text": "Black Russian",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-026-a0022",
+    "text": "Pisco Sour",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-026-a0023",
+    "text": "Irish Coffee",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-026-a0024",
+    "text": "Bellini",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-026-a0025",
+    "text": "Mimosa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-026-a0026",
+    "text": "Kir",
+    "aliases": [
+     "Kir Royal"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-026-a0027",
+    "text": "French 75",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-026-a0028",
+    "text": "Zombie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-026-a0029",
+    "text": "Singapore Sling",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-026-a0030",
+    "text": "Mint Julep",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-026-a0031",
+    "text": "Paloma",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-026-a0032",
+    "text": "Dark ’n’ Stormy",
+    "aliases": [
+     "Dark and Stormy"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-026-a0033",
+    "text": "Americano",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-026-a0034",
+    "text": "Gin Fizz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-026-a0035",
+    "text": "Sidecar",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-026-a0036",
+    "text": "Tommy’s Margarita",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-026-a0037",
+    "text": "Lemon Drop Martini",
+    "aliases": [
+     "Lemon Drop"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-026-a0038",
+    "text": "Hemingway Special",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-026-a0039",
+    "text": "Sea Breeze",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-026-a0040",
+    "text": "Bramble",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-026-a0041",
+    "text": "Penicillin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-026-a0042",
+    "text": "Grasshopper",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-026-a0043",
+    "text": "Champagne Cocktail",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-026-a0044",
+    "text": "Alexander",
+    "aliases": [
+     "Brandy Alexander"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-026-a0045",
+    "text": "Boulevardier",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0046",
+    "text": "Aviation",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0047",
+    "text": "Clover Club",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0048",
+    "text": "Sazerac",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0049",
+    "text": "Vesper",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0050",
+    "text": "Last Word",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0051",
+    "text": "Paper Plane",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0052",
+    "text": "Bee’s Knees",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0053",
+    "text": "French Martini",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0054",
+    "text": "Corpse Reviver #2",
+    "aliases": [
+     "Corpse Reviver"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0055",
+    "text": "Rusty Nail",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0056",
+    "text": "Stinger",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0057",
+    "text": "Horse’s Neck",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0058",
+    "text": "Planter’s Punch",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0059",
+    "text": "Ramos Fizz",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0060",
+    "text": "John Collins",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0061",
+    "text": "Russian Spring Punch",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0062",
+    "text": "Southside",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0063",
+    "text": "Golden Dream",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0064",
+    "text": "French Connection",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0065",
+    "text": "Old Cuban",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0066",
+    "text": "New York Sour",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0067",
+    "text": "Naked and Famous",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0068",
+    "text": "Spicy Fifty",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0069",
+    "text": "Suffering Bastard",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0070",
+    "text": "Yellow Bird",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0071",
+    "text": "Barracuda",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0072",
+    "text": "Fernandito",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0073",
+    "text": "Canchánchara",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0074",
+    "text": "Illegal",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0075",
+    "text": "Trinidad Sour",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0076",
+    "text": "Tipperary",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0077",
+    "text": "Ve.n.to",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-026-a0078",
+    "text": "Angel Face",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "ess-026-a0079",
+    "text": "Between the Sheets",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "ess-026-a0080",
+    "text": "Brandy Crusta",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "ess-026-a0081",
+    "text": "Casino",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "ess-026-a0082",
+    "text": "Hanky Panky",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "ess-026-a0083",
+    "text": "Martinez",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "ess-026-a0084",
+    "text": "Mary Pickford",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "ess-026-a0085",
+    "text": "Monkey Gland",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "ess-026-a0086",
+    "text": "Paradise",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "ess-026-a0087",
+    "text": "Porto Flip",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "ess-026-a0088",
+    "text": "Tuxedo",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "ess-026-a0089",
+    "text": "Vieux Carré",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "ess-026-a0090",
+    "text": "White Lady",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "ess-026-a0091",
+    "text": "Rose",
+    "aliases": [],
+    "tier": 5
+   }
+  ]
+ },
+ {
+  "id": "ess-027",
+  "text": "Nenne ein Produkt von Ferrero",
+  "kategorie": "essen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "ess-027-a0001",
+    "text": "Nutella",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-027-a0002",
+    "text": "Kinder Schokolade",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-027-a0003",
+    "text": "Kinder Überraschung",
+    "aliases": [
+     "Überraschungsei",
+     "Ü-Ei",
+     "Kinder Überraschungsei"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "ess-027-a0004",
+    "text": "Kinder Bueno",
+    "aliases": [
+     "Bueno"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-027-a0005",
+    "text": "Ferrero Rocher",
+    "aliases": [
+     "Rocher"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-027-a0006",
+    "text": "Raffaello",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-027-a0007",
+    "text": "Hanuta",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-027-a0008",
+    "text": "Duplo",
+    "aliases": [
+     "Kinder Duplo"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-027-a0009",
+    "text": "Mon Chéri",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-027-a0010",
+    "text": "Milchschnitte",
+    "aliases": [
+     "Kinder Milchschnitte"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-027-a0011",
+    "text": "Kinder Riegel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-027-a0012",
+    "text": "Tic Tac",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-027-a0013",
+    "text": "Kinder Country",
+    "aliases": [
+     "Country"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-027-a0014",
+    "text": "Kinder Pingui",
+    "aliases": [
+     "Pingui"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-027-a0015",
+    "text": "Kinder Maxi King",
+    "aliases": [
+     "Maxi King"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-027-a0016",
+    "text": "Giotto",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-027-a0017",
+    "text": "Yogurette",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-027-a0018",
+    "text": "Kinder Happy Hippo",
+    "aliases": [
+     "Happy Hippo"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-027-a0019",
+    "text": "Kinder Joy",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-027-a0020",
+    "text": "Kinder Schoko-Bons",
+    "aliases": [
+     "Schoko-Bons"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-027-a0021",
+    "text": "Ferrero Küsschen",
+    "aliases": [
+     "Küsschen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-027-a0022",
+    "text": "Kinder Cards",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-027-a0023",
+    "text": "Pocket Coffee",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-027-a0024",
+    "text": "Rondnoir",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-027-a0025",
+    "text": "Kinder Choco Fresh",
+    "aliases": [
+     "Choco Fresh"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-027-a0026",
+    "text": "Kinder Mini Eggs",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-027-a0027",
+    "text": "Kinder Délice",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-027-a0028",
+    "text": "Nutella B-ready",
+    "aliases": [
+     "B-ready"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-027-a0029",
+    "text": "Kinder Cerealé",
+    "aliases": [
+     "Cerealé"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-027-a0030",
+    "text": "Kinder Brioss",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-027-a0031",
+    "text": "Ferrero Prestige",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-027-a0032",
+    "text": "Ferrero Collection",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-027-a0033",
+    "text": "Nutella Biscuits",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-027-a0034",
+    "text": "Kinder Bueno White",
+    "aliases": [
+     "Bueno White"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "ess-027-a0035",
+    "text": "Nutella Ice Cream",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-027-a0036",
+    "text": "Kinder Ice Cream",
+    "aliases": [],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "ess-028",
+  "text": "Nenne ein Festzelt auf dem Münchner Oktoberfest",
+  "kategorie": "essen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "ess-028-a0001",
+    "text": "Hofbräu-Festzelt",
+    "aliases": [
+     "Hofbräuzelt",
+     "Hofbräu"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "ess-028-a0002",
+    "text": "Schottenhamel",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-028-a0003",
+    "text": "Augustiner-Festhalle",
+    "aliases": [
+     "Augustiner"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-028-a0004",
+    "text": "Paulaner Festzelt",
+    "aliases": [
+     "Winzerer Fähndl",
+     "Paulaner"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-028-a0005",
+    "text": "Löwenbräu-Festzelt",
+    "aliases": [
+     "Löwenbräu"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-028-a0006",
+    "text": "Hacker-Festzelt",
+    "aliases": [
+     "Hacker",
+     "Himmel der Bayern"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-028-a0007",
+    "text": "Käfer Wiesn-Schänke",
+    "aliases": [
+     "Käfer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-028-a0008",
+    "text": "Schützen-Festzelt",
+    "aliases": [
+     "Schützenzelt"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-028-a0009",
+    "text": "Bräurosl",
+    "aliases": [
+     "Pschorr-Bräurosl"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-028-a0010",
+    "text": "Armbrustschützenzelt",
+    "aliases": [
+     "Armbrustschützen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-028-a0011",
+    "text": "Marstall",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-028-a0012",
+    "text": "Ochsenbraterei",
+    "aliases": [
+     "Spatenbräu-Festhalle"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-028-a0013",
+    "text": "Fischer-Vroni",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-028-a0014",
+    "text": "Kufflers Weinzelt",
+    "aliases": [
+     "Weinzelt"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-028-a0015",
+    "text": "Herzkasperlzelt",
+    "aliases": [
+     "Herzkasperl"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-028-a0016",
+    "text": "Festzelt Tradition",
+    "aliases": [
+     "Tradition"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-028-a0017",
+    "text": "Musikantenzelt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-028-a0018",
+    "text": "Café Kaiserschmarrn",
+    "aliases": [
+     "Kaiserschmarrn"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-028-a0019",
+    "text": "Wiesn Guglhupf",
+    "aliases": [
+     "Guglhupf"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-028-a0020",
+    "text": "Zum Stiftl",
+    "aliases": [
+     "Stiftl"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-028-a0021",
+    "text": "Ammer",
+    "aliases": [
+     "Hühner- und Entenbraterei Ammer"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-028-a0022",
+    "text": "Fisch-Bäda",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-028-a0023",
+    "text": "Münchner Knödelei",
+    "aliases": [
+     "Knödelei"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-028-a0024",
+    "text": "Kalbs-Kuchl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-028-a0025",
+    "text": "Glöckle Wirt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-028-a0026",
+    "text": "Hochreiters Haxnbraterei",
+    "aliases": [
+     "Haxnbraterei"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-028-a0027",
+    "text": "Wildstuben",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-028-a0028",
+    "text": "Poschners Hühner- und Entenbraterei",
+    "aliases": [
+     "Poschner"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-028-a0029",
+    "text": "Heimer Hendl- und Entenbraterei",
+    "aliases": [
+     "Heimer"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-028-a0030",
+    "text": "Bodos Cafézelt",
+    "aliases": [
+     "Bodos"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-028-a0031",
+    "text": "Schiebl’s Kaffeehaferl",
+    "aliases": [
+     "Kaffeehaferl"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-028-a0032",
+    "text": "Feisingers Kas- und Weinstubn",
+    "aliases": [
+     "Feisinger"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-028-a0033",
+    "text": "Heinz Wurst- und Hühnerbraterei",
+    "aliases": [
+     "Heinz"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-028-a0034",
+    "text": "Vinzenz Murr Metzger Stubn",
+    "aliases": [
+     "Vinzenzmurr"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "ess-029",
+  "text": "Nenne einen Münchner Biergarten",
+  "kategorie": "essen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "ess-029-a0001",
+    "text": "Chinesischer Turm",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-029-a0002",
+    "text": "Augustiner-Keller",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-029-a0003",
+    "text": "Hirschgarten",
+    "aliases": [
+     "Königlicher Hirschgarten"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-029-a0004",
+    "text": "Seehaus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-029-a0005",
+    "text": "Hofbräukeller",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-029-a0006",
+    "text": "Paulaner am Nockherberg",
+    "aliases": [
+     "Nockherberg"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-029-a0007",
+    "text": "Löwenbräukeller",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-029-a0008",
+    "text": "Viktualienmarkt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-029-a0009",
+    "text": "Hofbräuhaus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-029-a0010",
+    "text": "Aumeister",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-029-a0011",
+    "text": "Hirschau",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-029-a0012",
+    "text": "Taxisgarten",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-029-a0013",
+    "text": "Michaeligarten",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-029-a0014",
+    "text": "Waldwirtschaft",
+    "aliases": [
+     "Waldwirtschaft Großhesselohe",
+     "Wawi"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-029-a0015",
+    "text": "Menterschwaige",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-029-a0016",
+    "text": "Zum Flaucher",
+    "aliases": [
+     "Flaucher"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-029-a0017",
+    "text": "Max-Emanuel-Brauerei",
+    "aliases": [
+     "Max Emanuel"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-029-a0018",
+    "text": "Park-Café",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-029-a0019",
+    "text": "Wirtshaus am Bavariapark",
+    "aliases": [
+     "Bavariapark"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-029-a0020",
+    "text": "Forschungsbrauerei",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-029-a0021",
+    "text": "Sankt Emmeramsmühle",
+    "aliases": [
+     "Emmeramsmühle"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-029-a0022",
+    "text": "Siebenbrunn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-029-a0023",
+    "text": "Insel-Mühle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-029-a0024",
+    "text": "Kugler Alm",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-029-a0025",
+    "text": "Fasanerie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-029-a0026",
+    "text": "Tannengarten",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-029-a0027",
+    "text": "Mangostin",
+    "aliases": [
+     "Mangostin-Biergarten"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "ess-029-a0028",
+    "text": "Muffatwerk",
+    "aliases": [
+     "Muffatbiergarten"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "ess-029-a0029",
+    "text": "Paulaner Bräuhaus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-029-a0030",
+    "text": "Hinterbrühl",
+    "aliases": [
+     "Hinterbrühler See"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "ess-029-a0031",
+    "text": "Harlachinger Einkehr",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-029-a0032",
+    "text": "Franziskaner Garten",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-029-a0033",
+    "text": "Grüntal",
+    "aliases": [
+     "Gasthof Grüntal"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "ess-029-a0034",
+    "text": "Truderinger Wirtshaus",
+    "aliases": [],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "ess-030",
+  "text": "Nenne eine Rebsorte",
+  "kategorie": "essen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "ess-030-a0001",
+    "text": "Riesling",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-030-a0002",
+    "text": "Merlot",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-030-a0003",
+    "text": "Chardonnay",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-030-a0004",
+    "text": "Cabernet Sauvignon",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-030-a0005",
+    "text": "Grauburgunder",
+    "aliases": [
+     "Pinot Grigio",
+     "Pinot Gris"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-030-a0006",
+    "text": "Spätburgunder",
+    "aliases": [
+     "Pinot Noir"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-030-a0007",
+    "text": "Sauvignon Blanc",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-030-a0008",
+    "text": "Weißburgunder",
+    "aliases": [
+     "Pinot Blanc"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-030-a0009",
+    "text": "Müller-Thurgau",
+    "aliases": [
+     "Rivaner"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-030-a0010",
+    "text": "Silvaner",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-030-a0011",
+    "text": "Dornfelder",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-030-a0012",
+    "text": "Grüner Veltliner",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-030-a0013",
+    "text": "Primitivo",
+    "aliases": [
+     "Zinfandel"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-030-a0014",
+    "text": "Syrah",
+    "aliases": [
+     "Shiraz"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-030-a0015",
+    "text": "Tempranillo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-030-a0016",
+    "text": "Sangiovese",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-030-a0017",
+    "text": "Nebbiolo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-030-a0018",
+    "text": "Malbec",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-030-a0019",
+    "text": "Grenache",
+    "aliases": [
+     "Garnacha"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-030-a0020",
+    "text": "Gewürztraminer",
+    "aliases": [
+     "Traminer"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-030-a0021",
+    "text": "Lemberger",
+    "aliases": [
+     "Blaufränkisch"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-030-a0022",
+    "text": "Trollinger",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-030-a0023",
+    "text": "Zweigelt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-030-a0024",
+    "text": "Muskateller",
+    "aliases": [
+     "Muscat"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-030-a0025",
+    "text": "Kerner",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-030-a0026",
+    "text": "Scheurebe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-030-a0027",
+    "text": "Cabernet Franc",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-030-a0028",
+    "text": "Montepulciano",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-030-a0029",
+    "text": "Glera",
+    "aliases": [
+     "Prosecco"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-030-a0030",
+    "text": "Portugieser",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-030-a0031",
+    "text": "Regent",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-030-a0032",
+    "text": "Pinotage",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-030-a0033",
+    "text": "Carménère",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-030-a0034",
+    "text": "Chenin Blanc",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-030-a0035",
+    "text": "Viognier",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-030-a0036",
+    "text": "Barbera",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-030-a0037",
+    "text": "Albariño",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-030-a0038",
+    "text": "Verdejo",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-030-a0039",
+    "text": "Gamay",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-030-a0040",
+    "text": "Sémillon",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-030-a0041",
+    "text": "Bacchus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-030-a0042",
+    "text": "Ortega",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-030-a0043",
+    "text": "Auxerrois",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-030-a0044",
+    "text": "Mourvèdre",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-030-a0045",
+    "text": "Petit Verdot",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-030-a0046",
+    "text": "Nero d’Avola",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-030-a0047",
+    "text": "Aglianico",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-030-a0048",
+    "text": "Touriga Nacional",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-030-a0049",
+    "text": "Furmint",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-030-a0050",
+    "text": "Vermentino",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-030-a0051",
+    "text": "Trebbiano",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-030-a0052",
+    "text": "Cabernet Dorsa",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-030-a0053",
+    "text": "Acolon",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-030-a0054",
+    "text": "Schwarzriesling",
+    "aliases": [
+     "Pinot Meunier"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "ess-030-a0055",
+    "text": "Solaris",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-030-a0056",
+    "text": "Cabernet Blanc",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-030-a0057",
+    "text": "Elbling",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "ess-030-a0058",
+    "text": "Huxelrebe",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "ess-030-a0059",
+    "text": "Ehrenfelser",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "ess-030-a0060",
+    "text": "Gutedel",
+    "aliases": [
+     "Chasselas"
+    ],
+    "tier": 5
+   }
+  ]
+ },
+ {
+  "id": "ess-031",
+  "text": "Nenne eine Kaffeespezialität",
+  "kategorie": "essen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "ess-031-a0001",
+    "text": "Cappuccino",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-031-a0002",
+    "text": "Espresso",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-031-a0003",
+    "text": "Latte Macchiato",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-031-a0004",
+    "text": "Milchkaffee",
+    "aliases": [
+     "Café au Lait"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-031-a0005",
+    "text": "Americano",
+    "aliases": [
+     "Caffè Americano"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-031-a0006",
+    "text": "Flat White",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-031-a0007",
+    "text": "Caffè Latte",
+    "aliases": [
+     "Latte"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-031-a0008",
+    "text": "Espresso Macchiato",
+    "aliases": [
+     "Macchiato"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-031-a0009",
+    "text": "Eiskaffee",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-031-a0010",
+    "text": "Irish Coffee",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-031-a0011",
+    "text": "Filterkaffee",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-031-a0012",
+    "text": "Cold Brew",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-031-a0013",
+    "text": "Ristretto",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-031-a0014",
+    "text": "Lungo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-031-a0015",
+    "text": "Doppio",
+    "aliases": [
+     "Doppelter Espresso"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-031-a0016",
+    "text": "Mokka",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-031-a0017",
+    "text": "Wiener Melange",
+    "aliases": [
+     "Melange"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-031-a0018",
+    "text": "Einspänner",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-031-a0019",
+    "text": "Cortado",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-031-a0020",
+    "text": "Frappé",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-031-a0021",
+    "text": "Affogato",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-031-a0022",
+    "text": "Türkischer Kaffee",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-031-a0023",
+    "text": "Pharisäer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-031-a0024",
+    "text": "Café Corretto",
+    "aliases": [
+     "Corretto"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-031-a0025",
+    "text": "Mocaccino",
+    "aliases": [
+     "Mochaccino",
+     "Caffè Mocha"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-031-a0026",
+    "text": "Iced Latte",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-031-a0027",
+    "text": "Frappuccino",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-031-a0028",
+    "text": "Café Crème",
+    "aliases": [
+     "Café Crema",
+     "Kaffee Crema"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-031-a0029",
+    "text": "Pumpkin Spice Latte",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-031-a0030",
+    "text": "Espresso Tonic",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-031-a0031",
+    "text": "Chai Latte",
+    "aliases": [
+     "Dirty Chai"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-031-a0032",
+    "text": "Dalgona",
+    "aliases": [
+     "Dalgona Coffee"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "ess-031-a0033",
+    "text": "Bicerin",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-031-a0034",
+    "text": "Galão",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-031-a0035",
+    "text": "Red Eye",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-031-a0036",
+    "text": "Kleiner Brauner",
+    "aliases": [
+     "Brauner"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "ess-031-a0037",
+    "text": "Verlängerter",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-031-a0038",
+    "text": "Franziskaner",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-031-a0039",
+    "text": "Fiaker",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-031-a0040",
+    "text": "Piccolo",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-031-a0041",
+    "text": "Breve",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-031-a0042",
+    "text": "Cafe Bombon",
+    "aliases": [
+     "Bombón"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "ess-031-a0043",
+    "text": "Carajillo",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-031-a0044",
+    "text": "Rüdesheimer Kaffee",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-031-a0045",
+    "text": "Kaisermelange",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-031-a0046",
+    "text": "Marocchino",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-031-a0047",
+    "text": "Café de Olla",
+    "aliases": [],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "ess-032",
+  "text": "Nenne eine Spirituosen-Art",
+  "kategorie": "essen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "ess-032-a0001",
+    "text": "Wodka",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-032-a0002",
+    "text": "Gin",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-032-a0003",
+    "text": "Rum",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-032-a0004",
+    "text": "Whisky",
+    "aliases": [
+     "Whiskey"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "ess-032-a0005",
+    "text": "Tequila",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-032-a0006",
+    "text": "Korn",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-032-a0007",
+    "text": "Likör",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-032-a0008",
+    "text": "Schnaps",
+    "aliases": [
+     "Obstbrand",
+     "Obstler"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-032-a0009",
+    "text": "Weinbrand",
+    "aliases": [
+     "Brandy"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-032-a0010",
+    "text": "Cognac",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-032-a0011",
+    "text": "Jägermeister",
+    "aliases": [
+     "Kräuterlikör"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-032-a0012",
+    "text": "Ouzo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-032-a0013",
+    "text": "Grappa",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-032-a0014",
+    "text": "Sambuca",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-032-a0015",
+    "text": "Absinth",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-032-a0016",
+    "text": "Bourbon",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-032-a0017",
+    "text": "Mezcal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-032-a0018",
+    "text": "Raki",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-032-a0019",
+    "text": "Calvados",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-032-a0020",
+    "text": "Armagnac",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-032-a0021",
+    "text": "Pisco",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-032-a0022",
+    "text": "Cachaça",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-032-a0023",
+    "text": "Aquavit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-032-a0024",
+    "text": "Slibowitz",
+    "aliases": [
+     "Sliwowitz"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-032-a0025",
+    "text": "Williams",
+    "aliases": [
+     "Williamsbirne"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-032-a0026",
+    "text": "Kirschwasser",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-032-a0027",
+    "text": "Enzian",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-032-a0028",
+    "text": "Scotch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-032-a0029",
+    "text": "Limoncello",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-032-a0030",
+    "text": "Amaretto",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-032-a0031",
+    "text": "Pastis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-032-a0032",
+    "text": "Metaxa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-032-a0033",
+    "text": "Eierlikör",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-032-a0034",
+    "text": "Himbeergeist",
+    "aliases": [
+     "Geist"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-032-a0035",
+    "text": "Genever",
+    "aliases": [
+     "Wacholder"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-032-a0036",
+    "text": "Pálinka",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-032-a0037",
+    "text": "Rakija",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-032-a0038",
+    "text": "Arrak",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-032-a0039",
+    "text": "Baijiu",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-032-a0040",
+    "text": "Soju",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-032-a0041",
+    "text": "Tsipouro",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-032-a0042",
+    "text": "Anisette",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-032-a0043",
+    "text": "Mastika",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-032-a0044",
+    "text": "Tresterbrand",
+    "aliases": [
+     "Trester"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "ess-032-a0045",
+    "text": "Kümmel",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-032-a0046",
+    "text": "Chartreuse",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-032-a0047",
+    "text": "Rye",
+    "aliases": [
+     "Rye Whiskey"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "ess-032-a0048",
+    "text": "Shochu",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-032-a0049",
+    "text": "Kräuterschnaps",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-032-a0050",
+    "text": "Kornbrand",
+    "aliases": [
+     "Doppelkorn"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "ess-032-a0051",
+    "text": "Bärenfang",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-032-a0052",
+    "text": "Krupnik",
+    "aliases": [],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "ess-033",
+  "text": "Nenne eine Teesorte",
+  "kategorie": "essen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "ess-033-a0001",
+    "text": "Pfefferminztee",
+    "aliases": [
+     "Pfefferminze",
+     "Minztee"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "ess-033-a0002",
+    "text": "Schwarzer Tee",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-033-a0003",
+    "text": "Grüner Tee",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-033-a0004",
+    "text": "Kamillentee",
+    "aliases": [
+     "Kamille"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-033-a0005",
+    "text": "Früchtetee",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-033-a0006",
+    "text": "Kräutertee",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-033-a0007",
+    "text": "Rooibos",
+    "aliases": [
+     "Rotbusch",
+     "Rooibostee"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-033-a0008",
+    "text": "Earl Grey",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-033-a0009",
+    "text": "Chai",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-033-a0010",
+    "text": "Matcha",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-033-a0011",
+    "text": "Ingwertee",
+    "aliases": [
+     "Ingwer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-033-a0012",
+    "text": "Fencheltee",
+    "aliases": [
+     "Fenchel"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-033-a0013",
+    "text": "Jasmintee",
+    "aliases": [
+     "Jasmin"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-033-a0014",
+    "text": "Oolong",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-033-a0015",
+    "text": "Weißer Tee",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-033-a0016",
+    "text": "Darjeeling",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-033-a0017",
+    "text": "Assam",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-033-a0018",
+    "text": "Ceylon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-033-a0019",
+    "text": "English Breakfast",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-033-a0020",
+    "text": "Salbeitee",
+    "aliases": [
+     "Salbei"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-033-a0021",
+    "text": "Hagebuttentee",
+    "aliases": [
+     "Hagebutte"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-033-a0022",
+    "text": "Brennnesseltee",
+    "aliases": [
+     "Brennnessel"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-033-a0023",
+    "text": "Lindenblütentee",
+    "aliases": [
+     "Lindenblüte"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-033-a0024",
+    "text": "Mate",
+    "aliases": [
+     "Matetee"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-033-a0025",
+    "text": "Melissentee",
+    "aliases": [
+     "Melisse",
+     "Zitronenmelisse"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-033-a0026",
+    "text": "Ostfriesentee",
+    "aliases": [
+     "Ostfriesische Mischung"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-033-a0027",
+    "text": "Eistee",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-033-a0028",
+    "text": "Sencha",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-033-a0029",
+    "text": "Bubble Tea",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-033-a0030",
+    "text": "Lapsang Souchong",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-033-a0031",
+    "text": "Pu-Erh",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-033-a0032",
+    "text": "Gunpowder",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-033-a0033",
+    "text": "Thymiantee",
+    "aliases": [
+     "Thymian"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "ess-033-a0034",
+    "text": "Hibiskustee",
+    "aliases": [
+     "Hibiskus"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "ess-033-a0035",
+    "text": "Rosmarintee",
+    "aliases": [
+     "Rosmarin"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "ess-033-a0036",
+    "text": "Lavendeltee",
+    "aliases": [
+     "Lavendel"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "ess-033-a0037",
+    "text": "Holunderblütentee",
+    "aliases": [
+     "Holunderblüte"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "ess-033-a0038",
+    "text": "Anistee",
+    "aliases": [
+     "Anis"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "ess-033-a0039",
+    "text": "Kurkumatee",
+    "aliases": [
+     "Kurkuma"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "ess-033-a0040",
+    "text": "Genmaicha",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-033-a0041",
+    "text": "Bancha",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-033-a0042",
+    "text": "Gyokuro",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-033-a0043",
+    "text": "Hojicha",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-033-a0044",
+    "text": "Lemongrass",
+    "aliases": [
+     "Zitronengras"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "ess-033-a0045",
+    "text": "Honeybush",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-033-a0046",
+    "text": "Kombucha",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-033-a0047",
+    "text": "Russian Caravan",
+    "aliases": [],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "ess-034",
+  "text": "Nenne eine Käsesorte",
+  "kategorie": "essen",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "ess-034-a0001",
+    "text": "Gouda",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-034-a0002",
+    "text": "Mozzarella",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-034-a0003",
+    "text": "Emmentaler",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "ess-034-a0004",
+    "text": "Camembert",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-034-a0005",
+    "text": "Brie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-034-a0006",
+    "text": "Parmesan",
+    "aliases": [
+     "Parmigiano Reggiano"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-034-a0007",
+    "text": "Feta",
+    "aliases": [
+     "Schafskäse"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-034-a0008",
+    "text": "Cheddar",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-034-a0009",
+    "text": "Edamer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-034-a0010",
+    "text": "Gorgonzola",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-034-a0011",
+    "text": "Mascarpone",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-034-a0012",
+    "text": "Frischkäse",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-034-a0013",
+    "text": "Hüttenkäse",
+    "aliases": [
+     "Körniger Frischkäse"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "ess-034-a0014",
+    "text": "Bergkäse",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-034-a0015",
+    "text": "Raclette",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-034-a0016",
+    "text": "Ricotta",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "ess-034-a0017",
+    "text": "Roquefort",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-034-a0018",
+    "text": "Tilsiter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-034-a0019",
+    "text": "Gruyère",
+    "aliases": [
+     "Greyerzer"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-034-a0020",
+    "text": "Appenzeller",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-034-a0021",
+    "text": "Limburger",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-034-a0022",
+    "text": "Harzer",
+    "aliases": [
+     "Harzer Roller"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-034-a0023",
+    "text": "Butterkäse",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-034-a0024",
+    "text": "Manchego",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-034-a0025",
+    "text": "Pecorino",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-034-a0026",
+    "text": "Grana Padano",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-034-a0027",
+    "text": "Halloumi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-034-a0028",
+    "text": "Comté",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-034-a0029",
+    "text": "Leerdammer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-034-a0030",
+    "text": "Maasdamer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-034-a0031",
+    "text": "Ziegenkäse",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-034-a0032",
+    "text": "Provolone",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-034-a0033",
+    "text": "Burrata",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-034-a0034",
+    "text": "Paneer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-034-a0035",
+    "text": "Stilton",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-034-a0036",
+    "text": "Munster",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-034-a0037",
+    "text": "Romadur",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-034-a0038",
+    "text": "Cambozola",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-034-a0039",
+    "text": "Obatzda",
+    "aliases": [
+     "Obatzter"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "ess-034-a0040",
+    "text": "Quark",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "ess-034-a0041",
+    "text": "Taleggio",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-034-a0042",
+    "text": "Weißlacker",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-034-a0043",
+    "text": "Scamorza",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-034-a0044",
+    "text": "Esrom",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-034-a0045",
+    "text": "Havarti",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-034-a0046",
+    "text": "Danbo",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-034-a0047",
+    "text": "Reblochon",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-034-a0048",
+    "text": "Tête de Moine",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-034-a0049",
+    "text": "Vacherin",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-034-a0050",
+    "text": "Fontina",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-034-a0051",
+    "text": "Asiago",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-034-a0052",
+    "text": "Bavaria Blu",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-034-a0053",
+    "text": "Tomme",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-034-a0054",
+    "text": "Saint Albray",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-034-a0055",
+    "text": "Livarot",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-034-a0056",
+    "text": "Époisses",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-034-a0057",
+    "text": "Mimolette",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-034-a0058",
+    "text": "Sbrinz",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-034-a0059",
+    "text": "Kochkäse",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-034-a0060",
+    "text": "Handkäse",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-034-a0061",
+    "text": "Mainzer",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-034-a0062",
+    "text": "Schmelzkäse",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-034-a0063",
+    "text": "Mondseer",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-034-a0064",
+    "text": "Morbier",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-034-a0065",
+    "text": "Caciocavallo",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-034-a0066",
+    "text": "Stracchino",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-034-a0067",
+    "text": "Labneh",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "ess-034-a0068",
+    "text": "Queso Fresco",
+    "aliases": [],
+    "tier": 4
+   }
+  ]
  }
 ]

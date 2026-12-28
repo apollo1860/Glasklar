@@ -1,0 +1,31 @@
+@id spo-031
+@text Nenne einen deutschen Formel-1-Fahrer
+@typ geschlossen
+
+1 Michael Schumacher = Schumi
+1 Sebastian Vettel = Vettel
+2 Nico Rosberg = Rosberg
+2 Ralf Schumacher
+2 Nico Hülkenberg = Hülkenberg; Hulk
+2 Mick Schumacher
+2 Nick Heidfeld = Heidfeld
+2 Heinz-Harald Frentzen = Frentzen
+3 Timo Glock = Glock
+3 Adrian Sutil = Sutil
+3 Pascal Wehrlein = Wehrlein
+3 Wolfgang von Trips = Graf Berghe von Trips; von Trips
+3 Hans-Joachim Stuck = Stuck
+3 Jochen Mass = Mass
+3 Stefan Bellof = Bellof
+4 Rolf Stommelen = Stommelen
+4 Manfred Winkelhock
+4 Markus Winkelhock
+4 Joachim Winkelhock
+4 Christian Danner = Danner
+4 Hans Herrmann = Herrmann
+4 Bernd Schneider
+4 André Lotterer = Lotterer
+5 Michael Bartels = Bartels
+5 Volker Weidler = Weidler
+5 Hans Heyer = Heyer
+5 Karl Kling = Kling

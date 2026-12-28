@@ -1,0 +1,42 @@
+@id mus-042
+@text Nenne einen Song von Justin Bieber
+@typ geschlossen
+
+1 Baby
+1 Sorry
+2 Love Yourself
+2 What Do You Mean?
+2 Peaches
+2 Stay
+2 Ghost
+2 Yummy
+2 Intentions
+2 Despacito (Remix) = Despacito
+2 Boyfriend
+2 Beauty and a Beat
+2 Where Are Ü Now
+3 As Long as You Love Me
+3 Never Say Never
+3 One Time
+3 Mistletoe
+3 Company
+3 Purpose
+3 Friends
+3 10,000 Hours
+3 Holy
+3 Anyone
+3 Lonely
+3 Confident
+3 Somebody to Love
+3 Eenie Meenie
+3 U Smile
+3 Daisies
+4 All That Matters
+4 Pray
+4 Never Let You Go
+4 Hold On
+4 Off My Face
+4 Love Me
+4 Favorite Girl
+4 Heartbreaker
+4 Go Baby

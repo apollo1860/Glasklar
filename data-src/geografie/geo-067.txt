@@ -1,0 +1,48 @@
+@id geo-067
+@text Nenne ein Land, das eine Monarchie ist
+@typ geschlossen
+# Alle Länder mit Monarch als Staatsoberhaupt, inkl. Commonwealth Realms (König Charles III.).
+
+1 Vereinigtes Königreich = Großbritannien; England; UK
+2 Spanien
+2 Niederlande = Holland
+2 Belgien
+2 Dänemark
+2 Norwegen
+2 Schweden
+2 Monaco
+2 Liechtenstein
+2 Saudi-Arabien
+2 Japan
+2 Thailand
+3 Luxemburg
+3 Vatikanstadt = Vatikan
+3 Andorra
+3 Marokko
+3 Jordanien
+3 Katar
+3 Kuwait
+3 Bahrain
+3 Oman
+3 Vereinigte Arabische Emirate = VAE; Emirate
+3 Brunei
+3 Bhutan
+3 Kanada
+3 Australien
+3 Neuseeland
+3 Jamaika
+3 Kambodscha
+3 Malaysia
+4 Tonga
+4 Eswatini = Swasiland
+4 Lesotho
+4 Bahamas
+4 Belize
+4 Papua-Neuguinea
+4 Salomonen
+4 Tuvalu
+4 Grenada
+4 St. Lucia = Saint Lucia
+4 St. Vincent und die Grenadinen = St. Vincent
+4 St. Kitts und Nevis = St. Kitts
+4 Antigua und Barbuda = Antigua

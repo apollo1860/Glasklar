@@ -1,0 +1,49 @@
+@id mar-027
+@text Nenne ein Modell von Audi
+@typ geschlossen
+
+1 A4
+1 A3
+2 A6
+2 Q5
+2 A1
+2 Q3
+2 Q7
+2 A8
+2 TT
+2 R8
+2 A5
+2 Q8
+2 e-tron = Q8 e-tron
+2 RS6
+3 A7
+3 A2
+3 Q2
+3 Q4 e-tron = Q4
+3 Q6 e-tron = Q6
+3 e-tron GT
+3 A6 e-tron
+3 RS3
+3 RS4
+3 RS5
+3 RS7
+3 RS Q8
+3 S3
+3 S4
+3 S5
+3 S6
+3 S8
+3 SQ5
+3 SQ7
+3 SQ8
+4 TT RS
+3 Audi 80 = 80
+3 Audi 100 = 100
+4 Audi 200 = 200
+4 Audi 50 = 50
+4 Audi V8 = V8
+3 Quattro = Ur-Quattro
+4 Allroad = A6 Allroad
+4 Sport Quattro
+4 Cabriolet = Audi Cabriolet
+4 F103

@@ -1,0 +1,71 @@
+@id mar-030
+@text Nenne eine Videospielkonsole
+@typ geschlossen
+
+1 PlayStation = PlayStation 1; PS1; PSX
+1 Nintendo Switch = Switch
+1 Xbox
+2 PlayStation 2 = PS2
+2 PlayStation 3 = PS3
+2 PlayStation 4 = PS4
+2 PlayStation 5 = PS5
+2 Xbox 360
+2 Xbox One
+2 Xbox Series X = Xbox Series S; Xbox Series
+2 Wii
+2 Game Boy
+2 Nintendo DS = DS
+2 Nintendo 64 = N64
+2 Super Nintendo = SNES
+2 NES = Nintendo Entertainment System
+2 Nintendo Switch 2 = Switch 2
+2 GameCube
+3 Wii U
+3 Game Boy Color
+3 Game Boy Advance = GBA
+3 Nintendo 3DS = 3DS
+3 PlayStation Portable = PSP
+3 PlayStation Vita = PS Vita
+3 Sega Mega Drive = Mega Drive; Genesis
+3 Sega Dreamcast = Dreamcast
+3 Sega Saturn = Saturn
+3 Sega Master System = Master System
+3 Game Gear
+3 Atari 2600
+3 Steam Deck
+3 Virtual Boy
+3 Atari Jaguar = Jaguar
+3 Atari Lynx = Lynx
+3 Neo Geo
+3 Ouya
+3 Magnavox Odyssey = Odyssey
+4 PC Engine = TurboGrafx
+4 ColecoVision
+4 Intellivision
+4 Vectrex
+4 3DO
+3 Nintendo DSi = DSi
+3 Game & Watch
+3 PlayStation Portal
+3 Steam Machine
+4 Atari 7800
+4 Atari 5200
+4 Philips CD-i = CD-i
+4 Sega 32X = 32X
+4 Sega CD = Mega CD
+4 Neo Geo Pocket
+4 WonderSwan
+4 N-Gage
+4 Nintendo 2DS = 2DS
+4 Pokémon Mini
+4 Game.com
+4 Amiga CD32 = CD32
+4 Fairchild Channel F = Channel F
+4 Xbox Ally = ROG Xbox Ally
+3 Asus ROG Ally = ROG Ally
+4 Lenovo Legion Go = Legion Go
+4 Evercade
+4 Playdate
+4 Analogue Pocket
+3 Stadia = Google Stadia
+4 Atari VCS

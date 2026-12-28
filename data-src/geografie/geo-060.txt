@@ -1,0 +1,37 @@
+@id geo-060
+@text Nenne ein Mitgliedsland der NATO
+@typ geschlossen
+# 32 Mitglieder (Stand 2026).
+
+1 USA = Vereinigte Staaten; Amerika
+1 Deutschland
+2 Frankreich
+2 Vereinigtes Königreich = Großbritannien; England; UK
+2 Italien
+2 Kanada
+2 Türkei
+2 Polen
+2 Spanien
+2 Niederlande = Holland
+3 Belgien
+3 Norwegen
+3 Dänemark
+3 Portugal
+3 Griechenland
+3 Finnland
+3 Schweden
+3 Tschechien
+3 Ungarn
+3 Luxemburg
+3 Island
+3 Rumänien
+4 Bulgarien
+4 Kroatien
+4 Slowakei
+4 Slowenien
+4 Estland
+4 Lettland
+4 Litauen
+4 Albanien
+5 Montenegro
+5 Nordmazedonien = Mazedonien

@@ -1,0 +1,68 @@
+@id fil-042
+@text Nenne eine Figur aus „Naruto“
+@typ geschlossen
+
+1 Naruto = Naruto Uzumaki
+1 Sasuke = Sasuke Uchiha
+2 Sakura = Sakura Haruno
+2 Kakashi = Kakashi Hatake
+2 Itachi = Itachi Uchiha
+2 Gaara
+2 Hinata = Hinata Hyuga
+2 Shikamaru
+2 Rock Lee = Lee
+2 Jiraiya
+2 Orochimaru
+2 Madara = Madara Uchiha
+2 Kurama = Kyubi; Neunschwänziger Fuchs
+3 Neji
+3 Tsunade
+3 Obito
+3 Minato
+3 Pain = Nagato
+3 Konan
+3 Kisame
+3 Deidara
+3 Sasori
+3 Hidan
+3 Kakuzu
+3 Kabuto
+3 Iruka
+3 Choji
+3 Ino
+3 Kiba
+3 Shino
+3 Tenten
+3 Might Guy = Guy; Gai
+3 Hashirama
+3 Tobirama
+3 Hiruzen = Sarutobi; Der dritte Hokage
+3 Killer Bee = Bee
+3 Boruto
+3 Zabuza
+3 Haku
+3 Temari
+3 Kankuro
+3 Sai
+3 Yamato
+3 Danzo
+3 Kaguya
+3 Zetsu
+4 Akamaru
+4 Kushina
+4 Shizune
+4 Asuma
+4 Kurenai
+4 Konohamaru
+4 Tobi
+4 Kimimaro
+4 Hanabi
+4 Mei Terumi
+4 Ay = Raikage
+4 Ōnoki = Tsuchikage
+4 Yugito
+4 Shisui
+4 Indra
+4 Ashura
+4 Gamabunta
+4 Pakkun

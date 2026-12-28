@@ -1,0 +1,41 @@
+@id fil-026
+@text Nenne eine Figur aus der US-Serie „The Office“
+@typ geschlossen
+
+1 Michael Scott = Michael
+1 Dwight Schrute = Dwight
+1 Jim Halpert = Jim
+1 Pam Beesly = Pam
+2 Andy Bernard = Andy
+2 Kevin Malone = Kevin
+2 Angela Martin = Angela
+2 Ryan Howard = Ryan
+2 Oscar Martinez = Oscar
+2 Stanley Hudson = Stanley
+2 Creed Bratton = Creed
+2 Kelly Kapoor = Kelly
+2 Toby Flenderson = Toby
+3 Phyllis Vance = Phyllis
+3 Meredith Palmer = Meredith
+3 Darryl Philbin = Darryl
+3 Erin Hannon = Erin
+3 Holly Flax = Holly
+3 Jan Levinson = Jan
+3 Gabe Lewis = Gabe
+3 David Wallace = Wallace
+3 Roy Anderson = Roy
+3 Karen Filippelli = Karen
+3 Robert California
+3 Nellie Bertram = Nellie
+3 Todd Packer = Packer
+3 Mose Schrute = Mose
+4 Clark Green = Clark
+4 Pete Miller = Pete
+4 Jo Bennett = Jo
+4 Deangelo Vickers = Deangelo
+4 Bob Vance
+4 Charles Miner = Charles
+4 Hank
+4 Cathy Simms = Cathy
+4 Danny Cordray = Danny
+4 Senator Lipton = Robert Lipton

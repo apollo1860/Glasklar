@@ -1,0 +1,40 @@
+@id mus-056
+@text Nenne einen Song von Elton John
+@typ geschlossen
+
+1 Rocket Man
+1 Your Song
+2 I’m Still Standing
+2 Candle in the Wind
+2 Can You Feel the Love Tonight
+2 Tiny Dancer
+2 Crocodile Rock
+2 Bennie and the Jets
+2 Don’t Go Breaking My Heart
+2 Sacrifice
+2 Nikita
+2 Cold Heart
+3 Goodbye Yellow Brick Road
+3 Sorry Seems to Be the Hardest Word
+3 Daniel
+3 Saturday Night’s Alright for Fighting
+3 Don’t Let the Sun Go Down on Me
+3 Circle of Life
+3 I Guess That’s Why They Call It the Blues
+3 Are You Ready for Love
+3 Blue Eyes
+3 Sad Songs (Say So Much) = Sad Songs
+3 Something About the Way You Look Tonight
+3 Philadelphia Freedom
+3 Levon
+3 Hold Me Closer
+3 Step Into Christmas
+4 Funeral for a Friend
+4 Island Girl
+4 Healing Hands
+4 Believe
+4 Kiss the Bride
+4 Passengers
+4 Song for Guy
+4 Club at the End of the Street
+4 Skyline Pigeon

@@ -1,0 +1,34 @@
+@id geo-075
+@text Nenne eine Großstadt in Nordrhein-Westfalen (ab 100.000 Einwohner)
+@typ geschlossen
+
+1 Köln
+1 Düsseldorf
+1 Dortmund
+2 Essen
+2 Duisburg
+2 Bochum
+2 Bonn
+2 Münster
+2 Gelsenkirchen
+2 Aachen
+2 Wuppertal
+2 Bielefeld
+3 Mönchengladbach
+3 Krefeld
+3 Oberhausen
+3 Hagen
+3 Hamm
+3 Mülheim an der Ruhr = Mülheim
+3 Leverkusen
+3 Solingen
+3 Herne
+3 Neuss
+3 Paderborn
+4 Bottrop
+4 Recklinghausen
+4 Bergisch Gladbach
+4 Remscheid
+4 Moers
+4 Siegen
+4 Gütersloh

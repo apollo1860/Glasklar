@@ -1,0 +1,36 @@
+@id mus-039
+@text Nenne einen Song von Adele
+@typ geschlossen
+
+1 Hello
+1 Someone Like You
+1 Rolling in the Deep
+2 Skyfall
+2 Set Fire to the Rain
+2 Easy on Me
+2 Rumour Has It
+2 Make You Feel My Love
+2 Chasing Pavements
+2 When We Were Young
+3 Send My Love (To Your New Lover) = Send My Love
+3 Hometown Glory
+3 Turning Tables
+3 Water Under the Bridge
+3 Oh My God
+3 I Drink Wine
+3 Love in the Dark
+3 Remedy
+3 All I Ask
+3 Million Years Ago
+3 Daydreamer
+3 Cold Shoulder
+3 Lovesong
+3 One and Only
+4 Don’t You Remember
+4 To Be Loved
+4 Can I Get It
+4 Hold On
+4 Love Is a Game
+4 River Lea
+4 Right as Rain
+4 Melt My Heart to Stone

@@ -1,0 +1,63 @@
+@id wis-008
+@text Nenne einen Knochen des menschlichen Körpers
+@typ geschlossen
+
+1 Oberschenkelknochen = Femur
+1 Schädel
+2 Rippe = Rippen
+2 Wirbel = Wirbelsäule; Wirbelkörper
+2 Schienbein = Tibia
+2 Wadenbein = Fibula
+2 Elle = Ulna
+2 Speiche = Radius
+2 Oberarmknochen = Humerus
+2 Schlüsselbein = Clavicula
+2 Schulterblatt = Scapula
+2 Becken = Beckenknochen
+2 Kniescheibe = Patella
+2 Brustbein = Sternum
+2 Unterkiefer = Mandibula
+2 Steißbein
+3 Oberkiefer = Maxilla
+3 Kreuzbein = Sacrum
+3 Fersenbein = Calcaneus
+3 Sprungbein = Talus
+3 Hammer
+3 Amboss
+3 Steigbügel
+3 Nasenbein
+3 Jochbein
+3 Stirnbein
+3 Scheitelbein
+3 Schläfenbein
+3 Hinterhauptbein
+3 Keilbein
+3 Siebbein
+4 Tränenbein
+4 Gaumenbein
+4 Pflugscharbein
+4 Zungenbein
+3 Darmbein
+3 Sitzbein
+3 Schambein
+3 Atlas
+4 Axis
+3 Mittelhandknochen
+3 Mittelfußknochen
+3 Fingerknochen = Fingerglieder; Phalangen
+3 Zehenknochen
+4 Handwurzelknochen
+4 Fußwurzelknochen
+3 Kahnbein
+4 Mondbein
+4 Erbsenbein
+4 Hakenbein
+4 Kopfbein
+4 Dreiecksbein
+4 Großes Vieleckbein
+4 Kleines Vieleckbein
+4 Würfelbein
+4 Muschelbein = Nasenmuschel
+3 Halswirbel
+3 Brustwirbel
+3 Lendenwirbel

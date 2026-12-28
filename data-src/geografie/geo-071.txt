@@ -1,0 +1,32 @@
+@id geo-071
+@text Nenne ein Land, dessen deutscher Name mit „S“ beginnt
+@typ geschlossen
+
+1 Schweiz
+1 Spanien
+1 Schweden
+2 Serbien
+2 Slowakei
+2 Slowenien
+2 Südafrika
+2 Südkorea
+2 Saudi-Arabien
+2 Syrien
+3 San Marino
+3 Senegal
+3 Simbabwe
+3 Somalia
+3 Sudan
+3 Südsudan
+3 Sri Lanka
+3 Singapur
+3 Sambia
+3 Sierra Leone
+4 Seychellen
+4 Samoa
+4 Salomonen
+4 São Tomé und Príncipe = Sao Tome
+4 St. Lucia = Saint Lucia
+4 St. Kitts und Nevis = St. Kitts
+4 St. Vincent und die Grenadinen = St. Vincent
+4 Suriname

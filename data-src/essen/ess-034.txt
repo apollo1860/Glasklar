@@ -1,0 +1,72 @@
+@id ess-034
+@text Nenne eine Käsesorte
+@typ geschlossen
+
+1 Gouda
+1 Mozzarella
+1 Emmentaler
+2 Camembert
+2 Brie
+2 Parmesan = Parmigiano Reggiano
+2 Feta = Schafskäse
+2 Cheddar
+2 Edamer
+2 Gorgonzola
+2 Mascarpone
+2 Frischkäse
+2 Hüttenkäse = Körniger Frischkäse
+2 Bergkäse
+2 Raclette
+2 Ricotta
+3 Roquefort
+3 Tilsiter
+3 Gruyère = Greyerzer
+3 Appenzeller
+3 Limburger
+3 Harzer = Harzer Roller
+3 Butterkäse
+3 Manchego
+3 Pecorino
+3 Grana Padano
+3 Halloumi
+3 Comté
+3 Leerdammer
+3 Maasdamer
+3 Ziegenkäse
+3 Provolone
+3 Burrata
+3 Paneer
+3 Stilton
+3 Munster
+3 Romadur
+3 Cambozola
+3 Obatzda = Obatzter
+3 Quark
+4 Taleggio
+4 Weißlacker
+4 Scamorza
+4 Esrom
+4 Havarti
+4 Danbo
+4 Reblochon
+4 Tête de Moine
+4 Vacherin
+4 Fontina
+4 Asiago
+4 Bavaria Blu
+4 Tomme
+4 Saint Albray
+4 Livarot
+4 Époisses
+4 Mimolette
+4 Sbrinz
+4 Kochkäse
+4 Handkäse
+4 Mainzer
+4 Schmelzkäse
+4 Mondseer
+4 Morbier
+4 Caciocavallo
+4 Stracchino
+4 Labneh
+4 Queso Fresco

@@ -1,0 +1,54 @@
+@id geo-069
+@text Nenne die Hauptstadt eines US-Bundesstaates
+@typ geschlossen
+
+1 Sacramento
+1 Austin
+2 Albany
+2 Boston
+2 Atlanta
+2 Denver
+2 Honolulu
+2 Phoenix
+2 Nashville
+2 Tallahassee
+3 Salt Lake City
+3 Indianapolis
+3 Columbus
+3 Providence
+3 Hartford
+3 Richmond
+3 Juneau
+3 Baton Rouge
+3 Santa Fe
+3 Carson City
+3 Olympia
+3 Annapolis
+3 Oklahoma City
+3 Saint Paul = St. Paul
+3 Raleigh
+3 Lansing
+3 Madison
+3 Springfield
+3 Montgomery
+3 Little Rock
+3 Des Moines
+4 Trenton
+4 Harrisburg
+4 Dover
+4 Concord
+4 Montpelier
+4 Augusta
+4 Columbia
+4 Frankfort
+4 Charleston
+4 Jackson
+4 Jefferson City
+4 Topeka
+4 Lincoln
+4 Bismarck
+4 Pierre
+4 Helena
+4 Boise
+4 Cheyenne
+4 Salem

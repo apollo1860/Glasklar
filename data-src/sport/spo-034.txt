@@ -1,0 +1,47 @@
+@id spo-034
+@text Nenne einen Torschützenkönig der Fußball-Bundesliga
+@typ geschlossen
+
+1 Robert Lewandowski = Lewandowski; Lewy
+1 Gerd Müller
+1 Harry Kane = Kane
+2 Miroslav Klose = Klose
+2 Karl-Heinz Rummenigge = Rummenigge
+2 Rudi Völler = Völler
+2 Jürgen Klinsmann = Klinsmann
+2 Uwe Seeler = Seeler
+2 Pierre-Emerick Aubameyang = Aubameyang
+2 Mario Gomez = Gomez
+2 Ailton
+2 Luca Toni = Toni
+2 Edin Džeko = Dzeko
+2 Giovane Élber = Elber
+2 Ulf Kirsten = Kirsten
+2 Klaas-Jan Huntelaar = Huntelaar
+3 Stefan Kießling = Kießling
+3 Alex Meier = Meier
+3 Horst Hrubesch = Hrubesch
+3 Klaus Allofs
+3 Thomas Allofs
+3 Stefan Kuntz = Kuntz
+3 Jupp Heynckes = Heynckes
+3 Klaus Fischer = Fischer
+3 Dieter Müller
+3 Lothar Emmerich = Emmerich
+3 Anthony Yeboah = Tony Yeboah; Yeboah
+3 Fredi Bobic = Bobic
+3 Michael Preetz = Preetz
+3 Grafite
+3 Theofanis Gekas = Gekas
+3 Marek Mintál = Mintal
+3 Márcio Amoroso = Amoroso
+3 Martin Max = Max
+3 Ebbe Sand = Sand
+3 Sergej Barbarez = Barbarez
+3 Fritz Walter (Stuttgart) = Fritz Walter
+4 Roland Wohlfarth = Wohlfarth
+4 Uwe Rahn = Rahn
+4 Jørn Andersen = Andersen
+4 Thomas Christiansen = Christiansen
+4 Rudi Brunnenmeier = Brunnenmeier
+4 Hannes Löhr = Löhr

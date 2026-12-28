@@ -1,0 +1,77 @@
+@id wis-004
+@text Nenne ein Buch der Bibel
+@typ geschlossen
+
+1 Genesis = 1. Buch Mose; Erstes Buch Mose
+1 Matthäus = Matthäusevangelium
+2 Exodus = 2. Buch Mose
+2 Levitikus = 3. Buch Mose
+2 Numeri = 4. Buch Mose
+2 Deuteronomium = 5. Buch Mose
+2 Markus = Markusevangelium
+2 Lukas = Lukasevangelium
+2 Johannes = Johannesevangelium
+2 Psalmen = Psalter
+2 Offenbarung = Offenbarung des Johannes; Apokalypse
+2 Apostelgeschichte
+3 Josua
+3 Richter
+3 Rut = Ruth
+3 1. Samuel = Samuel
+4 2. Samuel
+3 1. Könige = Könige
+4 2. Könige
+3 1. Chronik = Chronik
+4 2. Chronik
+3 Esra
+3 Nehemia
+3 Ester = Esther
+3 Ijob = Hiob; Job
+3 Sprichwörter = Sprüche; Sprüche Salomos
+3 Kohelet = Prediger
+3 Hoheslied = Hohelied
+3 Jesaja
+3 Jeremia
+3 Klagelieder
+3 Ezechiel = Hesekiel
+3 Daniel
+3 Hosea
+3 Joel
+3 Amos
+4 Obadja
+3 Jona
+3 Micha
+4 Nahum
+4 Habakuk
+4 Zefanja
+4 Haggai
+3 Sacharja
+3 Maleachi
+3 Römerbrief = Römer
+3 1. Korintherbrief = Korintherbrief; Korinther
+4 2. Korintherbrief
+3 Galaterbrief = Galater
+3 Epheserbrief = Epheser
+3 Philipperbrief = Philipper
+3 Kolosserbrief = Kolosser
+3 1. Thessalonicherbrief = Thessalonicher
+4 2. Thessalonicherbrief
+3 1. Timotheusbrief = Timotheus
+4 2. Timotheusbrief
+4 Titusbrief = Titus
+4 Philemonbrief = Philemon
+3 Hebräerbrief = Hebräer
+3 Jakobusbrief = Jakobus
+3 1. Petrusbrief = Petrus
+4 2. Petrusbrief
+3 1. Johannesbrief
+4 2. Johannesbrief
+4 3. Johannesbrief
+4 Judasbrief = Judas
+4 Tobit
+4 Judit
+4 1. Makkabäer = Makkabäer
+4 2. Makkabäer
+4 Weisheit = Buch der Weisheit
+4 Jesus Sirach = Sirach
+4 Baruch

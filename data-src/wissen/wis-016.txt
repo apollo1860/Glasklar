@@ -1,0 +1,50 @@
+@id wis-016
+@text Nenne eine Gottheit der nordischen Mythologie
+@typ geschlossen
+
+1 Odin = Wotan; Wodan
+1 Thor = Donar
+1 Loki
+2 Freya = Freyja
+2 Frigg = Frigga; Frija
+2 Baldur = Balder
+2 Heimdall
+2 Tyr = Tiu; Ziu
+2 Hel
+2 Freyr = Frey
+3 Njörd = Njord
+3 Idun = Iduna
+3 Bragi
+3 Sif
+3 Vidar
+3 Vali
+3 Höd = Hödur
+3 Forseti
+3 Ullr = Uller
+3 Skadi
+4 Ran
+4 Aegir
+4 Mimir
+4 Kvasir
+4 Hönir
+4 Gefjon
+4 Eir
+4 Sigyn
+4 Nanna
+4 Saga
+4 Magni
+4 Modi
+4 Thrud
+4 Fulla
+4 Gna
+4 Hlin
+4 Lofn
+4 Sjöfn
+4 Var
+4 Snotra
+4 Syn
+4 Jörd
+4 Sol = Sunna
+4 Mani
+4 Nott
+4 Dagr

@@ -21083,5 +21083,1003 @@
     "tier": 4
    }
   ]
+ },
+ {
+  "id": "wor-047",
+  "text": "Nenne eine deutsche Präposition",
+  "kategorie": "woerter",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wor-047-a0001",
+    "text": "in",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-047-a0002",
+    "text": "auf",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-047-a0003",
+    "text": "mit",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-047-a0004",
+    "text": "an",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-047-a0005",
+    "text": "aus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-047-a0006",
+    "text": "bei",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-047-a0007",
+    "text": "für",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-047-a0008",
+    "text": "nach",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-047-a0009",
+    "text": "von",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-047-a0010",
+    "text": "zu",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-047-a0011",
+    "text": "über",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-047-a0012",
+    "text": "unter",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-047-a0013",
+    "text": "vor",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-047-a0014",
+    "text": "hinter",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-047-a0015",
+    "text": "neben",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-047-a0016",
+    "text": "zwischen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-047-a0017",
+    "text": "durch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-047-a0018",
+    "text": "gegen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-047-a0019",
+    "text": "ohne",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-047-a0020",
+    "text": "um",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-047-a0021",
+    "text": "seit",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-047-a0022",
+    "text": "bis",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-047-a0023",
+    "text": "trotz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0024",
+    "text": "wegen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0025",
+    "text": "während",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0026",
+    "text": "statt",
+    "aliases": [
+     "anstatt"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0027",
+    "text": "entlang",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0028",
+    "text": "gegenüber",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0029",
+    "text": "außer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0030",
+    "text": "ab",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0031",
+    "text": "binnen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0032",
+    "text": "dank",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0033",
+    "text": "innerhalb",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0034",
+    "text": "außerhalb",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0035",
+    "text": "oberhalb",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0036",
+    "text": "unterhalb",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0037",
+    "text": "laut",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0038",
+    "text": "gemäß",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0039",
+    "text": "samt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0040",
+    "text": "nebst",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0041",
+    "text": "per",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0042",
+    "text": "pro",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0043",
+    "text": "via",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0044",
+    "text": "zwecks",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0045",
+    "text": "jenseits",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0046",
+    "text": "diesseits",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0047",
+    "text": "infolge",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0048",
+    "text": "aufgrund",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0049",
+    "text": "anhand",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0050",
+    "text": "mithilfe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0051",
+    "text": "anlässlich",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0052",
+    "text": "bezüglich",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0053",
+    "text": "hinsichtlich",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0054",
+    "text": "mittels",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0055",
+    "text": "ungeachtet",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0056",
+    "text": "unweit",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0057",
+    "text": "entgegen",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0058",
+    "text": "entsprechend",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0059",
+    "text": "zufolge",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0060",
+    "text": "zuliebe",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0061",
+    "text": "inmitten",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0062",
+    "text": "angesichts",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0063",
+    "text": "seitens",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0064",
+    "text": "abseits",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0065",
+    "text": "ausschließlich",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0066",
+    "text": "einschließlich",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0067",
+    "text": "inklusive",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0068",
+    "text": "exklusive",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0069",
+    "text": "abzüglich",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0070",
+    "text": "zuzüglich",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0071",
+    "text": "längs",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0072",
+    "text": "kraft",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0073",
+    "text": "namens",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0074",
+    "text": "betreffend",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0075",
+    "text": "gen",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0076",
+    "text": "ob",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0077",
+    "text": "wider",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0078",
+    "text": "halber",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0079",
+    "text": "um … willen",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0080",
+    "text": "fern",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0081",
+    "text": "nahe",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0082",
+    "text": "vermöge",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0083",
+    "text": "anstelle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0084",
+    "text": "zugunsten",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0085",
+    "text": "zulasten",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0086",
+    "text": "seitlich",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0087",
+    "text": "nördlich",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0088",
+    "text": "südlich",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0089",
+    "text": "östlich",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0090",
+    "text": "westlich",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0091",
+    "text": "links",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0092",
+    "text": "rechts",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-047-a0093",
+    "text": "unbeschadet",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0094",
+    "text": "eingangs",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0095",
+    "text": "ausgangs",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0096",
+    "text": "mangels",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0097",
+    "text": "vorbehaltlich",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-047-a0098",
+    "text": "zuwider",
+    "aliases": [],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "wor-048",
+  "text": "Nenne eine deutsche Konjunktion (Bindewort)",
+  "kategorie": "woerter",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "wor-048-a0001",
+    "text": "und",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-048-a0002",
+    "text": "oder",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-048-a0003",
+    "text": "aber",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "wor-048-a0004",
+    "text": "weil",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-048-a0005",
+    "text": "dass",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-048-a0006",
+    "text": "denn",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-048-a0007",
+    "text": "wenn",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-048-a0008",
+    "text": "ob",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-048-a0009",
+    "text": "als",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-048-a0010",
+    "text": "obwohl",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-048-a0011",
+    "text": "damit",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-048-a0012",
+    "text": "sondern",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-048-a0013",
+    "text": "doch",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-048-a0014",
+    "text": "sowie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-048-a0015",
+    "text": "bevor",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-048-a0016",
+    "text": "nachdem",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-048-a0017",
+    "text": "während",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-048-a0018",
+    "text": "seit",
+    "aliases": [
+     "seitdem"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "wor-048-a0019",
+    "text": "sobald",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-048-a0020",
+    "text": "solange",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-048-a0021",
+    "text": "falls",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-048-a0022",
+    "text": "indem",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-048-a0023",
+    "text": "sodass",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-048-a0024",
+    "text": "bis",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-048-a0025",
+    "text": "wie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "wor-048-a0026",
+    "text": "ehe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-048-a0027",
+    "text": "jedoch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-048-a0028",
+    "text": "entweder … oder",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-048-a0029",
+    "text": "weder … noch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-048-a0030",
+    "text": "sowohl … als auch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-048-a0031",
+    "text": "nicht nur … sondern auch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-048-a0032",
+    "text": "obgleich",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-048-a0033",
+    "text": "obschon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-048-a0034",
+    "text": "wenngleich",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-048-a0035",
+    "text": "wiewohl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-048-a0036",
+    "text": "da",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-048-a0037",
+    "text": "als ob",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-048-a0038",
+    "text": "wohingegen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-048-a0039",
+    "text": "wogegen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-048-a0040",
+    "text": "sofern",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-048-a0041",
+    "text": "soweit",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-048-a0042",
+    "text": "sooft",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-048-a0043",
+    "text": "insofern",
+    "aliases": [
+     "insoweit"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "wor-048-a0044",
+    "text": "je … desto",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-048-a0045",
+    "text": "um … zu",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-048-a0046",
+    "text": "ohne dass",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-048-a0047",
+    "text": "anstatt dass",
+    "aliases": [
+     "statt dass"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "wor-048-a0048",
+    "text": "außer dass",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-048-a0049",
+    "text": "kaum dass",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-048-a0050",
+    "text": "zumal",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-048-a0051",
+    "text": "beziehungsweise",
+    "aliases": [
+     "bzw"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "wor-048-a0052",
+    "text": "respektive",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-048-a0053",
+    "text": "allein",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-048-a0054",
+    "text": "ferner",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-048-a0055",
+    "text": "wenn auch",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-048-a0056",
+    "text": "auch wenn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-048-a0057",
+    "text": "selbst wenn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-048-a0058",
+    "text": "wennschon",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "wor-048-a0059",
+    "text": "trotzdem",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-048-a0060",
+    "text": "deshalb",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-048-a0061",
+    "text": "deswegen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-048-a0062",
+    "text": "also",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-048-a0063",
+    "text": "sonst",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "wor-048-a0064",
+    "text": "dennoch",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
  }
 ]

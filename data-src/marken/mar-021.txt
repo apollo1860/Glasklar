@@ -1,0 +1,84 @@
+@id mar-021
+@text Nenne ein Unternehmen, das im DAX gelistet ist oder war
+@typ geschlossen
+
+1 SAP
+1 Volkswagen = VW
+1 BMW
+1 Mercedes-Benz = Daimler; Mercedes
+2 Siemens
+2 Allianz
+2 Adidas
+2 Deutsche Bank
+2 Deutsche Telekom = Telekom
+2 BASF
+2 Bayer
+2 Lufthansa = Deutsche Lufthansa
+2 Porsche = Porsche AG
+2 Deutsche Post = DHL; DHL Group
+2 Rheinmetall
+2 Commerzbank
+2 Infineon
+2 Zalando
+2 Henkel
+2 Wirecard
+3 Airbus
+3 Beiersdorf
+3 Continental
+3 Daimler Truck
+3 E.ON
+3 RWE
+3 Fresenius
+3 Fresenius Medical Care = FMC
+3 Hannover Rück
+3 Heidelberg Materials = HeidelbergCement
+3 Merck
+3 MTU Aero Engines = MTU
+3 Münchener Rück = Munich Re
+3 Porsche SE
+3 Qiagen
+3 Siemens Energy
+3 Siemens Healthineers = Healthineers
+3 Symrise
+3 Vonovia
+3 Deutsche Börse
+3 Brenntag
+3 Covestro
+3 Sartorius
+3 Delivery Hero
+3 HelloFresh
+3 Puma
+3 Linde
+3 Thyssenkrupp
+3 Scout24
+3 GEA = GEA Group
+3 Deutsche Wohnen
+3 ProSiebenSat.1 = ProSieben
+3 Metro
+3 TUI
+3 MAN
+4 Hoechst
+4 Karstadt = KarstadtQuelle; Arcandor
+4 Mannesmann
+4 Veba
+4 Viag
+4 Degussa
+4 Schering
+4 Altana
+4 Dresdner Bank
+4 Hypo Real Estate
+4 Deutsche Postbank = Postbank
+4 Salzgitter
+4 K+S
+4 Lanxess
+4 Epcos
+4 Preussag
+4 HypoVereinsbank = Bayerische Hypo- und Vereinsbank
+4 Feldmühle Nobel
+4 Nixdorf
+4 Kaufhof
+4 Thyssen
+4 Krupp
+4 Deutsche Babcock = Babcock
+4 Bayerische Vereinsbank
+4 MLP

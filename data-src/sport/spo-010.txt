@@ -1,0 +1,29 @@
+@id spo-010
+@text Nenne eine Formel-1-Rennstrecke aus dem Rennkalender 2025
+@typ geschlossen
+# 24 Rennen der Saison 2025: Strecke oder Grand-Prix-Ort.
+
+1 Monaco = Monte Carlo; Circuit de Monaco
+1 Silverstone = Großbritannien
+2 Monza = Italien
+2 Spa-Francorchamps = Spa; Belgien
+2 Interlagos = São Paulo; Brasilien
+2 Suzuka = Japan
+2 Las Vegas
+2 Abu Dhabi = Yas Marina
+2 Barcelona = Spanien; Circuit de Catalunya
+3 Melbourne = Albert Park; Australien
+3 Bahrain = Sakhir
+3 Dschidda = Jeddah; Saudi-Arabien
+3 Shanghai = China
+3 Miami
+3 Imola = Emilia-Romagna
+3 Montreal = Kanada; Circuit Gilles Villeneuve
+3 Spielberg = Red Bull Ring; Österreich
+3 Hungaroring = Budapest; Ungarn
+3 Zandvoort = Niederlande
+3 Singapur = Marina Bay
+3 Austin = Circuit of the Americas; USA
+3 Mexiko-Stadt = Mexiko; Autódromo Hermanos Rodríguez
+4 Baku = Aserbaidschan
+4 Lusail = Katar

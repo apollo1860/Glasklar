@@ -1,0 +1,30 @@
+@id fil-020
+@text Nenne einen James-Bond-Film
+@typ geschlossen
+
+1 Casino Royale
+1 Skyfall
+1 Goldfinger
+2 Spectre
+2 Keine Zeit zu sterben = No Time to Die
+2 Ein Quantum Trost = Quantum of Solace
+2 GoldenEye
+2 James Bond jagt Dr. No = Dr. No
+2 Liebesgrüße aus Moskau = From Russia with Love
+2 Moonraker
+2 Stirb an einem anderen Tag = Die Another Day
+2 Der Morgen stirbt nie = Tomorrow Never Dies
+2 Die Welt ist nicht genug = The World Is Not Enough
+3 Feuerball = Thunderball
+3 Man lebt nur zweimal = You Only Live Twice
+3 Diamantenfieber = Diamonds Are Forever
+3 Leben und sterben lassen = Live and Let Die
+3 Der Mann mit dem goldenen Colt = The Man with the Golden Gun
+3 Der Spion, der mich liebte = The Spy Who Loved Me
+3 Octopussy
+3 Im Angesicht des Todes = A View to a Kill
+3 Lizenz zum Töten = Licence to Kill
+4 Im Geheimdienst Ihrer Majestät = On Her Majesty’s Secret Service
+4 In tödlicher Mission = For Your Eyes Only
+4 Der Hauch des Todes = The Living Daylights
+4 Sag niemals nie = Never Say Never Again

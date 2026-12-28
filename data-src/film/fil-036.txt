@@ -1,0 +1,39 @@
+@id fil-036
+@text Nenne einen Film, bei dem Steven Spielberg Regie geführt hat
+@typ geschlossen
+
+1 Der weiße Hai = Jaws
+1 Jurassic Park
+1 E.T. = E.T. – Der Außerirdische
+2 Schindlers Liste
+2 Der Soldat James Ryan = Saving Private Ryan
+2 Jäger des verlorenen Schatzes = Indiana Jones
+2 Catch Me If You Can
+2 Indiana Jones und der Tempel des Todes = Tempel des Todes
+2 Indiana Jones und der letzte Kreuzzug = Der letzte Kreuzzug
+2 Krieg der Welten
+2 Hook
+2 Ready Player One
+2 Terminal
+3 Minority Report
+3 A.I. = A.I. – Künstliche Intelligenz
+3 Vergessene Welt = Vergessene Welt: Jurassic Park
+3 Unheimliche Begegnung der dritten Art
+3 Indiana Jones und das Königreich des Kristallschädels = Königreich des Kristallschädels
+3 Lincoln
+3 Bridge of Spies = Bridge of Spies – Der Unterhändler
+3 München
+3 West Side Story
+3 Die Fabelmans = The Fabelmans
+3 Gefährten = War Horse
+3 Die Farbe Lila
+3 Die Abenteuer von Tim und Struppi = Tim und Struppi
+3 BFG = BFG – Big Friendly Giant
+3 Die Verlegerin = The Post
+4 Duell
+4 Das Reich der Sonne
+4 1941 = 1941 – Wo bitte geht’s nach Hollywood
+4 Always
+4 Amistad
+4 Sugarland Express
+4 Disclosure Day

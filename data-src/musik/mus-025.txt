@@ -1,0 +1,39 @@
+@id mus-025
+@text Nenne einen Song von Lady Gaga
+@typ geschlossen
+
+1 Poker Face
+1 Bad Romance
+2 Just Dance
+2 Alejandro
+2 Telephone
+2 Paparazzi
+2 Born This Way
+2 Shallow
+2 Applause
+2 Die with a Smile
+3 Judas
+3 The Edge of Glory = Edge of Glory
+3 Million Reasons
+3 Rain on Me
+3 Stupid Love
+3 Hold My Hand
+3 Bloody Mary
+3 Abracadabra
+3 LoveGame
+3 Eh, Eh (Nothing Else I Can Say) = Eh Eh
+3 Marry the Night
+3 You and I
+3 Do What U Want
+3 Perfect Illusion
+3 Always Remember Us This Way
+4 Disease
+4 Speechless
+4 Dance in the Dark
+4 Government Hooker
+4 Till It Happens to You
+4 The Cure
+4 911
+4 Venus
+4 Sour Candy
+4 Free Woman

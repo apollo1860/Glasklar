@@ -1,0 +1,68 @@
+@id wor-048
+@text Nenne eine deutsche Konjunktion (Bindewort)
+@typ geschlossen
+
+1 und
+1 oder
+1 aber
+2 weil
+2 dass
+2 denn
+2 wenn
+2 ob
+2 als
+2 obwohl
+2 damit
+2 sondern
+2 doch
+2 sowie
+2 bevor
+2 nachdem
+2 während
+2 seit = seitdem
+2 sobald
+2 solange
+2 falls
+2 indem
+2 sodass
+2 bis
+2 wie
+3 ehe
+3 jedoch
+3 entweder … oder
+3 weder … noch
+3 sowohl … als auch
+3 nicht nur … sondern auch
+3 obgleich
+3 obschon
+3 wenngleich
+3 wiewohl
+3 da
+3 als ob
+3 wohingegen
+3 wogegen
+3 sofern
+4 soweit
+4 sooft
+4 insofern = insoweit
+4 je … desto
+3 um … zu
+3 ohne dass
+4 anstatt dass = statt dass
+4 außer dass
+4 kaum dass
+4 zumal
+3 beziehungsweise = bzw
+4 respektive
+4 allein
+4 ferner
+4 wenn auch
+3 auch wenn
+3 selbst wenn
+4 wennschon
+3 trotzdem
+3 deshalb
+3 deswegen
+3 also
+3 sonst
+3 dennoch

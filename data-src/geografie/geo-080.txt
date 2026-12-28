@@ -1,0 +1,60 @@
+@id geo-080
+@text Nenne ein Mitgliedsland des Commonwealth of Nations
+@typ geschlossen
+
+1 Vereinigtes Königreich = Großbritannien; England; UK
+1 Kanada
+1 Australien
+2 Indien
+2 Neuseeland
+2 Südafrika
+2 Jamaika
+3 Pakistan
+3 Nigeria
+3 Kenia
+3 Malta
+3 Zypern
+3 Singapur
+3 Malaysia
+3 Bangladesch
+3 Sri Lanka
+3 Ghana
+3 Bahamas
+3 Barbados
+3 Trinidad und Tobago = Trinidad
+3 Uganda
+3 Tansania
+3 Ruanda
+3 Fidschi
+4 Kamerun
+4 Mosambik
+4 Sambia
+4 Malawi
+4 Botswana
+4 Namibia
+4 Lesotho
+4 Eswatini = Swasiland
+4 Sierra Leone
+4 Gambia
+4 Gabun
+4 Togo
+4 Seychellen
+4 Mauritius
+4 Malediven
+4 Brunei
+4 Papua-Neuguinea
+4 Belize
+4 Guyana
+4 Grenada
+4 St. Lucia = Saint Lucia
+4 Dominica
+4 Antigua und Barbuda = Antigua
+4 St. Kitts und Nevis = St. Kitts
+4 St. Vincent und die Grenadinen = St. Vincent
+5 Samoa
+5 Tonga
+5 Salomonen
+5 Vanuatu
+5 Kiribati
+5 Tuvalu
+5 Nauru

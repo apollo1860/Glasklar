@@ -1,0 +1,38 @@
+@id ess-029
+@text Nenne einen Münchner Biergarten
+@typ geschlossen
+
+1 Chinesischer Turm
+1 Augustiner-Keller
+2 Hirschgarten = Königlicher Hirschgarten
+2 Seehaus
+2 Hofbräukeller
+2 Paulaner am Nockherberg = Nockherberg
+2 Löwenbräukeller
+2 Viktualienmarkt
+2 Hofbräuhaus
+3 Aumeister
+3 Hirschau
+3 Taxisgarten
+3 Michaeligarten
+3 Waldwirtschaft = Waldwirtschaft Großhesselohe; Wawi
+3 Menterschwaige
+3 Zum Flaucher = Flaucher
+3 Max-Emanuel-Brauerei = Max Emanuel
+3 Park-Café
+3 Wirtshaus am Bavariapark = Bavariapark
+3 Forschungsbrauerei
+3 Sankt Emmeramsmühle = Emmeramsmühle
+3 Siebenbrunn
+3 Insel-Mühle
+3 Kugler Alm
+3 Fasanerie
+3 Tannengarten
+4 Mangostin = Mangostin-Biergarten
+4 Muffatwerk = Muffatbiergarten
+4 Paulaner Bräuhaus
+4 Hinterbrühl = Hinterbrühler See
+4 Harlachinger Einkehr
+4 Franziskaner Garten
+4 Grüntal = Gasthof Grüntal
+4 Truderinger Wirtshaus

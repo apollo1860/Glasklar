@@ -1,0 +1,40 @@
+@id mus-027
+@text Nenne einen Song von AC/DC
+@typ geschlossen
+
+1 Highway to Hell
+1 Thunderstruck
+2 Back in Black
+2 Hells Bells
+2 T.N.T.
+2 You Shook Me All Night Long
+2 Shoot to Thrill
+2 It’s a Long Way to the Top = Long Way to the Top
+2 Whole Lotta Rosie
+2 Dirty Deeds Done Dirt Cheap = Dirty Deeds
+3 Rock or Bust
+3 Let There Be Rock
+3 For Those About to Rock (We Salute You) = For Those About to Rock
+3 Rock ’n’ Roll Train
+3 Heatseeker
+3 Who Made Who
+3 Stiff Upper Lip
+3 Moneytalks
+3 Are You Ready
+3 Big Balls
+3 Jailbreak
+3 High Voltage
+3 Sin City
+3 Problem Child
+3 The Jack
+4 Shot Down in Flames
+4 Touch Too Much
+4 If You Want Blood (You’ve Got It) = If You Want Blood
+4 Have a Drink on Me
+4 Hard as a Rock
+4 Shot in the Dark
+4 Realize
+4 Play Ball
+4 Rock the Blues Away
+4 Riff Raff
+4 Ride On

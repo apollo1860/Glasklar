@@ -1,0 +1,53 @@
+@id wis-009
+@text Nenne ein inneres Organ des Menschen
+@typ geschlossen
+
+1 Herz
+1 Lunge
+1 Leber
+2 Niere
+2 Magen
+2 Gehirn = Hirn
+2 Darm = Dünndarm; Dickdarm
+2 Milz
+2 Bauchspeicheldrüse = Pankreas
+2 Gallenblase = Galle
+2 Blase = Harnblase
+3 Schilddrüse
+3 Speiseröhre
+3 Luftröhre
+3 Kehlkopf
+3 Gebärmutter
+3 Eierstock = Eierstöcke
+3 Prostata
+3 Hoden
+3 Blinddarm = Wurmfortsatz
+3 Nebenniere
+3 Thymus
+3 Zwerchfell
+3 Mandeln
+3 Rückenmark
+3 Hirnanhangsdrüse = Hypophyse
+3 Zirbeldrüse
+3 Harnleiter
+3 Harnröhre
+3 Enddarm = Mastdarm
+3 Zwölffingerdarm
+3 Lymphknoten
+3 Knochenmark
+3 Eileiter
+4 Nebenschilddrüse
+3 Haut
+3 Auge
+3 Zunge
+3 Ohr = Innenohr
+3 Nase
+3 Rachen
+3 Bronchien
+4 Herzbeutel
+4 Bauchfell
+4 Plazenta
+3 Kleinhirn
+4 Hypothalamus
+4 Samenblase
+4 Nebenhoden

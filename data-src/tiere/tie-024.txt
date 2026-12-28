@@ -1,0 +1,56 @@
+@id tie-024
+@text Nenne eine Affenart
+@typ geschlossen
+
+1 Gorilla
+1 Schimpanse
+1 Orang-Utan
+2 Pavian
+2 Bonobo
+2 Gibbon
+2 Kapuzineraffe = Kapuziner
+2 Lemur = Katta
+2 Makak = Rhesusaffe
+2 Mandrill
+2 Totenkopfaffe
+2 Klammeraffe
+2 Brüllaffe
+3 Nasenaffe
+3 Berberaffe
+3 Japanmakak = Schneeaffe; Rotgesichtsmakak
+3 Krallenaffe = Marmoset; Weißbüscheläffchen
+3 Tamarin = Lisztaffe; Löwenäffchen
+3 Siamang
+3 Meerkatze
+3 Grüne Meerkatze
+3 Husarenaffe
+3 Languren = Langur
+3 Stumpfnase = Goldstumpfnase
+3 Gelada
+3 Drill
+3 Mantelaffe = Guereza
+3 Wollaffe
+3 Springaffe = Springtamarin
+3 Nachtaffe
+3 Sakis = Saki
+3 Uakari
+3 Koboldmaki
+3 Plumplori = Lori
+3 Fingertier = Aye-Aye
+3 Galago = Buschbaby
+3 Sifaka
+3 Indri
+4 Mangabe
+4 Bartaffe = Wanderu
+4 Schweinsaffe
+4 Tonkean-Makak
+4 Javaneraffe
+4 Kleideraffe
+4 Goldener Löwenaffe = Goldenes Löwenäffchen
+4 Zwergseidenäffchen
+4 Muriki
+4 Roter Stummelaffe = Stummelaffe
+4 Hulman
+4 Mohrenmaki
+4 Varis = Vari
+4 Brillenlangur

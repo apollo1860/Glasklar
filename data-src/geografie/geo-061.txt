@@ -1,0 +1,30 @@
+@id geo-061
+@text Nenne einen Kanton der Schweiz
+@typ geschlossen
+
+1 Zürich
+1 Bern
+2 Basel-Stadt = Basel
+2 Genf
+2 Luzern
+2 Tessin
+2 Graubünden
+2 Wallis
+3 Waadt
+3 St. Gallen = Sankt Gallen
+3 Aargau
+3 Zug
+3 Schwyz
+3 Uri
+3 Basel-Landschaft = Baselland
+3 Freiburg = Fribourg
+3 Thurgau
+3 Appenzell Innerrhoden
+3 Appenzell Ausserrhoden
+3 Solothurn
+3 Schaffhausen
+4 Neuenburg = Neuchâtel
+4 Glarus
+4 Obwalden
+4 Nidwalden
+4 Jura

@@ -1,0 +1,50 @@
+@id mus-047
+@text Nenne einen Act, der Deutschland beim Eurovision Song Contest vertreten hat
+@typ geschlossen
+
+1 Lena = Lena Meyer-Landrut
+1 Stefan Raab = Raab
+2 Nicole
+2 Guildo Horn = Guildo
+2 Max Mutzke = Mutzke
+2 Roger Cicero = Cicero
+2 No Angels
+2 Michael Schulte = Schulte
+2 Lord of the Lost
+2 Dschinghis Khan
+2 Cascada
+3 Lou
+3 Jendrik
+3 Malik Harris
+3 Isaak
+3 Abor & Tynna = Abor und Tynna
+3 Ann Sophie
+3 Jamie-Lee = Jamie-Lee Kriewitz
+3 Levina
+3 S!sters = Sisters
+3 Ben Dolic
+3 Roman Lob
+3 Elaiza
+3 Gracia
+3 Corinna May
+3 Texas Lightning
+3 Katja Ebstein
+3 Mary Roos
+3 Joy Fleming
+4 Alex Swings Oscar Sings!
+4 Sürpriz
+4 Wind
+4 Lena Valaitis
+4 Ireen Sheer
+4 Cindy & Bert = Cindy und Bert
+4 Stone & Stone
+4 Mekado
+4 Bianca Shomburg
+4 Margot Eskens
+4 Wencke Myhre
+4 Gitte = Gitte Hænning
+4 Conny Froboess = Cornelia Froboess
+4 Atlantis 2000
+4 Ingrid Peters
+4 Maxi & Chris Garden = Maxi und Chris Garden
+4 Leinemann

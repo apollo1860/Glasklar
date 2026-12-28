@@ -1,0 +1,43 @@
+@id mus-055
+@text Nenne einen Song von Metallica
+@typ geschlossen
+
+1 Enter Sandman
+1 Nothing Else Matters
+2 One
+2 Master of Puppets
+2 The Unforgiven = Unforgiven
+2 Fade to Black
+2 Seek & Destroy = Seek and Destroy
+2 For Whom the Bell Tolls
+2 Sad but True
+2 Whiskey in the Jar
+3 Wherever I May Roam
+3 Battery
+3 Fuel
+3 Turn the Page
+3 The Memory Remains
+3 Until It Sleeps
+3 St. Anger
+3 Creeping Death
+3 Ride the Lightning
+3 Welcome Home (Sanitarium) = Sanitarium
+3 Orion
+3 Hero of the Day
+3 The Day That Never Comes
+3 Moth Into Flame
+3 Hardwired
+3 Harvester of Sorrow
+3 …And Justice for All
+3 Blackened
+3 The Four Horsemen = Four Horsemen
+3 I Disappear
+4 Lux Æterna = Lux Aeterna
+4 Atlas, Rise!
+4 Of Wolf and Man
+4 The Call of Ktulu
+4 No Leaf Clover
+4 Mama Said
+4 Holier Than Thou
+4 Spit Out the Bone
+4 Screaming Suicide

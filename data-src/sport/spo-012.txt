@@ -1,0 +1,27 @@
+@id spo-012
+@text Nenne einen Grand-Slam-Sieger im Herren-Einzel seit 2000
+@typ geschlossen
+# Australian Open, French Open, Wimbledon, US Open 2000 bis Mitte 2026.
+
+1 Roger Federer = Federer
+1 Rafael Nadal = Nadal
+1 Novak Djokovic = Djokovic; Djokovic Novak
+2 Carlos Alcaraz = Alcaraz
+2 Jannik Sinner = Sinner
+2 Andy Murray = Murray
+3 Daniil Medwedew = Medwedew; Medvedev; Daniil Medvedev
+3 Stan Wawrinka = Wawrinka
+3 Dominic Thiem = Thiem
+3 Andre Agassi = Agassi
+3 Pete Sampras = Sampras
+3 Marin Čilić = Cilic
+3 Juan Martín del Potro = del Potro; Delpo
+4 Andy Roddick = Roddick
+4 Lleyton Hewitt = Hewitt
+4 Marat Safin = Safin
+4 Gustavo Kuerten = Kuerten; Guga
+4 Goran Ivanišević = Ivanisevic
+5 Thomas Johansson = Johansson
+5 Albert Costa
+5 Juan Carlos Ferrero = Ferrero
+5 Gastón Gaudio = Gaudio

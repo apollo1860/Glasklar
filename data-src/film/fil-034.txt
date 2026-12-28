@@ -1,0 +1,45 @@
+@id fil-034
+@text Nenne eine Figur aus „Futurama“
+@typ geschlossen
+
+1 Fry = Philip J. Fry
+1 Bender
+1 Leela = Turanga Leela
+2 Professor Farnsworth = Professor; Hubert Farnsworth
+2 Zoidberg = Dr. Zoidberg
+2 Amy = Amy Wong
+2 Hermes = Hermes Conrad
+2 Nibbler
+2 Zapp Brannigan = Zapp
+2 Kif = Kif Kroker
+3 Mom
+3 Calculon
+3 Lrrr
+3 Scruffy
+3 Hypnokröte = Hypnotoad
+3 Elzar
+3 Morbo
+3 Linda
+3 Roberto
+3 Richard Nixons Kopf = Nixon
+3 Roboterteufel = Robot Devil
+3 Hedonismbot
+3 Flexo
+3 Cubert
+3 Dwight
+3 Seymour
+3 Leo Wong
+3 Inez Wong
+4 Labarbara
+4 Url
+4 Smitty
+4 Walt
+4 Larry
+4 Igner
+4 Yancy
+4 Clamps
+4 Joey Mousepad
+4 Barbados Slim
+4 Sal
+4 Michelle
+4 Petunia

@@ -1,0 +1,37 @@
+@id fil-048
+@text Nenne einen Film mit Will Smith
+@typ geschlossen
+
+1 Men in Black
+1 Bad Boys
+2 Independence Day
+2 I Am Legend
+2 Hitch = Hitch – Der Date Doctor
+2 Das Streben nach Glück
+2 Hancock
+2 Ali
+2 I, Robot
+2 Aladdin
+2 Men in Black II = Men in Black 2
+2 Men in Black 3
+2 Bad Boys II = Bad Boys 2
+3 Bad Boys for Life
+3 Bad Boys: Ride or Die
+3 Wild Wild West
+3 Der Staatsfeind Nr. 1 = Enemy of the State
+3 Sieben Leben
+3 Suicide Squad
+3 King Richard
+3 Focus
+3 After Earth
+3 Gemini Man
+3 Bright
+3 Erschütternde Wahrheit = Concussion
+3 Die Legende von Bagger Vance
+3 Große Haie – Kleine Fische = Shark Tale
+3 Spione Undercover = Spies in Disguise
+3 Emancipation
+3 Verborgene Schönheit = Collateral Beauty
+4 Six Degrees of Separation
+4 Made in America
+4 Where the Day Takes You

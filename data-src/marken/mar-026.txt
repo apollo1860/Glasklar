@@ -1,0 +1,57 @@
+@id mar-026
+@text Nenne eine Modellreihe von Mercedes-Benz
+@typ geschlossen
+
+1 A-Klasse
+1 C-Klasse
+1 E-Klasse
+1 S-Klasse
+2 G-Klasse = G-Modell
+2 B-Klasse
+2 V-Klasse
+2 CLA
+2 GLA
+2 GLC
+2 GLE
+2 GLS
+2 SL
+2 Sprinter
+2 AMG GT
+3 GLB
+3 CLS
+3 CLK
+3 SLK
+3 SLC
+3 SLS = SLS AMG
+3 EQA
+3 EQB
+3 EQC
+3 EQE
+3 EQS
+3 Maybach = Mercedes-Maybach
+3 Vito
+3 Citan
+4 X-Klasse
+4 T-Klasse
+4 R-Klasse
+3 M-Klasse = ML
+4 GL
+4 GLK
+3 190er = 190 E; Baby-Benz
+4 W123 = 200 D
+4 Strich-Acht = /8; W114; W115
+4 Pagode
+3 Flügeltürer = 300 SL
+4 Ponton
+3 Unimog
+4 Actros
+4 SLR = SLR McLaren
+4 Vaneo
+4 MB100
+4 Arocs
+4 Atego
+4 Econic
+4 Tourismo
+4 Citaro
+4 Viano
+4 eSprinter

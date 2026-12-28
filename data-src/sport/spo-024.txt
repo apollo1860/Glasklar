@@ -1,0 +1,24 @@
+@id spo-024
+@text Nenne einen Verein aus der italienischen Serie A der Saison 2025/26
+@typ geschlossen
+
+1 Juventus Turin = Juventus; Juve
+1 AC Mailand = AC Milan; Milan
+1 Inter Mailand = Inter
+2 SSC Neapel = Neapel; Napoli
+2 AS Rom = AS Roma; Roma
+2 Lazio Rom = Lazio
+3 AC Florenz = Florenz; Fiorentina
+3 Atalanta Bergamo = Atalanta; Bergamo
+3 FC Turin = Torino
+3 FC Bologna = Bologna
+3 Udinese Calcio = Udinese
+3 CFC Genua = Genua; Genoa
+3 Hellas Verona = Verona
+3 Cagliari Calcio = Cagliari
+4 Como 1907 = Como
+4 US Lecce = Lecce
+4 Parma Calcio = Parma
+4 US Sassuolo = Sassuolo
+4 US Cremonese = Cremonese
+5 Pisa SC = Pisa

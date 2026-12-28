@@ -1,0 +1,31 @@
+@id pol-006
+@text Nenne einen britischen Premierminister seit 1900
+@typ geschlossen
+
+1 Winston Churchill = Churchill
+1 Margaret Thatcher = Thatcher
+1 Boris Johnson
+2 Tony Blair = Blair
+2 Theresa May
+2 David Cameron = Cameron
+2 Rishi Sunak = Sunak
+2 Liz Truss = Truss
+2 Keir Starmer = Starmer
+2 Gordon Brown
+3 John Major
+3 Neville Chamberlain = Chamberlain
+3 Clement Attlee = Attlee
+3 Harold Wilson = Wilson
+3 Anthony Eden = Eden
+3 Harold Macmillan = Macmillan
+3 Edward Heath = Heath; Ted Heath
+3 James Callaghan = Callaghan; Jim Callaghan
+3 David Lloyd George = Lloyd George
+4 Alec Douglas-Home = Douglas-Home
+4 Stanley Baldwin = Baldwin
+4 Ramsay MacDonald = MacDonald
+4 Herbert Henry Asquith = Asquith
+4 Arthur Balfour = Balfour
+4 Henry Campbell-Bannerman = Campbell-Bannerman
+4 Bonar Law = Andrew Bonar Law
+4 Lord Salisbury = Salisbury

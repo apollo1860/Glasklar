@@ -1,0 +1,41 @@
+@id mus-057
+@text Nenne einen Song von U2
+@typ geschlossen
+
+1 With or Without You
+1 One
+2 Beautiful Day
+2 Sunday Bloody Sunday
+2 Where the Streets Have No Name
+2 I Still Haven’t Found What I’m Looking For
+2 Pride (In the Name of Love) = Pride
+2 Elevation
+2 Vertigo
+2 New Year’s Day
+3 Desire
+3 Mysterious Ways
+3 Stay (Faraway, So Close!) = Stay
+3 Sweetest Thing
+3 City of Blinding Lights
+3 Walk On
+3 Stuck in a Moment You Can’t Get Out Of = Stuck in a Moment
+3 Even Better Than the Real Thing
+3 Hold Me, Thrill Me, Kiss Me, Kill Me
+3 Discothèque
+3 Staring at the Sun
+3 Ordinary Love
+3 Get On Your Boots
+3 The Fly
+3 Bad
+3 All I Want Is You
+3 Angel of Harlem
+3 Numb
+3 Lemon
+3 Magnificent
+3 Electrical Storm
+4 Song for Someone
+4 Love Is Bigger Than Anything in Its Way
+4 Gloria
+4 I Will Follow
+4 Miracle Drug
+4 Atomic City

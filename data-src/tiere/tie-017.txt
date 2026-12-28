@@ -1,0 +1,145 @@
+@id tie-017
+@text Nenne eine Hunderasse
+@typ geschlossen
+
+1 Labrador = Labrador Retriever
+1 Golden Retriever
+1 Deutscher Schäferhund = Schäferhund
+2 Dackel = Dachshund; Teckel
+2 Mops
+2 Französische Bulldogge = Frenchie
+2 Chihuahua
+2 Husky = Siberian Husky
+2 Pudel
+2 Rottweiler
+2 Dobermann
+2 Border Collie
+2 Beagle
+2 Jack Russell Terrier = Jack Russell
+2 Yorkshire Terrier = Yorkie
+2 Malteser
+2 Dalmatiner
+2 Boxer
+2 Australian Shepherd = Aussie
+2 Bernhardiner
+2 Berner Sennenhund
+2 Englische Bulldogge = Bulldogge
+3 Cocker Spaniel = Cocker
+3 Shih Tzu
+3 Pomeranian = Zwergspitz
+3 Spitz
+3 Havaneser
+3 Bichon Frisé
+3 Weimaraner
+3 Rhodesian Ridgeback = Ridgeback
+3 Cavalier King Charles Spaniel = Cavalier
+3 Deutsche Dogge = Dogge
+3 Neufundländer
+3 Collie
+3 Shetland Sheepdog = Sheltie
+3 Malinois = Belgischer Schäferhund
+3 Akita = Akita Inu
+3 Shiba Inu = Shiba
+3 Chow-Chow
+3 Samojede
+3 Alaskan Malamute = Malamute
+3 Greyhound
+3 Whippet
+3 Windhund
+3 Bullterrier
+3 Staffordshire Terrier = Staffordshire
+3 Pitbull = American Pit Bull Terrier
+3 American Bully
+3 Cane Corso
+3 Mastiff
+3 Leonberger
+3 Schnauzer = Riesenschnauzer; Zwergschnauzer
+3 West Highland White Terrier = Westie
+3 Scottish Terrier
+3 Basset = Basset Hound
+3 Bloodhound
+3 Vizsla = Magyar Vizsla
+3 Labradoodle
+3 Goldendoodle
+3 Maltipoo
+3 Pekinese
+3 Papillon
+3 Afghane = Afghanischer Windhund
+3 Hovawart
+3 Münsterländer
+3 Deutsch Drahthaar
+3 Deutsch Kurzhaar
+3 Irish Setter = Setter
+3 Bobtail
+3 Landseer
+3 Briard
+3 Appenzeller Sennenhund
+3 Entlebucher
+3 Großer Schweizer Sennenhund
+3 Shar-Pei
+3 Dogo Argentino
+3 Bolonka
+3 Lhasa Apso
+3 Basenji
+3 Saluki
+3 Podenco
+3 Galgo
+3 Eurasier
+3 Kangal
+3 Kuvasz
+3 Komondor
+3 Puli
+3 Airedale Terrier
+3 Foxterrier
+3 Parson Russell Terrier
+3 Beauceron
+3 Welsh Corgi = Corgi
+4 Tibet Terrier
+4 Elo
+4 Prager Rattler
+4 Zwergpinscher
+4 Pinscher
+4 Affenpinscher
+4 Brüsseler Griffon
+4 Norfolk Terrier
+4 Cairn Terrier
+4 Border Terrier
+4 Bedlington Terrier
+4 Irish Wolfhound = Irischer Wolfshund
+4 Barsoi
+4 Dogue de Bordeaux = Bordeauxdogge
+4 Bullmastiff
+4 Tosa Inu
+4 Kromfohrländer
+4 Chinesischer Schopfhund
+4 Xoloitzcuintle = Xolo
+4 Peruanischer Nackthund
+4 Pharaonenhund
+4 Bracke
+4 Schweißhund
+4 Wolfsspitz = Keeshond
+4 Japan-Spitz
+4 Lagotto Romagnolo
+4 Portugiesischer Wasserhund
+4 Spanischer Wasserhund
+4 Nova Scotia Duck Tolling Retriever = Toller
+4 Flat Coated Retriever
+4 Chesapeake Bay Retriever
+4 Curly Coated Retriever
+4 Springer Spaniel
+4 Bretone = Epagneul Breton
+4 Pointer
+4 Gordon Setter
+4 Tschechoslowakischer Wolfhund = Wolfhund
+4 Saarloos Wolfhund
+4 Australian Cattle Dog
+4 Kelpie
+4 Bergamasker
+4 Bouvier = Bouvier des Flandres
+4 Owtscharka = Kaukasischer Owtscharka
+4 Alano
+4 Boerboel
+4 Fila Brasileiro
+4 Mudi
+4 Sloughi
+4 Azawakh

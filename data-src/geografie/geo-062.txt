@@ -1,0 +1,24 @@
+@id geo-062
+@text Nenne eine Region Italiens
+@typ geschlossen
+
+1 Toskana
+1 Sizilien
+2 Lombardei
+2 Sardinien
+2 Südtirol = Trentino-Südtirol; Trentino
+2 Venetien
+2 Kalabrien
+2 Apulien
+2 Piemont
+3 Kampanien
+3 Ligurien
+3 Latium
+3 Emilia-Romagna
+3 Umbrien
+3 Abruzzen
+3 Aostatal
+3 Friaul-Julisch Venetien = Friaul
+3 Marken
+4 Basilikata
+4 Molise

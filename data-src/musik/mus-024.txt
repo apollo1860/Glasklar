@@ -1,0 +1,41 @@
+@id mus-024
+@text Nenne einen Song von Rihanna
+@typ geschlossen
+
+1 Umbrella
+1 Diamonds
+2 We Found Love
+2 Work
+2 Only Girl (In the World) = Only Girl
+2 Disturbia
+2 Rude Boy
+2 S&M = S and M
+2 Don’t Stop the Music
+2 Pon de Replay
+2 Love on the Brain
+3 SOS
+3 Shut Up and Drive
+3 Take a Bow
+3 Russian Roulette
+3 What’s My Name?
+3 California King Bed
+3 Where Have You Been
+3 Stay
+3 Needed Me
+3 Bitch Better Have My Money = BBHMM
+3 FourFiveSeconds
+3 Lift Me Up
+3 Unfaithful
+3 Hate That I Love You
+3 Man Down
+3 Te Amo
+3 Cheers (Drink to That) = Cheers
+4 Rehab
+4 Kiss It Better
+4 Rockstar 101
+4 Hard
+4 Pour It Up
+4 You Da One
+4 Desperado
+4 Sex with Me
+4 Break It Off

@@ -1,0 +1,33 @@
+@id fil-028
+@text Nenne eine Figur aus „Asterix“
+@typ geschlossen
+
+1 Asterix
+1 Obelix
+2 Idefix
+2 Miraculix
+2 Majestix
+2 Troubadix
+2 Julius Cäsar = Cäsar
+2 Kleopatra
+3 Gutemine
+3 Verleihnix
+3 Automatix
+3 Methusalix
+3 Falbala
+3 Grautvornix
+3 Numerobis
+3 Brutus
+3 Rotbart = Piratenkapitän
+3 Tragicomix
+3 Teefax
+4 Pepe
+4 Baba = Ausguck
+4 Gaius Bonus
+4 Moralelastix
+4 Maestria
+4 Grünzeug
+4 Erzfeind Krieg = Krieg
+4 Zechine
+4 Dreist
+5 Senilix

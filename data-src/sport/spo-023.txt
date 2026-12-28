@@ -1,0 +1,24 @@
+@id spo-023
+@text Nenne einen Verein aus der spanischen La Liga der Saison 2025/26
+@typ geschlossen
+
+1 Real Madrid
+1 FC Barcelona = Barcelona; Barca
+2 Atlético Madrid = Atletico
+2 FC Sevilla = Sevilla
+2 FC Valencia = Valencia
+3 Real Betis = Betis
+3 Real Sociedad = Sociedad
+3 Athletic Bilbao = Bilbao; Athletic Club
+3 FC Villarreal = Villarreal
+3 Celta Vigo = Celta
+3 RCD Mallorca = Mallorca
+3 FC Getafe = Getafe
+3 Espanyol Barcelona = Espanyol
+3 FC Girona = Girona
+3 CA Osasuna = Osasuna
+4 Rayo Vallecano = Rayo
+4 Deportivo Alavés = Alavés
+4 UD Levante = Levante
+4 FC Elche = Elche
+4 Real Oviedo = Oviedo

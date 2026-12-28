@@ -1,0 +1,51 @@
+@id ess-031
+@text Nenne eine Kaffeespezialität
+@typ geschlossen
+
+1 Cappuccino
+1 Espresso
+1 Latte Macchiato
+2 Milchkaffee = Café au Lait
+2 Americano = Caffè Americano
+2 Flat White
+2 Caffè Latte = Latte
+2 Espresso Macchiato = Macchiato
+2 Eiskaffee
+2 Irish Coffee
+2 Filterkaffee
+2 Cold Brew
+3 Ristretto
+3 Lungo
+3 Doppio = Doppelter Espresso
+3 Mokka
+3 Wiener Melange = Melange
+3 Einspänner
+3 Cortado
+3 Frappé
+3 Affogato
+3 Türkischer Kaffee
+3 Pharisäer
+3 Café Corretto = Corretto
+3 Mocaccino = Mochaccino; Caffè Mocha
+3 Iced Latte
+3 Frappuccino
+3 Café Crème = Café Crema; Kaffee Crema
+3 Pumpkin Spice Latte
+3 Espresso Tonic
+3 Chai Latte = Dirty Chai
+4 Dalgona = Dalgona Coffee
+4 Bicerin
+4 Galão
+4 Red Eye
+4 Kleiner Brauner = Brauner
+4 Verlängerter
+4 Franziskaner
+4 Fiaker
+4 Piccolo
+4 Breve
+4 Cafe Bombon = Bombón
+4 Carajillo
+4 Rüdesheimer Kaffee
+4 Kaisermelange
+4 Marocchino
+4 Café de Olla

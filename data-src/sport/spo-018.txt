@@ -1,0 +1,26 @@
+@id spo-018
+@text Nenne einen Spieler aus dem deutschen Weltmeister-Kader 1990
+@typ geschlossen
+
+1 Lothar Matthäus = Matthäus
+1 Andreas Brehme = Brehme
+2 Rudi Völler = Völler
+2 Jürgen Klinsmann = Klinsmann
+2 Bodo Illgner = Illgner
+2 Thomas Häßler = Häßler; Icke Häßler
+2 Pierre Littbarski = Littbarski
+2 Guido Buchwald = Buchwald
+2 Jürgen Kohler = Kohler
+2 Klaus Augenthaler = Augenthaler
+3 Thomas Berthold = Berthold
+3 Stefan Reuter = Reuter
+3 Karl-Heinz Riedle = Riedle
+3 Olaf Thon = Thon
+3 Andreas Möller = Möller
+3 Uwe Bein = Bein
+3 Hans Pflügler = Pflügler
+4 Raimond Aumann = Aumann
+4 Andreas Köpke = Köpke
+4 Frank Mill = Mill
+4 Paul Steiner = Steiner
+4 Günter Hermann = Hermann

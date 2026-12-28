@@ -1,0 +1,31 @@
+@id spo-026
+@text Nenne eine olympische Leichtathletik-Disziplin
+@typ geschlossen
+
+1 100-Meter-Lauf = 100 m; 100 Meter; 100-Meter-Sprint
+1 Marathon
+2 Hochsprung
+2 Weitsprung
+2 Stabhochsprung
+2 Speerwurf
+2 Kugelstoßen
+2 Diskuswurf
+2 Zehnkampf
+2 Hürdenlauf = Hürden
+2 200-Meter-Lauf = 200 m; 200 Meter
+2 400-Meter-Lauf = 400 m; 400 Meter
+3 Dreisprung
+3 Hammerwurf
+3 Siebenkampf
+3 4×100-Meter-Staffel = 4x100; Sprintstaffel; Staffel
+3 800-Meter-Lauf = 800 m; 800 Meter
+3 1500-Meter-Lauf = 1500 m; 1500 Meter
+3 5000-Meter-Lauf = 5000 m; 5000 Meter
+3 10.000-Meter-Lauf = 10000 m; 10.000 Meter
+3 110 Meter Hürden = 110 m Hürden
+3 400 Meter Hürden = 400 m Hürden
+4 4×400-Meter-Staffel = 4x400
+4 3000 Meter Hindernis = Hindernislauf
+4 100 Meter Hürden = 100 m Hürden
+4 Gehen = Geher; 20 km Gehen
+4 Mixed-Staffel

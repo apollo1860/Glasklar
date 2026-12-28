@@ -1,0 +1,66 @@
+@id mar-035
+@text Nenne ein Möbelhaus in Deutschland
+@typ geschlossen
+
+1 IKEA
+1 XXXLutz = Lutz
+2 Höffner
+2 Poco
+2 Roller
+2 Porta = Porta Möbel
+2 Segmüller
+2 Möbel Kraft = Kraft
+2 Mömax
+2 JYSK = Dänisches Bettenlager
+2 Sconto
+2 Möbel Martin
+2 Möbel Boss
+3 Opti-Wohnwelt = Opti
+3 Ostermann
+3 Hammer
+3 Home24
+3 Westwing
+3 Otto
+3 Butlers
+3 Depot
+3 Kare
+3 BoConcept
+4 Möbel Inhofer = Inhofer
+4 Zurbrüggen
+4 Wohnwelt Pesch = Pesch
+4 Finke
+4 Hiendl
+4 Möbel Mahler = Mahler
+4 Möbel Hesse = Hesse
+4 Möbel Rieger = Rieger
+4 Möbel Heinrich = Heinrich
+4 Rück = Möbel Rück
+4 Möbel Schulenburg = Schulenburg
+4 Seats and Sofas
+4 Musterring
+4 Rolf Benz
+4 Hülsta
+3 Interliving
+4 Möbelstadt Sommerlad = Sommerlad
+4 Möbel Hardeck = Hardeck
+4 Biller
+4 Möbel Kabs = Kabs
+4 Tejo
+4 Mega Möbel
+4 Who’s Perfect
+4 Vitra
+4 Bolia
+4 Habitat
+4 Möbel Wallach = Wallach
+4 Möbel Wikinger
+4 Kibek
+4 Dodenhof
+4 Möbel Ehrmann = Ehrmann
+4 Lipo
+4 Pfister
+4 Micasa
+4 Conforama
+4 But
+4 Möbelix
+4 Leiner
+4 Kika

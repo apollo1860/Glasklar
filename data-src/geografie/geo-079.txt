@@ -1,0 +1,26 @@
+@id geo-079
+@text Nenne ein Mitglied der G20
+@typ geschlossen
+# 19 Staaten + Europäische Union + Afrikanische Union.
+
+1 USA = Vereinigte Staaten; Amerika
+1 Deutschland
+1 China
+2 Frankreich
+2 Vereinigtes Königreich = Großbritannien; England; UK
+2 Japan
+2 Italien
+2 Kanada
+2 Russland
+2 Indien
+2 Brasilien
+3 Australien
+3 Südkorea
+3 Mexiko
+3 Argentinien
+3 Saudi-Arabien
+3 Türkei
+3 Indonesien
+3 Südafrika
+3 Europäische Union = EU
+4 Afrikanische Union = AU

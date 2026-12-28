@@ -3205,5 +3205,787 @@
     "tier": 5
    }
   ]
+ },
+ {
+  "id": "pol-006",
+  "text": "Nenne einen britischen Premierminister seit 1900",
+  "kategorie": "politik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "pol-006-a0001",
+    "text": "Winston Churchill",
+    "aliases": [
+     "Churchill"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "pol-006-a0002",
+    "text": "Margaret Thatcher",
+    "aliases": [
+     "Thatcher"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "pol-006-a0003",
+    "text": "Boris Johnson",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "pol-006-a0004",
+    "text": "Tony Blair",
+    "aliases": [
+     "Blair"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-006-a0005",
+    "text": "Theresa May",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "pol-006-a0006",
+    "text": "David Cameron",
+    "aliases": [
+     "Cameron"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-006-a0007",
+    "text": "Rishi Sunak",
+    "aliases": [
+     "Sunak"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-006-a0008",
+    "text": "Liz Truss",
+    "aliases": [
+     "Truss"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-006-a0009",
+    "text": "Keir Starmer",
+    "aliases": [
+     "Starmer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-006-a0010",
+    "text": "Gordon Brown",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "pol-006-a0011",
+    "text": "John Major",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "pol-006-a0012",
+    "text": "Neville Chamberlain",
+    "aliases": [
+     "Chamberlain"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-006-a0013",
+    "text": "Clement Attlee",
+    "aliases": [
+     "Attlee"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-006-a0014",
+    "text": "Harold Wilson",
+    "aliases": [
+     "Wilson"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-006-a0015",
+    "text": "Anthony Eden",
+    "aliases": [
+     "Eden"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-006-a0016",
+    "text": "Harold Macmillan",
+    "aliases": [
+     "Macmillan"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-006-a0017",
+    "text": "Edward Heath",
+    "aliases": [
+     "Heath",
+     "Ted Heath"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-006-a0018",
+    "text": "James Callaghan",
+    "aliases": [
+     "Callaghan",
+     "Jim Callaghan"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-006-a0019",
+    "text": "David Lloyd George",
+    "aliases": [
+     "Lloyd George"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-006-a0020",
+    "text": "Alec Douglas-Home",
+    "aliases": [
+     "Douglas-Home"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "pol-006-a0021",
+    "text": "Stanley Baldwin",
+    "aliases": [
+     "Baldwin"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "pol-006-a0022",
+    "text": "Ramsay MacDonald",
+    "aliases": [
+     "MacDonald"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "pol-006-a0023",
+    "text": "Herbert Henry Asquith",
+    "aliases": [
+     "Asquith"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "pol-006-a0024",
+    "text": "Arthur Balfour",
+    "aliases": [
+     "Balfour"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "pol-006-a0025",
+    "text": "Henry Campbell-Bannerman",
+    "aliases": [
+     "Campbell-Bannerman"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "pol-006-a0026",
+    "text": "Bonar Law",
+    "aliases": [
+     "Andrew Bonar Law"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "pol-006-a0027",
+    "text": "Lord Salisbury",
+    "aliases": [
+     "Salisbury"
+    ],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "pol-007",
+  "text": "Nenne ein Mitglied der britischen Königsfamilie (seit 1900)",
+  "kategorie": "politik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "pol-007-a0001",
+    "text": "Queen Elizabeth II.",
+    "aliases": [
+     "Elizabeth II",
+     "Queen Elizabeth",
+     "Elisabeth II"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "pol-007-a0002",
+    "text": "König Charles III.",
+    "aliases": [
+     "Charles",
+     "Prinz Charles",
+     "King Charles"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "pol-007-a0003",
+    "text": "Prinz William",
+    "aliases": [
+     "William"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "pol-007-a0004",
+    "text": "Prinz Harry",
+    "aliases": [
+     "Harry"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "pol-007-a0005",
+    "text": "Kate Middleton",
+    "aliases": [
+     "Kate",
+     "Catherine",
+     "Prinzessin Kate"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-007-a0006",
+    "text": "Meghan Markle",
+    "aliases": [
+     "Meghan"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-007-a0007",
+    "text": "Camilla",
+    "aliases": [
+     "Königin Camilla"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-007-a0008",
+    "text": "Prinzessin Diana",
+    "aliases": [
+     "Diana",
+     "Lady Di",
+     "Lady Diana"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-007-a0009",
+    "text": "Prinz Philip",
+    "aliases": [
+     "Philip"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-007-a0010",
+    "text": "Prinz George",
+    "aliases": [
+     "George"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-007-a0011",
+    "text": "Prinzessin Charlotte",
+    "aliases": [
+     "Charlotte"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-007-a0012",
+    "text": "Prinz Louis",
+    "aliases": [
+     "Louis"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-007-a0013",
+    "text": "Prinzessin Anne",
+    "aliases": [
+     "Anne"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-007-a0014",
+    "text": "Prinz Andrew",
+    "aliases": [
+     "Andrew",
+     "Andrew Mountbatten-Windsor"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-007-a0015",
+    "text": "Prinz Edward",
+    "aliases": [
+     "Edward"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-007-a0016",
+    "text": "Sophie",
+    "aliases": [
+     "Herzogin von Edinburgh",
+     "Sophie Rhys-Jones"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-007-a0017",
+    "text": "Prinzessin Beatrice",
+    "aliases": [
+     "Beatrice"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-007-a0018",
+    "text": "Prinzessin Eugenie",
+    "aliases": [
+     "Eugenie"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-007-a0019",
+    "text": "Archie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "pol-007-a0020",
+    "text": "Lilibet",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "pol-007-a0021",
+    "text": "Zara Tindall",
+    "aliases": [
+     "Zara Phillips",
+     "Zara"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-007-a0022",
+    "text": "Peter Phillips",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "pol-007-a0023",
+    "text": "Lady Louise Windsor",
+    "aliases": [
+     "Louise"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-007-a0024",
+    "text": "James, Earl of Wessex",
+    "aliases": [
+     "James"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-007-a0025",
+    "text": "Prinzessin Margaret",
+    "aliases": [
+     "Margaret"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-007-a0026",
+    "text": "Queen Mum",
+    "aliases": [
+     "Königinmutter",
+     "Elizabeth Bowes-Lyon"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-007-a0027",
+    "text": "Georg VI.",
+    "aliases": [
+     "George VI"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-007-a0028",
+    "text": "Edward VIII.",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "pol-007-a0029",
+    "text": "Sarah Ferguson",
+    "aliases": [
+     "Fergie"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-007-a0030",
+    "text": "Mike Tindall",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "pol-007-a0031",
+    "text": "Timothy Laurence",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "pol-007-a0032",
+    "text": "Georg V.",
+    "aliases": [
+     "George V"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "pol-007-a0033",
+    "text": "Edward VII.",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "pol-007-a0034",
+    "text": "Königin Victoria",
+    "aliases": [
+     "Victoria"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "pol-007-a0035",
+    "text": "Mary von Teck",
+    "aliases": [
+     "Queen Mary"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "pol-007-a0036",
+    "text": "Wallis Simpson",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "pol-007-a0037",
+    "text": "Mark Phillips",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "pol-007-a0038",
+    "text": "Antony Armstrong-Jones",
+    "aliases": [
+     "Lord Snowdon"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "pol-007-a0039",
+    "text": "Edoardo Mapelli Mozzi",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "pol-007-a0040",
+    "text": "Jack Brooksbank",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "pol-007-a0041",
+    "text": "August Brooksbank",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "pol-007-a0042",
+    "text": "Sienna Mapelli Mozzi",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "pol-007-a0043",
+    "text": "Mia Tindall",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "pol-007-a0044",
+    "text": "Lena Tindall",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "pol-007-a0045",
+    "text": "Lucas Tindall",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "pol-007-a0046",
+    "text": "Savannah Phillips",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "pol-007-a0047",
+    "text": "Isla Phillips",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "pol-007-a0048",
+    "text": "Prinz Michael von Kent",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "pol-007-a0049",
+    "text": "Herzog von Kent",
+    "aliases": [
+     "Edward, Duke of Kent"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "pol-007-a0050",
+    "text": "Prinz Richard",
+    "aliases": [
+     "Herzog von Gloucester"
+    ],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "pol-008",
+  "text": "Nenne einen deutschen Bundeskanzler oder Bundespräsidenten",
+  "kategorie": "politik",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "pol-008-a0001",
+    "text": "Angela Merkel",
+    "aliases": [
+     "Merkel"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "pol-008-a0002",
+    "text": "Olaf Scholz",
+    "aliases": [
+     "Scholz"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "pol-008-a0003",
+    "text": "Friedrich Merz",
+    "aliases": [
+     "Merz"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "pol-008-a0004",
+    "text": "Helmut Kohl",
+    "aliases": [
+     "Kohl"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-008-a0005",
+    "text": "Gerhard Schröder",
+    "aliases": [
+     "Schröder"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-008-a0006",
+    "text": "Konrad Adenauer",
+    "aliases": [
+     "Adenauer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-008-a0007",
+    "text": "Frank-Walter Steinmeier",
+    "aliases": [
+     "Steinmeier"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-008-a0008",
+    "text": "Helmut Schmidt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "pol-008-a0009",
+    "text": "Willy Brandt",
+    "aliases": [
+     "Brandt"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "pol-008-a0010",
+    "text": "Ludwig Erhard",
+    "aliases": [
+     "Erhard"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-008-a0011",
+    "text": "Kurt Georg Kiesinger",
+    "aliases": [
+     "Kiesinger"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-008-a0012",
+    "text": "Joachim Gauck",
+    "aliases": [
+     "Gauck"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-008-a0013",
+    "text": "Christian Wulff",
+    "aliases": [
+     "Wulff"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-008-a0014",
+    "text": "Horst Köhler",
+    "aliases": [
+     "Köhler"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-008-a0015",
+    "text": "Richard von Weizsäcker",
+    "aliases": [
+     "Weizsäcker"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-008-a0016",
+    "text": "Theodor Heuss",
+    "aliases": [
+     "Heuss"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-008-a0017",
+    "text": "Johannes Rau",
+    "aliases": [
+     "Rau"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-008-a0018",
+    "text": "Roman Herzog",
+    "aliases": [
+     "Herzog"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "pol-008-a0019",
+    "text": "Walter Scheel",
+    "aliases": [
+     "Scheel"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "pol-008-a0020",
+    "text": "Karl Carstens",
+    "aliases": [
+     "Carstens"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "pol-008-a0021",
+    "text": "Gustav Heinemann",
+    "aliases": [
+     "Heinemann"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "pol-008-a0022",
+    "text": "Heinrich Lübke",
+    "aliases": [
+     "Lübke"
+    ],
+    "tier": 4
+   }
+  ]
  }
 ]

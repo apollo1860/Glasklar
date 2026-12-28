@@ -23222,5 +23222,5286 @@
     "tier": 5
    }
   ]
+ },
+ {
+  "id": "geo-058",
+  "text": "Nenne ein Mitgliedsland der Europäischen Union",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-058-a0001",
+    "text": "Deutschland",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-058-a0002",
+    "text": "Frankreich",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-058-a0003",
+    "text": "Italien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-058-a0004",
+    "text": "Spanien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-058-a0005",
+    "text": "Österreich",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-058-a0006",
+    "text": "Niederlande",
+    "aliases": [
+     "Holland"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-058-a0007",
+    "text": "Belgien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-058-a0008",
+    "text": "Polen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-058-a0009",
+    "text": "Portugal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-058-a0010",
+    "text": "Griechenland",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-058-a0011",
+    "text": "Schweden",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-058-a0012",
+    "text": "Dänemark",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-058-a0013",
+    "text": "Finnland",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-058-a0014",
+    "text": "Irland",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-058-a0015",
+    "text": "Tschechien",
+    "aliases": [
+     "Tschechische Republik"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-058-a0016",
+    "text": "Ungarn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-058-a0017",
+    "text": "Kroatien",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-058-a0018",
+    "text": "Luxemburg",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-058-a0019",
+    "text": "Rumänien",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-058-a0020",
+    "text": "Bulgarien",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-058-a0021",
+    "text": "Slowakei",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-058-a0022",
+    "text": "Slowenien",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-058-a0023",
+    "text": "Malta",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-058-a0024",
+    "text": "Zypern",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-058-a0025",
+    "text": "Estland",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-058-a0026",
+    "text": "Lettland",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-058-a0027",
+    "text": "Litauen",
+    "aliases": [],
+    "tier": 5
+   }
+  ]
+ },
+ {
+  "id": "geo-059",
+  "text": "Nenne die Hauptstadt eines EU-Mitgliedslandes",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-059-a0001",
+    "text": "Berlin",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-059-a0002",
+    "text": "Paris",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-059-a0003",
+    "text": "Rom",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-059-a0004",
+    "text": "Madrid",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-059-a0005",
+    "text": "Wien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-059-a0006",
+    "text": "Amsterdam",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-059-a0007",
+    "text": "Brüssel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-059-a0008",
+    "text": "Warschau",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-059-a0009",
+    "text": "Lissabon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-059-a0010",
+    "text": "Athen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-059-a0011",
+    "text": "Stockholm",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-059-a0012",
+    "text": "Kopenhagen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-059-a0013",
+    "text": "Helsinki",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-059-a0014",
+    "text": "Dublin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-059-a0015",
+    "text": "Prag",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-059-a0016",
+    "text": "Budapest",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-059-a0017",
+    "text": "Luxemburg",
+    "aliases": [
+     "Luxemburg-Stadt"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-059-a0018",
+    "text": "Zagreb",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-059-a0019",
+    "text": "Bukarest",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-059-a0020",
+    "text": "Sofia",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-059-a0021",
+    "text": "Bratislava",
+    "aliases": [
+     "Pressburg"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-059-a0022",
+    "text": "Ljubljana",
+    "aliases": [
+     "Laibach"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-059-a0023",
+    "text": "Valletta",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-059-a0024",
+    "text": "Nikosia",
+    "aliases": [
+     "Nicosia"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-059-a0025",
+    "text": "Tallinn",
+    "aliases": [
+     "Reval"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "geo-059-a0026",
+    "text": "Riga",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-059-a0027",
+    "text": "Vilnius",
+    "aliases": [
+     "Wilna"
+    ],
+    "tier": 5
+   }
+  ]
+ },
+ {
+  "id": "geo-060",
+  "text": "Nenne ein Mitgliedsland der NATO",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-060-a0001",
+    "text": "USA",
+    "aliases": [
+     "Vereinigte Staaten",
+     "Amerika"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "geo-060-a0002",
+    "text": "Deutschland",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-060-a0003",
+    "text": "Frankreich",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-060-a0004",
+    "text": "Vereinigtes Königreich",
+    "aliases": [
+     "Großbritannien",
+     "England",
+     "UK"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-060-a0005",
+    "text": "Italien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-060-a0006",
+    "text": "Kanada",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-060-a0007",
+    "text": "Türkei",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-060-a0008",
+    "text": "Polen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-060-a0009",
+    "text": "Spanien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-060-a0010",
+    "text": "Niederlande",
+    "aliases": [
+     "Holland"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-060-a0011",
+    "text": "Belgien",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-060-a0012",
+    "text": "Norwegen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-060-a0013",
+    "text": "Dänemark",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-060-a0014",
+    "text": "Portugal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-060-a0015",
+    "text": "Griechenland",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-060-a0016",
+    "text": "Finnland",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-060-a0017",
+    "text": "Schweden",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-060-a0018",
+    "text": "Tschechien",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-060-a0019",
+    "text": "Ungarn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-060-a0020",
+    "text": "Luxemburg",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-060-a0021",
+    "text": "Island",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-060-a0022",
+    "text": "Rumänien",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-060-a0023",
+    "text": "Bulgarien",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-060-a0024",
+    "text": "Kroatien",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-060-a0025",
+    "text": "Slowakei",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-060-a0026",
+    "text": "Slowenien",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-060-a0027",
+    "text": "Estland",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-060-a0028",
+    "text": "Lettland",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-060-a0029",
+    "text": "Litauen",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-060-a0030",
+    "text": "Albanien",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-060-a0031",
+    "text": "Montenegro",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-060-a0032",
+    "text": "Nordmazedonien",
+    "aliases": [
+     "Mazedonien"
+    ],
+    "tier": 5
+   }
+  ]
+ },
+ {
+  "id": "geo-061",
+  "text": "Nenne einen Kanton der Schweiz",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-061-a0001",
+    "text": "Zürich",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-061-a0002",
+    "text": "Bern",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-061-a0003",
+    "text": "Basel-Stadt",
+    "aliases": [
+     "Basel"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-061-a0004",
+    "text": "Genf",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-061-a0005",
+    "text": "Luzern",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-061-a0006",
+    "text": "Tessin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-061-a0007",
+    "text": "Graubünden",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-061-a0008",
+    "text": "Wallis",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-061-a0009",
+    "text": "Waadt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-061-a0010",
+    "text": "St. Gallen",
+    "aliases": [
+     "Sankt Gallen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-061-a0011",
+    "text": "Aargau",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-061-a0012",
+    "text": "Zug",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-061-a0013",
+    "text": "Schwyz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-061-a0014",
+    "text": "Uri",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-061-a0015",
+    "text": "Basel-Landschaft",
+    "aliases": [
+     "Baselland"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-061-a0016",
+    "text": "Freiburg",
+    "aliases": [
+     "Fribourg"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-061-a0017",
+    "text": "Thurgau",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-061-a0018",
+    "text": "Appenzell Innerrhoden",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-061-a0019",
+    "text": "Appenzell Ausserrhoden",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-061-a0020",
+    "text": "Solothurn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-061-a0021",
+    "text": "Schaffhausen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-061-a0022",
+    "text": "Neuenburg",
+    "aliases": [
+     "Neuchâtel"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-061-a0023",
+    "text": "Glarus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-061-a0024",
+    "text": "Obwalden",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-061-a0025",
+    "text": "Nidwalden",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-061-a0026",
+    "text": "Jura",
+    "aliases": [],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "geo-062",
+  "text": "Nenne eine Region Italiens",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-062-a0001",
+    "text": "Toskana",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-062-a0002",
+    "text": "Sizilien",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-062-a0003",
+    "text": "Lombardei",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-062-a0004",
+    "text": "Sardinien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-062-a0005",
+    "text": "Südtirol",
+    "aliases": [
+     "Trentino-Südtirol",
+     "Trentino"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-062-a0006",
+    "text": "Venetien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-062-a0007",
+    "text": "Kalabrien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-062-a0008",
+    "text": "Apulien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-062-a0009",
+    "text": "Piemont",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-062-a0010",
+    "text": "Kampanien",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-062-a0011",
+    "text": "Ligurien",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-062-a0012",
+    "text": "Latium",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-062-a0013",
+    "text": "Emilia-Romagna",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-062-a0014",
+    "text": "Umbrien",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-062-a0015",
+    "text": "Abruzzen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-062-a0016",
+    "text": "Aostatal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-062-a0017",
+    "text": "Friaul-Julisch Venetien",
+    "aliases": [
+     "Friaul"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-062-a0018",
+    "text": "Marken",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-062-a0019",
+    "text": "Basilikata",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-062-a0020",
+    "text": "Molise",
+    "aliases": [],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "geo-063",
+  "text": "Nenne ein Land, das ans Mittelmeer grenzt",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-063-a0001",
+    "text": "Italien",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-063-a0002",
+    "text": "Spanien",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-063-a0003",
+    "text": "Griechenland",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-063-a0004",
+    "text": "Frankreich",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-063-a0005",
+    "text": "Kroatien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-063-a0006",
+    "text": "Türkei",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-063-a0007",
+    "text": "Ägypten",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-063-a0008",
+    "text": "Zypern",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-063-a0009",
+    "text": "Malta",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-063-a0010",
+    "text": "Tunesien",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-063-a0011",
+    "text": "Marokko",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-063-a0012",
+    "text": "Monaco",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-063-a0013",
+    "text": "Israel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-063-a0014",
+    "text": "Libanon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-063-a0015",
+    "text": "Algerien",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-063-a0016",
+    "text": "Libyen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-063-a0017",
+    "text": "Albanien",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-063-a0018",
+    "text": "Syrien",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-063-a0019",
+    "text": "Montenegro",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-063-a0020",
+    "text": "Slowenien",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-063-a0021",
+    "text": "Bosnien und Herzegowina",
+    "aliases": [
+     "Bosnien"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-063-a0022",
+    "text": "Palästina",
+    "aliases": [
+     "Gaza",
+     "Gazastreifen"
+    ],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "geo-064",
+  "text": "Nenne ein Land, in dem Spanisch Amtssprache ist",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-064-a0001",
+    "text": "Spanien",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-064-a0002",
+    "text": "Mexiko",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-064-a0003",
+    "text": "Argentinien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-064-a0004",
+    "text": "Kolumbien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-064-a0005",
+    "text": "Kuba",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-064-a0006",
+    "text": "Chile",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-064-a0007",
+    "text": "Peru",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-064-a0008",
+    "text": "Venezuela",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-064-a0009",
+    "text": "Ecuador",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-064-a0010",
+    "text": "Bolivien",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-064-a0011",
+    "text": "Uruguay",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-064-a0012",
+    "text": "Paraguay",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-064-a0013",
+    "text": "Costa Rica",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-064-a0014",
+    "text": "Dominikanische Republik",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-064-a0015",
+    "text": "Panama",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-064-a0016",
+    "text": "Guatemala",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-064-a0017",
+    "text": "Honduras",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-064-a0018",
+    "text": "Nicaragua",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-064-a0019",
+    "text": "El Salvador",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-064-a0020",
+    "text": "Äquatorialguinea",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-064-a0021",
+    "text": "Puerto Rico",
+    "aliases": [],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "geo-065",
+  "text": "Nenne ein Land, in dem Französisch Amtssprache ist",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-065-a0001",
+    "text": "Frankreich",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-065-a0002",
+    "text": "Belgien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-065-a0003",
+    "text": "Schweiz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-065-a0004",
+    "text": "Kanada",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-065-a0005",
+    "text": "Luxemburg",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-065-a0006",
+    "text": "Monaco",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-065-a0007",
+    "text": "Haiti",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-065-a0008",
+    "text": "Senegal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-065-a0009",
+    "text": "Elfenbeinküste",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-065-a0010",
+    "text": "Kamerun",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-065-a0011",
+    "text": "Demokratische Republik Kongo",
+    "aliases": [
+     "DR Kongo",
+     "Kongo"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-065-a0012",
+    "text": "Madagaskar",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-065-a0013",
+    "text": "Ruanda",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-065-a0014",
+    "text": "Republik Kongo",
+    "aliases": [
+     "Kongo-Brazzaville"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-065-a0015",
+    "text": "Mali",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-065-a0016",
+    "text": "Niger",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-065-a0017",
+    "text": "Burkina Faso",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-065-a0018",
+    "text": "Guinea",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-065-a0019",
+    "text": "Benin",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-065-a0020",
+    "text": "Togo",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-065-a0021",
+    "text": "Tschad",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-065-a0022",
+    "text": "Gabun",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-065-a0023",
+    "text": "Seychellen",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-065-a0024",
+    "text": "Burundi",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-065-a0025",
+    "text": "Dschibuti",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-065-a0026",
+    "text": "Zentralafrikanische Republik",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-065-a0027",
+    "text": "Äquatorialguinea",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-065-a0028",
+    "text": "Komoren",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-065-a0029",
+    "text": "Vanuatu",
+    "aliases": [],
+    "tier": 5
+   }
+  ]
+ },
+ {
+  "id": "geo-066",
+  "text": "Nenne ein Mitgliedsland der Arabischen Liga",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-066-a0001",
+    "text": "Saudi-Arabien",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-066-a0002",
+    "text": "Ägypten",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-066-a0003",
+    "text": "Vereinigte Arabische Emirate",
+    "aliases": [
+     "VAE",
+     "Emirate"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-066-a0004",
+    "text": "Marokko",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-066-a0005",
+    "text": "Tunesien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-066-a0006",
+    "text": "Katar",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-066-a0007",
+    "text": "Irak",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-066-a0008",
+    "text": "Jordanien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-066-a0009",
+    "text": "Libanon",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-066-a0010",
+    "text": "Syrien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-066-a0011",
+    "text": "Kuwait",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-066-a0012",
+    "text": "Oman",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-066-a0013",
+    "text": "Bahrain",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-066-a0014",
+    "text": "Jemen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-066-a0015",
+    "text": "Algerien",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-066-a0016",
+    "text": "Libyen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-066-a0017",
+    "text": "Palästina",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-066-a0018",
+    "text": "Sudan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-066-a0019",
+    "text": "Somalia",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-066-a0020",
+    "text": "Mauretanien",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-066-a0021",
+    "text": "Dschibuti",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-066-a0022",
+    "text": "Komoren",
+    "aliases": [],
+    "tier": 5
+   }
+  ]
+ },
+ {
+  "id": "geo-067",
+  "text": "Nenne ein Land, das eine Monarchie ist",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-067-a0001",
+    "text": "Vereinigtes Königreich",
+    "aliases": [
+     "Großbritannien",
+     "England",
+     "UK"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "geo-067-a0002",
+    "text": "Spanien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-067-a0003",
+    "text": "Niederlande",
+    "aliases": [
+     "Holland"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-067-a0004",
+    "text": "Belgien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-067-a0005",
+    "text": "Dänemark",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-067-a0006",
+    "text": "Norwegen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-067-a0007",
+    "text": "Schweden",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-067-a0008",
+    "text": "Monaco",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-067-a0009",
+    "text": "Liechtenstein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-067-a0010",
+    "text": "Saudi-Arabien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-067-a0011",
+    "text": "Japan",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-067-a0012",
+    "text": "Thailand",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-067-a0013",
+    "text": "Luxemburg",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-067-a0014",
+    "text": "Vatikanstadt",
+    "aliases": [
+     "Vatikan"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-067-a0015",
+    "text": "Andorra",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-067-a0016",
+    "text": "Marokko",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-067-a0017",
+    "text": "Jordanien",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-067-a0018",
+    "text": "Katar",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-067-a0019",
+    "text": "Kuwait",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-067-a0020",
+    "text": "Bahrain",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-067-a0021",
+    "text": "Oman",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-067-a0022",
+    "text": "Vereinigte Arabische Emirate",
+    "aliases": [
+     "VAE",
+     "Emirate"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-067-a0023",
+    "text": "Brunei",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-067-a0024",
+    "text": "Bhutan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-067-a0025",
+    "text": "Kanada",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-067-a0026",
+    "text": "Australien",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-067-a0027",
+    "text": "Neuseeland",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-067-a0028",
+    "text": "Jamaika",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-067-a0029",
+    "text": "Kambodscha",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-067-a0030",
+    "text": "Malaysia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-067-a0031",
+    "text": "Tonga",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-067-a0032",
+    "text": "Eswatini",
+    "aliases": [
+     "Swasiland"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-067-a0033",
+    "text": "Lesotho",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-067-a0034",
+    "text": "Bahamas",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-067-a0035",
+    "text": "Belize",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-067-a0036",
+    "text": "Papua-Neuguinea",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-067-a0037",
+    "text": "Salomonen",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-067-a0038",
+    "text": "Tuvalu",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-067-a0039",
+    "text": "Grenada",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-067-a0040",
+    "text": "St. Lucia",
+    "aliases": [
+     "Saint Lucia"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-067-a0041",
+    "text": "St. Vincent und die Grenadinen",
+    "aliases": [
+     "St. Vincent"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-067-a0042",
+    "text": "St. Kitts und Nevis",
+    "aliases": [
+     "St. Kitts"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-067-a0043",
+    "text": "Antigua und Barbuda",
+    "aliases": [
+     "Antigua"
+    ],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "geo-068",
+  "text": "Nenne ein Land mit mehr als 50 Millionen Einwohnern",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-068-a0001",
+    "text": "China",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-068-a0002",
+    "text": "Indien",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-068-a0003",
+    "text": "USA",
+    "aliases": [
+     "Vereinigte Staaten",
+     "Amerika"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "geo-068-a0004",
+    "text": "Deutschland",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-068-a0005",
+    "text": "Russland",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-068-a0006",
+    "text": "Brasilien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-068-a0007",
+    "text": "Japan",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-068-a0008",
+    "text": "Indonesien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-068-a0009",
+    "text": "Frankreich",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-068-a0010",
+    "text": "Vereinigtes Königreich",
+    "aliases": [
+     "Großbritannien",
+     "England",
+     "UK"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-068-a0011",
+    "text": "Italien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-068-a0012",
+    "text": "Mexiko",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-068-a0013",
+    "text": "Türkei",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-068-a0014",
+    "text": "Pakistan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-068-a0015",
+    "text": "Nigeria",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-068-a0016",
+    "text": "Bangladesch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-068-a0017",
+    "text": "Ägypten",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-068-a0018",
+    "text": "Philippinen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-068-a0019",
+    "text": "Vietnam",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-068-a0020",
+    "text": "Iran",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-068-a0021",
+    "text": "Thailand",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-068-a0022",
+    "text": "Südafrika",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-068-a0023",
+    "text": "Südkorea",
+    "aliases": [
+     "Korea"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-068-a0024",
+    "text": "Kolumbien",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-068-a0025",
+    "text": "Äthiopien",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-068-a0026",
+    "text": "Demokratische Republik Kongo",
+    "aliases": [
+     "DR Kongo",
+     "Kongo"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-068-a0027",
+    "text": "Tansania",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-068-a0028",
+    "text": "Kenia",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-068-a0029",
+    "text": "Myanmar",
+    "aliases": [
+     "Birma"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-068-a0030",
+    "text": "Sudan",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-068-a0031",
+    "text": "Uganda",
+    "aliases": [],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "geo-069",
+  "text": "Nenne die Hauptstadt eines US-Bundesstaates",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-069-a0001",
+    "text": "Sacramento",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-069-a0002",
+    "text": "Austin",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-069-a0003",
+    "text": "Albany",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-069-a0004",
+    "text": "Boston",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-069-a0005",
+    "text": "Atlanta",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-069-a0006",
+    "text": "Denver",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-069-a0007",
+    "text": "Honolulu",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-069-a0008",
+    "text": "Phoenix",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-069-a0009",
+    "text": "Nashville",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-069-a0010",
+    "text": "Tallahassee",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-069-a0011",
+    "text": "Salt Lake City",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-069-a0012",
+    "text": "Indianapolis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-069-a0013",
+    "text": "Columbus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-069-a0014",
+    "text": "Providence",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-069-a0015",
+    "text": "Hartford",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-069-a0016",
+    "text": "Richmond",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-069-a0017",
+    "text": "Juneau",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-069-a0018",
+    "text": "Baton Rouge",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-069-a0019",
+    "text": "Santa Fe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-069-a0020",
+    "text": "Carson City",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-069-a0021",
+    "text": "Olympia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-069-a0022",
+    "text": "Annapolis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-069-a0023",
+    "text": "Oklahoma City",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-069-a0024",
+    "text": "Saint Paul",
+    "aliases": [
+     "St. Paul"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-069-a0025",
+    "text": "Raleigh",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-069-a0026",
+    "text": "Lansing",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-069-a0027",
+    "text": "Madison",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-069-a0028",
+    "text": "Springfield",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-069-a0029",
+    "text": "Montgomery",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-069-a0030",
+    "text": "Little Rock",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-069-a0031",
+    "text": "Des Moines",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-069-a0032",
+    "text": "Trenton",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-069-a0033",
+    "text": "Harrisburg",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-069-a0034",
+    "text": "Dover",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-069-a0035",
+    "text": "Concord",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-069-a0036",
+    "text": "Montpelier",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-069-a0037",
+    "text": "Augusta",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-069-a0038",
+    "text": "Columbia",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-069-a0039",
+    "text": "Frankfort",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-069-a0040",
+    "text": "Charleston",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-069-a0041",
+    "text": "Jackson",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-069-a0042",
+    "text": "Jefferson City",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-069-a0043",
+    "text": "Topeka",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-069-a0044",
+    "text": "Lincoln",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-069-a0045",
+    "text": "Bismarck",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-069-a0046",
+    "text": "Pierre",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-069-a0047",
+    "text": "Helena",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-069-a0048",
+    "text": "Boise",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-069-a0049",
+    "text": "Cheyenne",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-069-a0050",
+    "text": "Salem",
+    "aliases": [],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "geo-070",
+  "text": "Nenne die Hauptstadt eines Landes, die mit „B“ beginnt",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-070-a0001",
+    "text": "Berlin",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-070-a0002",
+    "text": "Brüssel",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-070-a0003",
+    "text": "Bern",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-070-a0004",
+    "text": "Budapest",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-070-a0005",
+    "text": "Bukarest",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-070-a0006",
+    "text": "Belgrad",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-070-a0007",
+    "text": "Bangkok",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-070-a0008",
+    "text": "Buenos Aires",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-070-a0009",
+    "text": "Bratislava",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-070-a0010",
+    "text": "Beirut",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-070-a0011",
+    "text": "Bagdad",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-070-a0012",
+    "text": "Bogotá",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-070-a0013",
+    "text": "Brasília",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-070-a0014",
+    "text": "Baku",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-070-a0015",
+    "text": "Beijing",
+    "aliases": [
+     "Peking"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-070-a0016",
+    "text": "Bischkek",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-070-a0017",
+    "text": "Bamako",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-070-a0018",
+    "text": "Bangui",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-070-a0019",
+    "text": "Banjul",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-070-a0020",
+    "text": "Bissau",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-070-a0021",
+    "text": "Brazzaville",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-070-a0022",
+    "text": "Bujumbura",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-070-a0023",
+    "text": "Belmopan",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-070-a0024",
+    "text": "Bridgetown",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-070-a0025",
+    "text": "Bandar Seri Begawan",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-070-a0026",
+    "text": "Basseterre",
+    "aliases": [],
+    "tier": 5
+   }
+  ]
+ },
+ {
+  "id": "geo-071",
+  "text": "Nenne ein Land, dessen deutscher Name mit „S“ beginnt",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-071-a0001",
+    "text": "Schweiz",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-071-a0002",
+    "text": "Spanien",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-071-a0003",
+    "text": "Schweden",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-071-a0004",
+    "text": "Serbien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-071-a0005",
+    "text": "Slowakei",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-071-a0006",
+    "text": "Slowenien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-071-a0007",
+    "text": "Südafrika",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-071-a0008",
+    "text": "Südkorea",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-071-a0009",
+    "text": "Saudi-Arabien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-071-a0010",
+    "text": "Syrien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-071-a0011",
+    "text": "San Marino",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-071-a0012",
+    "text": "Senegal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-071-a0013",
+    "text": "Simbabwe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-071-a0014",
+    "text": "Somalia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-071-a0015",
+    "text": "Sudan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-071-a0016",
+    "text": "Südsudan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-071-a0017",
+    "text": "Sri Lanka",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-071-a0018",
+    "text": "Singapur",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-071-a0019",
+    "text": "Sambia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-071-a0020",
+    "text": "Sierra Leone",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-071-a0021",
+    "text": "Seychellen",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-071-a0022",
+    "text": "Samoa",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-071-a0023",
+    "text": "Salomonen",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-071-a0024",
+    "text": "São Tomé und Príncipe",
+    "aliases": [
+     "Sao Tome"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-071-a0025",
+    "text": "St. Lucia",
+    "aliases": [
+     "Saint Lucia"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-071-a0026",
+    "text": "St. Kitts und Nevis",
+    "aliases": [
+     "St. Kitts"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-071-a0027",
+    "text": "St. Vincent und die Grenadinen",
+    "aliases": [
+     "St. Vincent"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-071-a0028",
+    "text": "Suriname",
+    "aliases": [],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "geo-072",
+  "text": "Nenne eine bewohnte deutsche Nord- oder Ostseeinsel",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-072-a0001",
+    "text": "Sylt",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-072-a0002",
+    "text": "Rügen",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-072-a0003",
+    "text": "Usedom",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-072-a0004",
+    "text": "Fehmarn",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-072-a0005",
+    "text": "Helgoland",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-072-a0006",
+    "text": "Norderney",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-072-a0007",
+    "text": "Borkum",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-072-a0008",
+    "text": "Föhr",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-072-a0009",
+    "text": "Amrum",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-072-a0010",
+    "text": "Juist",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-072-a0011",
+    "text": "Langeoog",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-072-a0012",
+    "text": "Spiekeroog",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-072-a0013",
+    "text": "Wangerooge",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-072-a0014",
+    "text": "Baltrum",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-072-a0015",
+    "text": "Pellworm",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-072-a0016",
+    "text": "Hiddensee",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-072-a0017",
+    "text": "Poel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-072-a0018",
+    "text": "Neuwerk",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-072-a0019",
+    "text": "Hallig Hooge",
+    "aliases": [
+     "Hooge"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-072-a0020",
+    "text": "Hallig Langeneß",
+    "aliases": [
+     "Langeneß"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-072-a0021",
+    "text": "Ummanz",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-072-a0022",
+    "text": "Nordstrand",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-072-a0023",
+    "text": "Hallig Gröde",
+    "aliases": [
+     "Gröde"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-072-a0024",
+    "text": "Hallig Oland",
+    "aliases": [
+     "Oland"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-072-a0025",
+    "text": "Riems",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-072-a0026",
+    "text": "Vilm",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-072-a0027",
+    "text": "Hallig Nordstrandischmoor",
+    "aliases": [
+     "Nordstrandischmoor"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "geo-072-a0028",
+    "text": "Hallig Süderoog",
+    "aliases": [
+     "Süderoog"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "geo-072-a0029",
+    "text": "Greifswalder Oie",
+    "aliases": [
+     "Oie"
+    ],
+    "tier": 5
+   }
+  ]
+ },
+ {
+  "id": "geo-073",
+  "text": "Nenne eine griechische Insel",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-073-a0001",
+    "text": "Kreta",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-073-a0002",
+    "text": "Rhodos",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-073-a0003",
+    "text": "Korfu",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-073-a0004",
+    "text": "Mykonos",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-073-a0005",
+    "text": "Santorini",
+    "aliases": [
+     "Thira"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-073-a0006",
+    "text": "Kos",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-073-a0007",
+    "text": "Zakynthos",
+    "aliases": [
+     "Zante"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-073-a0008",
+    "text": "Kefalonia",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-073-a0009",
+    "text": "Lesbos",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-073-a0010",
+    "text": "Naxos",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-073-a0011",
+    "text": "Paros",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-073-a0012",
+    "text": "Ios",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-073-a0013",
+    "text": "Samos",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-073-a0014",
+    "text": "Chios",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-073-a0015",
+    "text": "Thassos",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-073-a0016",
+    "text": "Euböa",
+    "aliases": [
+     "Evia"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-073-a0017",
+    "text": "Ägina",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-073-a0018",
+    "text": "Hydra",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-073-a0019",
+    "text": "Skiathos",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-073-a0020",
+    "text": "Milos",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-073-a0021",
+    "text": "Karpathos",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-073-a0022",
+    "text": "Lefkada",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-073-a0023",
+    "text": "Ithaka",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-073-a0024",
+    "text": "Skopelos",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-073-a0025",
+    "text": "Patmos",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-073-a0026",
+    "text": "Syros",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-073-a0027",
+    "text": "Tinos",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-073-a0028",
+    "text": "Andros",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-073-a0029",
+    "text": "Kalymnos",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-073-a0030",
+    "text": "Leros",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-073-a0031",
+    "text": "Symi",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-073-a0032",
+    "text": "Spetses",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-073-a0033",
+    "text": "Poros",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-073-a0034",
+    "text": "Limnos",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-073-a0035",
+    "text": "Samothraki",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-073-a0036",
+    "text": "Sifnos",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-073-a0037",
+    "text": "Amorgos",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-073-a0038",
+    "text": "Folegandros",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-073-a0039",
+    "text": "Kythira",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-073-a0040",
+    "text": "Alonissos",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-073-a0041",
+    "text": "Paxos",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-073-a0042",
+    "text": "Ikaria",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-073-a0043",
+    "text": "Salamis",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-073-a0044",
+    "text": "Antiparos",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-073-a0045",
+    "text": "Astypalea",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-073-a0046",
+    "text": "Nisyros",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-073-a0047",
+    "text": "Tilos",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-073-a0048",
+    "text": "Kasos",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-073-a0049",
+    "text": "Gavdos",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-073-a0050",
+    "text": "Serifos",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-073-a0051",
+    "text": "Kea",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-073-a0052",
+    "text": "Skyros",
+    "aliases": [],
+    "tier": 5
+   }
+  ]
+ },
+ {
+  "id": "geo-074",
+  "text": "Nenne eine Insel im Mittelmeer",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-074-a0001",
+    "text": "Mallorca",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-074-a0002",
+    "text": "Sizilien",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-074-a0003",
+    "text": "Sardinien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-074-a0004",
+    "text": "Korsika",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-074-a0005",
+    "text": "Kreta",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-074-a0006",
+    "text": "Zypern",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-074-a0007",
+    "text": "Ibiza",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-074-a0008",
+    "text": "Malta",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-074-a0009",
+    "text": "Rhodos",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-074-a0010",
+    "text": "Menorca",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-074-a0011",
+    "text": "Formentera",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-074-a0012",
+    "text": "Elba",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-074-a0013",
+    "text": "Capri",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-074-a0014",
+    "text": "Ischia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-074-a0015",
+    "text": "Korfu",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-074-a0016",
+    "text": "Gozo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-074-a0017",
+    "text": "Santorini",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-074-a0018",
+    "text": "Mykonos",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-074-a0019",
+    "text": "Kos",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-074-a0020",
+    "text": "Djerba",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-074-a0021",
+    "text": "Krk",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-074-a0022",
+    "text": "Hvar",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-074-a0023",
+    "text": "Lesbos",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-074-a0024",
+    "text": "Zakynthos",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-074-a0025",
+    "text": "Naxos",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-074-a0026",
+    "text": "Brač",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-074-a0027",
+    "text": "Lampedusa",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-074-a0028",
+    "text": "Stromboli",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-074-a0029",
+    "text": "Lipari",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-074-a0030",
+    "text": "Euböa",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-074-a0031",
+    "text": "Chios",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-074-a0032",
+    "text": "Samos",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-074-a0033",
+    "text": "Kefalonia",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-074-a0034",
+    "text": "Procida",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-074-a0035",
+    "text": "Comino",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-074-a0036",
+    "text": "Pantelleria",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-074-a0037",
+    "text": "Korčula",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-074-a0038",
+    "text": "Cres",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-074-a0039",
+    "text": "Rab",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-074-a0040",
+    "text": "Pag",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-074-a0041",
+    "text": "Paros",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-074-a0042",
+    "text": "Vulcano",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-074-a0043",
+    "text": "Porquerolles",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-074-a0044",
+    "text": "Cabrera",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-074-a0045",
+    "text": "Lussin",
+    "aliases": [
+     "Lošinj"
+    ],
+    "tier": 5
+   }
+  ]
+ },
+ {
+  "id": "geo-075",
+  "text": "Nenne eine Großstadt in Nordrhein-Westfalen (ab 100.000 Einwohner)",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-075-a0001",
+    "text": "Köln",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-075-a0002",
+    "text": "Düsseldorf",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-075-a0003",
+    "text": "Dortmund",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-075-a0004",
+    "text": "Essen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-075-a0005",
+    "text": "Duisburg",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-075-a0006",
+    "text": "Bochum",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-075-a0007",
+    "text": "Bonn",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-075-a0008",
+    "text": "Münster",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-075-a0009",
+    "text": "Gelsenkirchen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-075-a0010",
+    "text": "Aachen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-075-a0011",
+    "text": "Wuppertal",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-075-a0012",
+    "text": "Bielefeld",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-075-a0013",
+    "text": "Mönchengladbach",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-075-a0014",
+    "text": "Krefeld",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-075-a0015",
+    "text": "Oberhausen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-075-a0016",
+    "text": "Hagen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-075-a0017",
+    "text": "Hamm",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-075-a0018",
+    "text": "Mülheim an der Ruhr",
+    "aliases": [
+     "Mülheim"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-075-a0019",
+    "text": "Leverkusen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-075-a0020",
+    "text": "Solingen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-075-a0021",
+    "text": "Herne",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-075-a0022",
+    "text": "Neuss",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-075-a0023",
+    "text": "Paderborn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-075-a0024",
+    "text": "Bottrop",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-075-a0025",
+    "text": "Recklinghausen",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-075-a0026",
+    "text": "Bergisch Gladbach",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-075-a0027",
+    "text": "Remscheid",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-075-a0028",
+    "text": "Moers",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-075-a0029",
+    "text": "Siegen",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-075-a0030",
+    "text": "Gütersloh",
+    "aliases": [],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "geo-076",
+  "text": "Nenne eine kreisfreie Stadt in Bayern",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-076-a0001",
+    "text": "München",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-076-a0002",
+    "text": "Nürnberg",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-076-a0003",
+    "text": "Augsburg",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-076-a0004",
+    "text": "Regensburg",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-076-a0005",
+    "text": "Ingolstadt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-076-a0006",
+    "text": "Würzburg",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-076-a0007",
+    "text": "Fürth",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-076-a0008",
+    "text": "Erlangen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-076-a0009",
+    "text": "Bamberg",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-076-a0010",
+    "text": "Bayreuth",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-076-a0011",
+    "text": "Landshut",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-076-a0012",
+    "text": "Rosenheim",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-076-a0013",
+    "text": "Passau",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-076-a0014",
+    "text": "Kempten",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-076-a0015",
+    "text": "Aschaffenburg",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-076-a0016",
+    "text": "Schweinfurt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-076-a0017",
+    "text": "Hof",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-076-a0018",
+    "text": "Kaufbeuren",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-076-a0019",
+    "text": "Amberg",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-076-a0020",
+    "text": "Coburg",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-076-a0021",
+    "text": "Weiden in der Oberpfalz",
+    "aliases": [
+     "Weiden"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-076-a0022",
+    "text": "Straubing",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-076-a0023",
+    "text": "Ansbach",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-076-a0024",
+    "text": "Memmingen",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-076-a0025",
+    "text": "Schwabach",
+    "aliases": [],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "geo-077",
+  "text": "Nenne einen Landkreis in Oberbayern",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-077-a0001",
+    "text": "Landkreis München",
+    "aliases": [
+     "München"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "geo-077-a0002",
+    "text": "Starnberg",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-077-a0003",
+    "text": "Dachau",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-077-a0004",
+    "text": "Freising",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-077-a0005",
+    "text": "Erding",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-077-a0006",
+    "text": "Ebersberg",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-077-a0007",
+    "text": "Fürstenfeldbruck",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-077-a0008",
+    "text": "Rosenheim",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-077-a0009",
+    "text": "Garmisch-Partenkirchen",
+    "aliases": [
+     "Garmisch"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-077-a0010",
+    "text": "Bad Tölz-Wolfratshausen",
+    "aliases": [
+     "Bad Tölz",
+     "Wolfratshausen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-077-a0011",
+    "text": "Miesbach",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-077-a0012",
+    "text": "Traunstein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-077-a0013",
+    "text": "Berchtesgadener Land",
+    "aliases": [
+     "Berchtesgaden"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-077-a0014",
+    "text": "Altötting",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-077-a0015",
+    "text": "Mühldorf am Inn",
+    "aliases": [
+     "Mühldorf"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-077-a0016",
+    "text": "Landsberg am Lech",
+    "aliases": [
+     "Landsberg"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-077-a0017",
+    "text": "Weilheim-Schongau",
+    "aliases": [
+     "Weilheim",
+     "Schongau"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-077-a0018",
+    "text": "Pfaffenhofen an der Ilm",
+    "aliases": [
+     "Pfaffenhofen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-077-a0019",
+    "text": "Eichstätt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-077-a0020",
+    "text": "Neuburg-Schrobenhausen",
+    "aliases": [
+     "Neuburg",
+     "Schrobenhausen"
+    ],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "geo-078",
+  "text": "Nenne einen deutschen Flughafen mit Linienflügen",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-078-a0001",
+    "text": "Frankfurt",
+    "aliases": [
+     "Frankfurt am Main"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "geo-078-a0002",
+    "text": "München",
+    "aliases": [
+     "Franz Josef Strauß"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "geo-078-a0003",
+    "text": "Berlin",
+    "aliases": [
+     "BER",
+     "Berlin Brandenburg"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-078-a0004",
+    "text": "Düsseldorf",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-078-a0005",
+    "text": "Hamburg",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-078-a0006",
+    "text": "Stuttgart",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-078-a0007",
+    "text": "Köln/Bonn",
+    "aliases": [
+     "Köln",
+     "Bonn"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-078-a0008",
+    "text": "Hannover",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-078-a0009",
+    "text": "Nürnberg",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-078-a0010",
+    "text": "Leipzig/Halle",
+    "aliases": [
+     "Leipzig"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-078-a0011",
+    "text": "Bremen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-078-a0012",
+    "text": "Dortmund",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-078-a0013",
+    "text": "Dresden",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-078-a0014",
+    "text": "Memmingen",
+    "aliases": [
+     "Allgäu Airport"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-078-a0015",
+    "text": "Hahn",
+    "aliases": [
+     "Frankfurt-Hahn"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-078-a0016",
+    "text": "Weeze",
+    "aliases": [
+     "Niederrhein"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-078-a0017",
+    "text": "Karlsruhe/Baden-Baden",
+    "aliases": [
+     "Baden-Baden",
+     "Karlsruhe"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-078-a0018",
+    "text": "Münster/Osnabrück",
+    "aliases": [
+     "Münster",
+     "Osnabrück"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-078-a0019",
+    "text": "Friedrichshafen",
+    "aliases": [
+     "Bodensee-Airport"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-078-a0020",
+    "text": "Paderborn/Lippstadt",
+    "aliases": [
+     "Paderborn"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-078-a0021",
+    "text": "Saarbrücken",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-078-a0022",
+    "text": "Rostock-Laage",
+    "aliases": [
+     "Rostock"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-078-a0023",
+    "text": "Erfurt-Weimar",
+    "aliases": [
+     "Erfurt"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-078-a0024",
+    "text": "Sylt",
+    "aliases": [
+     "Westerland"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-078-a0025",
+    "text": "Kassel",
+    "aliases": [
+     "Kassel-Calden"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-078-a0026",
+    "text": "Lübeck",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-078-a0027",
+    "text": "Heringsdorf",
+    "aliases": [
+     "Usedom"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-078-a0028",
+    "text": "Helgoland",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-078-a0029",
+    "text": "Zweibrücken",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-078-a0030",
+    "text": "Braunschweig",
+    "aliases": [],
+    "tier": 5
+   }
+  ]
+ },
+ {
+  "id": "geo-079",
+  "text": "Nenne ein Mitglied der G20",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-079-a0001",
+    "text": "USA",
+    "aliases": [
+     "Vereinigte Staaten",
+     "Amerika"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "geo-079-a0002",
+    "text": "Deutschland",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-079-a0003",
+    "text": "China",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-079-a0004",
+    "text": "Frankreich",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-079-a0005",
+    "text": "Vereinigtes Königreich",
+    "aliases": [
+     "Großbritannien",
+     "England",
+     "UK"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-079-a0006",
+    "text": "Japan",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-079-a0007",
+    "text": "Italien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-079-a0008",
+    "text": "Kanada",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-079-a0009",
+    "text": "Russland",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-079-a0010",
+    "text": "Indien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-079-a0011",
+    "text": "Brasilien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-079-a0012",
+    "text": "Australien",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-079-a0013",
+    "text": "Südkorea",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-079-a0014",
+    "text": "Mexiko",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-079-a0015",
+    "text": "Argentinien",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-079-a0016",
+    "text": "Saudi-Arabien",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-079-a0017",
+    "text": "Türkei",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-079-a0018",
+    "text": "Indonesien",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-079-a0019",
+    "text": "Südafrika",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-079-a0020",
+    "text": "Europäische Union",
+    "aliases": [
+     "EU"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-079-a0021",
+    "text": "Afrikanische Union",
+    "aliases": [
+     "AU"
+    ],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "geo-080",
+  "text": "Nenne ein Mitgliedsland des Commonwealth of Nations",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-080-a0001",
+    "text": "Vereinigtes Königreich",
+    "aliases": [
+     "Großbritannien",
+     "England",
+     "UK"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "geo-080-a0002",
+    "text": "Kanada",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-080-a0003",
+    "text": "Australien",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-080-a0004",
+    "text": "Indien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-080-a0005",
+    "text": "Neuseeland",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-080-a0006",
+    "text": "Südafrika",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-080-a0007",
+    "text": "Jamaika",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-080-a0008",
+    "text": "Pakistan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-080-a0009",
+    "text": "Nigeria",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-080-a0010",
+    "text": "Kenia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-080-a0011",
+    "text": "Malta",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-080-a0012",
+    "text": "Zypern",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-080-a0013",
+    "text": "Singapur",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-080-a0014",
+    "text": "Malaysia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-080-a0015",
+    "text": "Bangladesch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-080-a0016",
+    "text": "Sri Lanka",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-080-a0017",
+    "text": "Ghana",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-080-a0018",
+    "text": "Bahamas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-080-a0019",
+    "text": "Barbados",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-080-a0020",
+    "text": "Trinidad und Tobago",
+    "aliases": [
+     "Trinidad"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-080-a0021",
+    "text": "Uganda",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-080-a0022",
+    "text": "Tansania",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-080-a0023",
+    "text": "Ruanda",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-080-a0024",
+    "text": "Fidschi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-080-a0025",
+    "text": "Kamerun",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-080-a0026",
+    "text": "Mosambik",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-080-a0027",
+    "text": "Sambia",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-080-a0028",
+    "text": "Malawi",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-080-a0029",
+    "text": "Botswana",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-080-a0030",
+    "text": "Namibia",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-080-a0031",
+    "text": "Lesotho",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-080-a0032",
+    "text": "Eswatini",
+    "aliases": [
+     "Swasiland"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-080-a0033",
+    "text": "Sierra Leone",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-080-a0034",
+    "text": "Gambia",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-080-a0035",
+    "text": "Gabun",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-080-a0036",
+    "text": "Togo",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-080-a0037",
+    "text": "Seychellen",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-080-a0038",
+    "text": "Mauritius",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-080-a0039",
+    "text": "Malediven",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-080-a0040",
+    "text": "Brunei",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-080-a0041",
+    "text": "Papua-Neuguinea",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-080-a0042",
+    "text": "Belize",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-080-a0043",
+    "text": "Guyana",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-080-a0044",
+    "text": "Grenada",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-080-a0045",
+    "text": "St. Lucia",
+    "aliases": [
+     "Saint Lucia"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-080-a0046",
+    "text": "Dominica",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-080-a0047",
+    "text": "Antigua und Barbuda",
+    "aliases": [
+     "Antigua"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-080-a0048",
+    "text": "St. Kitts und Nevis",
+    "aliases": [
+     "St. Kitts"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-080-a0049",
+    "text": "St. Vincent und die Grenadinen",
+    "aliases": [
+     "St. Vincent"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-080-a0050",
+    "text": "Samoa",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-080-a0051",
+    "text": "Tonga",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-080-a0052",
+    "text": "Salomonen",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-080-a0053",
+    "text": "Vanuatu",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-080-a0054",
+    "text": "Kiribati",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-080-a0055",
+    "text": "Tuvalu",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-080-a0056",
+    "text": "Nauru",
+    "aliases": [],
+    "tier": 5
+   }
+  ]
+ },
+ {
+  "id": "geo-081",
+  "text": "Nenne ein Land in Mittelamerika oder der Karibik",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-081-a0001",
+    "text": "Kuba",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-081-a0002",
+    "text": "Costa Rica",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-081-a0003",
+    "text": "Jamaika",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-081-a0004",
+    "text": "Dominikanische Republik",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-081-a0005",
+    "text": "Panama",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-081-a0006",
+    "text": "Haiti",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-081-a0007",
+    "text": "Bahamas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-081-a0008",
+    "text": "Guatemala",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-081-a0009",
+    "text": "Honduras",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-081-a0010",
+    "text": "Nicaragua",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-081-a0011",
+    "text": "El Salvador",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-081-a0012",
+    "text": "Belize",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-081-a0013",
+    "text": "Barbados",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-081-a0014",
+    "text": "Trinidad und Tobago",
+    "aliases": [
+     "Trinidad"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-081-a0015",
+    "text": "Grenada",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-081-a0016",
+    "text": "St. Lucia",
+    "aliases": [
+     "Saint Lucia"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-081-a0017",
+    "text": "Antigua und Barbuda",
+    "aliases": [
+     "Antigua"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-081-a0018",
+    "text": "Dominica",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-081-a0019",
+    "text": "St. Kitts und Nevis",
+    "aliases": [
+     "St. Kitts"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-081-a0020",
+    "text": "St. Vincent und die Grenadinen",
+    "aliases": [
+     "St. Vincent"
+    ],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "geo-082",
+  "text": "Nenne ein Land im Schengen-Raum",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-082-a0001",
+    "text": "Deutschland",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-082-a0002",
+    "text": "Frankreich",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-082-a0003",
+    "text": "Österreich",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-082-a0004",
+    "text": "Italien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-082-a0005",
+    "text": "Spanien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-082-a0006",
+    "text": "Schweiz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-082-a0007",
+    "text": "Niederlande",
+    "aliases": [
+     "Holland"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "geo-082-a0008",
+    "text": "Belgien",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-082-a0009",
+    "text": "Polen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-082-a0010",
+    "text": "Portugal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-082-a0011",
+    "text": "Luxemburg",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-082-a0012",
+    "text": "Dänemark",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-082-a0013",
+    "text": "Schweden",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-082-a0014",
+    "text": "Norwegen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-082-a0015",
+    "text": "Finnland",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-082-a0016",
+    "text": "Griechenland",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-082-a0017",
+    "text": "Tschechien",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-082-a0018",
+    "text": "Ungarn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-082-a0019",
+    "text": "Kroatien",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-082-a0020",
+    "text": "Island",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-082-a0021",
+    "text": "Liechtenstein",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-082-a0022",
+    "text": "Slowakei",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-082-a0023",
+    "text": "Slowenien",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-082-a0024",
+    "text": "Malta",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-082-a0025",
+    "text": "Estland",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-082-a0026",
+    "text": "Lettland",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-082-a0027",
+    "text": "Litauen",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-082-a0028",
+    "text": "Rumänien",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-082-a0029",
+    "text": "Bulgarien",
+    "aliases": [],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "geo-083",
+  "text": "Nenne eine Insel in der Karibik",
+  "kategorie": "geografie",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "geo-083-a0001",
+    "text": "Kuba",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-083-a0002",
+    "text": "Jamaika",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "geo-083-a0003",
+    "text": "Barbados",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-083-a0004",
+    "text": "Aruba",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-083-a0005",
+    "text": "Curaçao",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-083-a0006",
+    "text": "Puerto Rico",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-083-a0007",
+    "text": "Hispaniola",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-083-a0008",
+    "text": "Bahamas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-083-a0009",
+    "text": "Trinidad",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-083-a0010",
+    "text": "Martinique",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-083-a0011",
+    "text": "Guadeloupe",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "geo-083-a0012",
+    "text": "Tobago",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-083-a0013",
+    "text": "Bonaire",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-083-a0014",
+    "text": "St. Lucia",
+    "aliases": [
+     "Saint Lucia"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-083-a0015",
+    "text": "Grenada",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-083-a0016",
+    "text": "Antigua",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-083-a0017",
+    "text": "St. Martin",
+    "aliases": [
+     "Sint Maarten"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-083-a0018",
+    "text": "St. Barth",
+    "aliases": [
+     "Saint-Barthélemy",
+     "St. Barthélemy"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-083-a0019",
+    "text": "Cayman Islands",
+    "aliases": [
+     "Grand Cayman",
+     "Kaimaninseln"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-083-a0020",
+    "text": "Dominica",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-083-a0021",
+    "text": "Isla Margarita",
+    "aliases": [
+     "Margarita"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "geo-083-a0022",
+    "text": "Cozumel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "geo-083-a0023",
+    "text": "Barbuda",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-083-a0024",
+    "text": "Anguilla",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-083-a0025",
+    "text": "Montserrat",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-083-a0026",
+    "text": "St. Kitts",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-083-a0027",
+    "text": "Nevis",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-083-a0028",
+    "text": "St. Vincent",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-083-a0029",
+    "text": "Tortola",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-083-a0030",
+    "text": "St. Thomas",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-083-a0031",
+    "text": "St. John",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-083-a0032",
+    "text": "St. Croix",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-083-a0033",
+    "text": "Turks- und Caicosinseln",
+    "aliases": [
+     "Turks and Caicos",
+     "Providenciales"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "geo-083-a0034",
+    "text": "Roatán",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-083-a0035",
+    "text": "New Providence",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-083-a0036",
+    "text": "Grand Bahama",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-083-a0037",
+    "text": "Isla Mujeres",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-083-a0038",
+    "text": "Andros",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "geo-083-a0039",
+    "text": "Mustique",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-083-a0040",
+    "text": "Bequia",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-083-a0041",
+    "text": "Saba",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-083-a0042",
+    "text": "St. Eustatius",
+    "aliases": [
+     "Statia"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "geo-083-a0043",
+    "text": "Virgin Gorda",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "geo-083-a0044",
+    "text": "Isla de la Juventud",
+    "aliases": [],
+    "tier": 5
+   }
+  ]
  }
 ]

@@ -1,0 +1,77 @@
+@id mar-033
+@text Nenne eine Modekette in Deutschland
+@typ geschlossen
+
+1 H&M = H und M; Hennes & Mauritz
+1 Zara
+1 Primark
+2 C&A = C und A
+2 Peek & Cloppenburg = P&C
+2 New Yorker
+2 Bershka
+2 Pull&Bear = Pull and Bear
+2 Mango
+2 Esprit
+2 s.Oliver
+2 Tom Tailor
+2 Jack & Jones
+2 Only
+2 Vero Moda
+2 Uniqlo
+2 TK Maxx
+2 Takko
+2 KiK
+3 Massimo Dutti
+3 Stradivarius
+3 NKD
+3 Ernsting’s family
+3 Orsay
+3 Reserved
+3 Gap
+3 Urban Outfitters
+3 Abercrombie & Fitch = Abercrombie
+3 Hollister
+3 Superdry
+3 Bonita
+4 Gerry Weber
+4 Street One
+4 Cecil
+4 Adler Modemärkte = Adler
+4 SinnLeffers
+3 Breuninger
+3 Galeria = Galeria Kaufhof; Karstadt
+4 Engelhorn
+4 Ludwig Beck
+4 Hirmer
+4 Jeans Fritz
+3 Snipes
+3 Foot Locker
+3 Deichmann
+4 Bijou Brigitte
+4 Six
+4 Tally Weijl
+4 Pimkie
+4 Promod
+4 Monki
+4 Weekday
+3 COS
+4 & Other Stories
+4 Arket
+3 Zalando
+3 About You
+3 Shein
+3 Temu
+3 Asos
+3 Lacoste
+3 Tommy Hilfiger
+3 Levi’s
+3 Calvin Klein
+3 Hugo Boss = Boss
+4 Marc O’Polo
+3 Woolworth
+4 Ulla Popken
+4 Mister*Lady
+4 Colloseum
+4 Kult
+4 Pepco
+3 Tedi

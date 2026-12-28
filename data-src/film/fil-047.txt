@@ -1,0 +1,47 @@
+@id fil-047
+@text Nenne einen Film mit Johnny Depp
+@typ geschlossen
+
+1 Fluch der Karibik
+1 Edward mit den Scherenhänden
+2 Charlie und die Schokoladenfabrik
+2 Sweeney Todd = Sweeney Todd – Der teuflische Barbier aus der Fleet Street
+2 Alice im Wunderland
+2 Sleepy Hollow
+2 Fear and Loathing in Las Vegas
+2 Fluch der Karibik 2 = Pirates of the Caribbean 2
+2 Fluch der Karibik 3 = Am Ende der Welt
+2 Fluch der Karibik 4 = Fremde Gezeiten
+2 Pirates of the Caribbean: Salazars Rache = Salazars Rache
+2 Phantastische Tierwesen = Grindelwalds Verbrechen
+2 Blow
+2 Donnie Brasco
+3 Public Enemies
+3 Chocolat
+3 Wenn Träume fliegen lernen = Finding Neverland
+3 Die neun Pforten
+3 The Tourist
+3 Dark Shadows
+3 Lone Ranger
+3 Black Mass
+3 Rango
+3 Corpse Bride = Corpse Bride – Hochzeit mit einer Leiche
+3 Cry-Baby
+3 Ed Wood
+3 Dead Man
+3 Gilbert Grape = Gilbert Grape – Irgendwo in Iowa
+3 Nightmare – Mörderische Träume = A Nightmare on Elm Street; Nightmare on Elm Street
+3 Platoon
+3 Mortdecai
+3 Transcendence
+3 Das geheime Fenster = Secret Window
+3 Irgendwann in Mexico = Once Upon a Time in Mexico
+3 From Hell
+3 Jeanne du Barry
+3 Minamata
+3 Into the Woods
+3 Arizona Dream
+3 Benny & Joon
+3 Don Juan DeMarco
+3 The Rum Diary = Rum Diary
+3 21 Jump Street

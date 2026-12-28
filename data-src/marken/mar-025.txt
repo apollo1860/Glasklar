@@ -1,0 +1,55 @@
+@id mar-025
+@text Nenne ein Modell von Volkswagen (VW)
+@typ geschlossen
+
+1 Golf
+1 Polo
+1 Passat
+2 Tiguan
+2 T-Roc
+2 Käfer
+2 Bulli = Transporter; T1; T2; T3; T4; T5; T6; Multivan
+2 Up!
+2 Touran
+2 ID.3
+2 ID.4
+2 ID. Buzz
+2 Touareg
+2 Scirocco
+2 Beetle = New Beetle
+2 Caddy
+3 Arteon
+3 T-Cross
+3 Taigo
+3 Amarok
+3 Crafter
+3 Sharan
+3 Jetta
+3 Corrado
+3 Phaeton
+3 Lupo
+3 Fox
+3 Bora
+3 Vento
+3 Eos
+3 ID.5
+3 ID.7
+3 Karmann Ghia
+3 California
+4 Caravelle
+4 Tayron
+3 Golf GTI = GTI
+4 Santana
+4 Derby
+4 Iltis
+4 Atlas
+4 Teramont
+4 ID.2 = ID.2all
+4 LT
+4 Typ 3 = 1500
+4 Typ 4 = 411
+4 K70
+4 Golf Plus
+4 Golf Sportsvan
+4 XL1
+4 Lavida

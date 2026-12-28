@@ -1,0 +1,39 @@
+@id ess-028
+@text Nenne ein Festzelt auf dem Münchner Oktoberfest
+@typ geschlossen
+# Große und kleine Zelte der Wiesn sowie der Oidn Wiesn (Stand 2025).
+
+1 Hofbräu-Festzelt = Hofbräuzelt; Hofbräu
+1 Schottenhamel
+2 Augustiner-Festhalle = Augustiner
+2 Paulaner Festzelt = Winzerer Fähndl; Paulaner
+2 Löwenbräu-Festzelt = Löwenbräu
+2 Hacker-Festzelt = Hacker; Himmel der Bayern
+2 Käfer Wiesn-Schänke = Käfer
+2 Schützen-Festzelt = Schützenzelt
+2 Bräurosl = Pschorr-Bräurosl
+2 Armbrustschützenzelt = Armbrustschützen
+2 Marstall
+2 Ochsenbraterei = Spatenbräu-Festhalle
+2 Fischer-Vroni
+2 Kufflers Weinzelt = Weinzelt
+3 Herzkasperlzelt = Herzkasperl
+3 Festzelt Tradition = Tradition
+3 Musikantenzelt
+3 Café Kaiserschmarrn = Kaiserschmarrn
+3 Wiesn Guglhupf = Guglhupf
+3 Zum Stiftl = Stiftl
+3 Ammer = Hühner- und Entenbraterei Ammer
+3 Fisch-Bäda
+3 Münchner Knödelei = Knödelei
+3 Kalbs-Kuchl
+3 Glöckle Wirt
+3 Hochreiters Haxnbraterei = Haxnbraterei
+3 Wildstuben
+3 Poschners Hühner- und Entenbraterei = Poschner
+3 Heimer Hendl- und Entenbraterei = Heimer
+3 Bodos Cafézelt = Bodos
+3 Schiebl’s Kaffeehaferl = Kaffeehaferl
+3 Feisingers Kas- und Weinstubn = Feisinger
+3 Heinz Wurst- und Hühnerbraterei = Heinz
+3 Vinzenz Murr Metzger Stubn = Vinzenzmurr

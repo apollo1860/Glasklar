@@ -1,0 +1,26 @@
+@id pol-008
+@text Nenne einen deutschen Bundeskanzler oder Bundespräsidenten
+@typ geschlossen
+
+1 Angela Merkel = Merkel
+1 Olaf Scholz = Scholz
+1 Friedrich Merz = Merz
+2 Helmut Kohl = Kohl
+2 Gerhard Schröder = Schröder
+2 Konrad Adenauer = Adenauer
+2 Frank-Walter Steinmeier = Steinmeier
+2 Helmut Schmidt
+2 Willy Brandt = Brandt
+3 Ludwig Erhard = Erhard
+3 Kurt Georg Kiesinger = Kiesinger
+3 Joachim Gauck = Gauck
+3 Christian Wulff = Wulff
+3 Horst Köhler = Köhler
+3 Richard von Weizsäcker = Weizsäcker
+3 Theodor Heuss = Heuss
+3 Johannes Rau = Rau
+3 Roman Herzog = Herzog
+4 Walter Scheel = Scheel
+4 Karl Carstens = Carstens
+4 Gustav Heinemann = Heinemann
+4 Heinrich Lübke = Lübke

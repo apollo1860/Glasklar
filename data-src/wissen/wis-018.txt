@@ -1,0 +1,54 @@
+@id wis-018
+@text Nenne eine Gottheit des alten Ägypten
+@typ geschlossen
+
+1 Ra = Re; Amun-Re
+1 Anubis
+1 Osiris
+2 Isis
+2 Horus
+2 Seth = Set
+2 Thot = Thoth
+2 Bastet
+2 Amun = Amon
+2 Hathor
+2 Ptah
+2 Aton
+3 Sobek
+3 Sachmet = Sekhmet
+3 Maat
+3 Nut
+3 Geb
+3 Schu
+3 Tefnut
+3 Nephthys
+3 Chnum
+3 Chepre = Khepri
+3 Bes
+3 Taweret = Thoeris
+3 Atum
+4 Apophis = Apep
+4 Montu
+4 Min
+4 Hapi
+4 Neith
+4 Mut
+4 Chons = Chonsu
+4 Wadjet = Uto
+4 Nechbet
+4 Serket = Selket
+4 Meretseger
+4 Imhotep
+4 Aker
+4 Upuaut = Wepwawet
+4 Heket
+4 Mafdet
+4 Renenutet
+4 Satet
+4 Anuket
+4 Seschat
+4 Mehet-Weret
+4 Amaunet
+4 Nun
+4 Hu
+4 Sia

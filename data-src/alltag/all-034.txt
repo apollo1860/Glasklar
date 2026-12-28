@@ -1,0 +1,89 @@
+@id all-034
+@text Nenne eine Programmiersprache
+@typ geschlossen
+# „C++“ und „C#“ werden beim Tippen zu „C“ normalisiert (gleicher Tier) – darum als „C plus plus“/„C Sharp“ hinterlegt.
+
+1 Python
+1 Java
+1 JavaScript = JS
+2 C
+2 C plus plus = Cpp
+2 C Sharp
+2 PHP
+2 Ruby
+2 Swift
+2 Kotlin
+2 Go = Golang
+2 Rust
+2 TypeScript
+2 SQL
+2 HTML
+2 CSS
+3 R
+3 MATLAB
+3 Perl
+3 Scala
+3 Haskell
+3 Lua
+3 Dart
+3 Objective-C
+3 Assembler = Assembly; ASM
+3 Fortran
+3 COBOL
+3 Pascal
+3 Delphi
+3 BASIC
+3 Visual Basic = VB; VB.NET
+3 Lisp
+3 Prolog
+3 Erlang
+3 Elixir
+3 Julia
+3 F# = F Sharp
+3 Clojure
+3 Groovy
+3 Scratch
+3 Bash = Shell
+3 PowerShell
+3 Ada
+3 Smalltalk
+3 Zig
+3 Solidity
+3 VBA
+3 ABAP
+3 Logo
+3 Simula
+3 ALGOL
+3 Modula-2 = Modula
+3 Oberon
+3 OCaml
+3 Elm
+3 Crystal
+3 Nim
+3 Brainfuck
+3 Scheme
+4 Racket
+4 Haxe
+4 Mojo
+4 Carbon
+4 Gleam
+4 Apex
+4 PL/SQL
+3 Turbo Pascal
+3 QBasic
+4 APL
+4 Eiffel
+4 Tcl
+4 Awk
+4 CoffeeScript
+3 WebAssembly = Wasm
+4 GDScript
+4 Verilog
+4 VHDL
+3 LaTeX
+4 Hack
+4 Small Basic
+3 Processing
+3 Arduino
+4 Ladder Logic = KOP
+4 Structured Text = ST

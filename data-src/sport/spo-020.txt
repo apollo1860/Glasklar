@@ -1,0 +1,30 @@
+@id spo-020
+@text Nenne einen Spieler aus dem deutschen Kader der Heim-EM 2024
+@typ geschlossen
+
+1 Jamal Musiala = Musiala
+1 Florian Wirtz = Wirtz
+1 Toni Kroos = Kroos
+1 Manuel Neuer = Neuer
+2 Thomas Müller
+2 Ilkay Gündogan = Gündogan
+2 Kai Havertz = Havertz
+2 Joshua Kimmich = Kimmich
+2 Antonio Rüdiger = Rüdiger
+2 Niclas Füllkrug = Füllkrug
+2 Leroy Sané = Sané
+2 Jonathan Tah = Tah
+3 Marc-André ter Stegen = ter Stegen
+3 Robert Andrich = Andrich
+3 Maximilian Mittelstädt = Mittelstädt
+3 David Raum = Raum
+3 Nico Schlotterbeck = Schlotterbeck
+3 Deniz Undav = Undav
+3 Pascal Groß = Groß
+3 Emre Can = Emre
+3 Benjamin Henrichs = Henrichs
+3 Maximilian Beier = Beier
+3 Chris Führich = Führich
+4 Waldemar Anton = Anton
+4 Robin Koch = Koch
+4 Oliver Baumann = Baumann

@@ -1,0 +1,56 @@
+@id geo-073
+@text Nenne eine griechische Insel
+@typ geschlossen
+
+1 Kreta
+1 Rhodos
+1 Korfu
+2 Mykonos
+2 Santorini = Thira
+2 Kos
+2 Zakynthos = Zante
+2 Kefalonia
+3 Lesbos
+3 Naxos
+3 Paros
+3 Ios
+3 Samos
+3 Chios
+3 Thassos
+3 Euböa = Evia
+3 Ägina
+3 Hydra
+3 Skiathos
+3 Milos
+3 Karpathos
+3 Lefkada
+3 Ithaka
+4 Skopelos
+4 Patmos
+4 Syros
+4 Tinos
+4 Andros
+4 Kalymnos
+4 Leros
+4 Symi
+4 Spetses
+4 Poros
+4 Limnos
+4 Samothraki
+4 Sifnos
+4 Amorgos
+4 Folegandros
+4 Kythira
+4 Alonissos
+4 Paxos
+4 Ikaria
+4 Salamis
+5 Antiparos
+5 Astypalea
+5 Nisyros
+5 Tilos
+5 Kasos
+5 Gavdos
+5 Serifos
+5 Kea
+5 Skyros

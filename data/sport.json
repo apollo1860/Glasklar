@@ -4719,5 +4719,6092 @@
     "tier": 5
    }
   ]
+ },
+ {
+  "id": "spo-009",
+  "text": "Nenne einen Formel-1-Weltmeister (Fahrer)",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-009-a0001",
+    "text": "Michael Schumacher",
+    "aliases": [
+     "Schumacher",
+     "Schumi"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-009-a0002",
+    "text": "Lewis Hamilton",
+    "aliases": [
+     "Hamilton"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-009-a0003",
+    "text": "Sebastian Vettel",
+    "aliases": [
+     "Vettel"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-009-a0004",
+    "text": "Max Verstappen",
+    "aliases": [
+     "Verstappen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-009-a0005",
+    "text": "Ayrton Senna",
+    "aliases": [
+     "Senna"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-009-a0006",
+    "text": "Niki Lauda",
+    "aliases": [
+     "Lauda"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-009-a0007",
+    "text": "Fernando Alonso",
+    "aliases": [
+     "Alonso"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-009-a0008",
+    "text": "Nico Rosberg",
+    "aliases": [
+     "Rosberg"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-009-a0009",
+    "text": "Kimi Räikkönen",
+    "aliases": [
+     "Räikkönen",
+     "Raikkonen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-009-a0010",
+    "text": "Alain Prost",
+    "aliases": [
+     "Prost"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-009-a0011",
+    "text": "Mika Häkkinen",
+    "aliases": [
+     "Häkkinen",
+     "Hakkinen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-009-a0012",
+    "text": "Jenson Button",
+    "aliases": [
+     "Button"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-009-a0013",
+    "text": "Lando Norris",
+    "aliases": [
+     "Norris"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-009-a0014",
+    "text": "Juan Manuel Fangio",
+    "aliases": [
+     "Fangio"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-009-a0015",
+    "text": "Nigel Mansell",
+    "aliases": [
+     "Mansell"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-009-a0016",
+    "text": "Damon Hill",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-009-a0017",
+    "text": "Jacques Villeneuve",
+    "aliases": [
+     "Villeneuve"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-009-a0018",
+    "text": "Nelson Piquet",
+    "aliases": [
+     "Piquet"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-009-a0019",
+    "text": "Jackie Stewart",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-009-a0020",
+    "text": "Emerson Fittipaldi",
+    "aliases": [
+     "Fittipaldi"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-009-a0021",
+    "text": "Jim Clark",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-009-a0022",
+    "text": "Graham Hill",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-009-a0023",
+    "text": "James Hunt",
+    "aliases": [
+     "Hunt"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-009-a0024",
+    "text": "Mario Andretti",
+    "aliases": [
+     "Andretti"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-009-a0025",
+    "text": "Jochen Rindt",
+    "aliases": [
+     "Rindt"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-009-a0026",
+    "text": "Alberto Ascari",
+    "aliases": [
+     "Ascari"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-009-a0027",
+    "text": "Giuseppe Farina",
+    "aliases": [
+     "Nino Farina",
+     "Farina"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-009-a0028",
+    "text": "Mike Hawthorn",
+    "aliases": [
+     "Hawthorn"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-009-a0029",
+    "text": "Jack Brabham",
+    "aliases": [
+     "Brabham"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-009-a0030",
+    "text": "Phil Hill",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "spo-009-a0031",
+    "text": "John Surtees",
+    "aliases": [
+     "Surtees"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-009-a0032",
+    "text": "Denny Hulme",
+    "aliases": [
+     "Hulme"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-009-a0033",
+    "text": "Jody Scheckter",
+    "aliases": [
+     "Scheckter"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-009-a0034",
+    "text": "Alan Jones",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "spo-009-a0035",
+    "text": "Keke Rosberg",
+    "aliases": [],
+    "tier": 5
+   }
+  ]
+ },
+ {
+  "id": "spo-010",
+  "text": "Nenne eine Formel-1-Rennstrecke aus dem Rennkalender 2025",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-010-a0001",
+    "text": "Monaco",
+    "aliases": [
+     "Monte Carlo",
+     "Circuit de Monaco"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-010-a0002",
+    "text": "Silverstone",
+    "aliases": [
+     "Großbritannien"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-010-a0003",
+    "text": "Monza",
+    "aliases": [
+     "Italien"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-010-a0004",
+    "text": "Spa-Francorchamps",
+    "aliases": [
+     "Spa",
+     "Belgien"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-010-a0005",
+    "text": "Interlagos",
+    "aliases": [
+     "São Paulo",
+     "Brasilien"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-010-a0006",
+    "text": "Suzuka",
+    "aliases": [
+     "Japan"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-010-a0007",
+    "text": "Las Vegas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-010-a0008",
+    "text": "Abu Dhabi",
+    "aliases": [
+     "Yas Marina"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-010-a0009",
+    "text": "Barcelona",
+    "aliases": [
+     "Spanien",
+     "Circuit de Catalunya"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-010-a0010",
+    "text": "Melbourne",
+    "aliases": [
+     "Albert Park",
+     "Australien"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-010-a0011",
+    "text": "Bahrain",
+    "aliases": [
+     "Sakhir"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-010-a0012",
+    "text": "Dschidda",
+    "aliases": [
+     "Jeddah",
+     "Saudi-Arabien"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-010-a0013",
+    "text": "Shanghai",
+    "aliases": [
+     "China"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-010-a0014",
+    "text": "Miami",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-010-a0015",
+    "text": "Imola",
+    "aliases": [
+     "Emilia-Romagna"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-010-a0016",
+    "text": "Montreal",
+    "aliases": [
+     "Kanada",
+     "Circuit Gilles Villeneuve"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-010-a0017",
+    "text": "Spielberg",
+    "aliases": [
+     "Red Bull Ring",
+     "Österreich"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-010-a0018",
+    "text": "Hungaroring",
+    "aliases": [
+     "Budapest",
+     "Ungarn"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-010-a0019",
+    "text": "Zandvoort",
+    "aliases": [
+     "Niederlande"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-010-a0020",
+    "text": "Singapur",
+    "aliases": [
+     "Marina Bay"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-010-a0021",
+    "text": "Austin",
+    "aliases": [
+     "Circuit of the Americas",
+     "USA"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-010-a0022",
+    "text": "Mexiko-Stadt",
+    "aliases": [
+     "Mexiko",
+     "Autódromo Hermanos Rodríguez"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-010-a0023",
+    "text": "Baku",
+    "aliases": [
+     "Aserbaidschan"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-010-a0024",
+    "text": "Lusail",
+    "aliases": [
+     "Katar"
+    ],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "spo-011",
+  "text": "Nenne einen Verein, der den Europapokal der Landesmeister bzw. die Champions League gewonnen hat",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-011-a0001",
+    "text": "Real Madrid",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "spo-011-a0002",
+    "text": "FC Bayern München",
+    "aliases": [
+     "Bayern München",
+     "FC Bayern",
+     "Bayern"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-011-a0003",
+    "text": "FC Barcelona",
+    "aliases": [
+     "Barcelona",
+     "Barca"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-011-a0004",
+    "text": "FC Liverpool",
+    "aliases": [
+     "Liverpool"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-011-a0005",
+    "text": "AC Mailand",
+    "aliases": [
+     "AC Milan",
+     "Milan"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-011-a0006",
+    "text": "Manchester United",
+    "aliases": [
+     "Man United",
+     "ManUtd"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-011-a0007",
+    "text": "Inter Mailand",
+    "aliases": [
+     "Inter",
+     "Inter Milan"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-011-a0008",
+    "text": "Juventus Turin",
+    "aliases": [
+     "Juventus",
+     "Juve"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-011-a0009",
+    "text": "FC Chelsea",
+    "aliases": [
+     "Chelsea"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-011-a0010",
+    "text": "Manchester City",
+    "aliases": [
+     "Man City"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-011-a0011",
+    "text": "Borussia Dortmund",
+    "aliases": [
+     "Dortmund",
+     "BVB"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-011-a0012",
+    "text": "Ajax Amsterdam",
+    "aliases": [
+     "Ajax"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-011-a0013",
+    "text": "Paris Saint-Germain",
+    "aliases": [
+     "PSG",
+     "Paris SG"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-011-a0014",
+    "text": "Benfica Lissabon",
+    "aliases": [
+     "Benfica"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-011-a0015",
+    "text": "FC Porto",
+    "aliases": [
+     "Porto"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-011-a0016",
+    "text": "Hamburger SV",
+    "aliases": [
+     "HSV"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-011-a0017",
+    "text": "Nottingham Forest",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-011-a0018",
+    "text": "Celtic Glasgow",
+    "aliases": [
+     "Celtic"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-011-a0019",
+    "text": "PSV Eindhoven",
+    "aliases": [
+     "PSV"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-011-a0020",
+    "text": "Olympique Marseille",
+    "aliases": [
+     "Marseille"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-011-a0021",
+    "text": "Aston Villa",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-011-a0022",
+    "text": "Feyenoord Rotterdam",
+    "aliases": [
+     "Feyenoord"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-011-a0023",
+    "text": "Steaua Bukarest",
+    "aliases": [
+     "Steaua"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-011-a0024",
+    "text": "Roter Stern Belgrad",
+    "aliases": [
+     "Roter Stern",
+     "Crvena Zvezda"
+    ],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "spo-012",
+  "text": "Nenne einen Grand-Slam-Sieger im Herren-Einzel seit 2000",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-012-a0001",
+    "text": "Roger Federer",
+    "aliases": [
+     "Federer"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-012-a0002",
+    "text": "Rafael Nadal",
+    "aliases": [
+     "Nadal"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-012-a0003",
+    "text": "Novak Djokovic",
+    "aliases": [
+     "Djokovic",
+     "Djokovic Novak"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-012-a0004",
+    "text": "Carlos Alcaraz",
+    "aliases": [
+     "Alcaraz"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-012-a0005",
+    "text": "Jannik Sinner",
+    "aliases": [
+     "Sinner"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-012-a0006",
+    "text": "Andy Murray",
+    "aliases": [
+     "Murray"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-012-a0007",
+    "text": "Daniil Medwedew",
+    "aliases": [
+     "Medwedew",
+     "Medvedev",
+     "Daniil Medvedev"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-012-a0008",
+    "text": "Stan Wawrinka",
+    "aliases": [
+     "Wawrinka"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-012-a0009",
+    "text": "Dominic Thiem",
+    "aliases": [
+     "Thiem"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-012-a0010",
+    "text": "Andre Agassi",
+    "aliases": [
+     "Agassi"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-012-a0011",
+    "text": "Pete Sampras",
+    "aliases": [
+     "Sampras"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-012-a0012",
+    "text": "Marin Čilić",
+    "aliases": [
+     "Cilic"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-012-a0013",
+    "text": "Juan Martín del Potro",
+    "aliases": [
+     "del Potro",
+     "Delpo"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-012-a0014",
+    "text": "Andy Roddick",
+    "aliases": [
+     "Roddick"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-012-a0015",
+    "text": "Lleyton Hewitt",
+    "aliases": [
+     "Hewitt"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-012-a0016",
+    "text": "Marat Safin",
+    "aliases": [
+     "Safin"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-012-a0017",
+    "text": "Gustavo Kuerten",
+    "aliases": [
+     "Kuerten",
+     "Guga"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-012-a0018",
+    "text": "Goran Ivanišević",
+    "aliases": [
+     "Ivanisevic"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-012-a0019",
+    "text": "Thomas Johansson",
+    "aliases": [
+     "Johansson"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-012-a0020",
+    "text": "Albert Costa",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "spo-012-a0021",
+    "text": "Juan Carlos Ferrero",
+    "aliases": [
+     "Ferrero"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-012-a0022",
+    "text": "Gastón Gaudio",
+    "aliases": [
+     "Gaudio"
+    ],
+    "tier": 5
+   }
+  ]
+ },
+ {
+  "id": "spo-013",
+  "text": "Nenne eine Stadt, die Olympische Sommerspiele ausgerichtet hat",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-013-a0001",
+    "text": "München",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "spo-013-a0002",
+    "text": "Berlin",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "spo-013-a0003",
+    "text": "Paris",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-013-a0004",
+    "text": "London",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-013-a0005",
+    "text": "Los Angeles",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-013-a0006",
+    "text": "Rio de Janeiro",
+    "aliases": [
+     "Rio"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-013-a0007",
+    "text": "Peking",
+    "aliases": [
+     "Beijing"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-013-a0008",
+    "text": "Tokio",
+    "aliases": [
+     "Tokyo"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-013-a0009",
+    "text": "Athen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-013-a0010",
+    "text": "Barcelona",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-013-a0011",
+    "text": "Sydney",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-013-a0012",
+    "text": "Atlanta",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-013-a0013",
+    "text": "Moskau",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-013-a0014",
+    "text": "Rom",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-013-a0015",
+    "text": "Seoul",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-013-a0016",
+    "text": "Montreal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-013-a0017",
+    "text": "Mexiko-Stadt",
+    "aliases": [
+     "Mexico City"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-013-a0018",
+    "text": "Amsterdam",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-013-a0019",
+    "text": "Stockholm",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-013-a0020",
+    "text": "Antwerpen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-013-a0021",
+    "text": "Helsinki",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-013-a0022",
+    "text": "Melbourne",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-013-a0023",
+    "text": "St. Louis",
+    "aliases": [
+     "Saint Louis"
+    ],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "spo-014",
+  "text": "Nenne einen Ort, der Olympische Winterspiele ausgerichtet hat",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-014-a0001",
+    "text": "Garmisch-Partenkirchen",
+    "aliases": [
+     "Garmisch"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-014-a0002",
+    "text": "Sotschi",
+    "aliases": [
+     "Sochi"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-014-a0003",
+    "text": "Pyeongchang",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-014-a0004",
+    "text": "Peking",
+    "aliases": [
+     "Beijing"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-014-a0005",
+    "text": "Vancouver",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-014-a0006",
+    "text": "Turin",
+    "aliases": [
+     "Torino"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-014-a0007",
+    "text": "Salt Lake City",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-014-a0008",
+    "text": "Mailand",
+    "aliases": [
+     "Milano",
+     "Mailand Cortina"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-014-a0009",
+    "text": "Cortina d’Ampezzo",
+    "aliases": [
+     "Cortina"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-014-a0010",
+    "text": "Lillehammer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-014-a0011",
+    "text": "Albertville",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-014-a0012",
+    "text": "Calgary",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-014-a0013",
+    "text": "Sarajevo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-014-a0014",
+    "text": "Innsbruck",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-014-a0015",
+    "text": "Nagano",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-014-a0016",
+    "text": "St. Moritz",
+    "aliases": [
+     "Sankt Moritz"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-014-a0017",
+    "text": "Lake Placid",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-014-a0018",
+    "text": "Grenoble",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-014-a0019",
+    "text": "Sapporo",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-014-a0020",
+    "text": "Chamonix",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-014-a0021",
+    "text": "Oslo",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-014-a0022",
+    "text": "Squaw Valley",
+    "aliases": [
+     "Palisades Tahoe"
+    ],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "spo-015",
+  "text": "Nenne ein Team aus der NFL",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-015-a0001",
+    "text": "Kansas City Chiefs",
+    "aliases": [
+     "Chiefs"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-015-a0002",
+    "text": "New England Patriots",
+    "aliases": [
+     "Patriots",
+     "Pats"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-015-a0003",
+    "text": "Tampa Bay Buccaneers",
+    "aliases": [
+     "Buccaneers",
+     "Bucs"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-015-a0004",
+    "text": "Green Bay Packers",
+    "aliases": [
+     "Packers"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-015-a0005",
+    "text": "Dallas Cowboys",
+    "aliases": [
+     "Cowboys"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-015-a0006",
+    "text": "Pittsburgh Steelers",
+    "aliases": [
+     "Steelers"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-015-a0007",
+    "text": "San Francisco 49ers",
+    "aliases": [
+     "49ers",
+     "Niners"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-015-a0008",
+    "text": "Philadelphia Eagles",
+    "aliases": [
+     "Eagles"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-015-a0009",
+    "text": "Seattle Seahawks",
+    "aliases": [
+     "Seahawks"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-015-a0010",
+    "text": "Buffalo Bills",
+    "aliases": [
+     "Bills"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-015-a0011",
+    "text": "Denver Broncos",
+    "aliases": [
+     "Broncos"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-015-a0012",
+    "text": "Miami Dolphins",
+    "aliases": [
+     "Dolphins"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-015-a0013",
+    "text": "Las Vegas Raiders",
+    "aliases": [
+     "Raiders",
+     "Oakland Raiders"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-015-a0014",
+    "text": "Baltimore Ravens",
+    "aliases": [
+     "Ravens"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-015-a0015",
+    "text": "Chicago Bears",
+    "aliases": [
+     "Bears"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-015-a0016",
+    "text": "New York Giants",
+    "aliases": [
+     "Giants"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-015-a0017",
+    "text": "New York Jets",
+    "aliases": [
+     "Jets"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-015-a0018",
+    "text": "Los Angeles Rams",
+    "aliases": [
+     "Rams"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-015-a0019",
+    "text": "Detroit Lions",
+    "aliases": [
+     "Lions"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-015-a0020",
+    "text": "Minnesota Vikings",
+    "aliases": [
+     "Vikings"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-015-a0021",
+    "text": "Cincinnati Bengals",
+    "aliases": [
+     "Bengals"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-015-a0022",
+    "text": "Atlanta Falcons",
+    "aliases": [
+     "Falcons"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-015-a0023",
+    "text": "New Orleans Saints",
+    "aliases": [
+     "Saints"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-015-a0024",
+    "text": "Indianapolis Colts",
+    "aliases": [
+     "Colts"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-015-a0025",
+    "text": "Los Angeles Chargers",
+    "aliases": [
+     "Chargers"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-015-a0026",
+    "text": "Arizona Cardinals",
+    "aliases": [
+     "Cardinals"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-015-a0027",
+    "text": "Cleveland Browns",
+    "aliases": [
+     "Browns"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-015-a0028",
+    "text": "Carolina Panthers",
+    "aliases": [
+     "Panthers"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-015-a0029",
+    "text": "Washington Commanders",
+    "aliases": [
+     "Commanders",
+     "Washington Redskins",
+     "Redskins"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-015-a0030",
+    "text": "Jacksonville Jaguars",
+    "aliases": [
+     "Jaguars"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-015-a0031",
+    "text": "Houston Texans",
+    "aliases": [
+     "Texans"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-015-a0032",
+    "text": "Tennessee Titans",
+    "aliases": [
+     "Titans"
+    ],
+    "tier": 5
+   }
+  ]
+ },
+ {
+  "id": "spo-016",
+  "text": "Nenne ein Team aus der NBA",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-016-a0001",
+    "text": "Los Angeles Lakers",
+    "aliases": [
+     "Lakers"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-016-a0002",
+    "text": "Chicago Bulls",
+    "aliases": [
+     "Bulls"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-016-a0003",
+    "text": "Golden State Warriors",
+    "aliases": [
+     "Warriors"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-016-a0004",
+    "text": "Boston Celtics",
+    "aliases": [
+     "Celtics"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-016-a0005",
+    "text": "Miami Heat",
+    "aliases": [
+     "Heat"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-016-a0006",
+    "text": "Dallas Mavericks",
+    "aliases": [
+     "Mavericks",
+     "Mavs"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-016-a0007",
+    "text": "New York Knicks",
+    "aliases": [
+     "Knicks"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-016-a0008",
+    "text": "Brooklyn Nets",
+    "aliases": [
+     "Nets"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-016-a0009",
+    "text": "San Antonio Spurs",
+    "aliases": [
+     "Spurs"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-016-a0010",
+    "text": "Los Angeles Clippers",
+    "aliases": [
+     "Clippers"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-016-a0011",
+    "text": "Cleveland Cavaliers",
+    "aliases": [
+     "Cavaliers",
+     "Cavs"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-016-a0012",
+    "text": "Milwaukee Bucks",
+    "aliases": [
+     "Bucks"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-016-a0013",
+    "text": "Denver Nuggets",
+    "aliases": [
+     "Nuggets"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-016-a0014",
+    "text": "Philadelphia 76ers",
+    "aliases": [
+     "76ers",
+     "Sixers"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-016-a0015",
+    "text": "Houston Rockets",
+    "aliases": [
+     "Rockets"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-016-a0016",
+    "text": "Phoenix Suns",
+    "aliases": [
+     "Suns"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-016-a0017",
+    "text": "Oklahoma City Thunder",
+    "aliases": [
+     "Thunder",
+     "OKC"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-016-a0018",
+    "text": "Orlando Magic",
+    "aliases": [
+     "Magic"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-016-a0019",
+    "text": "Toronto Raptors",
+    "aliases": [
+     "Raptors"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-016-a0020",
+    "text": "Atlanta Hawks",
+    "aliases": [
+     "Hawks"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-016-a0021",
+    "text": "Detroit Pistons",
+    "aliases": [
+     "Pistons"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-016-a0022",
+    "text": "Indiana Pacers",
+    "aliases": [
+     "Pacers"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-016-a0023",
+    "text": "Utah Jazz",
+    "aliases": [
+     "Jazz"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-016-a0024",
+    "text": "Portland Trail Blazers",
+    "aliases": [
+     "Trail Blazers",
+     "Blazers"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-016-a0025",
+    "text": "Memphis Grizzlies",
+    "aliases": [
+     "Grizzlies"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-016-a0026",
+    "text": "Minnesota Timberwolves",
+    "aliases": [
+     "Timberwolves",
+     "Wolves"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-016-a0027",
+    "text": "Sacramento Kings",
+    "aliases": [
+     "Kings"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-016-a0028",
+    "text": "Washington Wizards",
+    "aliases": [
+     "Wizards"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-016-a0029",
+    "text": "Charlotte Hornets",
+    "aliases": [
+     "Hornets"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-016-a0030",
+    "text": "New Orleans Pelicans",
+    "aliases": [
+     "Pelicans"
+    ],
+    "tier": 5
+   }
+  ]
+ },
+ {
+  "id": "spo-017",
+  "text": "Nenne ein Team aus der NHL",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-017-a0001",
+    "text": "Toronto Maple Leafs",
+    "aliases": [
+     "Maple Leafs"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-017-a0002",
+    "text": "Edmonton Oilers",
+    "aliases": [
+     "Oilers"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-017-a0003",
+    "text": "Montreal Canadiens",
+    "aliases": [
+     "Canadiens",
+     "Habs"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-017-a0004",
+    "text": "Boston Bruins",
+    "aliases": [
+     "Bruins"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-017-a0005",
+    "text": "Chicago Blackhawks",
+    "aliases": [
+     "Blackhawks"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-017-a0006",
+    "text": "New York Rangers",
+    "aliases": [
+     "Rangers"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-017-a0007",
+    "text": "Pittsburgh Penguins",
+    "aliases": [
+     "Penguins"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-017-a0008",
+    "text": "Detroit Red Wings",
+    "aliases": [
+     "Red Wings"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-017-a0009",
+    "text": "Los Angeles Kings",
+    "aliases": [
+     "LA Kings"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-017-a0010",
+    "text": "Tampa Bay Lightning",
+    "aliases": [
+     "Lightning"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-017-a0011",
+    "text": "Vegas Golden Knights",
+    "aliases": [
+     "Golden Knights"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-017-a0012",
+    "text": "Colorado Avalanche",
+    "aliases": [
+     "Avalanche"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-017-a0013",
+    "text": "Philadelphia Flyers",
+    "aliases": [
+     "Flyers"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-017-a0014",
+    "text": "Washington Capitals",
+    "aliases": [
+     "Capitals",
+     "Caps"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-017-a0015",
+    "text": "San Jose Sharks",
+    "aliases": [
+     "Sharks"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-017-a0016",
+    "text": "Florida Panthers",
+    "aliases": [
+     "Florida"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-017-a0017",
+    "text": "Anaheim Ducks",
+    "aliases": [
+     "Ducks"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-017-a0018",
+    "text": "Vancouver Canucks",
+    "aliases": [
+     "Canucks"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-017-a0019",
+    "text": "Calgary Flames",
+    "aliases": [
+     "Flames"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-017-a0020",
+    "text": "Ottawa Senators",
+    "aliases": [
+     "Senators"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-017-a0021",
+    "text": "Buffalo Sabres",
+    "aliases": [
+     "Sabres"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-017-a0022",
+    "text": "New Jersey Devils",
+    "aliases": [
+     "Devils"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-017-a0023",
+    "text": "New York Islanders",
+    "aliases": [
+     "Islanders"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-017-a0024",
+    "text": "Dallas Stars",
+    "aliases": [
+     "Stars"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-017-a0025",
+    "text": "St. Louis Blues",
+    "aliases": [
+     "Blues"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-017-a0026",
+    "text": "Minnesota Wild",
+    "aliases": [
+     "Wild"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-017-a0027",
+    "text": "Winnipeg Jets",
+    "aliases": [
+     "Winnipeg"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-017-a0028",
+    "text": "Nashville Predators",
+    "aliases": [
+     "Predators"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-017-a0029",
+    "text": "Carolina Hurricanes",
+    "aliases": [
+     "Hurricanes"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-017-a0030",
+    "text": "Columbus Blue Jackets",
+    "aliases": [
+     "Blue Jackets"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-017-a0031",
+    "text": "Seattle Kraken",
+    "aliases": [
+     "Kraken"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-017-a0032",
+    "text": "Utah Mammoth",
+    "aliases": [
+     "Utah Hockey Club"
+    ],
+    "tier": 5
+   }
+  ]
+ },
+ {
+  "id": "spo-018",
+  "text": "Nenne einen Spieler aus dem deutschen Weltmeister-Kader 1990",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-018-a0001",
+    "text": "Lothar Matthäus",
+    "aliases": [
+     "Matthäus"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-018-a0002",
+    "text": "Andreas Brehme",
+    "aliases": [
+     "Brehme"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-018-a0003",
+    "text": "Rudi Völler",
+    "aliases": [
+     "Völler"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-018-a0004",
+    "text": "Jürgen Klinsmann",
+    "aliases": [
+     "Klinsmann"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-018-a0005",
+    "text": "Bodo Illgner",
+    "aliases": [
+     "Illgner"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-018-a0006",
+    "text": "Thomas Häßler",
+    "aliases": [
+     "Häßler",
+     "Icke Häßler"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-018-a0007",
+    "text": "Pierre Littbarski",
+    "aliases": [
+     "Littbarski"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-018-a0008",
+    "text": "Guido Buchwald",
+    "aliases": [
+     "Buchwald"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-018-a0009",
+    "text": "Jürgen Kohler",
+    "aliases": [
+     "Kohler"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-018-a0010",
+    "text": "Klaus Augenthaler",
+    "aliases": [
+     "Augenthaler"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-018-a0011",
+    "text": "Thomas Berthold",
+    "aliases": [
+     "Berthold"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-018-a0012",
+    "text": "Stefan Reuter",
+    "aliases": [
+     "Reuter"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-018-a0013",
+    "text": "Karl-Heinz Riedle",
+    "aliases": [
+     "Riedle"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-018-a0014",
+    "text": "Olaf Thon",
+    "aliases": [
+     "Thon"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-018-a0015",
+    "text": "Andreas Möller",
+    "aliases": [
+     "Möller"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-018-a0016",
+    "text": "Uwe Bein",
+    "aliases": [
+     "Bein"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-018-a0017",
+    "text": "Hans Pflügler",
+    "aliases": [
+     "Pflügler"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-018-a0018",
+    "text": "Raimond Aumann",
+    "aliases": [
+     "Aumann"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-018-a0019",
+    "text": "Andreas Köpke",
+    "aliases": [
+     "Köpke"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-018-a0020",
+    "text": "Frank Mill",
+    "aliases": [
+     "Mill"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-018-a0021",
+    "text": "Paul Steiner",
+    "aliases": [
+     "Steiner"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-018-a0022",
+    "text": "Günter Hermann",
+    "aliases": [
+     "Hermann"
+    ],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "spo-019",
+  "text": "Nenne einen Spieler aus dem deutschen Weltmeister-Kader 1974",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-019-a0001",
+    "text": "Franz Beckenbauer",
+    "aliases": [
+     "Beckenbauer",
+     "Kaiser"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-019-a0002",
+    "text": "Gerd Müller",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "spo-019-a0003",
+    "text": "Sepp Maier",
+    "aliases": [
+     "Maier"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-019-a0004",
+    "text": "Paul Breitner",
+    "aliases": [
+     "Breitner"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-019-a0005",
+    "text": "Berti Vogts",
+    "aliases": [
+     "Vogts"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-019-a0006",
+    "text": "Uli Hoeneß",
+    "aliases": [
+     "Hoeneß"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-019-a0007",
+    "text": "Wolfgang Overath",
+    "aliases": [
+     "Overath"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-019-a0008",
+    "text": "Günter Netzer",
+    "aliases": [
+     "Netzer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-019-a0009",
+    "text": "Jürgen Grabowski",
+    "aliases": [
+     "Grabowski"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-019-a0010",
+    "text": "Hans-Georg Schwarzenbeck",
+    "aliases": [
+     "Schwarzenbeck",
+     "Katsche Schwarzenbeck"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-019-a0011",
+    "text": "Rainer Bonhof",
+    "aliases": [
+     "Bonhof"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-019-a0012",
+    "text": "Bernd Hölzenbein",
+    "aliases": [
+     "Hölzenbein"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-019-a0013",
+    "text": "Jupp Heynckes",
+    "aliases": [
+     "Heynckes"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-019-a0014",
+    "text": "Horst-Dieter Höttges",
+    "aliases": [
+     "Höttges"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-019-a0015",
+    "text": "Wolfgang Kleff",
+    "aliases": [
+     "Kleff"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-019-a0016",
+    "text": "Norbert Nigbur",
+    "aliases": [
+     "Nigbur"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-019-a0017",
+    "text": "Heinz Flohe",
+    "aliases": [
+     "Flohe"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-019-a0018",
+    "text": "Herbert Wimmer",
+    "aliases": [
+     "Wimmer"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-019-a0019",
+    "text": "Bernd Cullmann",
+    "aliases": [
+     "Cullmann"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-019-a0020",
+    "text": "Dieter Herzog",
+    "aliases": [
+     "Herzog"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-019-a0021",
+    "text": "Helmut Kremers",
+    "aliases": [
+     "Kremers"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-019-a0022",
+    "text": "Jürgen Kapellmann",
+    "aliases": [
+     "Kapellmann"
+    ],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "spo-020",
+  "text": "Nenne einen Spieler aus dem deutschen Kader der Heim-EM 2024",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-020-a0001",
+    "text": "Jamal Musiala",
+    "aliases": [
+     "Musiala"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-020-a0002",
+    "text": "Florian Wirtz",
+    "aliases": [
+     "Wirtz"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-020-a0003",
+    "text": "Toni Kroos",
+    "aliases": [
+     "Kroos"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-020-a0004",
+    "text": "Manuel Neuer",
+    "aliases": [
+     "Neuer"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-020-a0005",
+    "text": "Thomas Müller",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-020-a0006",
+    "text": "Ilkay Gündogan",
+    "aliases": [
+     "Gündogan"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-020-a0007",
+    "text": "Kai Havertz",
+    "aliases": [
+     "Havertz"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-020-a0008",
+    "text": "Joshua Kimmich",
+    "aliases": [
+     "Kimmich"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-020-a0009",
+    "text": "Antonio Rüdiger",
+    "aliases": [
+     "Rüdiger"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-020-a0010",
+    "text": "Niclas Füllkrug",
+    "aliases": [
+     "Füllkrug"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-020-a0011",
+    "text": "Leroy Sané",
+    "aliases": [
+     "Sané"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-020-a0012",
+    "text": "Jonathan Tah",
+    "aliases": [
+     "Tah"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-020-a0013",
+    "text": "Marc-André ter Stegen",
+    "aliases": [
+     "ter Stegen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-020-a0014",
+    "text": "Robert Andrich",
+    "aliases": [
+     "Andrich"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-020-a0015",
+    "text": "Maximilian Mittelstädt",
+    "aliases": [
+     "Mittelstädt"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-020-a0016",
+    "text": "David Raum",
+    "aliases": [
+     "Raum"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-020-a0017",
+    "text": "Nico Schlotterbeck",
+    "aliases": [
+     "Schlotterbeck"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-020-a0018",
+    "text": "Deniz Undav",
+    "aliases": [
+     "Undav"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-020-a0019",
+    "text": "Pascal Groß",
+    "aliases": [
+     "Groß"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-020-a0020",
+    "text": "Emre Can",
+    "aliases": [
+     "Emre"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-020-a0021",
+    "text": "Benjamin Henrichs",
+    "aliases": [
+     "Henrichs"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-020-a0022",
+    "text": "Maximilian Beier",
+    "aliases": [
+     "Beier"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-020-a0023",
+    "text": "Chris Führich",
+    "aliases": [
+     "Führich"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-020-a0024",
+    "text": "Waldemar Anton",
+    "aliases": [
+     "Anton"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-020-a0025",
+    "text": "Robin Koch",
+    "aliases": [
+     "Koch"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-020-a0026",
+    "text": "Oliver Baumann",
+    "aliases": [
+     "Baumann"
+    ],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "spo-021",
+  "text": "Nenne einen Verein, der den DFB-Pokal (bzw. Tschammer-Pokal) gewonnen hat",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-021-a0001",
+    "text": "FC Bayern München",
+    "aliases": [
+     "Bayern München",
+     "FC Bayern",
+     "Bayern"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-021-a0002",
+    "text": "Werder Bremen",
+    "aliases": [
+     "Werder",
+     "Bremen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-021-a0003",
+    "text": "Borussia Dortmund",
+    "aliases": [
+     "Dortmund",
+     "BVB"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-021-a0004",
+    "text": "FC Schalke 04",
+    "aliases": [
+     "Schalke",
+     "Schalke 04"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-021-a0005",
+    "text": "Eintracht Frankfurt",
+    "aliases": [
+     "Frankfurt",
+     "Eintracht"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-021-a0006",
+    "text": "1. FC Köln",
+    "aliases": [
+     "Köln",
+     "FC Köln"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-021-a0007",
+    "text": "VfB Stuttgart",
+    "aliases": [
+     "Stuttgart",
+     "VfB"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-021-a0008",
+    "text": "Bayer Leverkusen",
+    "aliases": [
+     "Leverkusen",
+     "Bayer 04"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-021-a0009",
+    "text": "RB Leipzig",
+    "aliases": [
+     "Leipzig"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-021-a0010",
+    "text": "VfL Wolfsburg",
+    "aliases": [
+     "Wolfsburg"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-021-a0011",
+    "text": "Borussia Mönchengladbach",
+    "aliases": [
+     "Mönchengladbach",
+     "Gladbach"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-021-a0012",
+    "text": "1. FC Nürnberg",
+    "aliases": [
+     "Nürnberg",
+     "Club"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-021-a0013",
+    "text": "Hamburger SV",
+    "aliases": [
+     "HSV"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-021-a0014",
+    "text": "1. FC Kaiserslautern",
+    "aliases": [
+     "Kaiserslautern",
+     "FCK",
+     "Lautern"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-021-a0015",
+    "text": "Karlsruher SC",
+    "aliases": [
+     "KSC",
+     "Karlsruhe"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-021-a0016",
+    "text": "Hannover 96",
+    "aliases": [
+     "Hannover"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-021-a0017",
+    "text": "TSV 1860 München",
+    "aliases": [
+     "1860 München",
+     "1860",
+     "Sechzig",
+     "Löwen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-021-a0018",
+    "text": "Fortuna Düsseldorf",
+    "aliases": [
+     "Düsseldorf",
+     "Fortuna"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-021-a0019",
+    "text": "Bayer 05 Uerdingen",
+    "aliases": [
+     "Uerdingen",
+     "KFC Uerdingen"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-021-a0020",
+    "text": "Kickers Offenbach",
+    "aliases": [
+     "Offenbach",
+     "OFC"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-021-a0021",
+    "text": "Rot-Weiss Essen",
+    "aliases": [
+     "RWE"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-021-a0022",
+    "text": "Schwarz-Weiß Essen",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-021-a0023",
+    "text": "VfB Leipzig",
+    "aliases": [
+     "Lok Leipzig"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-021-a0024",
+    "text": "Dresdner SC",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "spo-021-a0025",
+    "text": "Rapid Wien",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "spo-021-a0026",
+    "text": "First Vienna",
+    "aliases": [],
+    "tier": 5
+   }
+  ]
+ },
+ {
+  "id": "spo-022",
+  "text": "Nenne einen Verein aus der Premier League der Saison 2025/26",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-022-a0001",
+    "text": "Manchester United",
+    "aliases": [
+     "Man United",
+     "ManUtd"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-022-a0002",
+    "text": "FC Liverpool",
+    "aliases": [
+     "Liverpool"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-022-a0003",
+    "text": "Manchester City",
+    "aliases": [
+     "Man City"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-022-a0004",
+    "text": "FC Arsenal",
+    "aliases": [
+     "Arsenal"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-022-a0005",
+    "text": "FC Chelsea",
+    "aliases": [
+     "Chelsea"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-022-a0006",
+    "text": "Tottenham Hotspur",
+    "aliases": [
+     "Tottenham",
+     "Spurs"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-022-a0007",
+    "text": "Newcastle United",
+    "aliases": [
+     "Newcastle"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-022-a0008",
+    "text": "Aston Villa",
+    "aliases": [
+     "Villa"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-022-a0009",
+    "text": "West Ham United",
+    "aliases": [
+     "West Ham"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-022-a0010",
+    "text": "FC Everton",
+    "aliases": [
+     "Everton"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-022-a0011",
+    "text": "Brighton & Hove Albion",
+    "aliases": [
+     "Brighton"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-022-a0012",
+    "text": "Nottingham Forest",
+    "aliases": [
+     "Nottingham"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-022-a0013",
+    "text": "Leeds United",
+    "aliases": [
+     "Leeds"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-022-a0014",
+    "text": "Crystal Palace",
+    "aliases": [
+     "Palace"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-022-a0015",
+    "text": "FC Fulham",
+    "aliases": [
+     "Fulham"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-022-a0016",
+    "text": "Wolverhampton Wanderers",
+    "aliases": [
+     "Wolverhampton",
+     "Wolves"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-022-a0017",
+    "text": "FC Brentford",
+    "aliases": [
+     "Brentford"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-022-a0018",
+    "text": "AFC Bournemouth",
+    "aliases": [
+     "Bournemouth"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-022-a0019",
+    "text": "FC Burnley",
+    "aliases": [
+     "Burnley"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-022-a0020",
+    "text": "AFC Sunderland",
+    "aliases": [
+     "Sunderland"
+    ],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "spo-023",
+  "text": "Nenne einen Verein aus der spanischen La Liga der Saison 2025/26",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-023-a0001",
+    "text": "Real Madrid",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "spo-023-a0002",
+    "text": "FC Barcelona",
+    "aliases": [
+     "Barcelona",
+     "Barca"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-023-a0003",
+    "text": "Atlético Madrid",
+    "aliases": [
+     "Atletico"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-023-a0004",
+    "text": "FC Sevilla",
+    "aliases": [
+     "Sevilla"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-023-a0005",
+    "text": "FC Valencia",
+    "aliases": [
+     "Valencia"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-023-a0006",
+    "text": "Real Betis",
+    "aliases": [
+     "Betis"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-023-a0007",
+    "text": "Real Sociedad",
+    "aliases": [
+     "Sociedad"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-023-a0008",
+    "text": "Athletic Bilbao",
+    "aliases": [
+     "Bilbao",
+     "Athletic Club"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-023-a0009",
+    "text": "FC Villarreal",
+    "aliases": [
+     "Villarreal"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-023-a0010",
+    "text": "Celta Vigo",
+    "aliases": [
+     "Celta"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-023-a0011",
+    "text": "RCD Mallorca",
+    "aliases": [
+     "Mallorca"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-023-a0012",
+    "text": "FC Getafe",
+    "aliases": [
+     "Getafe"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-023-a0013",
+    "text": "Espanyol Barcelona",
+    "aliases": [
+     "Espanyol"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-023-a0014",
+    "text": "FC Girona",
+    "aliases": [
+     "Girona"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-023-a0015",
+    "text": "CA Osasuna",
+    "aliases": [
+     "Osasuna"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-023-a0016",
+    "text": "Rayo Vallecano",
+    "aliases": [
+     "Rayo"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-023-a0017",
+    "text": "Deportivo Alavés",
+    "aliases": [
+     "Alavés"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-023-a0018",
+    "text": "UD Levante",
+    "aliases": [
+     "Levante"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-023-a0019",
+    "text": "FC Elche",
+    "aliases": [
+     "Elche"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-023-a0020",
+    "text": "Real Oviedo",
+    "aliases": [
+     "Oviedo"
+    ],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "spo-024",
+  "text": "Nenne einen Verein aus der italienischen Serie A der Saison 2025/26",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-024-a0001",
+    "text": "Juventus Turin",
+    "aliases": [
+     "Juventus",
+     "Juve"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-024-a0002",
+    "text": "AC Mailand",
+    "aliases": [
+     "AC Milan",
+     "Milan"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-024-a0003",
+    "text": "Inter Mailand",
+    "aliases": [
+     "Inter"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-024-a0004",
+    "text": "SSC Neapel",
+    "aliases": [
+     "Neapel",
+     "Napoli"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-024-a0005",
+    "text": "AS Rom",
+    "aliases": [
+     "AS Roma",
+     "Roma"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-024-a0006",
+    "text": "Lazio Rom",
+    "aliases": [
+     "Lazio"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-024-a0007",
+    "text": "AC Florenz",
+    "aliases": [
+     "Florenz",
+     "Fiorentina"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-024-a0008",
+    "text": "Atalanta Bergamo",
+    "aliases": [
+     "Atalanta",
+     "Bergamo"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-024-a0009",
+    "text": "FC Turin",
+    "aliases": [
+     "Torino"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-024-a0010",
+    "text": "FC Bologna",
+    "aliases": [
+     "Bologna"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-024-a0011",
+    "text": "Udinese Calcio",
+    "aliases": [
+     "Udinese"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-024-a0012",
+    "text": "CFC Genua",
+    "aliases": [
+     "Genua",
+     "Genoa"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-024-a0013",
+    "text": "Hellas Verona",
+    "aliases": [
+     "Verona"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-024-a0014",
+    "text": "Cagliari Calcio",
+    "aliases": [
+     "Cagliari"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-024-a0015",
+    "text": "Como 1907",
+    "aliases": [
+     "Como"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-024-a0016",
+    "text": "US Lecce",
+    "aliases": [
+     "Lecce"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-024-a0017",
+    "text": "Parma Calcio",
+    "aliases": [
+     "Parma"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-024-a0018",
+    "text": "US Sassuolo",
+    "aliases": [
+     "Sassuolo"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-024-a0019",
+    "text": "US Cremonese",
+    "aliases": [
+     "Cremonese"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-024-a0020",
+    "text": "Pisa SC",
+    "aliases": [
+     "Pisa"
+    ],
+    "tier": 5
+   }
+  ]
+ },
+ {
+  "id": "spo-025",
+  "text": "Nenne einen Darts-Weltmeister (PDC oder BDO)",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-025-a0001",
+    "text": "Phil Taylor",
+    "aliases": [
+     "The Power"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-025-a0002",
+    "text": "Michael van Gerwen",
+    "aliases": [
+     "van Gerwen",
+     "MvG"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-025-a0003",
+    "text": "Luke Littler",
+    "aliases": [
+     "Littler"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-025-a0004",
+    "text": "Gary Anderson",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-025-a0005",
+    "text": "Raymond van Barneveld",
+    "aliases": [
+     "van Barneveld",
+     "Barney"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-025-a0006",
+    "text": "Peter Wright",
+    "aliases": [
+     "Snakebite"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-025-a0007",
+    "text": "Luke Humphries",
+    "aliases": [
+     "Humphries"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-025-a0008",
+    "text": "Rob Cross",
+    "aliases": [
+     "Cross"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-025-a0009",
+    "text": "Gerwyn Price",
+    "aliases": [
+     "Price"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-025-a0010",
+    "text": "Michael Smith",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-025-a0011",
+    "text": "Adrian Lewis",
+    "aliases": [
+     "Jackpot"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-025-a0012",
+    "text": "Eric Bristow",
+    "aliases": [
+     "Bristow"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-025-a0013",
+    "text": "John Part",
+    "aliases": [
+     "Part"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-025-a0014",
+    "text": "Dennis Priestley",
+    "aliases": [
+     "Priestley"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-025-a0015",
+    "text": "Martin Adams",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-025-a0016",
+    "text": "Glen Durrant",
+    "aliases": [
+     "Durrant"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-025-a0017",
+    "text": "John Lowe",
+    "aliases": [
+     "Lowe"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-025-a0018",
+    "text": "Jocky Wilson",
+    "aliases": [
+     "Jocky"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-025-a0019",
+    "text": "Stephen Bunting",
+    "aliases": [
+     "Bunting"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-025-a0020",
+    "text": "Ted Hankey",
+    "aliases": [
+     "Hankey"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-025-a0021",
+    "text": "Jelle Klaasen",
+    "aliases": [
+     "Klaasen"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-025-a0022",
+    "text": "Scott Waites",
+    "aliases": [
+     "Waites"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-025-a0023",
+    "text": "Bob Anderson",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-025-a0024",
+    "text": "Keith Deller",
+    "aliases": [
+     "Deller"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-025-a0025",
+    "text": "Leighton Rees",
+    "aliases": [
+     "Rees"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-025-a0026",
+    "text": "Steve Beaton",
+    "aliases": [
+     "Beaton"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-025-a0027",
+    "text": "Les Wallace",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "spo-025-a0028",
+    "text": "Richie Burnett",
+    "aliases": [
+     "Burnett"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-025-a0029",
+    "text": "Tony David",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "spo-025-a0030",
+    "text": "Andy Fordham",
+    "aliases": [
+     "Fordham"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-025-a0031",
+    "text": "Mark Webster",
+    "aliases": [
+     "Webster"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-025-a0032",
+    "text": "Christian Kist",
+    "aliases": [
+     "Kist"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-025-a0033",
+    "text": "Wayne Warren",
+    "aliases": [],
+    "tier": 5
+   }
+  ]
+ },
+ {
+  "id": "spo-026",
+  "text": "Nenne eine olympische Leichtathletik-Disziplin",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-026-a0001",
+    "text": "100-Meter-Lauf",
+    "aliases": [
+     "100 m",
+     "100 Meter",
+     "100-Meter-Sprint"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-026-a0002",
+    "text": "Marathon",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "spo-026-a0003",
+    "text": "Hochsprung",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-026-a0004",
+    "text": "Weitsprung",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-026-a0005",
+    "text": "Stabhochsprung",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-026-a0006",
+    "text": "Speerwurf",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-026-a0007",
+    "text": "Kugelstoßen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-026-a0008",
+    "text": "Diskuswurf",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-026-a0009",
+    "text": "Zehnkampf",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-026-a0010",
+    "text": "Hürdenlauf",
+    "aliases": [
+     "Hürden"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-026-a0011",
+    "text": "200-Meter-Lauf",
+    "aliases": [
+     "200 m",
+     "200 Meter"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-026-a0012",
+    "text": "400-Meter-Lauf",
+    "aliases": [
+     "400 m",
+     "400 Meter"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-026-a0013",
+    "text": "Dreisprung",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-026-a0014",
+    "text": "Hammerwurf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-026-a0015",
+    "text": "Siebenkampf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-026-a0016",
+    "text": "4×100-Meter-Staffel",
+    "aliases": [
+     "4x100",
+     "Sprintstaffel",
+     "Staffel"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-026-a0017",
+    "text": "800-Meter-Lauf",
+    "aliases": [
+     "800 m",
+     "800 Meter"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-026-a0018",
+    "text": "1500-Meter-Lauf",
+    "aliases": [
+     "1500 m",
+     "1500 Meter"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-026-a0019",
+    "text": "5000-Meter-Lauf",
+    "aliases": [
+     "5000 m",
+     "5000 Meter"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-026-a0020",
+    "text": "10.000-Meter-Lauf",
+    "aliases": [
+     "10000 m",
+     "10.000 Meter"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-026-a0021",
+    "text": "110 Meter Hürden",
+    "aliases": [
+     "110 m Hürden"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-026-a0022",
+    "text": "400 Meter Hürden",
+    "aliases": [
+     "400 m Hürden"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-026-a0023",
+    "text": "4×400-Meter-Staffel",
+    "aliases": [
+     "4x400"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-026-a0024",
+    "text": "3000 Meter Hindernis",
+    "aliases": [
+     "Hindernislauf"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-026-a0025",
+    "text": "100 Meter Hürden",
+    "aliases": [
+     "100 m Hürden"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-026-a0026",
+    "text": "Gehen",
+    "aliases": [
+     "Geher",
+     "20 km Gehen"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-026-a0027",
+    "text": "Mixed-Staffel",
+    "aliases": [],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "spo-027",
+  "text": "Nenne eine olympische Wintersport-Disziplin",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-027-a0001",
+    "text": "Skispringen",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "spo-027-a0002",
+    "text": "Biathlon",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "spo-027-a0003",
+    "text": "Ski alpin",
+    "aliases": [
+     "Alpin",
+     "Skifahren"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-027-a0004",
+    "text": "Langlauf",
+    "aliases": [
+     "Skilanglauf"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-027-a0005",
+    "text": "Eishockey",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-027-a0006",
+    "text": "Eiskunstlauf",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-027-a0007",
+    "text": "Eisschnelllauf",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-027-a0008",
+    "text": "Bob",
+    "aliases": [
+     "Bobfahren",
+     "Zweierbob",
+     "Viererbob"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-027-a0009",
+    "text": "Rodeln",
+    "aliases": [
+     "Rennrodeln"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-027-a0010",
+    "text": "Snowboard",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-027-a0011",
+    "text": "Slalom",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-027-a0012",
+    "text": "Abfahrt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-027-a0013",
+    "text": "Riesenslalom",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-027-a0014",
+    "text": "Super-G",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-027-a0015",
+    "text": "Nordische Kombination",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-027-a0016",
+    "text": "Curling",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-027-a0017",
+    "text": "Skeleton",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-027-a0018",
+    "text": "Shorttrack",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-027-a0019",
+    "text": "Skicross",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-027-a0020",
+    "text": "Halfpipe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-027-a0021",
+    "text": "Freestyle",
+    "aliases": [
+     "Freestyle-Skiing"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-027-a0022",
+    "text": "Buckelpiste",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-027-a0023",
+    "text": "Slopestyle",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-027-a0024",
+    "text": "Big Air",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-027-a0025",
+    "text": "Snowboardcross",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-027-a0026",
+    "text": "Eistanz",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-027-a0027",
+    "text": "Paarlauf",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-027-a0028",
+    "text": "Super-Kombination",
+    "aliases": [
+     "Kombination",
+     "Alpine Kombination"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-027-a0029",
+    "text": "Parallel-Riesenslalom",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-027-a0030",
+    "text": "Aerials",
+    "aliases": [
+     "Springen (Freestyle)"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-027-a0031",
+    "text": "Skibergsteigen",
+    "aliases": [],
+    "tier": 5
+   }
+  ]
+ },
+ {
+  "id": "spo-028",
+  "text": "Nenne einen Cheftrainer des FC Bayern München (seit 1963)",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-028-a0001",
+    "text": "Pep Guardiola",
+    "aliases": [
+     "Guardiola"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-028-a0002",
+    "text": "Jupp Heynckes",
+    "aliases": [
+     "Heynckes"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-028-a0003",
+    "text": "Ottmar Hitzfeld",
+    "aliases": [
+     "Hitzfeld"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-028-a0004",
+    "text": "Hansi Flick",
+    "aliases": [
+     "Flick"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-028-a0005",
+    "text": "Julian Nagelsmann",
+    "aliases": [
+     "Nagelsmann"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-028-a0006",
+    "text": "Thomas Tuchel",
+    "aliases": [
+     "Tuchel"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-028-a0007",
+    "text": "Vincent Kompany",
+    "aliases": [
+     "Kompany"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-028-a0008",
+    "text": "Carlo Ancelotti",
+    "aliases": [
+     "Ancelotti"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-028-a0009",
+    "text": "Louis van Gaal",
+    "aliases": [
+     "van Gaal"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-028-a0010",
+    "text": "Jürgen Klinsmann",
+    "aliases": [
+     "Klinsmann"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-028-a0011",
+    "text": "Felix Magath",
+    "aliases": [
+     "Magath"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-028-a0012",
+    "text": "Niko Kovač",
+    "aliases": [
+     "Kovac"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-028-a0013",
+    "text": "Giovanni Trapattoni",
+    "aliases": [
+     "Trapattoni",
+     "Trap"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-028-a0014",
+    "text": "Udo Lattek",
+    "aliases": [
+     "Lattek"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-028-a0015",
+    "text": "Franz Beckenbauer",
+    "aliases": [
+     "Beckenbauer"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-028-a0016",
+    "text": "Otto Rehhagel",
+    "aliases": [
+     "Rehhagel"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-028-a0017",
+    "text": "Erich Ribbeck",
+    "aliases": [
+     "Ribbeck"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-028-a0018",
+    "text": "Willy Sagnol",
+    "aliases": [
+     "Sagnol"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-028-a0019",
+    "text": "Dettmar Cramer",
+    "aliases": [
+     "Cramer"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-028-a0020",
+    "text": "Pál Csernai",
+    "aliases": [
+     "Csernai"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-028-a0021",
+    "text": "Søren Lerby",
+    "aliases": [
+     "Lerby"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-028-a0022",
+    "text": "Andries Jonker",
+    "aliases": [
+     "Jonker"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-028-a0023",
+    "text": "Klaus Augenthaler",
+    "aliases": [
+     "Augenthaler"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-028-a0024",
+    "text": "Branko Zebec",
+    "aliases": [
+     "Zebec"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-028-a0025",
+    "text": "Zlatko Čajkovski",
+    "aliases": [
+     "Cajkovski",
+     "Tschik Cajkovski"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-028-a0026",
+    "text": "Gyula Lóránt",
+    "aliases": [
+     "Lorant"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-028-a0027",
+    "text": "Reinhard Saftig",
+    "aliases": [
+     "Saftig"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-028-a0028",
+    "text": "Hermann Gerland",
+    "aliases": [
+     "Gerland"
+    ],
+    "tier": 5
+   }
+  ]
+ },
+ {
+  "id": "spo-029",
+  "text": "Nenne einen Spieler, der mit dem FC Bayern die Champions League gewonnen hat (2001, 2013, 2020)",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-029-a0001",
+    "text": "Thomas Müller",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "spo-029-a0002",
+    "text": "Manuel Neuer",
+    "aliases": [
+     "Neuer"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-029-a0003",
+    "text": "Robert Lewandowski",
+    "aliases": [
+     "Lewandowski",
+     "Lewy"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-029-a0004",
+    "text": "Oliver Kahn",
+    "aliases": [
+     "Kahn"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-029-a0005",
+    "text": "Arjen Robben",
+    "aliases": [
+     "Robben"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-029-a0006",
+    "text": "Franck Ribéry",
+    "aliases": [
+     "Ribery"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-029-a0007",
+    "text": "Philipp Lahm",
+    "aliases": [
+     "Lahm"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-029-a0008",
+    "text": "Bastian Schweinsteiger",
+    "aliases": [
+     "Schweinsteiger"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-029-a0009",
+    "text": "Jérôme Boateng",
+    "aliases": [
+     "Boateng"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-029-a0010",
+    "text": "David Alaba",
+    "aliases": [
+     "Alaba"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-029-a0011",
+    "text": "Joshua Kimmich",
+    "aliases": [
+     "Kimmich"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-029-a0012",
+    "text": "Toni Kroos",
+    "aliases": [
+     "Kroos"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-029-a0013",
+    "text": "Stefan Effenberg",
+    "aliases": [
+     "Effenberg"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-029-a0014",
+    "text": "Mehmet Scholl",
+    "aliases": [
+     "Scholl"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-029-a0015",
+    "text": "Leon Goretzka",
+    "aliases": [
+     "Goretzka"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-029-a0016",
+    "text": "Serge Gnabry",
+    "aliases": [
+     "Gnabry"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-029-a0017",
+    "text": "Kingsley Coman",
+    "aliases": [
+     "Coman"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-029-a0018",
+    "text": "Alphonso Davies",
+    "aliases": [
+     "Davies"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-029-a0019",
+    "text": "Thiago Alcântara",
+    "aliases": [
+     "Thiago"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-029-a0020",
+    "text": "Javi Martínez",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-029-a0021",
+    "text": "Mario Mandžukić",
+    "aliases": [
+     "Mandzukic"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-029-a0022",
+    "text": "Mario Gomez",
+    "aliases": [
+     "Gomez"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-029-a0023",
+    "text": "Claudio Pizarro",
+    "aliases": [
+     "Pizarro"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-029-a0024",
+    "text": "Giovane Élber",
+    "aliases": [
+     "Elber"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-029-a0025",
+    "text": "Hasan Salihamidžić",
+    "aliases": [
+     "Salihamidzic",
+     "Brazzo"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-029-a0026",
+    "text": "Bixente Lizarazu",
+    "aliases": [
+     "Lizarazu"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-029-a0027",
+    "text": "Willy Sagnol",
+    "aliases": [
+     "Sagnol"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-029-a0028",
+    "text": "Owen Hargreaves",
+    "aliases": [
+     "Hargreaves"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-029-a0029",
+    "text": "Dante",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-029-a0030",
+    "text": "Philippe Coutinho",
+    "aliases": [
+     "Coutinho"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-029-a0031",
+    "text": "Ivan Perišić",
+    "aliases": [
+     "Perisic"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-029-a0032",
+    "text": "Jamal Musiala",
+    "aliases": [
+     "Musiala"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-029-a0033",
+    "text": "Benjamin Pavard",
+    "aliases": [
+     "Pavard"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-029-a0034",
+    "text": "Lucas Hernández",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-029-a0035",
+    "text": "Corentin Tolisso",
+    "aliases": [
+     "Tolisso"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-029-a0036",
+    "text": "Niklas Süle",
+    "aliases": [
+     "Süle"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-029-a0037",
+    "text": "Sven Ulreich",
+    "aliases": [
+     "Ulreich"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-029-a0038",
+    "text": "Xherdan Shaqiri",
+    "aliases": [
+     "Shaqiri"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-029-a0039",
+    "text": "Luiz Gustavo",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-029-a0040",
+    "text": "Daniel Van Buyten",
+    "aliases": [
+     "Van Buyten"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-029-a0041",
+    "text": "Rafinha",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-029-a0042",
+    "text": "Anatolij Tymoschtschuk",
+    "aliases": [
+     "Tymoschtschuk"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-029-a0043",
+    "text": "Samuel Kuffour",
+    "aliases": [
+     "Kuffour"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-029-a0044",
+    "text": "Patrik Andersson",
+    "aliases": [
+     "Andersson"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-029-a0045",
+    "text": "Thomas Linke",
+    "aliases": [
+     "Linke"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-029-a0046",
+    "text": "Carsten Jancker",
+    "aliases": [
+     "Jancker"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-029-a0047",
+    "text": "Alexander Zickler",
+    "aliases": [
+     "Zickler"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-029-a0048",
+    "text": "Paulo Sérgio",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-029-a0049",
+    "text": "Roque Santa Cruz",
+    "aliases": [
+     "Santa Cruz"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-029-a0050",
+    "text": "Jens Jeremies",
+    "aliases": [
+     "Jeremies"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-029-a0051",
+    "text": "Thorsten Fink",
+    "aliases": [
+     "Fink"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-029-a0052",
+    "text": "Michael Tarnat",
+    "aliases": [
+     "Tarnat"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-029-a0053",
+    "text": "Joshua Zirkzee",
+    "aliases": [
+     "Zirkzee"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-029-a0054",
+    "text": "Ciriaco Sforza",
+    "aliases": [
+     "Sforza"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-029-a0055",
+    "text": "Stefan Wessels",
+    "aliases": [
+     "Wessels"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-029-a0056",
+    "text": "Bernd Dreher",
+    "aliases": [
+     "Dreher"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-029-a0057",
+    "text": "Diego Contento",
+    "aliases": [
+     "Contento"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-029-a0058",
+    "text": "Tom Starke",
+    "aliases": [
+     "Starke"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-029-a0059",
+    "text": "Emre Can",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "spo-029-a0060",
+    "text": "Álvaro Odriozola",
+    "aliases": [
+     "Odriozola"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-029-a0061",
+    "text": "Mickaël Cuisance",
+    "aliases": [
+     "Cuisance"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-029-a0062",
+    "text": "Hans-Jörg Butt",
+    "aliases": [
+     "Butt"
+    ],
+    "tier": 5
+   }
+  ]
+ },
+ {
+  "id": "spo-030",
+  "text": "Nenne eine Grand-Slam-Siegerin im Damen-Einzel seit 2000",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-030-a0001",
+    "text": "Serena Williams",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "spo-030-a0002",
+    "text": "Venus Williams",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-030-a0003",
+    "text": "Angelique Kerber",
+    "aliases": [
+     "Kerber"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-030-a0004",
+    "text": "Maria Scharapowa",
+    "aliases": [
+     "Scharapowa",
+     "Sharapova",
+     "Maria Sharapova"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-030-a0005",
+    "text": "Iga Świątek",
+    "aliases": [
+     "Swiatek"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-030-a0006",
+    "text": "Aryna Sabalenka",
+    "aliases": [
+     "Sabalenka"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-030-a0007",
+    "text": "Naomi Osaka",
+    "aliases": [
+     "Osaka"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-030-a0008",
+    "text": "Coco Gauff",
+    "aliases": [
+     "Gauff"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-030-a0009",
+    "text": "Kim Clijsters",
+    "aliases": [
+     "Clijsters"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-030-a0010",
+    "text": "Justine Henin",
+    "aliases": [
+     "Henin"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-030-a0011",
+    "text": "Martina Hingis",
+    "aliases": [
+     "Hingis"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-030-a0012",
+    "text": "Victoria Asarenka",
+    "aliases": [
+     "Asarenka",
+     "Azarenka",
+     "Victoria Azarenka"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-030-a0013",
+    "text": "Petra Kvitová",
+    "aliases": [
+     "Kvitova"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-030-a0014",
+    "text": "Simona Halep",
+    "aliases": [
+     "Halep"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-030-a0015",
+    "text": "Ashleigh Barty",
+    "aliases": [
+     "Barty"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-030-a0016",
+    "text": "Emma Raducanu",
+    "aliases": [
+     "Raducanu"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-030-a0017",
+    "text": "Caroline Wozniacki",
+    "aliases": [
+     "Wozniacki"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-030-a0018",
+    "text": "Elena Rybakina",
+    "aliases": [
+     "Rybakina"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-030-a0019",
+    "text": "Jeļena Ostapenko",
+    "aliases": [
+     "Ostapenko"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-030-a0020",
+    "text": "Li Na",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-030-a0021",
+    "text": "Lindsay Davenport",
+    "aliases": [
+     "Davenport"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-030-a0022",
+    "text": "Amélie Mauresmo",
+    "aliases": [
+     "Mauresmo"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-030-a0023",
+    "text": "Madison Keys",
+    "aliases": [
+     "Keys"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-030-a0024",
+    "text": "Jennifer Capriati",
+    "aliases": [
+     "Capriati"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-030-a0025",
+    "text": "Ana Ivanović",
+    "aliases": [
+     "Ivanovic"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-030-a0026",
+    "text": "Garbiñe Muguruza",
+    "aliases": [
+     "Muguruza"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-030-a0027",
+    "text": "Svetlana Kusnezowa",
+    "aliases": [
+     "Kusnezowa",
+     "Kuznetsova"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-030-a0028",
+    "text": "Samantha Stosur",
+    "aliases": [
+     "Stosur"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-030-a0029",
+    "text": "Marion Bartoli",
+    "aliases": [
+     "Bartoli"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-030-a0030",
+    "text": "Francesca Schiavone",
+    "aliases": [
+     "Schiavone"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-030-a0031",
+    "text": "Flavia Pennetta",
+    "aliases": [
+     "Pennetta"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-030-a0032",
+    "text": "Sloane Stephens",
+    "aliases": [
+     "Stephens"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-030-a0033",
+    "text": "Bianca Andreescu",
+    "aliases": [
+     "Andreescu"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-030-a0034",
+    "text": "Sofia Kenin",
+    "aliases": [
+     "Kenin"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-030-a0035",
+    "text": "Barbora Krejčíková",
+    "aliases": [
+     "Krejcikova"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-030-a0036",
+    "text": "Markéta Vondroušová",
+    "aliases": [
+     "Vondrousova"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-030-a0037",
+    "text": "Mary Pierce",
+    "aliases": [
+     "Pierce"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-030-a0038",
+    "text": "Anastasia Myskina",
+    "aliases": [
+     "Myskina"
+    ],
+    "tier": 5
+   }
+  ]
+ },
+ {
+  "id": "spo-031",
+  "text": "Nenne einen deutschen Formel-1-Fahrer",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-031-a0001",
+    "text": "Michael Schumacher",
+    "aliases": [
+     "Schumi"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-031-a0002",
+    "text": "Sebastian Vettel",
+    "aliases": [
+     "Vettel"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-031-a0003",
+    "text": "Nico Rosberg",
+    "aliases": [
+     "Rosberg"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-031-a0004",
+    "text": "Ralf Schumacher",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-031-a0005",
+    "text": "Nico Hülkenberg",
+    "aliases": [
+     "Hülkenberg",
+     "Hulk"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-031-a0006",
+    "text": "Mick Schumacher",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-031-a0007",
+    "text": "Nick Heidfeld",
+    "aliases": [
+     "Heidfeld"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-031-a0008",
+    "text": "Heinz-Harald Frentzen",
+    "aliases": [
+     "Frentzen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-031-a0009",
+    "text": "Timo Glock",
+    "aliases": [
+     "Glock"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-031-a0010",
+    "text": "Adrian Sutil",
+    "aliases": [
+     "Sutil"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-031-a0011",
+    "text": "Pascal Wehrlein",
+    "aliases": [
+     "Wehrlein"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-031-a0012",
+    "text": "Wolfgang von Trips",
+    "aliases": [
+     "Graf Berghe von Trips",
+     "von Trips"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-031-a0013",
+    "text": "Hans-Joachim Stuck",
+    "aliases": [
+     "Stuck"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-031-a0014",
+    "text": "Jochen Mass",
+    "aliases": [
+     "Mass"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-031-a0015",
+    "text": "Stefan Bellof",
+    "aliases": [
+     "Bellof"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-031-a0016",
+    "text": "Rolf Stommelen",
+    "aliases": [
+     "Stommelen"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-031-a0017",
+    "text": "Manfred Winkelhock",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-031-a0018",
+    "text": "Markus Winkelhock",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-031-a0019",
+    "text": "Joachim Winkelhock",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-031-a0020",
+    "text": "Christian Danner",
+    "aliases": [
+     "Danner"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-031-a0021",
+    "text": "Hans Herrmann",
+    "aliases": [
+     "Herrmann"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-031-a0022",
+    "text": "Bernd Schneider",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-031-a0023",
+    "text": "André Lotterer",
+    "aliases": [
+     "Lotterer"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-031-a0024",
+    "text": "Michael Bartels",
+    "aliases": [
+     "Bartels"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-031-a0025",
+    "text": "Volker Weidler",
+    "aliases": [
+     "Weidler"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-031-a0026",
+    "text": "Hans Heyer",
+    "aliases": [
+     "Heyer"
+    ],
+    "tier": 5
+   },
+   {
+    "id": "spo-031-a0027",
+    "text": "Karl Kling",
+    "aliases": [
+     "Kling"
+    ],
+    "tier": 5
+   }
+  ]
+ },
+ {
+  "id": "spo-032",
+  "text": "Nenne ein Formel-1-Team (aktuell oder ehemalig)",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-032-a0001",
+    "text": "Ferrari",
+    "aliases": [
+     "Scuderia Ferrari"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-032-a0002",
+    "text": "Mercedes",
+    "aliases": [
+     "Mercedes AMG"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-032-a0003",
+    "text": "Red Bull",
+    "aliases": [
+     "Red Bull Racing"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-032-a0004",
+    "text": "McLaren",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-032-a0005",
+    "text": "Williams",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-032-a0006",
+    "text": "Aston Martin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-032-a0007",
+    "text": "Alpine",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-032-a0008",
+    "text": "Haas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-032-a0009",
+    "text": "Sauber",
+    "aliases": [
+     "Kick Sauber"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-032-a0010",
+    "text": "Audi",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-032-a0011",
+    "text": "Racing Bulls",
+    "aliases": [
+     "RB",
+     "Visa Cash App RB"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-032-a0012",
+    "text": "Renault",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-032-a0013",
+    "text": "Lotus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-032-a0014",
+    "text": "AlphaTauri",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-032-a0015",
+    "text": "Toro Rosso",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-032-a0016",
+    "text": "Alfa Romeo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-032-a0017",
+    "text": "Cadillac",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-032-a0018",
+    "text": "BMW Sauber",
+    "aliases": [
+     "BMW"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-032-a0019",
+    "text": "Brawn GP",
+    "aliases": [
+     "Brawn"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-032-a0020",
+    "text": "Jordan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-032-a0021",
+    "text": "Benetton",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-032-a0022",
+    "text": "Toyota",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-032-a0023",
+    "text": "Honda",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-032-a0024",
+    "text": "Force India",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-032-a0025",
+    "text": "Racing Point",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-032-a0026",
+    "text": "Jaguar",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-032-a0027",
+    "text": "Minardi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-032-a0028",
+    "text": "Brabham",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-032-a0029",
+    "text": "Tyrrell",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-032-a0030",
+    "text": "BAR",
+    "aliases": [
+     "British American Racing"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-032-a0031",
+    "text": "Arrows",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-032-a0032",
+    "text": "Ligier",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-032-a0033",
+    "text": "Stewart",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-032-a0034",
+    "text": "Prost",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-032-a0035",
+    "text": "Caterham",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-032-a0036",
+    "text": "Marussia",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-032-a0037",
+    "text": "Manor",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-032-a0038",
+    "text": "HRT",
+    "aliases": [
+     "Hispania"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-032-a0039",
+    "text": "Virgin",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-032-a0040",
+    "text": "Spyker",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-032-a0041",
+    "text": "Super Aguri",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-032-a0042",
+    "text": "Cooper",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-032-a0043",
+    "text": "March",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-032-a0044",
+    "text": "Maserati",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "spo-032-a0045",
+    "text": "Vanwall",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "spo-032-a0046",
+    "text": "Lola",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "spo-032-a0047",
+    "text": "Matra",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "spo-032-a0048",
+    "text": "Footwork",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "spo-032-a0049",
+    "text": "Midland",
+    "aliases": [],
+    "tier": 5
+   },
+   {
+    "id": "spo-032-a0050",
+    "text": "Zakspeed",
+    "aliases": [],
+    "tier": 5
+   }
+  ]
+ },
+ {
+  "id": "spo-033",
+  "text": "Nenne einen Spieler aus dem deutschen Weltmeister-Kader 1954",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-033-a0001",
+    "text": "Fritz Walter",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "spo-033-a0002",
+    "text": "Helmut Rahn",
+    "aliases": [
+     "Rahn",
+     "Boss Rahn"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-033-a0003",
+    "text": "Toni Turek",
+    "aliases": [
+     "Turek"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-033-a0004",
+    "text": "Max Morlock",
+    "aliases": [
+     "Morlock"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-033-a0005",
+    "text": "Ottmar Walter",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-033-a0006",
+    "text": "Hans Schäfer",
+    "aliases": [
+     "Schäfer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-033-a0007",
+    "text": "Horst Eckel",
+    "aliases": [
+     "Eckel"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-033-a0008",
+    "text": "Werner Liebrich",
+    "aliases": [
+     "Liebrich"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-033-a0009",
+    "text": "Werner Kohlmeyer",
+    "aliases": [
+     "Kohlmeyer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-033-a0010",
+    "text": "Jupp Posipal",
+    "aliases": [
+     "Josef Posipal",
+     "Posipal"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-033-a0011",
+    "text": "Karl Mai",
+    "aliases": [
+     "Mai"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-033-a0012",
+    "text": "Heinz Kwiatkowski",
+    "aliases": [
+     "Kwiatkowski"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-033-a0013",
+    "text": "Heinrich Kubsch",
+    "aliases": [
+     "Kubsch"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-033-a0014",
+    "text": "Fritz Laband",
+    "aliases": [
+     "Laband"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-033-a0015",
+    "text": "Hans Bauer",
+    "aliases": [
+     "Bauer"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-033-a0016",
+    "text": "Herbert Erhardt",
+    "aliases": [
+     "Erhardt"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-033-a0017",
+    "text": "Paul Mebus",
+    "aliases": [
+     "Mebus"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-033-a0018",
+    "text": "Karl-Heinz Metzner",
+    "aliases": [
+     "Metzner"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-033-a0019",
+    "text": "Ulrich Biesinger",
+    "aliases": [
+     "Biesinger"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-033-a0020",
+    "text": "Richard Herrmann",
+    "aliases": [
+     "Herrmann"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-033-a0021",
+    "text": "Bernhard Klodt",
+    "aliases": [
+     "Klodt"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-033-a0022",
+    "text": "Alfred Pfaff",
+    "aliases": [
+     "Pfaff"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "spo-034",
+  "text": "Nenne einen Torschützenkönig der Fußball-Bundesliga",
+  "kategorie": "sport",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "spo-034-a0001",
+    "text": "Robert Lewandowski",
+    "aliases": [
+     "Lewandowski",
+     "Lewy"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-034-a0002",
+    "text": "Gerd Müller",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "spo-034-a0003",
+    "text": "Harry Kane",
+    "aliases": [
+     "Kane"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "spo-034-a0004",
+    "text": "Miroslav Klose",
+    "aliases": [
+     "Klose"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-034-a0005",
+    "text": "Karl-Heinz Rummenigge",
+    "aliases": [
+     "Rummenigge"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-034-a0006",
+    "text": "Rudi Völler",
+    "aliases": [
+     "Völler"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-034-a0007",
+    "text": "Jürgen Klinsmann",
+    "aliases": [
+     "Klinsmann"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-034-a0008",
+    "text": "Uwe Seeler",
+    "aliases": [
+     "Seeler"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-034-a0009",
+    "text": "Pierre-Emerick Aubameyang",
+    "aliases": [
+     "Aubameyang"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-034-a0010",
+    "text": "Mario Gomez",
+    "aliases": [
+     "Gomez"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-034-a0011",
+    "text": "Ailton",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "spo-034-a0012",
+    "text": "Luca Toni",
+    "aliases": [
+     "Toni"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-034-a0013",
+    "text": "Edin Džeko",
+    "aliases": [
+     "Dzeko"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-034-a0014",
+    "text": "Giovane Élber",
+    "aliases": [
+     "Elber"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-034-a0015",
+    "text": "Ulf Kirsten",
+    "aliases": [
+     "Kirsten"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-034-a0016",
+    "text": "Klaas-Jan Huntelaar",
+    "aliases": [
+     "Huntelaar"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "spo-034-a0017",
+    "text": "Stefan Kießling",
+    "aliases": [
+     "Kießling"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-034-a0018",
+    "text": "Alex Meier",
+    "aliases": [
+     "Meier"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-034-a0019",
+    "text": "Horst Hrubesch",
+    "aliases": [
+     "Hrubesch"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-034-a0020",
+    "text": "Klaus Allofs",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-034-a0021",
+    "text": "Thomas Allofs",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-034-a0022",
+    "text": "Stefan Kuntz",
+    "aliases": [
+     "Kuntz"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-034-a0023",
+    "text": "Jupp Heynckes",
+    "aliases": [
+     "Heynckes"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-034-a0024",
+    "text": "Klaus Fischer",
+    "aliases": [
+     "Fischer"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-034-a0025",
+    "text": "Dieter Müller",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-034-a0026",
+    "text": "Lothar Emmerich",
+    "aliases": [
+     "Emmerich"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-034-a0027",
+    "text": "Anthony Yeboah",
+    "aliases": [
+     "Tony Yeboah",
+     "Yeboah"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-034-a0028",
+    "text": "Fredi Bobic",
+    "aliases": [
+     "Bobic"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-034-a0029",
+    "text": "Michael Preetz",
+    "aliases": [
+     "Preetz"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-034-a0030",
+    "text": "Grafite",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "spo-034-a0031",
+    "text": "Theofanis Gekas",
+    "aliases": [
+     "Gekas"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-034-a0032",
+    "text": "Marek Mintál",
+    "aliases": [
+     "Mintal"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-034-a0033",
+    "text": "Márcio Amoroso",
+    "aliases": [
+     "Amoroso"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-034-a0034",
+    "text": "Martin Max",
+    "aliases": [
+     "Max"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-034-a0035",
+    "text": "Ebbe Sand",
+    "aliases": [
+     "Sand"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-034-a0036",
+    "text": "Sergej Barbarez",
+    "aliases": [
+     "Barbarez"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-034-a0037",
+    "text": "Fritz Walter (Stuttgart)",
+    "aliases": [
+     "Fritz Walter"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "spo-034-a0038",
+    "text": "Roland Wohlfarth",
+    "aliases": [
+     "Wohlfarth"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-034-a0039",
+    "text": "Uwe Rahn",
+    "aliases": [
+     "Rahn"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-034-a0040",
+    "text": "Jørn Andersen",
+    "aliases": [
+     "Andersen"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-034-a0041",
+    "text": "Thomas Christiansen",
+    "aliases": [
+     "Christiansen"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-034-a0042",
+    "text": "Rudi Brunnenmeier",
+    "aliases": [
+     "Brunnenmeier"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "spo-034-a0043",
+    "text": "Hannes Löhr",
+    "aliases": [
+     "Löhr"
+    ],
+    "tier": 4
+   }
+  ]
  }
 ]

@@ -1,0 +1,40 @@
+@id mus-040
+@text Nenne einen Song von Shakira
+@typ geschlossen
+
+1 Hips Don’t Lie
+1 Waka Waka = Waka Waka (This Time for Africa)
+2 Whenever, Wherever
+2 La Tortura
+2 She Wolf
+2 Underneath Your Clothes
+2 Objection (Tango) = Objection
+2 Can’t Remember to Forget You
+2 Chantaje
+2 Loca
+2 Beautiful Liar
+2 Bzrp Music Sessions, Vol. 53 = Bzrp Music Sessions; Session 53
+3 La Bicicleta
+3 Rabiosa
+3 Te Felicito
+3 TQG
+3 Me Enamoré
+3 Did It Again
+3 Dare (La La La) = Dare
+3 Ojos Así
+3 Estoy Aquí
+3 Inevitable
+3 Suerte
+3 Antología
+3 Try Everything
+3 Puntería
+3 Soltera
+3 Copa Vacía
+4 Clandestino
+4 Empire
+4 Gypsy
+4 Las de la Intuición
+4 Monotonía
+4 Acróstico
+4 Nunca Me Acuerdo de Olvidarte
+4 Addicted to You

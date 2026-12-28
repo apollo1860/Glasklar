@@ -1,0 +1,42 @@
+@id mus-062
+@text Nenne einen Song von Oasis
+@typ geschlossen
+
+1 Wonderwall
+1 Don’t Look Back in Anger
+2 Champagne Supernova
+2 Live Forever
+2 Supersonic
+2 Stop Crying Your Heart Out
+2 Some Might Say
+2 Roll with It
+2 Whatever
+2 Cigarettes & Alcohol = Cigarettes and Alcohol
+3 Shakermaker
+3 Stand by Me
+3 D’You Know What I Mean?
+3 All Around the World
+3 The Masterplan = Masterplan
+3 Little by Little
+3 The Hindu Times
+3 Lyla
+3 The Importance of Being Idle
+3 Go Let It Out
+3 Songbird
+3 Slide Away
+3 Rock ’n’ Roll Star
+3 Half the World Away
+3 Morning Glory
+3 Acquiesce
+3 Talk Tonight
+4 Falling Down
+4 Let There Be Love
+4 Who Feels Love?
+4 Sunday Morning Call
+4 Married with Children
+4 Columbia
+4 Cast No Shadow
+4 She’s Electric
+4 Hello
+4 Don’t Go Away
+4 The Shock of the Lightning

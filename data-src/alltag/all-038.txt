@@ -1,0 +1,52 @@
+@id all-038
+@text Nenne ein Spiel, das „Spiel des Jahres“ geworden ist
+@typ geschlossen
+# Alle Preisträger 1979–2025.
+
+1 Die Siedler von Catan = Catan; Siedler
+1 Carcassonne
+2 Zug um Zug = Ticket to Ride
+2 Rummikub
+2 Scotland Yard
+2 Dixit
+2 Azul
+2 Codenames
+2 Qwirkle
+2 Just One
+2 Kingdomino
+2 Camel Up
+2 Dorfromantik
+2 Hanabi
+2 Dominion
+2 Cascadia
+3 Hase und Igel
+4 Focus
+3 Sagaland
+4 Dampfross
+4 Sherlock Holmes Criminal-Cabinet = Sherlock Holmes
+3 Heimlich & Co. = Heimlich und Co
+3 Auf Achse
+3 Barbarossa
+3 Café International
+4 Adel verpflichtet
+4 Drunter & Drüber = Drunter und Drüber
+4 Um Reifenbreite
+4 Bluff
+3 Manhattan
+4 El Grande
+3 Mississippi Queen
+3 Elfenland
+4 Tikal
+4 Torres
+3 Villa Paletti
+3 Alhambra
+4 Niagara
+3 Thurn und Taxis
+3 Zooloretto
+3 Keltis
+3 Kingdom Builder
+3 Colt Express
+4 Pictures
+3 MicroMacro: Crime City = MicroMacro
+3 Sky Team
+3 Bomb Busters

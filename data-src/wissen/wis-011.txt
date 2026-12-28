@@ -1,0 +1,49 @@
+@id wis-011
+@text Nenne die Bezeichnung eines Hochzeitstages (z. B. Silberne Hochzeit)
+@typ geschlossen
+
+1 Silberne Hochzeit = Silberhochzeit
+1 Goldene Hochzeit
+2 Diamantene Hochzeit
+2 Papierne Hochzeit = Papierhochzeit
+2 Hölzerne Hochzeit = Holzhochzeit
+2 Kupferne Hochzeit = Kupferhochzeit
+2 Rosenhochzeit
+2 Porzellanhochzeit
+2 Perlenhochzeit
+2 Eiserne Hochzeit
+2 Grüne Hochzeit
+2 Baumwollhochzeit
+3 Lederne Hochzeit = Lederhochzeit
+3 Seidene Hochzeit = Seidenhochzeit
+3 Zinnerne Hochzeit = Zinnhochzeit
+3 Kristallhochzeit = Kristallene Hochzeit; Gläserne Hochzeit
+3 Leinwandhochzeit = Leinenhochzeit
+3 Blecherne Hochzeit = Blechhochzeit
+3 Wollene Hochzeit
+3 Petersilienhochzeit
+3 Nickelhochzeit
+3 Bronzene Hochzeit = Bronzehochzeit
+3 Stählerne Hochzeit = Stahlhochzeit
+3 Elfenbeinhochzeit
+3 Rubinhochzeit
+3 Smaragdhochzeit
+3 Platinhochzeit
+3 Gnadenhochzeit
+4 Kronjuwelenhochzeit
+4 Eichenhochzeit
+4 Korallenhochzeit
+4 Aluminiumhochzeit
+4 Zuckerhochzeit
+4 Bernsteinhochzeit
+4 Saphirhochzeit
+4 Obsidianhochzeit
+4 Granithochzeit
+4 Topashochzeit
+4 Blumenhochzeit
+4 Messinghochzeit
+4 Kirschblütenhochzeit
+4 Steinerne Hochzeit = Steinhochzeit
+4 Wachshochzeit
+4 Mohnhochzeit
+4 Löffelhochzeit

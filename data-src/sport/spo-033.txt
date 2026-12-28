@@ -1,0 +1,26 @@
+@id spo-033
+@text Nenne einen Spieler aus dem deutschen Weltmeister-Kader 1954
+@typ geschlossen
+
+1 Fritz Walter
+1 Helmut Rahn = Rahn; Boss Rahn
+2 Toni Turek = Turek
+2 Max Morlock = Morlock
+2 Ottmar Walter
+2 Hans Schäfer = Schäfer
+2 Horst Eckel = Eckel
+2 Werner Liebrich = Liebrich
+2 Werner Kohlmeyer = Kohlmeyer
+2 Jupp Posipal = Josef Posipal; Posipal
+2 Karl Mai = Mai
+3 Heinz Kwiatkowski = Kwiatkowski
+3 Heinrich Kubsch = Kubsch
+3 Fritz Laband = Laband
+3 Hans Bauer = Bauer
+3 Herbert Erhardt = Erhardt
+3 Paul Mebus = Mebus
+3 Karl-Heinz Metzner = Metzner
+3 Ulrich Biesinger = Biesinger
+3 Richard Herrmann = Herrmann
+3 Bernhard Klodt = Klodt
+3 Alfred Pfaff = Pfaff

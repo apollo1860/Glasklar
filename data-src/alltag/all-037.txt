@@ -1,0 +1,95 @@
+@id all-037
+@text Nenne einen Tanz oder Tanzstil
+@typ geschlossen
+
+1 Walzer
+1 Tango
+1 Salsa
+2 Wiener Walzer
+2 Cha-Cha-Cha = Cha Cha
+2 Rumba
+2 Samba
+2 Foxtrott
+2 Discofox
+2 Jive
+2 Paso Doble
+2 Quickstep
+2 Swing
+2 Rock ’n’ Roll = Rock and Roll
+2 Breakdance
+2 Hip-Hop
+2 Ballett
+2 Stepptanz = Steppen
+2 Flamenco
+2 Bachata
+2 Polonaise
+2 Macarena
+3 Slowfox
+3 Lindy Hop
+3 Boogie-Woogie
+3 Twist
+3 Polka
+3 Merengue
+3 Kizomba
+3 Zumba
+3 Bauchtanz
+3 Line Dance
+3 Square Dance
+3 Charleston
+3 Mambo
+3 Lambada
+3 Limbo
+3 Schuhplattler
+3 Ländler
+3 Menuett
+3 Gavotte
+3 Hula
+3 Haka
+3 Cancan
+3 Contemporary = Zeitgenössischer Tanz
+3 Jazz Dance = Jazztanz
+3 Pole Dance
+3 Voguing
+3 Krumping
+3 Shuffle
+3 Ententanz
+4 Electric Slide
+3 Volkstanz
+4 Kasatschok
+3 Sirtaki
+4 Csárdás
+4 Mazurka
+3 Bolero
+4 Forró
+3 Dancehall
+3 Twerking = Twerk
+4 House Dance = House
+4 Popping
+4 Locking
+4 Tecktonik = Electro Dance
+3 Moonwalk
+3 Ausdruckstanz
+3 Modern Dance
+3 Bollywood
+4 Kathak
+4 Bharatanatyam
+3 Capoeira
+4 Hustle
+4 Blues
+4 West Coast Swing
+4 Balboa
+4 Shag
+4 Quadrille
+4 Sarabande
+3 Tarantella
+4 Fandango
+4 Sevillanas
+4 Jota
+4 Hopak
+4 Horo
+4 Kolo
+4 Hora
+3 Gangnam Style
+3 Lap Dance
+4 Ringelreihen
+4 Stomp

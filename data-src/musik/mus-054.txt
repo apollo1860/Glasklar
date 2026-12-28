@@ -1,0 +1,42 @@
+@id mus-054
+@text Nenne einen Song der Rolling Stones
+@typ geschlossen
+
+1 (I Can’t Get No) Satisfaction = Satisfaction
+1 Paint It Black
+2 Sympathy for the Devil
+2 Angie
+2 Jumpin’ Jack Flash = Jumping Jack Flash
+2 Start Me Up
+2 Gimme Shelter
+2 Wild Horses
+2 Brown Sugar
+2 Honky Tonk Women
+2 You Can’t Always Get What You Want
+3 Ruby Tuesday
+3 Miss You
+3 Under My Thumb
+3 As Tears Go By
+3 Beast of Burden
+3 Get Off of My Cloud
+3 Let’s Spend the Night Together
+3 Tumbling Dice
+3 It’s Only Rock ’n Roll = It’s Only Rock and Roll
+3 Emotional Rescue
+3 Mother’s Little Helper
+3 19th Nervous Breakdown
+3 Street Fighting Man
+3 Waiting on a Friend
+3 Lady Jane
+3 The Last Time
+3 She’s a Rainbow
+3 Angry
+4 Harlem Shuffle
+4 Mixed Emotions
+4 Love Is Strong
+4 Doom and Gloom
+4 Living in a Ghost Town
+4 Dead Flowers
+4 Happy
+4 Fool to Cry
+4 Time Is on My Side

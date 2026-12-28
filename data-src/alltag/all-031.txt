@@ -1,0 +1,48 @@
+@id all-031
+@text Nenne ein Trinkspiel
+@typ geschlossen
+
+1 Bierpong = Beer Pong
+1 Flunkyball = Bierball
+2 Kings Cup = Ring of Fire
+2 Busfahrer
+2 Ich hab noch nie = Never Have I Ever
+2 Wahrheit oder Pflicht
+2 Mäxchen = Mäxle; Meiern; Mexican
+2 Flip Cup
+2 Schocken
+2 Looping Louie = Looping Louis
+2 Bier-Jenga = Drunk Jenga; Trink-Jenga
+2 Höher oder tiefer = Higher or Lower
+2 Pferderennen
+2 Glasklar
+3 Quarters
+3 Arschloch = Präsident; Bettler
+3 Pyramide = Kartenpyramide
+3 Wer bin ich
+3 Shot-Roulette = Trinkroulette; Saufroulette
+3 Shot-Schach = Schach mit Shots; Saufschach
+3 Rage Cage
+3 Boat Race
+3 Power Hour
+3 Centurion
+3 Edward Fortyhands
+3 Beer Die
+3 Most Likely To = Wer würde eher; Wer ist am ehesten
+3 Paranoia
+4 21 = Einundzwanzig
+3 Kastenlauf
+4 Bierathlon = Bier-Biathlon
+3 Saufpoker
+4 Wahrheit oder Trinken = Truth or Drink
+4 Daumen-Spiel = Daumenkönig; Thumb Master
+4 Buzz = Buzz Fizz; Fizz Buzz
+3 Stadt-Land-Saufen
+3 Sauf-Uno = Uno-Trinkspiel; Trink-Uno
+3 Sauf-Mario-Kart = Mario Kart Trinkspiel; Mario Kart
+4 Beer Darts = Bier-Darts
+4 Hammerschlagen = Nageln
+3 Beerio Kart
+3 Piccolo
+3 Spin the Bottle = Flaschendrehen
+3 Wikinger = Wikingerschach

@@ -1,0 +1,91 @@
+@id mar-041
+@text Nenne ein Produkt oder einen Dienst von Microsoft
+@typ geschlossen
+
+1 Windows
+1 Word
+1 Excel
+1 Xbox
+2 PowerPoint
+2 Outlook
+2 Teams
+2 Office = Microsoft 365; Office 365
+2 Skype
+2 Edge
+2 Internet Explorer = IE
+2 Bing
+2 OneDrive
+2 Azure
+2 Surface
+2 Copilot
+2 Minecraft
+2 LinkedIn
+2 GitHub
+2 Paint
+2 Hotmail
+3 Visual Studio
+3 VS Code = Visual Studio Code
+3 Access
+3 OneNote
+3 Editor = Notepad
+3 MSN
+3 Zune
+3 Kinect
+3 HoloLens
+3 Windows Phone
+3 Lumia
+3 Cortana
+3 SharePoint
+3 Exchange
+3 SQL Server
+3 Publisher
+3 Visio
+3 Project
+3 Encarta
+3 Flight Simulator
+3 Karl Klammer = Clippy
+3 MS-DOS = DOS
+3 Solitär = Solitaire
+3 Minesweeper
+3 Halo
+3 Age of Empires
+3 Forza
+3 Game Pass = Xbox Game Pass
+4 Bob = Microsoft Bob
+3 Windows Media Player = Media Player
+3 Movie Maker
+4 FrontPage
+3 Power BI
+4 Dynamics
+3 Defender
+4 Authenticator
+4 To Do
+4 Planner
+4 Forms
+4 Sway
+4 Yammer
+4 Groove
+3 Live Messenger = MSN Messenger; Windows Live Messenger
+3 Clipchamp
+3 Activision = Activision Blizzard
+3 Call of Duty
+3 World of Warcraft
+3 Candy Crush
+4 Fallout
+4 Elder Scrolls = Skyrim
+4 Doom
+3 Microsoft Store = Store
+4 Windows Server
+4 PowerShell
+3 TypeScript
+3 .NET = Dotnet
+3 DirectX
+4 Hyper-V
+4 Paint 3D
+4 Sticky Notes = Kurznotizen
+3 Snipping Tool
+3 WordPad
+4 Mappoint
+4 Works
+4 Money
+4 Silverlight

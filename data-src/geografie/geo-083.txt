@@ -1,0 +1,48 @@
+@id geo-083
+@text Nenne eine Insel in der Karibik
+@typ geschlossen
+
+1 Kuba
+1 Jamaika
+2 Barbados
+2 Aruba
+2 Curaçao
+2 Puerto Rico
+2 Hispaniola
+2 Bahamas
+2 Trinidad
+2 Martinique
+2 Guadeloupe
+3 Tobago
+3 Bonaire
+3 St. Lucia = Saint Lucia
+3 Grenada
+3 Antigua
+3 St. Martin = Sint Maarten
+3 St. Barth = Saint-Barthélemy; St. Barthélemy
+3 Cayman Islands = Grand Cayman; Kaimaninseln
+3 Dominica
+3 Isla Margarita = Margarita
+3 Cozumel
+4 Barbuda
+4 Anguilla
+4 Montserrat
+4 St. Kitts
+4 Nevis
+4 St. Vincent
+4 Tortola
+4 St. Thomas
+4 St. John
+4 St. Croix
+4 Turks- und Caicosinseln = Turks and Caicos; Providenciales
+4 Roatán
+4 New Providence
+4 Grand Bahama
+4 Isla Mujeres
+4 Andros
+5 Mustique
+5 Bequia
+5 Saba
+5 St. Eustatius = Statia
+5 Virgin Gorda
+5 Isla de la Juventud

@@ -1,0 +1,92 @@
+@id all-036
+@text Nenne einen Mob (Lebewesen) aus Minecraft
+@typ geschlossen
+
+1 Creeper
+1 Zombie
+1 Enderman
+2 Skelett = Skeleton
+2 Spinne = Spider
+2 Hexe = Witch
+2 Schaf = Sheep
+2 Kuh = Cow
+2 Schwein = Pig
+2 Huhn = Chicken
+2 Pferd = Horse
+2 Wolf = Hund
+2 Katze = Cat
+2 Dorfbewohner = Villager
+2 Eisengolem = Iron Golem
+2 Enderdrache = Ender Dragon
+2 Wither
+2 Ghast
+2 Lohe = Blaze
+2 Schleim = Slime
+2 Warden = Wärter
+2 Axolotl
+3 Schneegolem = Snow Golem
+3 Magmawürfel = Magma Cube
+3 Silberfischchen = Silverfish
+3 Höhlenspinne = Cave Spider
+3 Ertrunkener = Drowned
+3 Wüstenzombie = Husk
+3 Eiswanderer = Stray
+3 Phantom
+3 Wächter = Guardian
+3 Großer Wächter = Elder Guardian
+3 Shulker
+3 Endermite
+3 Piglin
+3 Zombifizierter Piglin = Zombie Pigman; Schweinezombie
+3 Hoglin
+3 Zoglin
+3 Schreiter = Strider
+3 Witherskelett = Wither Skeleton
+3 Plünderer = Pillager
+3 Verwüster = Ravager
+3 Magier = Evoker; Beschwörer
+3 Diener = Vindicator
+3 Plagegeist = Vex
+3 Fahrender Händler = Wandering Trader
+3 Lama = Llama
+3 Panda
+3 Fuchs = Fox
+3 Biene = Bee
+3 Ziege = Goat
+3 Frosch = Frog
+4 Kaulquappe = Tadpole
+4 Hilfsgeist = Allay
+3 Kamel = Camel
+4 Schnüffler = Sniffer
+4 Gürteltier = Armadillo
+4 Böe = Breeze
+4 Sumpfskelett = Bogged
+4 Knarz = Creaking
+4 Leuchttintenfisch = Glow Squid
+3 Tintenfisch = Squid
+3 Delfin = Dolphin
+3 Schildkröte = Turtle
+3 Kugelfisch = Pufferfish
+3 Lachs = Salmon
+4 Kabeljau = Cod
+4 Tropenfisch = Tropical Fish
+3 Fledermaus = Bat
+3 Papagei = Parrot
+3 Eisbär = Polar Bear
+3 Kaninchen = Rabbit; Hase
+3 Esel = Donkey
+4 Maultier = Mule
+4 Skelettpferd = Skeleton Horse
+4 Zombiepferd = Zombie Horse
+3 Pilzkuh = Mooshroom
+3 Ozelot = Ocelot
+3 Zombie-Dorfbewohner = Zombie Villager
+4 Piglin-Barbar = Piglin Brute
+4 Illusionist = Illusioner
+4 Riese = Giant
+4 Glücklicher Ghast = Happy Ghast
+4 Kupfergolem = Copper Golem
+4 Händlerlama = Trader Llama
+4 Ritterspinne = Spider Jockey
+4 Hühnerjockey = Chicken Jockey
+4 Nautilus

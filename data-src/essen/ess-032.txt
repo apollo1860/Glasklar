@@ -1,0 +1,56 @@
+@id ess-032
+@text Nenne eine Spirituosen-Art
+@typ geschlossen
+
+1 Wodka
+1 Gin
+1 Rum
+1 Whisky = Whiskey
+2 Tequila
+2 Korn
+2 Likör
+2 Schnaps = Obstbrand; Obstler
+2 Weinbrand = Brandy
+2 Cognac
+2 Jägermeister = Kräuterlikör
+2 Ouzo
+2 Grappa
+2 Sambuca
+2 Absinth
+2 Bourbon
+3 Mezcal
+3 Raki
+3 Calvados
+3 Armagnac
+3 Pisco
+3 Cachaça
+3 Aquavit
+3 Slibowitz = Sliwowitz
+3 Williams = Williamsbirne
+3 Kirschwasser
+3 Enzian
+3 Scotch
+3 Limoncello
+3 Amaretto
+3 Pastis
+3 Metaxa
+3 Eierlikör
+3 Himbeergeist = Geist
+3 Genever = Wacholder
+3 Pálinka
+3 Rakija
+4 Arrak
+4 Baijiu
+4 Soju
+4 Tsipouro
+4 Anisette
+4 Mastika
+4 Tresterbrand = Trester
+4 Kümmel
+4 Chartreuse
+4 Rye = Rye Whiskey
+4 Shochu
+4 Kräuterschnaps
+4 Kornbrand = Doppelkorn
+4 Bärenfang
+4 Krupnik

@@ -1,0 +1,72 @@
+@id wis-010
+@text Nenne einen römischen Kaiser
+@typ geschlossen
+
+1 Augustus
+1 Nero
+1 Caligula
+2 Tiberius
+2 Claudius
+2 Trajan
+2 Hadrian
+2 Mark Aurel
+2 Konstantin = Konstantin der Große
+2 Commodus
+2 Diokletian
+2 Vespasian
+2 Titus
+2 Caracalla
+3 Domitian
+3 Nerva
+3 Antoninus Pius
+3 Septimius Severus
+4 Galba
+4 Otho
+4 Vitellius
+4 Lucius Verus
+4 Pertinax
+4 Didius Julianus
+4 Geta
+4 Macrinus
+4 Elagabal = Heliogabal
+4 Severus Alexander
+4 Maximinus Thrax
+4 Gordian
+4 Philippus Arabs
+4 Decius
+3 Valerian
+4 Gallienus
+3 Aurelian
+4 Probus
+4 Carus
+3 Maximian
+4 Galerius
+4 Constantius
+3 Julian = Julian Apostata
+4 Valentinian
+4 Valens
+3 Theodosius
+4 Honorius
+4 Arcadius
+3 Romulus Augustulus
+3 Justinian
+4 Licinius
+4 Jovian
+4 Gratian
+4 Claudius Gothicus
+4 Tacitus
+4 Florianus
+4 Aemilianus
+4 Trebonianus Gallus
+4 Pupienus
+4 Balbinus
+4 Maxentius
+4 Majorian
+4 Anthemius
+4 Petronius Maximus
+4 Libius Severus
+4 Glycerius
+4 Julius Nepos
+4 Olybrius
+4 Avitus
+4 Valentinian III.

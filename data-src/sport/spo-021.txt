@@ -1,0 +1,30 @@
+@id spo-021
+@text Nenne einen Verein, der den DFB-Pokal (bzw. Tschammer-Pokal) gewonnen hat
+@typ geschlossen
+
+1 FC Bayern München = Bayern München; FC Bayern; Bayern
+2 Werder Bremen = Werder; Bremen
+2 Borussia Dortmund = Dortmund; BVB
+2 FC Schalke 04 = Schalke; Schalke 04
+2 Eintracht Frankfurt = Frankfurt; Eintracht
+2 1. FC Köln = Köln; FC Köln
+2 VfB Stuttgart = Stuttgart; VfB
+2 Bayer Leverkusen = Leverkusen; Bayer 04
+2 RB Leipzig = Leipzig
+2 VfL Wolfsburg = Wolfsburg
+3 Borussia Mönchengladbach = Mönchengladbach; Gladbach
+3 1. FC Nürnberg = Nürnberg; Club
+3 Hamburger SV = HSV
+3 1. FC Kaiserslautern = Kaiserslautern; FCK; Lautern
+3 Karlsruher SC = KSC; Karlsruhe
+3 Hannover 96 = Hannover
+3 TSV 1860 München = 1860 München; 1860; Sechzig; Löwen
+3 Fortuna Düsseldorf = Düsseldorf; Fortuna
+4 Bayer 05 Uerdingen = Uerdingen; KFC Uerdingen
+4 Kickers Offenbach = Offenbach; OFC
+4 Rot-Weiss Essen = RWE
+4 Schwarz-Weiß Essen
+4 VfB Leipzig = Lok Leipzig
+5 Dresdner SC
+5 Rapid Wien
+5 First Vienna

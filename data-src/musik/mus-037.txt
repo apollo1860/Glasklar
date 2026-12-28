@@ -1,0 +1,42 @@
+@id mus-037
+@text Nenne einen Song von Billie Eilish
+@typ geschlossen
+
+1 Bad Guy
+1 Ocean Eyes
+2 Lovely
+2 When the Party’s Over
+2 Everything I Wanted
+2 No Time to Die
+2 Happier Than Ever
+2 What Was I Made For?
+2 Birds of a Feather
+3 Lunch
+3 Bury a Friend
+3 You Should See Me in a Crown
+3 Therefore I Am
+3 Lost Cause
+3 Your Power
+3 My Future
+3 Bellyache
+3 Idontwannabeyouanymore
+3 Six Feet Under
+3 Copycat
+3 Wildflower
+3 Chihiro
+3 Bored
+3 Xanny
+3 All the Good Girls Go to Hell
+3 Wish You Were Gay
+3 Ilomilo
+4 Watch
+4 The 30th
+4 Male Fantasy
+4 Getting Older
+4 NDA
+4 I Love You
+4 Halley’s Comet
+4 The Greatest
+4 Skinny
+4 L’Amour de ma vie
+4 Bitches Broken Hearts

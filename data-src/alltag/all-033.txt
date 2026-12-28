@@ -1,0 +1,52 @@
+@id all-033
+@text Nenne eine Sondertaste auf der Computertastatur (keine Buchstaben- oder Zahlentaste)
+@typ geschlossen
+
+1 Enter = Eingabetaste; Return; Eingabe
+1 Leertaste = Space; Leerzeichen
+2 Shift = Umschalttaste; Umschalt; Hochstelltaste
+2 Strg = Ctrl; Steuerung; Control
+2 Alt
+2 Alt Gr
+2 Tab = Tabulator; Tabulatortaste
+2 Caps Lock = Feststelltaste
+2 Backspace = Rücktaste; Löschtaste
+2 Entf = Delete; Del; Entfernen
+2 Esc = Escape
+2 Windows-Taste = Windows; Win; Starttaste
+2 F1 = F-Taste; Funktionstaste
+2 Pfeiltasten = Pfeiltaste; Pfeil nach oben; Pfeil hoch
+2 Druck = Print Screen; Drucktaste; Screenshot-Taste
+2 Fn = Fn-Taste
+2 Cmd = Command; Befehlstaste
+2 Option = Wahltaste
+3 Einfg = Insert; Einfügen
+3 Pos1 = Home
+3 Ende = End
+3 Bild auf = Page Up
+3 Bild ab = Page Down
+3 Rollen = Scroll Lock
+3 Pause = Untbr; Break
+3 Num Lock = Num
+3 Menütaste = Kontextmenütaste; Menü
+3 F2
+3 F3
+3 F4
+3 F5
+3 F6
+3 F7
+3 F8
+3 F9
+3 F10
+3 F11
+3 F12
+3 Pfeil nach unten = Pfeil runter
+3 Pfeil nach links = Pfeil links
+3 Pfeil nach rechts = Pfeil rechts
+3 Copilot-Taste = Copilot
+4 Lautstärketaste = Lautstärke; Mute
+4 Sys Req = SysRq; S-Abf
+4 Globus-Taste = Globe
+4 Eject = Auswurftaste
+4 Helligkeitstaste = Helligkeit
+4 Power = Ein-/Aus-Taste; Einschalttaste

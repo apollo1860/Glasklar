@@ -1,0 +1,35 @@
+@id geo-068
+@text Nenne ein Land mit mehr als 50 Millionen Einwohnern
+@typ geschlossen
+
+1 China
+1 Indien
+1 USA = Vereinigte Staaten; Amerika
+2 Deutschland
+2 Russland
+2 Brasilien
+2 Japan
+2 Indonesien
+2 Frankreich
+2 Vereinigtes Königreich = Großbritannien; England; UK
+2 Italien
+2 Mexiko
+2 Türkei
+3 Pakistan
+3 Nigeria
+3 Bangladesch
+3 Ägypten
+3 Philippinen
+3 Vietnam
+3 Iran
+3 Thailand
+3 Südafrika
+3 Südkorea = Korea
+3 Kolumbien
+4 Äthiopien
+4 Demokratische Republik Kongo = DR Kongo; Kongo
+4 Tansania
+4 Kenia
+4 Myanmar = Birma
+4 Sudan
+4 Uganda

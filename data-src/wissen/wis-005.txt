@@ -1,0 +1,28 @@
+@id wis-005
+@text Nenne einen Buchstaben des griechischen Alphabets
+@typ geschlossen
+
+1 Alpha
+1 Omega
+2 Beta
+2 Gamma
+2 Delta
+2 Pi
+2 Sigma
+2 Lambda
+2 Epsilon
+2 Theta
+3 Zeta
+3 Eta
+3 Iota = Jota
+3 Kappa
+3 My = Mu
+3 Ny = Nu
+3 Xi
+3 Omikron
+3 Rho
+3 Tau
+3 Ypsilon = Upsilon
+3 Phi
+3 Chi
+3 Psi

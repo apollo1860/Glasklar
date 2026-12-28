@@ -1,0 +1,81 @@
+@id mar-039
+@text Nenne eine Versicherungsgesellschaft in Deutschland
+@typ geschlossen
+
+1 Allianz
+1 HUK-Coburg = HUK; HUK24
+2 AXA
+2 Ergo
+2 Generali
+2 R+V = R und V
+2 Debeka
+2 Signal Iduna
+2 Zurich
+2 Gothaer
+2 DEVK
+2 VHV
+2 Provinzial
+2 Württembergische = WGV; Wüstenrot & Württembergische
+2 Barmenia
+2 LVM
+2 Versicherungskammer Bayern = VKB
+2 Hannoversche
+2 CosmosDirekt
+2 ADAC
+3 Continentale
+3 Alte Leipziger
+3 Nürnberger = Nürnberger Versicherung
+3 Basler
+3 Helvetia
+3 SV SparkassenVersicherung = SV
+3 Getsafe
+3 Mecklenburgische
+3 Concordia
+3 Allianz Direct
+3 Verti
+3 DA Direkt
+3 Ideal
+3 HanseMerkur
+3 Münchener Verein
+3 Arag
+3 Roland
+3 Swiss Life
+3 Canada Life
+3 Volkswohl Bund
+3 Stuttgarter
+3 Haftpflichtkasse
+3 Itzehoer
+3 Munich Re = Münchener Rück
+3 Hannover Rück = Hannover Re
+3 Talanx
+3 HDI
+3 WWK
+3 Bayerische
+4 Neodigital
+4 Wefox
+4 Friday
+4 Ammerländer
+4 Dialog
+4 Inter
+4 Uelzener
+4 Domcura
+4 Rhion
+4 LV 1871
+4 Universa
+4 Ottonova
+4 Lippische = Lippische Landesbrand
+4 Ostangler
+4 Union Krankenversicherung = UKV
+4 Dortmunder
+3 Zurich Deutscher Herold = Deutscher Herold
+3 Aachen Münchener
+3 Victoria
+3 Hamburg-Mannheimer
+3 DKV
+4 Central
+4 Envivas
+4 Neue Leben
+3 Gerling
+3 Colonia
+3 Volksfürsorge
+4 Asstel

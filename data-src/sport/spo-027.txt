@@ -1,0 +1,35 @@
+@id spo-027
+@text Nenne eine olympische Wintersport-Disziplin
+@typ geschlossen
+
+1 Skispringen
+1 Biathlon
+2 Ski alpin = Alpin; Skifahren
+2 Langlauf = Skilanglauf
+2 Eishockey
+2 Eiskunstlauf
+2 Eisschnelllauf
+2 Bob = Bobfahren; Zweierbob; Viererbob
+2 Rodeln = Rennrodeln
+2 Snowboard
+2 Slalom
+2 Abfahrt
+3 Riesenslalom
+3 Super-G
+3 Nordische Kombination
+3 Curling
+3 Skeleton
+3 Shorttrack
+3 Skicross
+3 Halfpipe
+3 Freestyle = Freestyle-Skiing
+4 Buckelpiste
+4 Slopestyle
+4 Big Air
+4 Snowboardcross
+4 Eistanz
+4 Paarlauf
+4 Super-Kombination = Kombination; Alpine Kombination
+4 Parallel-Riesenslalom
+4 Aerials = Springen (Freestyle)
+5 Skibergsteigen

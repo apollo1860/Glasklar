@@ -1,0 +1,86 @@
+@id all-032
+@text Nenne ein Weihnachtslied
+@typ geschlossen
+
+1 Stille Nacht = Stille Nacht, heilige Nacht
+1 O Tannenbaum
+1 Last Christmas
+1 Jingle Bells
+2 Alle Jahre wieder
+2 O du fröhliche
+2 Kling, Glöckchen = Kling Glöckchen klingelingeling
+2 Leise rieselt der Schnee
+2 Morgen kommt der Weihnachtsmann
+2 Morgen, Kinder, wird’s was geben
+2 Lasst uns froh und munter sein
+2 Süßer die Glocken nie klingen
+2 Ihr Kinderlein, kommet
+2 Es ist ein Ros entsprungen
+2 Macht hoch die Tür
+2 Tochter Zion
+2 Fröhliche Weihnacht überall
+2 Schneeflöckchen, Weißröckchen = Schneeflöckchen
+2 In der Weihnachtsbäckerei
+2 Feliz Navidad
+2 All I Want for Christmas Is You
+2 White Christmas
+2 Driving Home for Christmas
+2 Do They Know It’s Christmas?
+2 Let It Snow = Let It Snow! Let It Snow! Let It Snow!
+2 Rudolph the Red-Nosed Reindeer = Rudolph
+2 Jingle Bell Rock
+2 We Wish You a Merry Christmas
+2 Rockin’ Around the Christmas Tree
+3 Vom Himmel hoch, da komm ich her = Vom Himmel hoch
+3 Kommet, ihr Hirten
+3 Wir sagen euch an den lieben Advent
+3 O Heiland, reiß die Himmel auf
+3 Es kommt ein Schiff, geladen
+3 Am Weihnachtsbaume die Lichter brennen
+3 Zu Bethlehem geboren
+3 Ich steh an deiner Krippen hier
+3 Es wird scho glei dumpa
+3 Oh, es riecht gut
+3 Sind die Lichter angezündet
+3 Der Christbaum ist der schönste Baum
+3 Herbei, o ihr Gläub’gen = Adeste Fideles; O Come, All Ye Faithful
+3 Santa Claus Is Coming to Town
+3 Happy Xmas (War Is Over) = Happy Xmas
+3 Merry Xmas Everybody
+3 Wonderful Christmastime
+3 It’s Beginning to Look a Lot Like Christmas
+3 Little Drummer Boy
+3 Mary’s Boy Child
+3 Thank God It’s Christmas
+3 Winter Wonderland
+3 Frosty the Snowman
+3 O Holy Night
+3 Hark! The Herald Angels Sing
+3 Joy to the World
+3 Deck the Halls
+3 Mistletoe and Wine
+3 Step Into Christmas
+3 Santa Baby
+3 Underneath the Tree
+3 Snowman
+3 Santa Tell Me
+3 Mistletoe
+3 Christmas Lights
+3 Have Yourself a Merry Little Christmas
+3 Silent Night
+3 Blue Christmas
+3 Weihnachten bin ich zu Haus
+3 Dicke rote Kerzen
+4 Kinder, kommt und ratet
+3 Stern über Bethlehem
+4 Es ist für uns eine Zeit angekommen
+4 Maria durch ein Dornwald ging
+4 Nun singet und seid froh
+4 Lieb Nachtigall, wach auf
+4 O du stille Zeit
+4 A Holly Jolly Christmas = Holly Jolly Christmas
+3 Sleigh Ride
+3 The Christmas Song = Chestnuts Roasting on an Open Fire
+3 Fairytale of New York
+4 Do You Hear What I Hear
+4 Mele Kalikimaka

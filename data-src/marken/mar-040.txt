@@ -1,0 +1,59 @@
+@id mar-040
+@text Nenne einen Mobilfunkanbieter in Deutschland
+@typ geschlossen
+
+1 Telekom = Deutsche Telekom; T-Mobile
+1 Vodafone
+1 O2 = Telefonica
+2 1&1 = 1und1; Eins und Eins
+2 Congstar
+2 Aldi Talk
+2 Lidl Connect
+2 Freenet = freenet Mobile
+2 Mobilcom-Debitel
+2 Klarmobil
+2 Blau = blau.de
+2 Fraenk
+2 Callya
+2 Otelo
+2 E-Plus
+2 Base
+3 Ay Yildiz
+3 Ortel
+3 Lebara
+3 Lycamobile
+3 Simyo
+3 Winsim
+3 Drillisch
+3 Netzclub
+3 Penny Mobil
+3 Edeka Smart = Edeka mobil
+3 Kaufland mobil
+4 Norma Connect
+3 Netto Mobile = Netto mobil
+4 ja!mobil
+3 Tchibo Mobil = Tchibo
+3 Fonic
+4 Discotel
+4 High Mobile
+3 Smartmobil
+4 PremiumSim
+4 Sim.de
+3 Yourfone
+4 Crash
+4 Handyvertrag.de
+4 McSim
+3 Deutschlandsim
+4 Maxim
+4 Hellomobil
+4 Nettokom
+3 Rossmann mobil
+3 WhatsApp SIM
+4 Sparhandy
+3 Viag Interkom
+3 Quam
+3 Mobilcom
+3 Debitel
+4 Talkline
+4 Victorvox
+4 Simplytel

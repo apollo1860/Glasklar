@@ -1,0 +1,43 @@
+@id mus-059
+@text Nenne einen Song von Pink Floyd
+@typ geschlossen
+
+1 Another Brick in the Wall
+1 Wish You Were Here
+2 Comfortably Numb
+2 Money
+2 Time
+2 Shine On You Crazy Diamond
+2 Hey You
+3 Echoes
+3 Us and Them
+3 Breathe
+3 The Great Gig in the Sky = Great Gig in the Sky
+3 Brain Damage
+3 Eclipse
+3 High Hopes
+3 Learning to Fly
+3 Have a Cigar
+3 Dogs
+3 Pigs (Three Different Ones) = Pigs
+3 Sheep
+3 Run Like Hell
+3 Mother
+3 Young Lust
+3 Goodbye Blue Sky
+3 Arnold Layne
+3 See Emily Play
+3 Astronomy Domine
+3 Interstellar Overdrive
+3 One of These Days
+3 Careful with That Axe, Eugene
+3 Atom Heart Mother
+4 Fearless
+4 Coming Back to Life
+4 Marooned
+4 Keep Talking
+4 The Happiest Days of Our Lives
+4 Is There Anybody Out There?
+4 In the Flesh
+4 Louder Than Words
+4 Welcome to the Machine

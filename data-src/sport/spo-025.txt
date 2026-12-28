@@ -1,0 +1,37 @@
+@id spo-025
+@text Nenne einen Darts-Weltmeister (PDC oder BDO)
+@typ geschlossen
+
+1 Phil Taylor = The Power
+1 Michael van Gerwen = van Gerwen; MvG
+1 Luke Littler = Littler
+2 Gary Anderson
+2 Raymond van Barneveld = van Barneveld; Barney
+2 Peter Wright = Snakebite
+2 Luke Humphries = Humphries
+2 Rob Cross = Cross
+2 Gerwyn Price = Price
+3 Michael Smith
+3 Adrian Lewis = Jackpot
+3 Eric Bristow = Bristow
+3 John Part = Part
+3 Dennis Priestley = Priestley
+3 Martin Adams
+3 Glen Durrant = Durrant
+4 John Lowe = Lowe
+4 Jocky Wilson = Jocky
+4 Stephen Bunting = Bunting
+4 Ted Hankey = Hankey
+4 Jelle Klaasen = Klaasen
+4 Scott Waites = Waites
+4 Bob Anderson
+4 Keith Deller = Deller
+5 Leighton Rees = Rees
+5 Steve Beaton = Beaton
+5 Les Wallace
+5 Richie Burnett = Burnett
+5 Tony David
+5 Andy Fordham = Fordham
+5 Mark Webster = Webster
+5 Christian Kist = Kist
+5 Wayne Warren

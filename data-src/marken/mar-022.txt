@@ -1,0 +1,59 @@
+@id mar-022
+@text Nenne eine Automarke aus Deutschland (auch historisch)
+@typ geschlossen
+
+1 Volkswagen = VW
+1 BMW
+1 Mercedes-Benz = Mercedes
+2 Audi
+2 Porsche
+2 Opel
+2 Smart
+2 Trabant = Trabi
+2 Maybach
+3 Wartburg
+3 Borgward
+3 NSU
+3 DKW
+3 Horch
+3 Wanderer
+3 Alpina
+3 Brabus
+3 Glas = Goggomobil
+3 Messerschmitt
+3 Ruf
+3 Barkas
+3 Lloyd
+3 Hanomag
+3 Adler
+3 Wiesmann
+4 Artega
+4 Melkus
+4 Apollo = Gumpert
+4 Sono Motors = Sono
+4 e.GO
+4 StreetScooter
+4 Heinkel
+4 Zündapp
+4 Tempo
+4 IFA
+4 Isdera
+4 Stoewer
+4 Hansa
+4 Goliath
+4 Maico
+4 Fuldamobil
+4 Champion
+4 Kleinschnittger
+4 Brütsch
+3 AMG = Mercedes-AMG
+4 Manthey
+4 Irmscher
+4 Gutbrod
+3 Auto Union
+4 Dürkopp
+3 Benz = Benz & Cie
+4 Daimler-Motoren-Gesellschaft = DMG
+3 Simson
+4 Multicar
+4 Robur

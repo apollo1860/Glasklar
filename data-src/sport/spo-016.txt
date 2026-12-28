@@ -1,0 +1,34 @@
+@id spo-016
+@text Nenne ein Team aus der NBA
+@typ geschlossen
+
+1 Los Angeles Lakers = Lakers
+1 Chicago Bulls = Bulls
+2 Golden State Warriors = Warriors
+2 Boston Celtics = Celtics
+2 Miami Heat = Heat
+2 Dallas Mavericks = Mavericks; Mavs
+2 New York Knicks = Knicks
+3 Brooklyn Nets = Nets
+3 San Antonio Spurs = Spurs
+3 Los Angeles Clippers = Clippers
+3 Cleveland Cavaliers = Cavaliers; Cavs
+3 Milwaukee Bucks = Bucks
+3 Denver Nuggets = Nuggets
+3 Philadelphia 76ers = 76ers; Sixers
+3 Houston Rockets = Rockets
+3 Phoenix Suns = Suns
+3 Oklahoma City Thunder = Thunder; OKC
+3 Orlando Magic = Magic
+3 Toronto Raptors = Raptors
+4 Atlanta Hawks = Hawks
+4 Detroit Pistons = Pistons
+4 Indiana Pacers = Pacers
+4 Utah Jazz = Jazz
+4 Portland Trail Blazers = Trail Blazers; Blazers
+4 Memphis Grizzlies = Grizzlies
+4 Minnesota Timberwolves = Timberwolves; Wolves
+4 Sacramento Kings = Kings
+4 Washington Wizards = Wizards
+5 Charlotte Hornets = Hornets
+5 New Orleans Pelicans = Pelicans

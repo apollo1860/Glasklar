@@ -1,0 +1,73 @@
+@id all-035
+@text Nenne eine Videospielreihe von Nintendo
+@typ geschlossen
+
+1 Super Mario = Mario
+1 Pokémon
+1 Mario Kart
+2 The Legend of Zelda = Zelda
+2 Donkey Kong
+2 Kirby
+2 Super Smash Bros. = Smash Bros; Smash
+2 Animal Crossing
+2 Metroid
+2 Splatoon
+2 Mario Party
+2 Wii Sports
+2 Luigi’s Mansion
+2 Yoshi
+3 Fire Emblem
+3 Xenoblade Chronicles = Xenoblade
+3 Pikmin
+3 Star Fox
+3 F-Zero
+3 WarioWare = Wario
+3 Paper Mario
+3 Mario & Luigi
+3 Wii Fit
+3 Kid Icarus
+3 Punch-Out!!
+3 Ice Climber
+3 EarthBound = Mother
+3 Advance Wars
+3 Dr. Kawashima = Brain Age; Gehirnjogging
+3 Nintendogs
+3 Ring Fit Adventure = Ring Fit
+3 Arms
+3 Excitebike
+3 Tomodachi Life
+3 Duck Hunt
+3 Mario Tennis
+3 Mario Golf
+3 Captain Toad
+3 Bayonetta
+4 Pilotwings
+3 1-2-Switch
+4 Big Brain Academy
+4 Balloon Fight
+3 Game & Watch
+4 Nintendo Labo = Labo
+4 Wave Race
+4 Rhythm Heaven
+4 Detective Pikachu = Meisterdetektiv Pikachu
+3 Mario Strikers
+3 Mario & Sonic
+4 Golden Sun
+4 Custom Robo
+4 Chibi-Robo
+4 Fossil Fighters
+4 Steel Diver
+4 1080° Snowboarding
+4 Endless Ocean
+4 Princess Peach Showtime
+4 Super Princess Peach
+4 Clu Clu Land
+3 Mario Maker = Super Mario Maker
+3 Donkey Kong Country
+4 Mario Paint
+4 Picross
+4 StarTropics
+4 Sin and Punishment
+3 Nintendo Switch Sports = Switch Sports
+4 Game Builder Garage
+4 Famicom Detective Club

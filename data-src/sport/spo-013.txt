@@ -1,0 +1,27 @@
+@id spo-013
+@text Nenne eine Stadt, die Olympische Sommerspiele ausgerichtet hat
+@typ geschlossen
+
+1 München
+1 Berlin
+2 Paris
+2 London
+2 Los Angeles
+2 Rio de Janeiro = Rio
+2 Peking = Beijing
+2 Tokio = Tokyo
+2 Athen
+2 Barcelona
+2 Sydney
+2 Atlanta
+3 Moskau
+3 Rom
+3 Seoul
+3 Montreal
+3 Mexiko-Stadt = Mexico City
+3 Amsterdam
+3 Stockholm
+3 Antwerpen
+3 Helsinki
+4 Melbourne
+4 St. Louis = Saint Louis

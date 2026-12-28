@@ -10029,5 +10029,5041 @@
     "tier": 5
    }
   ]
+ },
+ {
+  "id": "tie-017",
+  "text": "Nenne eine Hunderasse",
+  "kategorie": "tiere",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "tie-017-a0001",
+    "text": "Labrador",
+    "aliases": [
+     "Labrador Retriever"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "tie-017-a0002",
+    "text": "Golden Retriever",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "tie-017-a0003",
+    "text": "Deutscher Schäferhund",
+    "aliases": [
+     "Schäferhund"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "tie-017-a0004",
+    "text": "Dackel",
+    "aliases": [
+     "Dachshund",
+     "Teckel"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-017-a0005",
+    "text": "Mops",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-017-a0006",
+    "text": "Französische Bulldogge",
+    "aliases": [
+     "Frenchie"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-017-a0007",
+    "text": "Chihuahua",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-017-a0008",
+    "text": "Husky",
+    "aliases": [
+     "Siberian Husky"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-017-a0009",
+    "text": "Pudel",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-017-a0010",
+    "text": "Rottweiler",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-017-a0011",
+    "text": "Dobermann",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-017-a0012",
+    "text": "Border Collie",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-017-a0013",
+    "text": "Beagle",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-017-a0014",
+    "text": "Jack Russell Terrier",
+    "aliases": [
+     "Jack Russell"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-017-a0015",
+    "text": "Yorkshire Terrier",
+    "aliases": [
+     "Yorkie"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-017-a0016",
+    "text": "Malteser",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-017-a0017",
+    "text": "Dalmatiner",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-017-a0018",
+    "text": "Boxer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-017-a0019",
+    "text": "Australian Shepherd",
+    "aliases": [
+     "Aussie"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-017-a0020",
+    "text": "Bernhardiner",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-017-a0021",
+    "text": "Berner Sennenhund",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-017-a0022",
+    "text": "Englische Bulldogge",
+    "aliases": [
+     "Bulldogge"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-017-a0023",
+    "text": "Cocker Spaniel",
+    "aliases": [
+     "Cocker"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0024",
+    "text": "Shih Tzu",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0025",
+    "text": "Pomeranian",
+    "aliases": [
+     "Zwergspitz"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0026",
+    "text": "Spitz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0027",
+    "text": "Havaneser",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0028",
+    "text": "Bichon Frisé",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0029",
+    "text": "Weimaraner",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0030",
+    "text": "Rhodesian Ridgeback",
+    "aliases": [
+     "Ridgeback"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0031",
+    "text": "Cavalier King Charles Spaniel",
+    "aliases": [
+     "Cavalier"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0032",
+    "text": "Deutsche Dogge",
+    "aliases": [
+     "Dogge"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0033",
+    "text": "Neufundländer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0034",
+    "text": "Collie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0035",
+    "text": "Shetland Sheepdog",
+    "aliases": [
+     "Sheltie"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0036",
+    "text": "Malinois",
+    "aliases": [
+     "Belgischer Schäferhund"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0037",
+    "text": "Akita",
+    "aliases": [
+     "Akita Inu"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0038",
+    "text": "Shiba Inu",
+    "aliases": [
+     "Shiba"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0039",
+    "text": "Chow-Chow",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0040",
+    "text": "Samojede",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0041",
+    "text": "Alaskan Malamute",
+    "aliases": [
+     "Malamute"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0042",
+    "text": "Greyhound",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0043",
+    "text": "Whippet",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0044",
+    "text": "Windhund",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0045",
+    "text": "Bullterrier",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0046",
+    "text": "Staffordshire Terrier",
+    "aliases": [
+     "Staffordshire"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0047",
+    "text": "Pitbull",
+    "aliases": [
+     "American Pit Bull Terrier"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0048",
+    "text": "American Bully",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0049",
+    "text": "Cane Corso",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0050",
+    "text": "Mastiff",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0051",
+    "text": "Leonberger",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0052",
+    "text": "Schnauzer",
+    "aliases": [
+     "Riesenschnauzer",
+     "Zwergschnauzer"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0053",
+    "text": "West Highland White Terrier",
+    "aliases": [
+     "Westie"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0054",
+    "text": "Scottish Terrier",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0055",
+    "text": "Basset",
+    "aliases": [
+     "Basset Hound"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0056",
+    "text": "Bloodhound",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0057",
+    "text": "Vizsla",
+    "aliases": [
+     "Magyar Vizsla"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0058",
+    "text": "Labradoodle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0059",
+    "text": "Goldendoodle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0060",
+    "text": "Maltipoo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0061",
+    "text": "Pekinese",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0062",
+    "text": "Papillon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0063",
+    "text": "Afghane",
+    "aliases": [
+     "Afghanischer Windhund"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0064",
+    "text": "Hovawart",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0065",
+    "text": "Münsterländer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0066",
+    "text": "Deutsch Drahthaar",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0067",
+    "text": "Deutsch Kurzhaar",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0068",
+    "text": "Irish Setter",
+    "aliases": [
+     "Setter"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0069",
+    "text": "Bobtail",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0070",
+    "text": "Landseer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0071",
+    "text": "Briard",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0072",
+    "text": "Appenzeller Sennenhund",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0073",
+    "text": "Entlebucher",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0074",
+    "text": "Großer Schweizer Sennenhund",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0075",
+    "text": "Shar-Pei",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0076",
+    "text": "Dogo Argentino",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0077",
+    "text": "Bolonka",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0078",
+    "text": "Lhasa Apso",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0079",
+    "text": "Basenji",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0080",
+    "text": "Saluki",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0081",
+    "text": "Podenco",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0082",
+    "text": "Galgo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0083",
+    "text": "Eurasier",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0084",
+    "text": "Kangal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0085",
+    "text": "Kuvasz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0086",
+    "text": "Komondor",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0087",
+    "text": "Puli",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0088",
+    "text": "Airedale Terrier",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0089",
+    "text": "Foxterrier",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0090",
+    "text": "Parson Russell Terrier",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0091",
+    "text": "Beauceron",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0092",
+    "text": "Welsh Corgi",
+    "aliases": [
+     "Corgi"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-017-a0093",
+    "text": "Tibet Terrier",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0094",
+    "text": "Elo",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0095",
+    "text": "Prager Rattler",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0096",
+    "text": "Zwergpinscher",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0097",
+    "text": "Pinscher",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0098",
+    "text": "Affenpinscher",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0099",
+    "text": "Brüsseler Griffon",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0100",
+    "text": "Norfolk Terrier",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0101",
+    "text": "Cairn Terrier",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0102",
+    "text": "Border Terrier",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0103",
+    "text": "Bedlington Terrier",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0104",
+    "text": "Irish Wolfhound",
+    "aliases": [
+     "Irischer Wolfshund"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0105",
+    "text": "Barsoi",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0106",
+    "text": "Dogue de Bordeaux",
+    "aliases": [
+     "Bordeauxdogge"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0107",
+    "text": "Bullmastiff",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0108",
+    "text": "Tosa Inu",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0109",
+    "text": "Kromfohrländer",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0110",
+    "text": "Chinesischer Schopfhund",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0111",
+    "text": "Xoloitzcuintle",
+    "aliases": [
+     "Xolo"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0112",
+    "text": "Peruanischer Nackthund",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0113",
+    "text": "Pharaonenhund",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0114",
+    "text": "Bracke",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0115",
+    "text": "Schweißhund",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0116",
+    "text": "Wolfsspitz",
+    "aliases": [
+     "Keeshond"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0117",
+    "text": "Japan-Spitz",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0118",
+    "text": "Lagotto Romagnolo",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0119",
+    "text": "Portugiesischer Wasserhund",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0120",
+    "text": "Spanischer Wasserhund",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0121",
+    "text": "Nova Scotia Duck Tolling Retriever",
+    "aliases": [
+     "Toller"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0122",
+    "text": "Flat Coated Retriever",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0123",
+    "text": "Chesapeake Bay Retriever",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0124",
+    "text": "Curly Coated Retriever",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0125",
+    "text": "Springer Spaniel",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0126",
+    "text": "Bretone",
+    "aliases": [
+     "Epagneul Breton"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0127",
+    "text": "Pointer",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0128",
+    "text": "Gordon Setter",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0129",
+    "text": "Tschechoslowakischer Wolfhund",
+    "aliases": [
+     "Wolfhund"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0130",
+    "text": "Saarloos Wolfhund",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0131",
+    "text": "Australian Cattle Dog",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0132",
+    "text": "Kelpie",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0133",
+    "text": "Bergamasker",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0134",
+    "text": "Bouvier",
+    "aliases": [
+     "Bouvier des Flandres"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0135",
+    "text": "Owtscharka",
+    "aliases": [
+     "Kaukasischer Owtscharka"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0136",
+    "text": "Alano",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0137",
+    "text": "Boerboel",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0138",
+    "text": "Fila Brasileiro",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0139",
+    "text": "Mudi",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0140",
+    "text": "Sloughi",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-017-a0141",
+    "text": "Azawakh",
+    "aliases": [],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "tie-018",
+  "text": "Nenne eine Katzenrasse",
+  "kategorie": "tiere",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "tie-018-a0001",
+    "text": "Maine Coon",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "tie-018-a0002",
+    "text": "Perser",
+    "aliases": [
+     "Perserkatze"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "tie-018-a0003",
+    "text": "Britisch Kurzhaar",
+    "aliases": [
+     "Britisch Kurzhaarkatze",
+     "BKH"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-018-a0004",
+    "text": "Siam",
+    "aliases": [
+     "Siamkatze"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-018-a0005",
+    "text": "Bengal",
+    "aliases": [
+     "Bengalkatze"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-018-a0006",
+    "text": "Ragdoll",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-018-a0007",
+    "text": "Sphynx",
+    "aliases": [
+     "Nacktkatze"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-018-a0008",
+    "text": "Norwegische Waldkatze",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-018-a0009",
+    "text": "Europäisch Kurzhaar",
+    "aliases": [
+     "EKH"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-018-a0010",
+    "text": "Heilige Birma",
+    "aliases": [
+     "Birma"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-018-a0011",
+    "text": "Scottish Fold",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-018-a0012",
+    "text": "Russisch Blau",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-018-a0013",
+    "text": "Kartäuser",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-018-a0014",
+    "text": "Sibirische Katze",
+    "aliases": [
+     "Sibirer"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-018-a0015",
+    "text": "Abessinier",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-018-a0016",
+    "text": "Savannah",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-018-a0017",
+    "text": "Türkisch Angora",
+    "aliases": [
+     "Angora"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-018-a0018",
+    "text": "Türkisch Van",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-018-a0019",
+    "text": "Burma",
+    "aliases": [
+     "Burmese"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-018-a0020",
+    "text": "Exotic Shorthair",
+    "aliases": [
+     "Exotisch Kurzhaar"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-018-a0021",
+    "text": "Devon Rex",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-018-a0022",
+    "text": "Cornish Rex",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-018-a0023",
+    "text": "Orientalisch Kurzhaar",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-018-a0024",
+    "text": "Britisch Langhaar",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-018-a0025",
+    "text": "Neva Masquerade",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-018-a0026",
+    "text": "Ragamuffin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-018-a0027",
+    "text": "Selkirk Rex",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-018-a0028",
+    "text": "Somali",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-018-a0029",
+    "text": "Ägyptische Mau",
+    "aliases": [
+     "Mau"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-018-a0030",
+    "text": "Manx",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-018-a0031",
+    "text": "Balinese",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-018-a0032",
+    "text": "Munchkin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-018-a0033",
+    "text": "Toyger",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-018-a0034",
+    "text": "Bombay",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-018-a0035",
+    "text": "Ocicat",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-018-a0036",
+    "text": "Singapura",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-018-a0037",
+    "text": "Tonkinese",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-018-a0038",
+    "text": "American Shorthair",
+    "aliases": [
+     "Amerikanisch Kurzhaar"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-018-a0039",
+    "text": "American Curl",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-018-a0040",
+    "text": "Japanese Bobtail",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-018-a0041",
+    "text": "Kurilen-Bobtail",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-018-a0042",
+    "text": "LaPerm",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-018-a0043",
+    "text": "Chausie",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-018-a0044",
+    "text": "Korat",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-018-a0045",
+    "text": "Havana",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-018-a0046",
+    "text": "Nebelung",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-018-a0047",
+    "text": "Snowshoe",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-018-a0048",
+    "text": "Peterbald",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-018-a0049",
+    "text": "Donskoy",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-018-a0050",
+    "text": "Lykoi",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-018-a0051",
+    "text": "Highlander",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-018-a0052",
+    "text": "Pixie-Bob",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-018-a0053",
+    "text": "Thai",
+    "aliases": [
+     "Thai-Katze"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-018-a0054",
+    "text": "Burmilla",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-018-a0055",
+    "text": "Cymric",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-018-a0056",
+    "text": "Khao Manee",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-018-a0057",
+    "text": "Serengeti",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-018-a0058",
+    "text": "York Chocolate",
+    "aliases": [],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "tie-019",
+  "text": "Nenne eine Pferderasse",
+  "kategorie": "tiere",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "tie-019-a0001",
+    "text": "Haflinger",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "tie-019-a0002",
+    "text": "Araber",
+    "aliases": [
+     "Vollblutaraber"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "tie-019-a0003",
+    "text": "Friese",
+    "aliases": [
+     "Friesenpferd"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-019-a0004",
+    "text": "Shetlandpony",
+    "aliases": [
+     "Shetty",
+     "Shetland"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-019-a0005",
+    "text": "Islandpferd",
+    "aliases": [
+     "Isländer"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-019-a0006",
+    "text": "Trakehner",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-019-a0007",
+    "text": "Hannoveraner",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-019-a0008",
+    "text": "Mustang",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-019-a0009",
+    "text": "Englisches Vollblut",
+    "aliases": [
+     "Vollblut"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-019-a0010",
+    "text": "Quarter Horse",
+    "aliases": [
+     "American Quarter Horse"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-019-a0011",
+    "text": "Lipizzaner",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-019-a0012",
+    "text": "Appaloosa",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-019-a0013",
+    "text": "Andalusier",
+    "aliases": [
+     "PRE"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-019-a0014",
+    "text": "Holsteiner",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0015",
+    "text": "Oldenburger",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0016",
+    "text": "Westfale",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0017",
+    "text": "Tinker",
+    "aliases": [
+     "Irish Cob"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0018",
+    "text": "Fjordpferd",
+    "aliases": [
+     "Norweger"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0019",
+    "text": "Connemara",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0020",
+    "text": "Welsh Pony",
+    "aliases": [
+     "Welsh"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0021",
+    "text": "Paint Horse",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0022",
+    "text": "Noriker",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0023",
+    "text": "Kaltblut",
+    "aliases": [
+     "Rheinisch-Deutsches Kaltblut"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0024",
+    "text": "Shire Horse",
+    "aliases": [
+     "Shire"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0025",
+    "text": "Clydesdale",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0026",
+    "text": "Percheron",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0027",
+    "text": "Achal-Tekkiner",
+    "aliases": [
+     "Akhal-Teke"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0028",
+    "text": "Lusitano",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0029",
+    "text": "Criollo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0030",
+    "text": "Camargue-Pferd",
+    "aliases": [
+     "Camargue"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0031",
+    "text": "Przewalski-Pferd",
+    "aliases": [
+     "Przewalski"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0032",
+    "text": "Bayerisches Warmblut",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0033",
+    "text": "Württemberger",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0034",
+    "text": "Dülmener Wildpferd",
+    "aliases": [
+     "Dülmener"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0035",
+    "text": "Deutsches Reitpony",
+    "aliases": [
+     "Reitpony"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0036",
+    "text": "Falabella",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0037",
+    "text": "Mérens",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0038",
+    "text": "Freiberger",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0039",
+    "text": "Pinto",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0040",
+    "text": "Paso Fino",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0041",
+    "text": "Tennessee Walker",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0042",
+    "text": "Morgan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0043",
+    "text": "Standardbred",
+    "aliases": [
+     "Traber"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0044",
+    "text": "Knabstrupper",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0045",
+    "text": "Exmoor-Pony",
+    "aliases": [
+     "Exmoor"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0046",
+    "text": "New Forest Pony",
+    "aliases": [
+     "New Forest"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0047",
+    "text": "Dartmoor-Pony",
+    "aliases": [
+     "Dartmoor"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0048",
+    "text": "Highland-Pony",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0049",
+    "text": "Fell-Pony",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0050",
+    "text": "Kladruber",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0051",
+    "text": "Brabanter",
+    "aliases": [
+     "Belgier"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0052",
+    "text": "Ardenner",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0053",
+    "text": "Schwarzwälder Fuchs",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0054",
+    "text": "Sorraia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-019-a0055",
+    "text": "Mangalarga Marchador",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-019-a0056",
+    "text": "Marwari",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-019-a0057",
+    "text": "Kathiawari",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-019-a0058",
+    "text": "Hackney",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-019-a0059",
+    "text": "Cleveland Bay",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-019-a0060",
+    "text": "Selle Français",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-019-a0061",
+    "text": "KWPN",
+    "aliases": [
+     "Holländisches Warmblut"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-019-a0062",
+    "text": "Shagya-Araber",
+    "aliases": [
+     "Shagya"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-019-a0063",
+    "text": "Berber",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-019-a0064",
+    "text": "Barockpinto",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-019-a0065",
+    "text": "Kinsky",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-019-a0066",
+    "text": "Senner",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-019-a0067",
+    "text": "Rottaler",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-019-a0068",
+    "text": "Lewitzer",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-019-a0069",
+    "text": "Polnisches Konik",
+    "aliases": [
+     "Konik"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-019-a0070",
+    "text": "Huzule",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-019-a0071",
+    "text": "Mongolisches Pferd",
+    "aliases": [
+     "Mongolenpferd"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-019-a0072",
+    "text": "Jütländer",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-019-a0073",
+    "text": "Suffolk Punch",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-019-a0074",
+    "text": "Rocky Mountain Horse",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-019-a0075",
+    "text": "Missouri Fox Trotter",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-019-a0076",
+    "text": "Azteca",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-019-a0077",
+    "text": "Paso Peruano",
+    "aliases": [],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "tie-020",
+  "text": "Nenne einen Dinosaurier (Flug- und Meeressaurier zählen auch)",
+  "kategorie": "tiere",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "tie-020-a0001",
+    "text": "Tyrannosaurus",
+    "aliases": [
+     "T-Rex",
+     "Tyrannosaurus Rex"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "tie-020-a0002",
+    "text": "Triceratops",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "tie-020-a0003",
+    "text": "Velociraptor",
+    "aliases": [
+     "Raptor"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-020-a0004",
+    "text": "Stegosaurus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-020-a0005",
+    "text": "Brachiosaurus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-020-a0006",
+    "text": "Diplodocus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-020-a0007",
+    "text": "Spinosaurus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-020-a0008",
+    "text": "Ankylosaurus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-020-a0009",
+    "text": "Brontosaurus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-020-a0010",
+    "text": "Pteranodon",
+    "aliases": [
+     "Flugsaurier"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-020-a0011",
+    "text": "Allosaurus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-020-a0012",
+    "text": "Parasaurolophus",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-020-a0013",
+    "text": "Iguanodon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-020-a0014",
+    "text": "Archaeopteryx",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-020-a0015",
+    "text": "Apatosaurus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-020-a0016",
+    "text": "Carnotaurus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-020-a0017",
+    "text": "Giganotosaurus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-020-a0018",
+    "text": "Pachycephalosaurus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-020-a0019",
+    "text": "Dilophosaurus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-020-a0020",
+    "text": "Gallimimus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-020-a0021",
+    "text": "Compsognathus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-020-a0022",
+    "text": "Edmontosaurus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-020-a0023",
+    "text": "Plateosaurus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-020-a0024",
+    "text": "Argentinosaurus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-020-a0025",
+    "text": "Deinonychus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-020-a0026",
+    "text": "Therizinosaurus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-020-a0027",
+    "text": "Oviraptor",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-020-a0028",
+    "text": "Utahraptor",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-020-a0029",
+    "text": "Mosasaurus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-020-a0030",
+    "text": "Plesiosaurus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-020-a0031",
+    "text": "Ichthyosaurus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-020-a0032",
+    "text": "Quetzalcoatlus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-020-a0033",
+    "text": "Maiasaura",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-020-a0034",
+    "text": "Microraptor",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-020-a0035",
+    "text": "Baryonyx",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-020-a0036",
+    "text": "Coelophysis",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0037",
+    "text": "Ceratosaurus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0038",
+    "text": "Megalosaurus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0039",
+    "text": "Albertosaurus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0040",
+    "text": "Tarbosaurus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0041",
+    "text": "Styracosaurus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0042",
+    "text": "Protoceratops",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0043",
+    "text": "Psittacosaurus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0044",
+    "text": "Corythosaurus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0045",
+    "text": "Lambeosaurus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0046",
+    "text": "Hadrosaurus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0047",
+    "text": "Kentrosaurus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0048",
+    "text": "Camarasaurus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0049",
+    "text": "Supersaurus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0050",
+    "text": "Dreadnoughtus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0051",
+    "text": "Patagotitan",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0052",
+    "text": "Mamenchisaurus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0053",
+    "text": "Amargasaurus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0054",
+    "text": "Euoplocephalus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0055",
+    "text": "Nodosaurus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0056",
+    "text": "Troodon",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0057",
+    "text": "Ornithomimus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0058",
+    "text": "Struthiomimus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0059",
+    "text": "Herrerasaurus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0060",
+    "text": "Eoraptor",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0061",
+    "text": "Suchomimus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0062",
+    "text": "Acrocanthosaurus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0063",
+    "text": "Mapusaurus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0064",
+    "text": "Yutyrannus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0065",
+    "text": "Dracorex",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0066",
+    "text": "Stygimoloch",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0067",
+    "text": "Pachyrhinosaurus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0068",
+    "text": "Chasmosaurus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0069",
+    "text": "Europasaurus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0070",
+    "text": "Juravenator",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0071",
+    "text": "Nothosaurus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-020-a0072",
+    "text": "Dimetrodon",
+    "aliases": [],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "tie-021",
+  "text": "Nenne eine Haiart",
+  "kategorie": "tiere",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "tie-021-a0001",
+    "text": "Weißer Hai",
+    "aliases": [
+     "Weißhai"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "tie-021-a0002",
+    "text": "Hammerhai",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "tie-021-a0003",
+    "text": "Walhai",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-021-a0004",
+    "text": "Tigerhai",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-021-a0005",
+    "text": "Bullenhai",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-021-a0006",
+    "text": "Riesenhai",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-021-a0007",
+    "text": "Blauhai",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-021-a0008",
+    "text": "Makohai",
+    "aliases": [
+     "Mako"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-021-a0009",
+    "text": "Zitronenhai",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-021-a0010",
+    "text": "Grönlandhai",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-021-a0011",
+    "text": "Schwarzspitzen-Riffhai",
+    "aliases": [
+     "Schwarzspitzenhai"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-021-a0012",
+    "text": "Weißspitzen-Riffhai",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-021-a0013",
+    "text": "Weißspitzen-Hochseehai",
+    "aliases": [
+     "Hochseehai"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-021-a0014",
+    "text": "Ammenhai",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-021-a0015",
+    "text": "Katzenhai",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-021-a0016",
+    "text": "Dornhai",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-021-a0017",
+    "text": "Heringshai",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-021-a0018",
+    "text": "Fuchshai",
+    "aliases": [
+     "Drescherhai"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-021-a0019",
+    "text": "Sandtigerhai",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-021-a0020",
+    "text": "Koboldhai",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-021-a0021",
+    "text": "Riesenmaulhai",
+    "aliases": [
+     "Megamaul"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-021-a0022",
+    "text": "Engelhai",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-021-a0023",
+    "text": "Sägehai",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-021-a0024",
+    "text": "Wobbegong",
+    "aliases": [
+     "Teppichhai"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-021-a0025",
+    "text": "Zebrahai",
+    "aliases": [
+     "Leopardenhai"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-021-a0026",
+    "text": "Kragenhai",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-021-a0027",
+    "text": "Seidenhai",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-021-a0028",
+    "text": "Galapagoshai",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-021-a0029",
+    "text": "Megalodon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-021-a0030",
+    "text": "Bambushai",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-021-a0031",
+    "text": "Schwarzhai",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-021-a0032",
+    "text": "Grauer Riffhai",
+    "aliases": [
+     "Grauhai"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-021-a0033",
+    "text": "Sechskiemerhai",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-021-a0034",
+    "text": "Siebenkiemerhai",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-021-a0035",
+    "text": "Schaufelnasen-Hammerhai",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-021-a0036",
+    "text": "Großer Hammerhai",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-021-a0037",
+    "text": "Glatthai",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-021-a0038",
+    "text": "Hundshai",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-021-a0039",
+    "text": "Marmorkatzenhai",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-021-a0040",
+    "text": "Laternenhai",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-021-a0041",
+    "text": "Zigarrenhai",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-021-a0042",
+    "text": "Port-Jackson-Stierkopfhai",
+    "aliases": [
+     "Stierkopfhai"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-021-a0043",
+    "text": "Epaulettenhai",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-021-a0044",
+    "text": "Bogenstirn-Hammerhai",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-021-a0045",
+    "text": "Kurzflossen-Mako",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-021-a0046",
+    "text": "Pazifischer Schlafhai",
+    "aliases": [
+     "Schlafhai"
+    ],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "tie-022",
+  "text": "Nenne einen Wal oder Delfin",
+  "kategorie": "tiere",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "tie-022-a0001",
+    "text": "Blauwal",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "tie-022-a0002",
+    "text": "Orca",
+    "aliases": [
+     "Schwertwal",
+     "Killerwal"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "tie-022-a0003",
+    "text": "Delfin",
+    "aliases": [
+     "Großer Tümmler",
+     "Tümmler"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "tie-022-a0004",
+    "text": "Buckelwal",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-022-a0005",
+    "text": "Pottwal",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-022-a0006",
+    "text": "Belugawal",
+    "aliases": [
+     "Beluga",
+     "Weißwal"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-022-a0007",
+    "text": "Narwal",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-022-a0008",
+    "text": "Grauwal",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-022-a0009",
+    "text": "Finnwal",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-022-a0010",
+    "text": "Grönlandwal",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-022-a0011",
+    "text": "Schweinswal",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-022-a0012",
+    "text": "Zwergwal",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-022-a0013",
+    "text": "Seiwal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-022-a0014",
+    "text": "Brydewal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-022-a0015",
+    "text": "Glattwal",
+    "aliases": [
+     "Nordkaper"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-022-a0016",
+    "text": "Südkaper",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-022-a0017",
+    "text": "Pilotwal",
+    "aliases": [
+     "Grindwal"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-022-a0018",
+    "text": "Kleiner Schwertwal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-022-a0019",
+    "text": "Amazonasdelfin",
+    "aliases": [
+     "Flussdelfin",
+     "Boto"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-022-a0020",
+    "text": "Gemeiner Delfin",
+    "aliases": [
+     "Gewöhnlicher Delfin"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-022-a0021",
+    "text": "Weißschnauzendelfin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-022-a0022",
+    "text": "Rundkopfdelfin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-022-a0023",
+    "text": "Zwergpottwal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-022-a0024",
+    "text": "Entenwal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-022-a0025",
+    "text": "Schnabelwal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-022-a0026",
+    "text": "Cuvier-Schnabelwal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-022-a0027",
+    "text": "Spinnerdelfin",
+    "aliases": [
+     "Ostpazifischer Delfin"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-022-a0028",
+    "text": "Schlankdelfin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-022-a0029",
+    "text": "Streifendelfin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-022-a0030",
+    "text": "Commerson-Delfin",
+    "aliases": [
+     "Jacobita"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-022-a0031",
+    "text": "Irawadidelfin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-022-a0032",
+    "text": "Hector-Delfin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-022-a0033",
+    "text": "Gangesdelfin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-022-a0034",
+    "text": "Jangtse-Delfin",
+    "aliases": [
+     "Baiji"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-022-a0035",
+    "text": "Kalifornischer Schweinswal",
+    "aliases": [
+     "Vaquita"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-022-a0036",
+    "text": "Blainville-Schnabelwal",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-022-a0037",
+    "text": "Weißseitendelfin",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-022-a0038",
+    "text": "Schwarzdelfin",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-022-a0039",
+    "text": "Peale-Delfin",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-022-a0040",
+    "text": "Sotalia",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-022-a0041",
+    "text": "Indopazifischer Buckeldelfin",
+    "aliases": [
+     "Buckeldelfin"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-022-a0042",
+    "text": "Dall-Hafenschweinswal",
+    "aliases": [
+     "Dall-Schweinswal"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-022-a0043",
+    "text": "Zwergglattwal",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-022-a0044",
+    "text": "Breitschnabeldelfin",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-022-a0045",
+    "text": "Rauzahndelfin",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-022-a0046",
+    "text": "Fraser-Delfin",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-022-a0047",
+    "text": "Glattdelfin",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-022-a0048",
+    "text": "La-Plata-Delfin",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-022-a0049",
+    "text": "Atlantischer Fleckendelfin",
+    "aliases": [
+     "Fleckendelfin"
+    ],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "tie-023",
+  "text": "Nenne einen in Deutschland heimischen Vogel",
+  "kategorie": "tiere",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "tie-023-a0001",
+    "text": "Amsel",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "tie-023-a0002",
+    "text": "Spatz",
+    "aliases": [
+     "Haussperling",
+     "Sperling"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "tie-023-a0003",
+    "text": "Meise",
+    "aliases": [
+     "Kohlmeise",
+     "Blaumeise"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "tie-023-a0004",
+    "text": "Rotkehlchen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-023-a0005",
+    "text": "Taube",
+    "aliases": [
+     "Stadttaube",
+     "Ringeltaube"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-023-a0006",
+    "text": "Krähe",
+    "aliases": [
+     "Rabenkrähe",
+     "Nebelkrähe"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-023-a0007",
+    "text": "Elster",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-023-a0008",
+    "text": "Specht",
+    "aliases": [
+     "Buntspecht",
+     "Grünspecht",
+     "Schwarzspecht"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-023-a0009",
+    "text": "Storch",
+    "aliases": [
+     "Weißstorch"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-023-a0010",
+    "text": "Adler",
+    "aliases": [
+     "Steinadler",
+     "Seeadler"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-023-a0011",
+    "text": "Mäusebussard",
+    "aliases": [
+     "Bussard"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-023-a0012",
+    "text": "Eule",
+    "aliases": [
+     "Waldkauz",
+     "Uhu",
+     "Schleiereule"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-023-a0013",
+    "text": "Schwalbe",
+    "aliases": [
+     "Rauchschwalbe",
+     "Mehlschwalbe"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-023-a0014",
+    "text": "Fink",
+    "aliases": [
+     "Buchfink"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-023-a0015",
+    "text": "Ente",
+    "aliases": [
+     "Stockente"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-023-a0016",
+    "text": "Schwan",
+    "aliases": [
+     "Höckerschwan"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-023-a0017",
+    "text": "Möwe",
+    "aliases": [
+     "Lachmöwe",
+     "Silbermöwe"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-023-a0018",
+    "text": "Kuckuck",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-023-a0019",
+    "text": "Star",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-023-a0020",
+    "text": "Falke",
+    "aliases": [
+     "Turmfalke",
+     "Wanderfalke"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-023-a0021",
+    "text": "Habicht",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0022",
+    "text": "Sperber",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0023",
+    "text": "Rotmilan",
+    "aliases": [
+     "Milan"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0024",
+    "text": "Graureiher",
+    "aliases": [
+     "Reiher"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0025",
+    "text": "Kranich",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0026",
+    "text": "Eisvogel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0027",
+    "text": "Gimpel",
+    "aliases": [
+     "Dompfaff"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0028",
+    "text": "Stieglitz",
+    "aliases": [
+     "Distelfink"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0029",
+    "text": "Zaunkönig",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0030",
+    "text": "Kleiber",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0031",
+    "text": "Grünfink",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0032",
+    "text": "Gans",
+    "aliases": [
+     "Graugans",
+     "Kanadagans"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0033",
+    "text": "Blässhuhn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0034",
+    "text": "Kormoran",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0035",
+    "text": "Fasan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0036",
+    "text": "Rebhuhn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0037",
+    "text": "Wachtel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0038",
+    "text": "Kiebitz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0039",
+    "text": "Lerche",
+    "aliases": [
+     "Feldlerche"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0040",
+    "text": "Nachtigall",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0041",
+    "text": "Drossel",
+    "aliases": [
+     "Singdrossel",
+     "Misteldrossel"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0042",
+    "text": "Wiedehopf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0043",
+    "text": "Pirol",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0044",
+    "text": "Bachstelze",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0045",
+    "text": "Rabe",
+    "aliases": [
+     "Kolkrabe"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0046",
+    "text": "Dohle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0047",
+    "text": "Eichelhäher",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0048",
+    "text": "Mauersegler",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0049",
+    "text": "Haubentaucher",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0050",
+    "text": "Gartenrotschwanz",
+    "aliases": [
+     "Rotschwanz",
+     "Hausrotschwanz"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0051",
+    "text": "Austernfischer",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0052",
+    "text": "Auerhuhn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0053",
+    "text": "Birkhuhn",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0054",
+    "text": "Bienenfresser",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0055",
+    "text": "Wiesenweihe",
+    "aliases": [
+     "Weihe",
+     "Rohrweihe"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0056",
+    "text": "Wespenbussard",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0057",
+    "text": "Schwarzstorch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0058",
+    "text": "Goldammer",
+    "aliases": [
+     "Ammer"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-023-a0059",
+    "text": "Girlitz",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0060",
+    "text": "Zeisig",
+    "aliases": [
+     "Erlenzeisig"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0061",
+    "text": "Hänfling",
+    "aliases": [
+     "Bluthänfling"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0062",
+    "text": "Wintergoldhähnchen",
+    "aliases": [
+     "Goldhähnchen"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0063",
+    "text": "Mönchsgrasmücke",
+    "aliases": [
+     "Grasmücke"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0064",
+    "text": "Zilpzalp",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0065",
+    "text": "Fitis",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0066",
+    "text": "Wasseramsel",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0067",
+    "text": "Gebirgsstelze",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0068",
+    "text": "Schafstelze",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0069",
+    "text": "Neuntöter",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0070",
+    "text": "Raubwürger",
+    "aliases": [
+     "Würger"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0071",
+    "text": "Ziegenmelker",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0072",
+    "text": "Wendehals",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0073",
+    "text": "Brachvogel",
+    "aliases": [
+     "Großer Brachvogel"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0074",
+    "text": "Uferschwalbe",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0075",
+    "text": "Teichhuhn",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0076",
+    "text": "Rohrdommel",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0077",
+    "text": "Wachtelkönig",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0078",
+    "text": "Säbelschnäbler",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0079",
+    "text": "Seeschwalbe",
+    "aliases": [
+     "Flussseeschwalbe"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0080",
+    "text": "Sturmmöwe",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0081",
+    "text": "Eiderente",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0082",
+    "text": "Gänsesäger",
+    "aliases": [
+     "Säger"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0083",
+    "text": "Reiherente",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0084",
+    "text": "Krickente",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0085",
+    "text": "Löffelente",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0086",
+    "text": "Tafelente",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0087",
+    "text": "Kernbeißer",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0088",
+    "text": "Saatkrähe",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0089",
+    "text": "Tannenhäher",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0090",
+    "text": "Schwanzmeise",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0091",
+    "text": "Sumpfmeise",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0092",
+    "text": "Haubenmeise",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0093",
+    "text": "Tannenmeise",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0094",
+    "text": "Feldsperling",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0095",
+    "text": "Heckenbraunelle",
+    "aliases": [
+     "Braunelle"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0096",
+    "text": "Waldbaumläufer",
+    "aliases": [
+     "Baumläufer"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0097",
+    "text": "Trauerschnäpper",
+    "aliases": [
+     "Schnäpper",
+     "Grauschnäpper"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0098",
+    "text": "Steinkauz",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0099",
+    "text": "Waldohreule",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0100",
+    "text": "Sumpfohreule",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0101",
+    "text": "Raufußkauz",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0102",
+    "text": "Sperlingskauz",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0103",
+    "text": "Baumfalke",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0104",
+    "text": "Fischadler",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0105",
+    "text": "Schwarzmilan",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0106",
+    "text": "Kornweihe",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0107",
+    "text": "Turteltaube",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0108",
+    "text": "Hohltaube",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0109",
+    "text": "Türkentaube",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0110",
+    "text": "Wiesenpieper",
+    "aliases": [
+     "Pieper"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0111",
+    "text": "Braunkehlchen",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0112",
+    "text": "Schwarzkehlchen",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0113",
+    "text": "Steinschmätzer",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0114",
+    "text": "Blaukehlchen",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0115",
+    "text": "Sprosser",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0116",
+    "text": "Feldschwirl",
+    "aliases": [
+     "Schwirl"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0117",
+    "text": "Teichrohrsänger",
+    "aliases": [
+     "Rohrsänger"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0118",
+    "text": "Gelbspötter",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0119",
+    "text": "Beutelmeise",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0120",
+    "text": "Bartmeise",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0121",
+    "text": "Mittelspecht",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0122",
+    "text": "Kleinspecht",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0123",
+    "text": "Dreizehenspecht",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0124",
+    "text": "Weißrückenspecht",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0125",
+    "text": "Grauspecht",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0126",
+    "text": "Alpendohle",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0127",
+    "text": "Alpenschneehuhn",
+    "aliases": [
+     "Schneehuhn"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0128",
+    "text": "Mauerläufer",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0129",
+    "text": "Bergfink",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0130",
+    "text": "Birkenzeisig",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0131",
+    "text": "Fichtenkreuzschnabel",
+    "aliases": [
+     "Kreuzschnabel"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0132",
+    "text": "Zippammer",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0133",
+    "text": "Rohrammer",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0134",
+    "text": "Grauammer",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0135",
+    "text": "Ortolan",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0136",
+    "text": "Kampfläufer",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0137",
+    "text": "Rotschenkel",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0138",
+    "text": "Bekassine",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0139",
+    "text": "Waldschnepfe",
+    "aliases": [
+     "Schnepfe"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0140",
+    "text": "Flussregenpfeifer",
+    "aliases": [
+     "Regenpfeifer"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0141",
+    "text": "Uferschnepfe",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0142",
+    "text": "Wasserralle",
+    "aliases": [
+     "Ralle"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0143",
+    "text": "Zwergtaucher",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0144",
+    "text": "Schwarzhalstaucher",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0145",
+    "text": "Moorente",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0146",
+    "text": "Schellente",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0147",
+    "text": "Mittelsäger",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0148",
+    "text": "Brandgans",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0149",
+    "text": "Nilgans",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0150",
+    "text": "Singschwan",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0151",
+    "text": "Silberreiher",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0152",
+    "text": "Löffler",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0153",
+    "text": "Großtrappe",
+    "aliases": [
+     "Trappe"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-023-a0154",
+    "text": "Halsbandsittich",
+    "aliases": [
+     "Sittich"
+    ],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "tie-024",
+  "text": "Nenne eine Affenart",
+  "kategorie": "tiere",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "tie-024-a0001",
+    "text": "Gorilla",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "tie-024-a0002",
+    "text": "Schimpanse",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "tie-024-a0003",
+    "text": "Orang-Utan",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "tie-024-a0004",
+    "text": "Pavian",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-024-a0005",
+    "text": "Bonobo",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-024-a0006",
+    "text": "Gibbon",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-024-a0007",
+    "text": "Kapuzineraffe",
+    "aliases": [
+     "Kapuziner"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-024-a0008",
+    "text": "Lemur",
+    "aliases": [
+     "Katta"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-024-a0009",
+    "text": "Makak",
+    "aliases": [
+     "Rhesusaffe"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-024-a0010",
+    "text": "Mandrill",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-024-a0011",
+    "text": "Totenkopfaffe",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-024-a0012",
+    "text": "Klammeraffe",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-024-a0013",
+    "text": "Brüllaffe",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-024-a0014",
+    "text": "Nasenaffe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-024-a0015",
+    "text": "Berberaffe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-024-a0016",
+    "text": "Japanmakak",
+    "aliases": [
+     "Schneeaffe",
+     "Rotgesichtsmakak"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-024-a0017",
+    "text": "Krallenaffe",
+    "aliases": [
+     "Marmoset",
+     "Weißbüscheläffchen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-024-a0018",
+    "text": "Tamarin",
+    "aliases": [
+     "Lisztaffe",
+     "Löwenäffchen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-024-a0019",
+    "text": "Siamang",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-024-a0020",
+    "text": "Meerkatze",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-024-a0021",
+    "text": "Grüne Meerkatze",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-024-a0022",
+    "text": "Husarenaffe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-024-a0023",
+    "text": "Languren",
+    "aliases": [
+     "Langur"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-024-a0024",
+    "text": "Stumpfnase",
+    "aliases": [
+     "Goldstumpfnase"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-024-a0025",
+    "text": "Gelada",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-024-a0026",
+    "text": "Drill",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-024-a0027",
+    "text": "Mantelaffe",
+    "aliases": [
+     "Guereza"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-024-a0028",
+    "text": "Wollaffe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-024-a0029",
+    "text": "Springaffe",
+    "aliases": [
+     "Springtamarin"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-024-a0030",
+    "text": "Nachtaffe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-024-a0031",
+    "text": "Sakis",
+    "aliases": [
+     "Saki"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-024-a0032",
+    "text": "Uakari",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-024-a0033",
+    "text": "Koboldmaki",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-024-a0034",
+    "text": "Plumplori",
+    "aliases": [
+     "Lori"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-024-a0035",
+    "text": "Fingertier",
+    "aliases": [
+     "Aye-Aye"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-024-a0036",
+    "text": "Galago",
+    "aliases": [
+     "Buschbaby"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-024-a0037",
+    "text": "Sifaka",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-024-a0038",
+    "text": "Indri",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-024-a0039",
+    "text": "Mangabe",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-024-a0040",
+    "text": "Bartaffe",
+    "aliases": [
+     "Wanderu"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-024-a0041",
+    "text": "Schweinsaffe",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-024-a0042",
+    "text": "Tonkean-Makak",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-024-a0043",
+    "text": "Javaneraffe",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-024-a0044",
+    "text": "Kleideraffe",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-024-a0045",
+    "text": "Goldener Löwenaffe",
+    "aliases": [
+     "Goldenes Löwenäffchen"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-024-a0046",
+    "text": "Zwergseidenäffchen",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-024-a0047",
+    "text": "Muriki",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-024-a0048",
+    "text": "Roter Stummelaffe",
+    "aliases": [
+     "Stummelaffe"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-024-a0049",
+    "text": "Hulman",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-024-a0050",
+    "text": "Mohrenmaki",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-024-a0051",
+    "text": "Varis",
+    "aliases": [
+     "Vari"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-024-a0052",
+    "text": "Brillenlangur",
+    "aliases": [],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "tie-025",
+  "text": "Nenne eine Katzenart (Wild- und Großkatzen)",
+  "kategorie": "tiere",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "tie-025-a0001",
+    "text": "Löwe",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "tie-025-a0002",
+    "text": "Tiger",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "tie-025-a0003",
+    "text": "Leopard",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-025-a0004",
+    "text": "Gepard",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-025-a0005",
+    "text": "Jaguar",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-025-a0006",
+    "text": "Puma",
+    "aliases": [
+     "Berglöwe"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-025-a0007",
+    "text": "Luchs",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-025-a0008",
+    "text": "Schneeleopard",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-025-a0009",
+    "text": "Panther",
+    "aliases": [
+     "Schwarzer Panther"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-025-a0010",
+    "text": "Wildkatze",
+    "aliases": [
+     "Europäische Wildkatze"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-025-a0011",
+    "text": "Hauskatze",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-025-a0012",
+    "text": "Ozelot",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-025-a0013",
+    "text": "Serval",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-025-a0014",
+    "text": "Karakal",
+    "aliases": [
+     "Wüstenluchs"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-025-a0015",
+    "text": "Nebelparder",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-025-a0016",
+    "text": "Rotluchs",
+    "aliases": [
+     "Bobcat"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-025-a0017",
+    "text": "Kanadaluchs",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-025-a0018",
+    "text": "Pardelluchs",
+    "aliases": [
+     "Iberischer Luchs"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-025-a0019",
+    "text": "Sandkatze",
+    "aliases": [
+     "Wüstenkatze"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-025-a0020",
+    "text": "Manul",
+    "aliases": [
+     "Pallaskatze"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-025-a0021",
+    "text": "Fischkatze",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-025-a0022",
+    "text": "Jaguarundi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-025-a0023",
+    "text": "Margay",
+    "aliases": [
+     "Baumozelot"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-025-a0024",
+    "text": "Goldkatze",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-025-a0025",
+    "text": "Bengalkatze",
+    "aliases": [
+     "Leopardkatze"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-025-a0026",
+    "text": "Schwarzfußkatze",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-025-a0027",
+    "text": "Falbkatze",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-025-a0028",
+    "text": "Rohrkatze",
+    "aliases": [
+     "Sumpfluchs"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-025-a0029",
+    "text": "Rostkatze",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-025-a0030",
+    "text": "Marmorkatze",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-025-a0031",
+    "text": "Flachkopfkatze",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-025-a0032",
+    "text": "Borneo-Goldkatze",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-025-a0033",
+    "text": "Andenkatze",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-025-a0034",
+    "text": "Kleinfleckkatze",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-025-a0035",
+    "text": "Pampaskatze",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-025-a0036",
+    "text": "Ozelotkatze",
+    "aliases": [
+     "Tigerkatze"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-025-a0037",
+    "text": "Chinesische Graukatze",
+    "aliases": [
+     "Graukatze"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-025-a0038",
+    "text": "Kodkod",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-025-a0039",
+    "text": "Sunda-Nebelparder",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-025-a0040",
+    "text": "Liger",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-025-a0041",
+    "text": "Tigon",
+    "aliases": [],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "tie-026",
+  "text": "Nenne eine Schlangenart",
+  "kategorie": "tiere",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "tie-026-a0001",
+    "text": "Kobra",
+    "aliases": [
+     "Königskobra",
+     "Brillenschlange"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "tie-026-a0002",
+    "text": "Python",
+    "aliases": [
+     "Tigerpython",
+     "Netzpython",
+     "Königspython"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "tie-026-a0003",
+    "text": "Anakonda",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "tie-026-a0004",
+    "text": "Klapperschlange",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-026-a0005",
+    "text": "Boa",
+    "aliases": [
+     "Abgottschlange",
+     "Boa constrictor"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-026-a0006",
+    "text": "Kreuzotter",
+    "aliases": [
+     "Otter"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-026-a0007",
+    "text": "Ringelnatter",
+    "aliases": [
+     "Natter"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-026-a0008",
+    "text": "Mamba",
+    "aliases": [
+     "Schwarze Mamba",
+     "Grüne Mamba"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-026-a0009",
+    "text": "Viper",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-026-a0010",
+    "text": "Taipan",
+    "aliases": [
+     "Inlandtaipan"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-026-a0011",
+    "text": "Korallenschlange",
+    "aliases": [
+     "Korallenotter"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "tie-026-a0012",
+    "text": "Kornnatter",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "tie-026-a0013",
+    "text": "Äskulapnatter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0014",
+    "text": "Schlingnatter",
+    "aliases": [
+     "Glattnatter"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0015",
+    "text": "Würfelnatter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0016",
+    "text": "Aspisviper",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0017",
+    "text": "Hornviper",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0018",
+    "text": "Puffotter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0019",
+    "text": "Gabunviper",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0020",
+    "text": "Lanzenotter",
+    "aliases": [
+     "Terciopelo"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0021",
+    "text": "Buschmeister",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0022",
+    "text": "Mokassinotter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0023",
+    "text": "Kupferkopf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0024",
+    "text": "Seeschlange",
+    "aliases": [
+     "Plättchenseeschlange"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0025",
+    "text": "Krait",
+    "aliases": [
+     "Bungar"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0026",
+    "text": "Braune Schlange",
+    "aliases": [
+     "Östliche Braunschlange"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0027",
+    "text": "Tigerotter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0028",
+    "text": "Todesotter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0029",
+    "text": "Grubenotter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0030",
+    "text": "Sandrasselotter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0031",
+    "text": "Kettenviper",
+    "aliases": [
+     "Russels Viper"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0032",
+    "text": "Bambusotter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0033",
+    "text": "Baumschlange",
+    "aliases": [
+     "Boomslang"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0034",
+    "text": "Strumpfbandnatter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0035",
+    "text": "Königsnatter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0036",
+    "text": "Milchschlange",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0037",
+    "text": "Hakennasennatter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0038",
+    "text": "Peitschennatter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0039",
+    "text": "Grüne Baumpython",
+    "aliases": [
+     "Baumpython"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0040",
+    "text": "Teppichpython",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0041",
+    "text": "Regenbogenboa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0042",
+    "text": "Hundskopfboa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0043",
+    "text": "Sandboa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0044",
+    "text": "Zornnatter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0045",
+    "text": "Vipernatter",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0046",
+    "text": "Rattenschlange",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0047",
+    "text": "Eierschlange",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0048",
+    "text": "Speikobra",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "tie-026-a0049",
+    "text": "Blindschlange",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-026-a0050",
+    "text": "Wurmschlange",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-026-a0051",
+    "text": "Flugschlange",
+    "aliases": [
+     "Schmuckbaumnatter"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-026-a0052",
+    "text": "Titanoboa",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-026-a0053",
+    "text": "Diamant-Klapperschlange",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-026-a0054",
+    "text": "Seitenwinder",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-026-a0055",
+    "text": "Schauerklapperschlange",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-026-a0056",
+    "text": "Wiesenotter",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-026-a0057",
+    "text": "Sandotter",
+    "aliases": [
+     "Hornotter"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-026-a0058",
+    "text": "Bergotter",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-026-a0059",
+    "text": "Levanteotter",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-026-a0060",
+    "text": "Kapkobra",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-026-a0061",
+    "text": "Ägyptische Kobra",
+    "aliases": [
+     "Uräusschlange"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "tie-026-a0062",
+    "text": "Monokelkobra",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "tie-026-a0063",
+    "text": "Mulgaschlange",
+    "aliases": [],
+    "tier": 4
+   }
+  ]
  }
 ]

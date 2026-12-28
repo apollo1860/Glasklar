@@ -1,0 +1,93 @@
+@id wis-007
+@text Nenne ein Sternbild
+@typ geschlossen
+# Die 88 offiziellen Sternbilder der IAU (deutsche Namen).
+
+1 Großer Wagen = Großer Bär
+1 Orion
+2 Kleiner Wagen = Kleiner Bär
+2 Kassiopeia = Cassiopeia
+2 Kreuz des Südens = Südliches Kreuz
+2 Widder
+2 Stier
+2 Zwillinge
+2 Krebs
+2 Löwe
+2 Jungfrau
+2 Waage
+2 Skorpion
+2 Schütze
+2 Steinbock
+2 Wassermann
+2 Fische
+3 Andromeda
+3 Pegasus
+3 Perseus
+3 Drache
+3 Schwan
+3 Leier
+3 Adler
+3 Herkules
+3 Kepheus = Cepheus
+3 Großer Hund
+3 Kleiner Hund
+3 Fuhrmann
+3 Bärenhüter = Bootes
+3 Nördliche Krone
+3 Südliche Krone
+3 Delfin
+3 Pfeil
+3 Füchschen
+3 Luchs
+3 Giraffe
+3 Einhorn
+4 Hase
+4 Taube
+4 Wolf
+4 Pfau
+4 Phönix
+4 Kranich
+4 Tukan
+4 Chamäleon
+4 Fliegender Fisch
+4 Paradiesvogel
+4 Schlangenträger
+4 Schlange
+4 Wasserschlange = Hydra
+4 Rabe
+4 Becher
+4 Sextant
+4 Kleiner Löwe
+4 Haar der Berenike
+4 Jagdhunde
+4 Eidechse
+4 Dreieck
+4 Walfisch
+4 Eridanus
+4 Bildhauer
+4 Ofen
+4 Pendeluhr
+4 Netz
+4 Goldfisch = Schwertfisch
+4 Malerstaffelei = Maler
+4 Kiel des Schiffs = Kiel
+4 Achterdeck des Schiffs = Achterdeck
+4 Segel des Schiffs = Segel
+4 Schiffskompass = Kompass
+4 Luftpumpe
+4 Fliege
+4 Zentaur
+4 Winkelmaß
+4 Zirkel
+4 Südliches Dreieck
+4 Altar
+4 Fernrohr
+4 Indianer = Inder
+4 Mikroskop
+4 Südlicher Fisch
+4 Schild
+4 Oktant
+4 Grabstichel
+4 Tafelberg
+4 Kleine Wasserschlange
+4 Füllen

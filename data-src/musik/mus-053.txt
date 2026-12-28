@@ -1,0 +1,32 @@
+@id mus-053
+@text Nenne einen Song von Nena
+@typ geschlossen
+
+1 99 Luftballons
+1 Irgendwie, irgendwo, irgendwann
+2 Leuchtturm
+2 Nur geträumt
+2 Wunder geschehen
+2 Liebe ist
+2 Anyplace, Anywhere, Anytime
+2 ? (Fragezeichen)
+3 Rette mich
+3 Ich häng an dir
+3 Kino
+3 Feuer und Flamme
+3 Haus der drei Sonnen
+3 Lass mich dein Pirat sein
+3 Wir sind wahr
+3 Willst du mit mir gehn
+3 Licht
+3 Genau jetzt
+3 In meinem Leben
+3 Satellitenstadt
+3 Tanz auf dem Vulkan
+3 Ganz oben
+4 Lass uns leben
+4 Engel der Nacht
+4 Du bist überall
+4 Neuland
+4 Ohne Ende
+4 Immer weiter

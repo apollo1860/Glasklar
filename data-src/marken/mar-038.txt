@@ -1,0 +1,98 @@
+@id mar-038
+@text Nenne eine LEGO-Themenwelt (Produktlinie)
+@typ geschlossen
+
+1 LEGO City = City
+1 LEGO Star Wars = Star Wars
+1 LEGO Technic = Technic; Technik
+2 Ninjago
+2 LEGO Friends = Friends
+2 Duplo
+2 LEGO Harry Potter = Harry Potter
+2 LEGO Marvel = Marvel; Super Heroes
+2 LEGO Creator = Creator
+2 LEGO Ideas = Ideas
+2 LEGO Architecture = Architecture
+2 LEGO Minecraft = Minecraft
+2 LEGO Jurassic World = Jurassic World
+2 LEGO Super Mario = Super Mario
+2 LEGO Disney = Disney
+2 Speed Champions
+2 LEGO Icons = Icons; Creator Expert
+2 LEGO Classic = Classic
+3 Chima = Legends of Chima
+3 Bionicle
+3 Hidden Side
+3 Elves
+3 Nexo Knights
+3 Piraten = Pirates
+3 Ritter = Castle; Burgen
+3 Space = Weltraum
+3 LEGO Batman = Batman
+3 DC = DC Super Heroes
+3 Avatar
+3 Dreamzzz
+3 Monkie Kid
+3 LEGO Art = Art
+3 Botanical = Botanicals; Botanical Collection
+3 Dots
+3 Mindstorms
+3 Fabuland
+3 Belville
+3 Scala
+3 Galaxy Squad
+3 Atlantis
+3 Indiana Jones
+3 Der Herr der Ringe = Lord of the Rings
+3 Sonic = Sonic the Hedgehog
+3 Fortnite
+3 Animal Crossing
+3 Wicked
+3 One Piece
+3 Zelda = The Legend of Zelda
+3 Formel 1 = F1
+3 Overwatch
+3 Spidey
+3 Wednesday
+3 Gabby’s Dollhouse = Gabby
+4 Western
+4 Aqua Raiders
+4 Agents
+4 Alpha Team
+4 Exo-Force
+4 Power Miners
+4 Rock Raiders
+4 Mars Mission
+4 Ninja
+4 Adventurers
+4 Paradisa
+3 Toy Story
+3 Cars
+4 Prince of Persia
+3 Fluch der Karibik = Pirates of the Caribbean
+3 Die Simpsons
+3 Ghostbusters
+3 Minifiguren = Minifigures; Minifigs
+3 Brickheadz
+4 Unikitty
+4 Vidiyo
+4 Boost
+4 Education
+4 Serious Play
+4 Galidor
+4 Clikits
+4 Jack Stone
+4 Znap
+4 4 Juniors
+4 Racers
+4 Hero Factory
+4 Ultra Agents
+3 The LEGO Movie = LEGO Movie
+4 Trolls
+4 Powerpuff Girls
+4 Lone Ranger
+3 Spongebob
+4 Speed Racer
+3 Teenage Mutant Ninja Turtles = Ninja Turtles
+4 Scooby-Doo
+3 Hobbit

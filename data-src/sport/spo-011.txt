@@ -1,0 +1,28 @@
+@id spo-011
+@text Nenne einen Verein, der den Europapokal der Landesmeister bzw. die Champions League gewonnen hat
+@typ geschlossen
+
+1 Real Madrid
+1 FC Bayern München = Bayern München; FC Bayern; Bayern
+2 FC Barcelona = Barcelona; Barca
+2 FC Liverpool = Liverpool
+2 AC Mailand = AC Milan; Milan
+2 Manchester United = Man United; ManUtd
+2 Inter Mailand = Inter; Inter Milan
+2 Juventus Turin = Juventus; Juve
+2 FC Chelsea = Chelsea
+2 Manchester City = Man City
+2 Borussia Dortmund = Dortmund; BVB
+2 Ajax Amsterdam = Ajax
+3 Paris Saint-Germain = PSG; Paris SG
+3 Benfica Lissabon = Benfica
+3 FC Porto = Porto
+3 Hamburger SV = HSV
+3 Nottingham Forest
+3 Celtic Glasgow = Celtic
+3 PSV Eindhoven = PSV
+3 Olympique Marseille = Marseille
+4 Aston Villa
+4 Feyenoord Rotterdam = Feyenoord
+4 Steaua Bukarest = Steaua
+4 Roter Stern Belgrad = Roter Stern; Crvena Zvezda

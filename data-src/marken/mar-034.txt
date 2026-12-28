@@ -1,0 +1,63 @@
+@id mar-034
+@text Nenne eine Fast-Food- oder Systemgastronomie-Kette in Deutschland
+@typ geschlossen
+
+1 McDonald’s = Mäcces
+1 Burger King
+2 KFC = Kentucky Fried Chicken
+2 Subway
+2 Pizza Hut
+2 Domino’s
+2 Nordsee
+2 Vapiano
+2 Starbucks
+2 Dunkin’ = Dunkin Donuts
+2 Five Guys
+2 Hans im Glück
+2 L’Osteria
+3 Peter Pane
+3 Popeyes
+3 Taco Bell
+3 Jim Block
+3 Kamps
+3 Ditsch
+3 Le Crobag
+4 Yormas
+3 BackWerk
+3 Coffee Fellows
+3 Dean & David
+3 Wienerwald
+4 Kochlöffel
+3 Tim Hortons
+4 Smashburger
+3 Wendy’s
+4 Call a Pizza
+4 Joey’s Pizza
+4 Smiley’s
+4 Burgerme
+3 Tchibo
+4 Balzac Coffee
+4 Espresso House
+4 Backfactory
+4 Steinecke
+4 Ben’s Cookies
+3 Cinnabon
+3 Krispy Kreme
+4 Bagel Brothers
+4 Frittenwerk
+4 Pommes Freunde
+4 Rice Up!
+4 Sausalitos
+3 Block House
+3 Maredo
+4 Alex = Gastro Alex
+4 Enchilada
+4 Café del Sol
+4 Gosch
+4 Wiener Feinbäcker
+4 Hofpfisterei
+4 Rischart
+4 Zeit für Brot
+4 Mövenpick
+4 Burgerista
+4 Shiso Burger

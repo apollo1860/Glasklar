@@ -1,0 +1,30 @@
+@id wis-006
+@text Nenne ein Wort aus dem internationalen Buchstabieralphabet (NATO-Alphabet)
+@typ geschlossen
+
+1 Alfa = Alpha
+1 Bravo
+1 Charlie
+2 Delta
+2 Echo
+2 Foxtrot
+2 Golf
+2 Hotel
+2 India
+2 Juliett = Juliet
+2 Kilo
+2 Lima
+2 Mike
+2 November
+2 Oscar
+2 Papa
+2 Quebec
+2 Romeo
+2 Sierra
+2 Tango
+2 Uniform
+2 Victor
+2 Whiskey = Whisky
+2 X-Ray
+2 Yankee
+2 Zulu

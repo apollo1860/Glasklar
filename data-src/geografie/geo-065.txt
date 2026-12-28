@@ -1,0 +1,34 @@
+@id geo-065
+@text Nenne ein Land, in dem Französisch Amtssprache ist
+@typ geschlossen
+# Französisch als (Mit-)Amtssprache. Mali (2023) und Burkina Faso (2024) haben es abgewertet – zählen als selten.
+
+1 Frankreich
+2 Belgien
+2 Schweiz
+2 Kanada
+2 Luxemburg
+2 Monaco
+3 Haiti
+3 Senegal
+3 Elfenbeinküste
+3 Kamerun
+3 Demokratische Republik Kongo = DR Kongo; Kongo
+3 Madagaskar
+3 Ruanda
+4 Republik Kongo = Kongo-Brazzaville
+4 Mali
+4 Niger
+4 Burkina Faso
+4 Guinea
+4 Benin
+4 Togo
+4 Tschad
+4 Gabun
+4 Seychellen
+4 Burundi
+4 Dschibuti
+5 Zentralafrikanische Republik
+5 Äquatorialguinea
+5 Komoren
+5 Vanuatu

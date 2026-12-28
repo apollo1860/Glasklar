@@ -1,0 +1,34 @@
+@id fil-029
+@text Nenne eine Figur aus „Die Schlümpfe“
+@typ geschlossen
+
+1 Papa Schlumpf
+1 Schlumpfine
+1 Gargamel
+2 Schlaubi = Schlaubi Schlumpf
+2 Azrael
+2 Hefty = Hefty Schlumpf
+2 Muffi = Muffi Schlumpf
+2 Clumsy = Clumsy Schlumpf
+2 Jokey = Jokey Schlumpf
+2 Beauty = Beauty Schlumpf
+3 Fauli = Fauli Schlumpf
+3 Harmony = Harmony Schlumpf
+3 Handy = Handy Schlumpf
+3 Poeti = Poeti Schlumpf
+3 Farmer = Farmer Schlumpf
+3 Baby Schlumpf = Baby
+3 Opa Schlumpf = Opa
+3 Sassette
+3 Torti = Bäcker Schlumpf
+3 Johann
+3 Pfiffikus
+3 Maler Schlumpf = Maler
+3 Vexy
+4 Hogatha
+4 Hexe = Hexe Hogatha
+4 Natur Schlumpf = Nat
+4 Snappy
+4 Schneider Schlumpf = Schneider
+4 Wild Schlumpf = Wild
+4 Brainy = Brainy Schlumpf

@@ -1,0 +1,31 @@
+@id mus-046
+@text Nenne ein Land, das den Eurovision Song Contest gewonnen hat
+@typ geschlossen
+
+1 Schweden
+1 Deutschland
+2 Irland
+2 Ukraine
+2 Italien
+2 Österreich
+2 Schweiz
+2 Niederlande = Holland
+2 Norwegen
+2 Finnland
+2 Israel
+2 Frankreich
+2 Vereinigtes Königreich = Großbritannien; England; UK
+3 Luxemburg
+3 Dänemark
+3 Spanien
+3 Belgien
+3 Portugal
+3 Griechenland
+3 Türkei
+3 Russland
+3 Serbien
+3 Aserbaidschan
+3 Lettland
+3 Estland
+3 Monaco
+4 Jugoslawien

@@ -1,0 +1,41 @@
+@id fil-025
+@text Nenne eine Figur aus „Stranger Things“
+@typ geschlossen
+
+1 Elfi = Eleven; Elf; Jane Hopper
+1 Steve = Steve Harrington
+2 Mike = Mike Wheeler
+2 Dustin = Dustin Henderson
+2 Lucas = Lucas Sinclair
+2 Will = Will Byers
+2 Max = Max Mayfield
+2 Hopper = Jim Hopper
+2 Joyce = Joyce Byers
+2 Nancy = Nancy Wheeler
+2 Jonathan = Jonathan Byers
+2 Eddie Munson = Eddie
+2 Vecna = Henry Creel; Nummer Eins
+2 Demogorgon
+3 Robin = Robin Buckley
+3 Erica = Erica Sinclair
+3 Billy = Billy Hargrove
+3 Murray = Murray Bauman
+3 Dr. Brenner = Brenner; Papa
+3 Barb = Barbara Holland
+3 Argyle
+3 Suzie
+3 Karen Wheeler = Karen
+3 Holly Wheeler = Holly
+3 Kali = Acht
+3 Bob Newby = Bob
+3 Gedankenschinder = Mind Flayer
+3 Chrissy
+4 Dr. Owens = Owens
+4 Jason Carver = Jason
+4 Ted Wheeler = Ted
+4 Yuri
+4 Enzo = Dmitri
+4 Mr. Clarke = Clarke
+4 Vickie
+4 Dr. Kay = Kay
+4 Benny

@@ -1,0 +1,41 @@
+@id fil-040
+@text Nenne einen Film mit Adam Sandler
+@typ geschlossen
+
+1 Kindsköpfe = Grown Ups
+1 50 erste Dates
+2 Klick = Click
+2 Happy Gilmore
+2 Leg dich nicht mit Zohan an = Zohan
+2 Big Daddy
+2 Eine Hochzeit zum Verlieben = Wedding Singer
+2 Die Wutprobe = Anger Management
+2 Mr. Deeds
+2 Waterboy = Waterboy – Der Typ mit dem Wasserschaden
+2 Meine erfundene Frau = Just Go With It
+2 Kindsköpfe 2 = Grown Ups 2
+3 Billy Madison
+3 Chuck und Larry = Chuck und Larry – Wie Feuer und Flamme
+3 Spiel ohne Regeln = The Longest Yard
+3 Urlaubsreif = Blended
+3 Pixels
+3 Der Chaos-Dad = That’s My Boy
+3 Jack und Jill
+3 Uncut Gems = Der schwarze Diamant
+3 Murder Mystery
+3 Murder Mystery 2
+3 Hubie Halloween
+3 Hustle
+3 Happy Gilmore 2
+3 Little Nicky = Little Nicky – Satan Junior
+3 Bedtime Stories
+3 Wie das Leben so spielt = Funny People
+3 Hotel Transsilvanien
+4 Punch-Drunk Love
+4 Spaceman
+4 Leo
+4 The Ridiculous 6
+4 Sandy Wexler
+4 The Do-Over
+4 Spanglish
+4 Reign Over Me = Die Liebe in mir

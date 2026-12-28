@@ -1,0 +1,81 @@
+@id tie-019
+@text Nenne eine Pferderasse
+@typ geschlossen
+
+1 Haflinger
+1 Araber = Vollblutaraber
+2 Friese = Friesenpferd
+2 Shetlandpony = Shetty; Shetland
+2 Islandpferd = Isländer
+2 Trakehner
+2 Hannoveraner
+2 Mustang
+2 Englisches Vollblut = Vollblut
+2 Quarter Horse = American Quarter Horse
+2 Lipizzaner
+2 Appaloosa
+2 Andalusier = PRE
+3 Holsteiner
+3 Oldenburger
+3 Westfale
+3 Tinker = Irish Cob
+3 Fjordpferd = Norweger
+3 Connemara
+3 Welsh Pony = Welsh
+3 Paint Horse
+3 Noriker
+3 Kaltblut = Rheinisch-Deutsches Kaltblut
+3 Shire Horse = Shire
+3 Clydesdale
+3 Percheron
+3 Achal-Tekkiner = Akhal-Teke
+3 Lusitano
+3 Criollo
+3 Camargue-Pferd = Camargue
+3 Przewalski-Pferd = Przewalski
+3 Bayerisches Warmblut
+3 Württemberger
+3 Dülmener Wildpferd = Dülmener
+3 Deutsches Reitpony = Reitpony
+3 Falabella
+3 Mérens
+3 Freiberger
+3 Pinto
+3 Paso Fino
+3 Tennessee Walker
+3 Morgan
+3 Standardbred = Traber
+3 Knabstrupper
+3 Exmoor-Pony = Exmoor
+3 New Forest Pony = New Forest
+3 Dartmoor-Pony = Dartmoor
+3 Highland-Pony
+3 Fell-Pony
+3 Kladruber
+3 Brabanter = Belgier
+3 Ardenner
+3 Schwarzwälder Fuchs
+3 Sorraia
+4 Mangalarga Marchador
+4 Marwari
+4 Kathiawari
+4 Hackney
+4 Cleveland Bay
+4 Selle Français
+4 KWPN = Holländisches Warmblut
+4 Shagya-Araber = Shagya
+4 Berber
+4 Barockpinto
+4 Kinsky
+4 Senner
+4 Rottaler
+4 Lewitzer
+4 Polnisches Konik = Konik
+4 Huzule
+4 Mongolisches Pferd = Mongolenpferd
+4 Jütländer
+4 Suffolk Punch
+4 Rocky Mountain Horse
+4 Missouri Fox Trotter
+4 Azteca
+4 Paso Peruano

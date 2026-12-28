@@ -1,0 +1,44 @@
+@id mus-058
+@text Nenne einen Song von Depeche Mode
+@typ geschlossen
+
+1 Enjoy the Silence
+1 Personal Jesus
+2 Just Can’t Get Enough
+2 Never Let Me Down Again
+2 Strangelove
+2 People Are People
+2 Policy of Truth
+2 Precious
+2 Walking in My Shoes
+2 I Feel You
+3 Master and Servant
+3 Everything Counts
+3 Stripped
+3 A Question of Time
+3 Behind the Wheel
+3 It’s No Good
+3 Dream On
+3 In Your Room
+3 Barrel of a Gun
+3 Home
+3 Wrong
+3 Heaven
+3 Ghosts Again
+3 Shake the Disease
+3 Blasphemous Rumours
+3 Somebody
+3 World in My Eyes
+3 Suffer Well
+3 John the Revelator
+3 Halo
+3 Black Celebration
+4 See You
+4 Only When I Lose Myself
+4 Condemnation
+4 Useless
+4 Freelove
+4 I Feel Loved
+4 Martyr
+4 Where’s the Revolution
+4 New Life

@@ -1,0 +1,42 @@
+@id mus-043
+@text Nenne einen Song von Elvis Presley
+@typ geschlossen
+
+1 Jailhouse Rock
+1 Can’t Help Falling in Love
+2 Love Me Tender
+2 Suspicious Minds
+2 Hound Dog
+2 Heartbreak Hotel
+2 Blue Suede Shoes
+2 In the Ghetto
+2 Return to Sender
+2 A Little Less Conversation
+2 Always on My Mind
+3 Don’t Be Cruel
+3 All Shook Up
+3 It’s Now or Never
+3 Are You Lonesome Tonight?
+3 Burning Love
+3 (You’re the) Devil in Disguise = Devil in Disguise
+3 Viva Las Vegas
+3 Blue Hawaii
+3 (Let Me Be Your) Teddy Bear = Teddy Bear
+3 Wooden Heart = Muss i denn
+3 Love Me
+3 That’s All Right
+3 Good Luck Charm
+3 Fever
+3 The Wonder of You
+3 Blue Christmas
+4 Trouble
+4 Moody Blue
+4 Way Down
+4 An American Trilogy = American Trilogy
+4 Kentucky Rain
+4 Polk Salad Annie
+4 Rock-a-Hula Baby
+4 Surrender
+4 Crying in the Chapel
+4 Kiss Me Quick
+4 Mystery Train

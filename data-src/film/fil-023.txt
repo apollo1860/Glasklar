@@ -1,0 +1,43 @@
+@id fil-023
+@text Nenne einen Film aus dem Marvel Cinematic Universe (Kino)
+@typ geschlossen
+
+1 Iron Man
+1 Avengers: Endgame = Endgame
+2 Marvel’s The Avengers = The Avengers; Avengers
+2 Avengers: Infinity War = Infinity War
+2 Black Panther
+2 Guardians of the Galaxy
+2 Thor
+2 Captain America: The First Avenger = The First Avenger
+2 Spider-Man: Homecoming = Homecoming
+2 Spider-Man: No Way Home = No Way Home
+2 Doctor Strange
+2 Captain Marvel
+2 Ant-Man
+2 Deadpool & Wolverine
+2 Iron Man 2
+2 Iron Man 3
+3 Avengers: Age of Ultron = Age of Ultron
+3 Captain America: Civil War = Civil War
+3 Captain America: The Return of the First Avenger = The Winter Soldier; Winter Soldier
+3 Thor: Tag der Entscheidung = Thor Ragnarok; Ragnarok
+3 Thor: The Dark Kingdom = The Dark World; Dark Kingdom
+3 Thor: Love and Thunder = Love and Thunder
+3 Guardians of the Galaxy Vol. 2
+3 Guardians of the Galaxy Vol. 3
+3 Spider-Man: Far From Home = Far From Home
+3 Black Widow
+3 Shang-Chi = Shang-Chi and the Legend of the Ten Rings
+3 Eternals
+3 Doctor Strange in the Multiverse of Madness = Multiverse of Madness
+3 Black Panther: Wakanda Forever = Wakanda Forever
+3 Der unglaubliche Hulk = The Incredible Hulk
+3 Ant-Man and the Wasp
+3 Ant-Man and the Wasp: Quantumania = Quantumania
+4 The Marvels
+4 Captain America: Brave New World = Brave New World
+4 Thunderbolts*
+4 Fantastic Four: First Steps = Fantastic Four
+4 Spider-Man: Brand New Day = Brand New Day
+4 Avengers: Doomsday = Doomsday

@@ -1,0 +1,31 @@
+@id fil-035
+@text Nenne einen Gewinner des Oscars für den „Besten Film“ seit 2000
+@typ geschlossen
+# Verleihungen 2000 bis 2025.
+
+1 Oppenheimer
+1 Der Herr der Ringe: Die Rückkehr des Königs = Die Rückkehr des Königs; Herr der Ringe
+2 Gladiator
+2 Parasite
+2 Departed = Departed – Unter Feinden; The Departed
+2 Slumdog Millionär = Slumdog Millionaire
+2 A Beautiful Mind = A Beautiful Mind – Genie und Wahnsinn
+2 Everything Everywhere All at Once
+2 Green Book = Green Book – Eine besondere Freundschaft
+2 Chicago
+3 American Beauty
+3 Million Dollar Baby
+3 L.A. Crash = Crash
+3 No Country for Old Men
+3 Tödliches Kommando = The Hurt Locker; Hurt Locker
+3 The King’s Speech = Die Rede des Königs
+3 The Artist
+3 Argo
+3 12 Years a Slave
+3 Birdman
+3 Spotlight
+3 Moonlight
+3 Shape of Water = Shape of Water – Das Flüstern des Wassers; The Shape of Water
+3 Nomadland
+3 CODA
+3 Anora

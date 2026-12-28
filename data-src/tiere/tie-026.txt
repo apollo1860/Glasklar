@@ -1,0 +1,67 @@
+@id tie-026
+@text Nenne eine Schlangenart
+@typ geschlossen
+
+1 Kobra = Königskobra; Brillenschlange
+1 Python = Tigerpython; Netzpython; Königspython
+1 Anakonda
+2 Klapperschlange
+2 Boa = Abgottschlange; Boa constrictor
+2 Kreuzotter = Otter
+2 Ringelnatter = Natter
+2 Mamba = Schwarze Mamba; Grüne Mamba
+2 Viper
+2 Taipan = Inlandtaipan
+2 Korallenschlange = Korallenotter
+2 Kornnatter
+3 Äskulapnatter
+3 Schlingnatter = Glattnatter
+3 Würfelnatter
+3 Aspisviper
+3 Hornviper
+3 Puffotter
+3 Gabunviper
+3 Lanzenotter = Terciopelo
+3 Buschmeister
+3 Mokassinotter
+3 Kupferkopf
+3 Seeschlange = Plättchenseeschlange
+3 Krait = Bungar
+3 Braune Schlange = Östliche Braunschlange
+3 Tigerotter
+3 Todesotter
+3 Grubenotter
+3 Sandrasselotter
+3 Kettenviper = Russels Viper
+3 Bambusotter
+3 Baumschlange = Boomslang
+3 Strumpfbandnatter
+3 Königsnatter
+3 Milchschlange
+3 Hakennasennatter
+3 Peitschennatter
+3 Grüne Baumpython = Baumpython
+3 Teppichpython
+3 Regenbogenboa
+3 Hundskopfboa
+3 Sandboa
+3 Zornnatter
+3 Vipernatter
+3 Rattenschlange
+3 Eierschlange
+3 Speikobra
+4 Blindschlange
+4 Wurmschlange
+4 Flugschlange = Schmuckbaumnatter
+4 Titanoboa
+4 Diamant-Klapperschlange
+4 Seitenwinder
+4 Schauerklapperschlange
+4 Wiesenotter
+4 Sandotter = Hornotter
+4 Bergotter
+4 Levanteotter
+4 Kapkobra
+4 Ägyptische Kobra = Uräusschlange
+4 Monokelkobra
+4 Mulgaschlange

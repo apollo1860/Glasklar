@@ -1,0 +1,34 @@
+@id geo-082
+@text Nenne ein Land im Schengen-Raum
+@typ geschlossen
+# 29 Länder (Stand 2026): EU ohne Irland und Zypern + Island, Norwegen, Schweiz, Liechtenstein.
+
+1 Deutschland
+1 Frankreich
+2 Österreich
+2 Italien
+2 Spanien
+2 Schweiz
+2 Niederlande = Holland
+2 Belgien
+2 Polen
+3 Portugal
+3 Luxemburg
+3 Dänemark
+3 Schweden
+3 Norwegen
+3 Finnland
+3 Griechenland
+3 Tschechien
+3 Ungarn
+3 Kroatien
+3 Island
+3 Liechtenstein
+4 Slowakei
+4 Slowenien
+4 Malta
+4 Estland
+4 Lettland
+4 Litauen
+4 Rumänien
+4 Bulgarien

@@ -1,0 +1,42 @@
+@id spo-030
+@text Nenne eine Grand-Slam-Siegerin im Damen-Einzel seit 2000
+@typ geschlossen
+
+1 Serena Williams
+2 Venus Williams
+2 Angelique Kerber = Kerber
+2 Maria Scharapowa = Scharapowa; Sharapova; Maria Sharapova
+2 Iga Świątek = Swiatek
+2 Aryna Sabalenka = Sabalenka
+2 Naomi Osaka = Osaka
+2 Coco Gauff = Gauff
+3 Kim Clijsters = Clijsters
+3 Justine Henin = Henin
+3 Martina Hingis = Hingis
+3 Victoria Asarenka = Asarenka; Azarenka; Victoria Azarenka
+3 Petra Kvitová = Kvitova
+3 Simona Halep = Halep
+3 Ashleigh Barty = Barty
+3 Emma Raducanu = Raducanu
+3 Caroline Wozniacki = Wozniacki
+3 Elena Rybakina = Rybakina
+3 Jeļena Ostapenko = Ostapenko
+3 Li Na
+3 Lindsay Davenport = Davenport
+3 Amélie Mauresmo = Mauresmo
+3 Madison Keys = Keys
+4 Jennifer Capriati = Capriati
+4 Ana Ivanović = Ivanovic
+4 Garbiñe Muguruza = Muguruza
+4 Svetlana Kusnezowa = Kusnezowa; Kuznetsova
+4 Samantha Stosur = Stosur
+4 Marion Bartoli = Bartoli
+4 Francesca Schiavone = Schiavone
+4 Flavia Pennetta = Pennetta
+4 Sloane Stephens = Stephens
+4 Bianca Andreescu = Andreescu
+4 Sofia Kenin = Kenin
+4 Barbora Krejčíková = Krejcikova
+4 Markéta Vondroušová = Vondrousova
+5 Mary Pierce = Pierce
+5 Anastasia Myskina = Myskina

@@ -1,0 +1,27 @@
+@id spo-014
+@text Nenne einen Ort, der Olympische Winterspiele ausgerichtet hat
+@typ geschlossen
+# 1924–2026.
+
+1 Garmisch-Partenkirchen = Garmisch
+2 Sotschi = Sochi
+2 Pyeongchang
+2 Peking = Beijing
+2 Vancouver
+2 Turin = Torino
+2 Salt Lake City
+2 Mailand = Milano; Mailand Cortina
+2 Cortina d’Ampezzo = Cortina
+3 Lillehammer
+3 Albertville
+3 Calgary
+3 Sarajevo
+3 Innsbruck
+3 Nagano
+3 St. Moritz = Sankt Moritz
+3 Lake Placid
+3 Grenoble
+4 Sapporo
+4 Chamonix
+4 Oslo
+4 Squaw Valley = Palisades Tahoe

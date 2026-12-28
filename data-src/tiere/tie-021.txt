@@ -1,0 +1,50 @@
+@id tie-021
+@text Nenne eine Haiart
+@typ geschlossen
+
+1 Weißer Hai = Weißhai
+1 Hammerhai
+2 Walhai
+2 Tigerhai
+2 Bullenhai
+2 Riesenhai
+2 Blauhai
+2 Makohai = Mako
+2 Zitronenhai
+2 Grönlandhai
+3 Schwarzspitzen-Riffhai = Schwarzspitzenhai
+3 Weißspitzen-Riffhai
+3 Weißspitzen-Hochseehai = Hochseehai
+3 Ammenhai
+3 Katzenhai
+3 Dornhai
+3 Heringshai
+3 Fuchshai = Drescherhai
+3 Sandtigerhai
+3 Koboldhai
+3 Riesenmaulhai = Megamaul
+3 Engelhai
+3 Sägehai
+3 Wobbegong = Teppichhai
+3 Zebrahai = Leopardenhai
+3 Kragenhai
+3 Seidenhai
+3 Galapagoshai
+3 Megalodon
+4 Bambushai
+4 Schwarzhai
+4 Grauer Riffhai = Grauhai
+4 Sechskiemerhai
+4 Siebenkiemerhai
+4 Schaufelnasen-Hammerhai
+4 Großer Hammerhai
+4 Glatthai
+4 Hundshai
+4 Marmorkatzenhai
+4 Laternenhai
+4 Zigarrenhai
+4 Port-Jackson-Stierkopfhai = Stierkopfhai
+4 Epaulettenhai
+4 Bogenstirn-Hammerhai
+4 Kurzflossen-Mako
+4 Pazifischer Schlafhai = Schlafhai

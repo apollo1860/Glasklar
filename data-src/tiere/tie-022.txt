@@ -1,0 +1,53 @@
+@id tie-022
+@text Nenne einen Wal oder Delfin
+@typ geschlossen
+
+1 Blauwal
+1 Orca = Schwertwal; Killerwal
+1 Delfin = Großer Tümmler; Tümmler
+2 Buckelwal
+2 Pottwal
+2 Belugawal = Beluga; Weißwal
+2 Narwal
+2 Grauwal
+2 Finnwal
+2 Grönlandwal
+2 Schweinswal
+2 Zwergwal
+3 Seiwal
+3 Brydewal
+3 Glattwal = Nordkaper
+3 Südkaper
+3 Pilotwal = Grindwal
+3 Kleiner Schwertwal
+3 Amazonasdelfin = Flussdelfin; Boto
+3 Gemeiner Delfin = Gewöhnlicher Delfin
+3 Weißschnauzendelfin
+3 Rundkopfdelfin
+3 Zwergpottwal
+3 Entenwal
+3 Schnabelwal
+3 Cuvier-Schnabelwal
+3 Spinnerdelfin = Ostpazifischer Delfin
+3 Schlankdelfin
+3 Streifendelfin
+3 Commerson-Delfin = Jacobita
+3 Irawadidelfin
+3 Hector-Delfin
+3 Gangesdelfin
+3 Jangtse-Delfin = Baiji
+3 Kalifornischer Schweinswal = Vaquita
+4 Blainville-Schnabelwal
+4 Weißseitendelfin
+4 Schwarzdelfin
+4 Peale-Delfin
+4 Sotalia
+4 Indopazifischer Buckeldelfin = Buckeldelfin
+4 Dall-Hafenschweinswal = Dall-Schweinswal
+4 Zwergglattwal
+4 Breitschnabeldelfin
+4 Rauzahndelfin
+4 Fraser-Delfin
+4 Glattdelfin
+4 La-Plata-Delfin
+4 Atlantischer Fleckendelfin = Fleckendelfin

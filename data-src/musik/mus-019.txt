@@ -1,0 +1,50 @@
+@id mus-019
+@text Nenne einen Song der Ärzte
+@typ geschlossen
+
+1 Schrei nach Liebe
+1 Westerland
+2 Männer sind Schweine
+2 Junge
+2 Zu spät
+2 Lasse redn
+2 Unrockbar
+2 Deine Schuld
+2 Hurra
+2 Der Graf
+2 Manchmal haben Frauen …
+2 Rebell
+3 Mach die Augen zu
+3 Schunder-Song
+3 Gehn wir mal rüber
+3 Wie es geht
+3 Rettet die Wale
+3 Meine Freunde
+3 Elke
+3 Geschwisterliebe
+3 Zitroneneis
+3 Ist das alles?
+3 Paul
+3 Buddy Hollys Brille
+3 Langweilig
+3 Komm zurück
+3 Bitte bitte
+3 1/2 Lovesong = Halb Lovesong
+3 Für immer
+3 Wir sind die Besten
+3 Lied vom Scheitern
+3 Himmelblau
+3 Ein Lied für dich
+4 Friedenspanzer
+4 Kopfüber in die Hölle
+4 Ich, am Strand
+4 Waldspaziergang mit Folgen
+4 Nichts in der Welt
+4 Dinge von denen
+4 Morgens Pauken
+4 Woodburger
+4 Kraft
+4 Grotesksong
+4 Dunkel
+4 Leben vor dem Tod
+4 Noise

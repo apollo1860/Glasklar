@@ -1,0 +1,26 @@
+@id geo-066
+@text Nenne ein Mitgliedsland der Arabischen Liga
+@typ geschlossen
+
+1 Saudi-Arabien
+1 Ägypten
+2 Vereinigte Arabische Emirate = VAE; Emirate
+2 Marokko
+2 Tunesien
+2 Katar
+2 Irak
+2 Jordanien
+2 Libanon
+2 Syrien
+3 Kuwait
+3 Oman
+3 Bahrain
+3 Jemen
+3 Algerien
+3 Libyen
+3 Palästina
+3 Sudan
+4 Somalia
+4 Mauretanien
+4 Dschibuti
+5 Komoren

@@ -32996,5 +32996,4029 @@
     "tier": 5
    }
   ]
+ },
+ {
+  "id": "all-030",
+  "text": "Nenne ein Feld auf dem klassischen deutschen Monopoly-Spielbrett",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-030-a0001",
+    "text": "Schlossallee",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-030-a0002",
+    "text": "Badstraße",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-030-a0003",
+    "text": "Los",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-030-a0004",
+    "text": "Parkstraße",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-030-a0005",
+    "text": "Gefängnis",
+    "aliases": [
+     "Im Gefängnis",
+     "Nur zu Besuch"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-030-a0006",
+    "text": "Frei Parken",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-030-a0007",
+    "text": "Gehe ins Gefängnis",
+    "aliases": [
+     "Gehen Sie in das Gefängnis"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-030-a0008",
+    "text": "Turmstraße",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-030-a0009",
+    "text": "Hauptbahnhof",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-030-a0010",
+    "text": "Bahnhofstraße",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-030-a0011",
+    "text": "Opernplatz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-030-a0012",
+    "text": "Ereignisfeld",
+    "aliases": [
+     "Ereigniskarte",
+     "Ereignis"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-030-a0013",
+    "text": "Gemeinschaftsfeld",
+    "aliases": [
+     "Gemeinschaftskarte",
+     "Gemeinschaft"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-030-a0014",
+    "text": "Elektrizitätswerk",
+    "aliases": [
+     "E-Werk"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-030-a0015",
+    "text": "Wasserwerk",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-030-a0016",
+    "text": "Einkommensteuer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-030-a0017",
+    "text": "Zusatzsteuer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-030-a0018",
+    "text": "Südbahnhof",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-030-a0019",
+    "text": "Westbahnhof",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-030-a0020",
+    "text": "Nordbahnhof",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-030-a0021",
+    "text": "Rathausplatz",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-030-a0022",
+    "text": "Goethestraße",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-030-a0023",
+    "text": "Schillerstraße",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-030-a0024",
+    "text": "Lessingstraße",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-030-a0025",
+    "text": "Museumstraße",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-030-a0026",
+    "text": "Theaterstraße",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-030-a0027",
+    "text": "Hauptstraße",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-030-a0028",
+    "text": "Chausseestraße",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-030-a0029",
+    "text": "Elisenstraße",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-030-a0030",
+    "text": "Poststraße",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-030-a0031",
+    "text": "Seestraße",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-030-a0032",
+    "text": "Hafenstraße",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-030-a0033",
+    "text": "Neue Straße",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-030-a0034",
+    "text": "Münchner Straße",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-030-a0035",
+    "text": "Wiener Straße",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-030-a0036",
+    "text": "Berliner Straße",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "all-031",
+  "text": "Nenne ein Trinkspiel",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-031-a0001",
+    "text": "Bierpong",
+    "aliases": [
+     "Beer Pong"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-031-a0002",
+    "text": "Flunkyball",
+    "aliases": [
+     "Bierball"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-031-a0003",
+    "text": "Kings Cup",
+    "aliases": [
+     "Ring of Fire"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-031-a0004",
+    "text": "Busfahrer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-031-a0005",
+    "text": "Ich hab noch nie",
+    "aliases": [
+     "Never Have I Ever"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-031-a0006",
+    "text": "Wahrheit oder Pflicht",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-031-a0007",
+    "text": "Mäxchen",
+    "aliases": [
+     "Mäxle",
+     "Meiern",
+     "Mexican"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-031-a0008",
+    "text": "Flip Cup",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-031-a0009",
+    "text": "Schocken",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-031-a0010",
+    "text": "Looping Louie",
+    "aliases": [
+     "Looping Louis"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-031-a0011",
+    "text": "Bier-Jenga",
+    "aliases": [
+     "Drunk Jenga",
+     "Trink-Jenga"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-031-a0012",
+    "text": "Höher oder tiefer",
+    "aliases": [
+     "Higher or Lower"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-031-a0013",
+    "text": "Pferderennen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-031-a0014",
+    "text": "Glasklar",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-031-a0015",
+    "text": "Quarters",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-031-a0016",
+    "text": "Arschloch",
+    "aliases": [
+     "Präsident",
+     "Bettler"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-031-a0017",
+    "text": "Pyramide",
+    "aliases": [
+     "Kartenpyramide"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-031-a0018",
+    "text": "Wer bin ich",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-031-a0019",
+    "text": "Shot-Roulette",
+    "aliases": [
+     "Trinkroulette",
+     "Saufroulette"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-031-a0020",
+    "text": "Shot-Schach",
+    "aliases": [
+     "Schach mit Shots",
+     "Saufschach"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-031-a0021",
+    "text": "Rage Cage",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-031-a0022",
+    "text": "Boat Race",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-031-a0023",
+    "text": "Power Hour",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-031-a0024",
+    "text": "Centurion",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-031-a0025",
+    "text": "Edward Fortyhands",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-031-a0026",
+    "text": "Beer Die",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-031-a0027",
+    "text": "Most Likely To",
+    "aliases": [
+     "Wer würde eher",
+     "Wer ist am ehesten"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-031-a0028",
+    "text": "Paranoia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-031-a0029",
+    "text": "21",
+    "aliases": [
+     "Einundzwanzig"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-031-a0030",
+    "text": "Kastenlauf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-031-a0031",
+    "text": "Bierathlon",
+    "aliases": [
+     "Bier-Biathlon"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-031-a0032",
+    "text": "Saufpoker",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-031-a0033",
+    "text": "Wahrheit oder Trinken",
+    "aliases": [
+     "Truth or Drink"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-031-a0034",
+    "text": "Daumen-Spiel",
+    "aliases": [
+     "Daumenkönig",
+     "Thumb Master"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-031-a0035",
+    "text": "Buzz",
+    "aliases": [
+     "Buzz Fizz",
+     "Fizz Buzz"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-031-a0036",
+    "text": "Stadt-Land-Saufen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-031-a0037",
+    "text": "Sauf-Uno",
+    "aliases": [
+     "Uno-Trinkspiel",
+     "Trink-Uno"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-031-a0038",
+    "text": "Sauf-Mario-Kart",
+    "aliases": [
+     "Mario Kart Trinkspiel",
+     "Mario Kart"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-031-a0039",
+    "text": "Beer Darts",
+    "aliases": [
+     "Bier-Darts"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-031-a0040",
+    "text": "Hammerschlagen",
+    "aliases": [
+     "Nageln"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-031-a0041",
+    "text": "Beerio Kart",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-031-a0042",
+    "text": "Piccolo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-031-a0043",
+    "text": "Spin the Bottle",
+    "aliases": [
+     "Flaschendrehen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-031-a0044",
+    "text": "Wikinger",
+    "aliases": [
+     "Wikingerschach"
+    ],
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "all-032",
+  "text": "Nenne ein Weihnachtslied",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-032-a0001",
+    "text": "Stille Nacht",
+    "aliases": [
+     "Stille Nacht, heilige Nacht"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-032-a0002",
+    "text": "O Tannenbaum",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-032-a0003",
+    "text": "Last Christmas",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-032-a0004",
+    "text": "Jingle Bells",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-032-a0005",
+    "text": "Alle Jahre wieder",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-032-a0006",
+    "text": "O du fröhliche",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-032-a0007",
+    "text": "Kling, Glöckchen",
+    "aliases": [
+     "Kling Glöckchen klingelingeling"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-032-a0008",
+    "text": "Leise rieselt der Schnee",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-032-a0009",
+    "text": "Morgen kommt der Weihnachtsmann",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-032-a0010",
+    "text": "Morgen, Kinder, wird’s was geben",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-032-a0011",
+    "text": "Lasst uns froh und munter sein",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-032-a0012",
+    "text": "Süßer die Glocken nie klingen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-032-a0013",
+    "text": "Ihr Kinderlein, kommet",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-032-a0014",
+    "text": "Es ist ein Ros entsprungen",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-032-a0015",
+    "text": "Macht hoch die Tür",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-032-a0016",
+    "text": "Tochter Zion",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-032-a0017",
+    "text": "Fröhliche Weihnacht überall",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-032-a0018",
+    "text": "Schneeflöckchen, Weißröckchen",
+    "aliases": [
+     "Schneeflöckchen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-032-a0019",
+    "text": "In der Weihnachtsbäckerei",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-032-a0020",
+    "text": "Feliz Navidad",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-032-a0021",
+    "text": "All I Want for Christmas Is You",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-032-a0022",
+    "text": "White Christmas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-032-a0023",
+    "text": "Driving Home for Christmas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-032-a0024",
+    "text": "Do They Know It’s Christmas?",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-032-a0025",
+    "text": "Let It Snow",
+    "aliases": [
+     "Let It Snow! Let It Snow! Let It Snow!"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-032-a0026",
+    "text": "Rudolph the Red-Nosed Reindeer",
+    "aliases": [
+     "Rudolph"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-032-a0027",
+    "text": "Jingle Bell Rock",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-032-a0028",
+    "text": "We Wish You a Merry Christmas",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-032-a0029",
+    "text": "Rockin’ Around the Christmas Tree",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-032-a0030",
+    "text": "Vom Himmel hoch, da komm ich her",
+    "aliases": [
+     "Vom Himmel hoch"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0031",
+    "text": "Kommet, ihr Hirten",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0032",
+    "text": "Wir sagen euch an den lieben Advent",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0033",
+    "text": "O Heiland, reiß die Himmel auf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0034",
+    "text": "Es kommt ein Schiff, geladen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0035",
+    "text": "Am Weihnachtsbaume die Lichter brennen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0036",
+    "text": "Zu Bethlehem geboren",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0037",
+    "text": "Ich steh an deiner Krippen hier",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0038",
+    "text": "Es wird scho glei dumpa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0039",
+    "text": "Oh, es riecht gut",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0040",
+    "text": "Sind die Lichter angezündet",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0041",
+    "text": "Der Christbaum ist der schönste Baum",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0042",
+    "text": "Herbei, o ihr Gläub’gen",
+    "aliases": [
+     "Adeste Fideles",
+     "O Come, All Ye Faithful"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0043",
+    "text": "Santa Claus Is Coming to Town",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0044",
+    "text": "Happy Xmas (War Is Over)",
+    "aliases": [
+     "Happy Xmas"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0045",
+    "text": "Merry Xmas Everybody",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0046",
+    "text": "Wonderful Christmastime",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0047",
+    "text": "It’s Beginning to Look a Lot Like Christmas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0048",
+    "text": "Little Drummer Boy",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0049",
+    "text": "Mary’s Boy Child",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0050",
+    "text": "Thank God It’s Christmas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0051",
+    "text": "Winter Wonderland",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0052",
+    "text": "Frosty the Snowman",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0053",
+    "text": "O Holy Night",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0054",
+    "text": "Hark! The Herald Angels Sing",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0055",
+    "text": "Joy to the World",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0056",
+    "text": "Deck the Halls",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0057",
+    "text": "Mistletoe and Wine",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0058",
+    "text": "Step Into Christmas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0059",
+    "text": "Santa Baby",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0060",
+    "text": "Underneath the Tree",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0061",
+    "text": "Snowman",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0062",
+    "text": "Santa Tell Me",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0063",
+    "text": "Mistletoe",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0064",
+    "text": "Christmas Lights",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0065",
+    "text": "Have Yourself a Merry Little Christmas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0066",
+    "text": "Silent Night",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0067",
+    "text": "Blue Christmas",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0068",
+    "text": "Weihnachten bin ich zu Haus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0069",
+    "text": "Dicke rote Kerzen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0070",
+    "text": "Kinder, kommt und ratet",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-032-a0071",
+    "text": "Stern über Bethlehem",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0072",
+    "text": "Es ist für uns eine Zeit angekommen",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-032-a0073",
+    "text": "Maria durch ein Dornwald ging",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-032-a0074",
+    "text": "Nun singet und seid froh",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-032-a0075",
+    "text": "Lieb Nachtigall, wach auf",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-032-a0076",
+    "text": "O du stille Zeit",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-032-a0077",
+    "text": "A Holly Jolly Christmas",
+    "aliases": [
+     "Holly Jolly Christmas"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-032-a0078",
+    "text": "Sleigh Ride",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0079",
+    "text": "The Christmas Song",
+    "aliases": [
+     "Chestnuts Roasting on an Open Fire"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0080",
+    "text": "Fairytale of New York",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-032-a0081",
+    "text": "Do You Hear What I Hear",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-032-a0082",
+    "text": "Mele Kalikimaka",
+    "aliases": [],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "all-033",
+  "text": "Nenne eine Sondertaste auf der Computertastatur (keine Buchstaben- oder Zahlentaste)",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-033-a0001",
+    "text": "Enter",
+    "aliases": [
+     "Eingabetaste",
+     "Return",
+     "Eingabe"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-033-a0002",
+    "text": "Leertaste",
+    "aliases": [
+     "Space",
+     "Leerzeichen"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-033-a0003",
+    "text": "Shift",
+    "aliases": [
+     "Umschalttaste",
+     "Umschalt",
+     "Hochstelltaste"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-033-a0004",
+    "text": "Strg",
+    "aliases": [
+     "Ctrl",
+     "Steuerung",
+     "Control"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-033-a0005",
+    "text": "Alt",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-033-a0006",
+    "text": "Alt Gr",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-033-a0007",
+    "text": "Tab",
+    "aliases": [
+     "Tabulator",
+     "Tabulatortaste"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-033-a0008",
+    "text": "Caps Lock",
+    "aliases": [
+     "Feststelltaste"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-033-a0009",
+    "text": "Backspace",
+    "aliases": [
+     "Rücktaste",
+     "Löschtaste"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-033-a0010",
+    "text": "Entf",
+    "aliases": [
+     "Delete",
+     "Del",
+     "Entfernen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-033-a0011",
+    "text": "Esc",
+    "aliases": [
+     "Escape"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-033-a0012",
+    "text": "Windows-Taste",
+    "aliases": [
+     "Windows",
+     "Win",
+     "Starttaste"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-033-a0013",
+    "text": "F1",
+    "aliases": [
+     "F-Taste",
+     "Funktionstaste"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-033-a0014",
+    "text": "Pfeiltasten",
+    "aliases": [
+     "Pfeiltaste",
+     "Pfeil nach oben",
+     "Pfeil hoch"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-033-a0015",
+    "text": "Druck",
+    "aliases": [
+     "Print Screen",
+     "Drucktaste",
+     "Screenshot-Taste"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-033-a0016",
+    "text": "Fn",
+    "aliases": [
+     "Fn-Taste"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-033-a0017",
+    "text": "Cmd",
+    "aliases": [
+     "Command",
+     "Befehlstaste"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-033-a0018",
+    "text": "Option",
+    "aliases": [
+     "Wahltaste"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-033-a0019",
+    "text": "Einfg",
+    "aliases": [
+     "Insert",
+     "Einfügen"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-033-a0020",
+    "text": "Pos1",
+    "aliases": [
+     "Home"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-033-a0021",
+    "text": "Ende",
+    "aliases": [
+     "End"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-033-a0022",
+    "text": "Bild auf",
+    "aliases": [
+     "Page Up"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-033-a0023",
+    "text": "Bild ab",
+    "aliases": [
+     "Page Down"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-033-a0024",
+    "text": "Rollen",
+    "aliases": [
+     "Scroll Lock"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-033-a0025",
+    "text": "Pause",
+    "aliases": [
+     "Untbr",
+     "Break"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-033-a0026",
+    "text": "Num Lock",
+    "aliases": [
+     "Num"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-033-a0027",
+    "text": "Menütaste",
+    "aliases": [
+     "Kontextmenütaste",
+     "Menü"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-033-a0028",
+    "text": "F2",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-033-a0029",
+    "text": "F3",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-033-a0030",
+    "text": "F4",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-033-a0031",
+    "text": "F5",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-033-a0032",
+    "text": "F6",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-033-a0033",
+    "text": "F7",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-033-a0034",
+    "text": "F8",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-033-a0035",
+    "text": "F9",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-033-a0036",
+    "text": "F10",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-033-a0037",
+    "text": "F11",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-033-a0038",
+    "text": "F12",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-033-a0039",
+    "text": "Pfeil nach unten",
+    "aliases": [
+     "Pfeil runter"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-033-a0040",
+    "text": "Pfeil nach links",
+    "aliases": [
+     "Pfeil links"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-033-a0041",
+    "text": "Pfeil nach rechts",
+    "aliases": [
+     "Pfeil rechts"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-033-a0042",
+    "text": "Copilot-Taste",
+    "aliases": [
+     "Copilot"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-033-a0043",
+    "text": "Lautstärketaste",
+    "aliases": [
+     "Lautstärke",
+     "Mute"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-033-a0044",
+    "text": "Sys Req",
+    "aliases": [
+     "SysRq",
+     "S-Abf"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-033-a0045",
+    "text": "Globus-Taste",
+    "aliases": [
+     "Globe"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-033-a0046",
+    "text": "Eject",
+    "aliases": [
+     "Auswurftaste"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-033-a0047",
+    "text": "Helligkeitstaste",
+    "aliases": [
+     "Helligkeit"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-033-a0048",
+    "text": "Power",
+    "aliases": [
+     "Ein-/Aus-Taste",
+     "Einschalttaste"
+    ],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "all-034",
+  "text": "Nenne eine Programmiersprache",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-034-a0001",
+    "text": "Python",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-034-a0002",
+    "text": "Java",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-034-a0003",
+    "text": "JavaScript",
+    "aliases": [
+     "JS"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-034-a0004",
+    "text": "C",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-034-a0005",
+    "text": "C plus plus",
+    "aliases": [
+     "Cpp"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-034-a0006",
+    "text": "C Sharp",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-034-a0007",
+    "text": "PHP",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-034-a0008",
+    "text": "Ruby",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-034-a0009",
+    "text": "Swift",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-034-a0010",
+    "text": "Kotlin",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-034-a0011",
+    "text": "Go",
+    "aliases": [
+     "Golang"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-034-a0012",
+    "text": "Rust",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-034-a0013",
+    "text": "TypeScript",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-034-a0014",
+    "text": "SQL",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-034-a0015",
+    "text": "HTML",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-034-a0016",
+    "text": "CSS",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-034-a0017",
+    "text": "R",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0018",
+    "text": "MATLAB",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0019",
+    "text": "Perl",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0020",
+    "text": "Scala",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0021",
+    "text": "Haskell",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0022",
+    "text": "Lua",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0023",
+    "text": "Dart",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0024",
+    "text": "Objective-C",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0025",
+    "text": "Assembler",
+    "aliases": [
+     "Assembly",
+     "ASM"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0026",
+    "text": "Fortran",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0027",
+    "text": "COBOL",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0028",
+    "text": "Pascal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0029",
+    "text": "Delphi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0030",
+    "text": "BASIC",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0031",
+    "text": "Visual Basic",
+    "aliases": [
+     "VB",
+     "VB.NET"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0032",
+    "text": "Lisp",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0033",
+    "text": "Prolog",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0034",
+    "text": "Erlang",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0035",
+    "text": "Elixir",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0036",
+    "text": "Julia",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0037",
+    "text": "F#",
+    "aliases": [
+     "F Sharp"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0038",
+    "text": "Clojure",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0039",
+    "text": "Groovy",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0040",
+    "text": "Scratch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0041",
+    "text": "Bash",
+    "aliases": [
+     "Shell"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0042",
+    "text": "PowerShell",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0043",
+    "text": "Ada",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0044",
+    "text": "Smalltalk",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0045",
+    "text": "Zig",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0046",
+    "text": "Solidity",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0047",
+    "text": "VBA",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0048",
+    "text": "ABAP",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0049",
+    "text": "Logo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0050",
+    "text": "Simula",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0051",
+    "text": "ALGOL",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0052",
+    "text": "Modula-2",
+    "aliases": [
+     "Modula"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0053",
+    "text": "Oberon",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0054",
+    "text": "OCaml",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0055",
+    "text": "Elm",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0056",
+    "text": "Crystal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0057",
+    "text": "Nim",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0058",
+    "text": "Brainfuck",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0059",
+    "text": "Scheme",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0060",
+    "text": "Racket",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-034-a0061",
+    "text": "Haxe",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-034-a0062",
+    "text": "Mojo",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-034-a0063",
+    "text": "Carbon",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-034-a0064",
+    "text": "Gleam",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-034-a0065",
+    "text": "Apex",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-034-a0066",
+    "text": "PL/SQL",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-034-a0067",
+    "text": "Turbo Pascal",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0068",
+    "text": "QBasic",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0069",
+    "text": "APL",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-034-a0070",
+    "text": "Eiffel",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-034-a0071",
+    "text": "Tcl",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-034-a0072",
+    "text": "Awk",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-034-a0073",
+    "text": "CoffeeScript",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-034-a0074",
+    "text": "WebAssembly",
+    "aliases": [
+     "Wasm"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0075",
+    "text": "GDScript",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-034-a0076",
+    "text": "Verilog",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-034-a0077",
+    "text": "VHDL",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-034-a0078",
+    "text": "LaTeX",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0079",
+    "text": "Hack",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-034-a0080",
+    "text": "Small Basic",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-034-a0081",
+    "text": "Processing",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0082",
+    "text": "Arduino",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-034-a0083",
+    "text": "Ladder Logic",
+    "aliases": [
+     "KOP"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-034-a0084",
+    "text": "Structured Text",
+    "aliases": [
+     "ST"
+    ],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "all-035",
+  "text": "Nenne eine Videospielreihe von Nintendo",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-035-a0001",
+    "text": "Super Mario",
+    "aliases": [
+     "Mario"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-035-a0002",
+    "text": "Pokémon",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-035-a0003",
+    "text": "Mario Kart",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-035-a0004",
+    "text": "The Legend of Zelda",
+    "aliases": [
+     "Zelda"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-035-a0005",
+    "text": "Donkey Kong",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-035-a0006",
+    "text": "Kirby",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-035-a0007",
+    "text": "Super Smash Bros.",
+    "aliases": [
+     "Smash Bros",
+     "Smash"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-035-a0008",
+    "text": "Animal Crossing",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-035-a0009",
+    "text": "Metroid",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-035-a0010",
+    "text": "Splatoon",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-035-a0011",
+    "text": "Mario Party",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-035-a0012",
+    "text": "Wii Sports",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-035-a0013",
+    "text": "Luigi’s Mansion",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-035-a0014",
+    "text": "Yoshi",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-035-a0015",
+    "text": "Fire Emblem",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0016",
+    "text": "Xenoblade Chronicles",
+    "aliases": [
+     "Xenoblade"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0017",
+    "text": "Pikmin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0018",
+    "text": "Star Fox",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0019",
+    "text": "F-Zero",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0020",
+    "text": "WarioWare",
+    "aliases": [
+     "Wario"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0021",
+    "text": "Paper Mario",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0022",
+    "text": "Mario & Luigi",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0023",
+    "text": "Wii Fit",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0024",
+    "text": "Kid Icarus",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0025",
+    "text": "Punch-Out!!",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0026",
+    "text": "Ice Climber",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0027",
+    "text": "EarthBound",
+    "aliases": [
+     "Mother"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0028",
+    "text": "Advance Wars",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0029",
+    "text": "Dr. Kawashima",
+    "aliases": [
+     "Brain Age",
+     "Gehirnjogging"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0030",
+    "text": "Nintendogs",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0031",
+    "text": "Ring Fit Adventure",
+    "aliases": [
+     "Ring Fit"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0032",
+    "text": "Arms",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0033",
+    "text": "Excitebike",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0034",
+    "text": "Tomodachi Life",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0035",
+    "text": "Duck Hunt",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0036",
+    "text": "Mario Tennis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0037",
+    "text": "Mario Golf",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0038",
+    "text": "Captain Toad",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0039",
+    "text": "Bayonetta",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0040",
+    "text": "Pilotwings",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-035-a0041",
+    "text": "1-2-Switch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0042",
+    "text": "Big Brain Academy",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-035-a0043",
+    "text": "Balloon Fight",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-035-a0044",
+    "text": "Game & Watch",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0045",
+    "text": "Nintendo Labo",
+    "aliases": [
+     "Labo"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-035-a0046",
+    "text": "Wave Race",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-035-a0047",
+    "text": "Rhythm Heaven",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-035-a0048",
+    "text": "Detective Pikachu",
+    "aliases": [
+     "Meisterdetektiv Pikachu"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-035-a0049",
+    "text": "Mario Strikers",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0050",
+    "text": "Mario & Sonic",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0051",
+    "text": "Golden Sun",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-035-a0052",
+    "text": "Custom Robo",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-035-a0053",
+    "text": "Chibi-Robo",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-035-a0054",
+    "text": "Fossil Fighters",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-035-a0055",
+    "text": "Steel Diver",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-035-a0056",
+    "text": "1080° Snowboarding",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-035-a0057",
+    "text": "Endless Ocean",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-035-a0058",
+    "text": "Princess Peach Showtime",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-035-a0059",
+    "text": "Super Princess Peach",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-035-a0060",
+    "text": "Clu Clu Land",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-035-a0061",
+    "text": "Mario Maker",
+    "aliases": [
+     "Super Mario Maker"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0062",
+    "text": "Donkey Kong Country",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0063",
+    "text": "Mario Paint",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-035-a0064",
+    "text": "Picross",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-035-a0065",
+    "text": "StarTropics",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-035-a0066",
+    "text": "Sin and Punishment",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-035-a0067",
+    "text": "Nintendo Switch Sports",
+    "aliases": [
+     "Switch Sports"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-035-a0068",
+    "text": "Game Builder Garage",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-035-a0069",
+    "text": "Famicom Detective Club",
+    "aliases": [],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "all-036",
+  "text": "Nenne einen Mob (Lebewesen) aus Minecraft",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-036-a0001",
+    "text": "Creeper",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-036-a0002",
+    "text": "Zombie",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-036-a0003",
+    "text": "Enderman",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-036-a0004",
+    "text": "Skelett",
+    "aliases": [
+     "Skeleton"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-036-a0005",
+    "text": "Spinne",
+    "aliases": [
+     "Spider"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-036-a0006",
+    "text": "Hexe",
+    "aliases": [
+     "Witch"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-036-a0007",
+    "text": "Schaf",
+    "aliases": [
+     "Sheep"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-036-a0008",
+    "text": "Kuh",
+    "aliases": [
+     "Cow"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-036-a0009",
+    "text": "Schwein",
+    "aliases": [
+     "Pig"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-036-a0010",
+    "text": "Huhn",
+    "aliases": [
+     "Chicken"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-036-a0011",
+    "text": "Pferd",
+    "aliases": [
+     "Horse"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-036-a0012",
+    "text": "Wolf",
+    "aliases": [
+     "Hund"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-036-a0013",
+    "text": "Katze",
+    "aliases": [
+     "Cat"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-036-a0014",
+    "text": "Dorfbewohner",
+    "aliases": [
+     "Villager"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-036-a0015",
+    "text": "Eisengolem",
+    "aliases": [
+     "Iron Golem"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-036-a0016",
+    "text": "Enderdrache",
+    "aliases": [
+     "Ender Dragon"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-036-a0017",
+    "text": "Wither",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-036-a0018",
+    "text": "Ghast",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-036-a0019",
+    "text": "Lohe",
+    "aliases": [
+     "Blaze"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-036-a0020",
+    "text": "Schleim",
+    "aliases": [
+     "Slime"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-036-a0021",
+    "text": "Warden",
+    "aliases": [
+     "Wärter"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-036-a0022",
+    "text": "Axolotl",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-036-a0023",
+    "text": "Schneegolem",
+    "aliases": [
+     "Snow Golem"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0024",
+    "text": "Magmawürfel",
+    "aliases": [
+     "Magma Cube"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0025",
+    "text": "Silberfischchen",
+    "aliases": [
+     "Silverfish"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0026",
+    "text": "Höhlenspinne",
+    "aliases": [
+     "Cave Spider"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0027",
+    "text": "Ertrunkener",
+    "aliases": [
+     "Drowned"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0028",
+    "text": "Wüstenzombie",
+    "aliases": [
+     "Husk"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0029",
+    "text": "Eiswanderer",
+    "aliases": [
+     "Stray"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0030",
+    "text": "Phantom",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0031",
+    "text": "Wächter",
+    "aliases": [
+     "Guardian"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0032",
+    "text": "Großer Wächter",
+    "aliases": [
+     "Elder Guardian"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0033",
+    "text": "Shulker",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0034",
+    "text": "Endermite",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0035",
+    "text": "Piglin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0036",
+    "text": "Zombifizierter Piglin",
+    "aliases": [
+     "Zombie Pigman",
+     "Schweinezombie"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0037",
+    "text": "Hoglin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0038",
+    "text": "Zoglin",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0039",
+    "text": "Schreiter",
+    "aliases": [
+     "Strider"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0040",
+    "text": "Witherskelett",
+    "aliases": [
+     "Wither Skeleton"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0041",
+    "text": "Plünderer",
+    "aliases": [
+     "Pillager"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0042",
+    "text": "Verwüster",
+    "aliases": [
+     "Ravager"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0043",
+    "text": "Magier",
+    "aliases": [
+     "Evoker",
+     "Beschwörer"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0044",
+    "text": "Diener",
+    "aliases": [
+     "Vindicator"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0045",
+    "text": "Plagegeist",
+    "aliases": [
+     "Vex"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0046",
+    "text": "Fahrender Händler",
+    "aliases": [
+     "Wandering Trader"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0047",
+    "text": "Lama",
+    "aliases": [
+     "Llama"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0048",
+    "text": "Panda",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0049",
+    "text": "Fuchs",
+    "aliases": [
+     "Fox"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0050",
+    "text": "Biene",
+    "aliases": [
+     "Bee"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0051",
+    "text": "Ziege",
+    "aliases": [
+     "Goat"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0052",
+    "text": "Frosch",
+    "aliases": [
+     "Frog"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0053",
+    "text": "Kaulquappe",
+    "aliases": [
+     "Tadpole"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-036-a0054",
+    "text": "Hilfsgeist",
+    "aliases": [
+     "Allay"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-036-a0055",
+    "text": "Kamel",
+    "aliases": [
+     "Camel"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0056",
+    "text": "Schnüffler",
+    "aliases": [
+     "Sniffer"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-036-a0057",
+    "text": "Gürteltier",
+    "aliases": [
+     "Armadillo"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-036-a0058",
+    "text": "Böe",
+    "aliases": [
+     "Breeze"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-036-a0059",
+    "text": "Sumpfskelett",
+    "aliases": [
+     "Bogged"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-036-a0060",
+    "text": "Knarz",
+    "aliases": [
+     "Creaking"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-036-a0061",
+    "text": "Leuchttintenfisch",
+    "aliases": [
+     "Glow Squid"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-036-a0062",
+    "text": "Tintenfisch",
+    "aliases": [
+     "Squid"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0063",
+    "text": "Delfin",
+    "aliases": [
+     "Dolphin"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0064",
+    "text": "Schildkröte",
+    "aliases": [
+     "Turtle"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0065",
+    "text": "Kugelfisch",
+    "aliases": [
+     "Pufferfish"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0066",
+    "text": "Lachs",
+    "aliases": [
+     "Salmon"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0067",
+    "text": "Kabeljau",
+    "aliases": [
+     "Cod"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-036-a0068",
+    "text": "Tropenfisch",
+    "aliases": [
+     "Tropical Fish"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-036-a0069",
+    "text": "Fledermaus",
+    "aliases": [
+     "Bat"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0070",
+    "text": "Papagei",
+    "aliases": [
+     "Parrot"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0071",
+    "text": "Eisbär",
+    "aliases": [
+     "Polar Bear"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0072",
+    "text": "Kaninchen",
+    "aliases": [
+     "Rabbit",
+     "Hase"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0073",
+    "text": "Esel",
+    "aliases": [
+     "Donkey"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0074",
+    "text": "Maultier",
+    "aliases": [
+     "Mule"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-036-a0075",
+    "text": "Skelettpferd",
+    "aliases": [
+     "Skeleton Horse"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-036-a0076",
+    "text": "Zombiepferd",
+    "aliases": [
+     "Zombie Horse"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-036-a0077",
+    "text": "Pilzkuh",
+    "aliases": [
+     "Mooshroom"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0078",
+    "text": "Ozelot",
+    "aliases": [
+     "Ocelot"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0079",
+    "text": "Zombie-Dorfbewohner",
+    "aliases": [
+     "Zombie Villager"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-036-a0080",
+    "text": "Piglin-Barbar",
+    "aliases": [
+     "Piglin Brute"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-036-a0081",
+    "text": "Illusionist",
+    "aliases": [
+     "Illusioner"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-036-a0082",
+    "text": "Riese",
+    "aliases": [
+     "Giant"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-036-a0083",
+    "text": "Glücklicher Ghast",
+    "aliases": [
+     "Happy Ghast"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-036-a0084",
+    "text": "Kupfergolem",
+    "aliases": [
+     "Copper Golem"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-036-a0085",
+    "text": "Händlerlama",
+    "aliases": [
+     "Trader Llama"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-036-a0086",
+    "text": "Ritterspinne",
+    "aliases": [
+     "Spider Jockey"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-036-a0087",
+    "text": "Hühnerjockey",
+    "aliases": [
+     "Chicken Jockey"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-036-a0088",
+    "text": "Nautilus",
+    "aliases": [],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "all-037",
+  "text": "Nenne einen Tanz oder Tanzstil",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-037-a0001",
+    "text": "Walzer",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-037-a0002",
+    "text": "Tango",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-037-a0003",
+    "text": "Salsa",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-037-a0004",
+    "text": "Wiener Walzer",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-037-a0005",
+    "text": "Cha-Cha-Cha",
+    "aliases": [
+     "Cha Cha"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-037-a0006",
+    "text": "Rumba",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-037-a0007",
+    "text": "Samba",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-037-a0008",
+    "text": "Foxtrott",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-037-a0009",
+    "text": "Discofox",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-037-a0010",
+    "text": "Jive",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-037-a0011",
+    "text": "Paso Doble",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-037-a0012",
+    "text": "Quickstep",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-037-a0013",
+    "text": "Swing",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-037-a0014",
+    "text": "Rock ’n’ Roll",
+    "aliases": [
+     "Rock and Roll"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-037-a0015",
+    "text": "Breakdance",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-037-a0016",
+    "text": "Hip-Hop",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-037-a0017",
+    "text": "Ballett",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-037-a0018",
+    "text": "Stepptanz",
+    "aliases": [
+     "Steppen"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-037-a0019",
+    "text": "Flamenco",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-037-a0020",
+    "text": "Bachata",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-037-a0021",
+    "text": "Polonaise",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-037-a0022",
+    "text": "Macarena",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-037-a0023",
+    "text": "Slowfox",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0024",
+    "text": "Lindy Hop",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0025",
+    "text": "Boogie-Woogie",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0026",
+    "text": "Twist",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0027",
+    "text": "Polka",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0028",
+    "text": "Merengue",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0029",
+    "text": "Kizomba",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0030",
+    "text": "Zumba",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0031",
+    "text": "Bauchtanz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0032",
+    "text": "Line Dance",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0033",
+    "text": "Square Dance",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0034",
+    "text": "Charleston",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0035",
+    "text": "Mambo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0036",
+    "text": "Lambada",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0037",
+    "text": "Limbo",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0038",
+    "text": "Schuhplattler",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0039",
+    "text": "Ländler",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0040",
+    "text": "Menuett",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0041",
+    "text": "Gavotte",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0042",
+    "text": "Hula",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0043",
+    "text": "Haka",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0044",
+    "text": "Cancan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0045",
+    "text": "Contemporary",
+    "aliases": [
+     "Zeitgenössischer Tanz"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0046",
+    "text": "Jazz Dance",
+    "aliases": [
+     "Jazztanz"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0047",
+    "text": "Pole Dance",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0048",
+    "text": "Voguing",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0049",
+    "text": "Krumping",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0050",
+    "text": "Shuffle",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0051",
+    "text": "Ententanz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0052",
+    "text": "Electric Slide",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-037-a0053",
+    "text": "Volkstanz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0054",
+    "text": "Kasatschok",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-037-a0055",
+    "text": "Sirtaki",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0056",
+    "text": "Csárdás",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-037-a0057",
+    "text": "Mazurka",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-037-a0058",
+    "text": "Bolero",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0059",
+    "text": "Forró",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-037-a0060",
+    "text": "Dancehall",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0061",
+    "text": "Twerking",
+    "aliases": [
+     "Twerk"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0062",
+    "text": "House Dance",
+    "aliases": [
+     "House"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-037-a0063",
+    "text": "Popping",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-037-a0064",
+    "text": "Locking",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-037-a0065",
+    "text": "Tecktonik",
+    "aliases": [
+     "Electro Dance"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-037-a0066",
+    "text": "Moonwalk",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0067",
+    "text": "Ausdruckstanz",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0068",
+    "text": "Modern Dance",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0069",
+    "text": "Bollywood",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0070",
+    "text": "Kathak",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-037-a0071",
+    "text": "Bharatanatyam",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-037-a0072",
+    "text": "Capoeira",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0073",
+    "text": "Hustle",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-037-a0074",
+    "text": "Blues",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-037-a0075",
+    "text": "West Coast Swing",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-037-a0076",
+    "text": "Balboa",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-037-a0077",
+    "text": "Shag",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-037-a0078",
+    "text": "Quadrille",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-037-a0079",
+    "text": "Sarabande",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-037-a0080",
+    "text": "Tarantella",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0081",
+    "text": "Fandango",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-037-a0082",
+    "text": "Sevillanas",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-037-a0083",
+    "text": "Jota",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-037-a0084",
+    "text": "Hopak",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-037-a0085",
+    "text": "Horo",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-037-a0086",
+    "text": "Kolo",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-037-a0087",
+    "text": "Hora",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-037-a0088",
+    "text": "Gangnam Style",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0089",
+    "text": "Lap Dance",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-037-a0090",
+    "text": "Ringelreihen",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-037-a0091",
+    "text": "Stomp",
+    "aliases": [],
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "all-038",
+  "text": "Nenne ein Spiel, das „Spiel des Jahres“ geworden ist",
+  "kategorie": "alltag",
+  "typ": "geschlossen",
+  "answers": [
+   {
+    "id": "all-038-a0001",
+    "text": "Die Siedler von Catan",
+    "aliases": [
+     "Catan",
+     "Siedler"
+    ],
+    "tier": 1
+   },
+   {
+    "id": "all-038-a0002",
+    "text": "Carcassonne",
+    "aliases": [],
+    "tier": 1
+   },
+   {
+    "id": "all-038-a0003",
+    "text": "Zug um Zug",
+    "aliases": [
+     "Ticket to Ride"
+    ],
+    "tier": 2
+   },
+   {
+    "id": "all-038-a0004",
+    "text": "Rummikub",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-038-a0005",
+    "text": "Scotland Yard",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-038-a0006",
+    "text": "Dixit",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-038-a0007",
+    "text": "Azul",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-038-a0008",
+    "text": "Codenames",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-038-a0009",
+    "text": "Qwirkle",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-038-a0010",
+    "text": "Just One",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-038-a0011",
+    "text": "Kingdomino",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-038-a0012",
+    "text": "Camel Up",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-038-a0013",
+    "text": "Dorfromantik",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-038-a0014",
+    "text": "Hanabi",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-038-a0015",
+    "text": "Dominion",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-038-a0016",
+    "text": "Cascadia",
+    "aliases": [],
+    "tier": 2
+   },
+   {
+    "id": "all-038-a0017",
+    "text": "Hase und Igel",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-038-a0018",
+    "text": "Focus",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-038-a0019",
+    "text": "Sagaland",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-038-a0020",
+    "text": "Dampfross",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-038-a0021",
+    "text": "Sherlock Holmes Criminal-Cabinet",
+    "aliases": [
+     "Sherlock Holmes"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-038-a0022",
+    "text": "Heimlich & Co.",
+    "aliases": [
+     "Heimlich und Co"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-038-a0023",
+    "text": "Auf Achse",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-038-a0024",
+    "text": "Barbarossa",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-038-a0025",
+    "text": "Café International",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-038-a0026",
+    "text": "Adel verpflichtet",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-038-a0027",
+    "text": "Drunter & Drüber",
+    "aliases": [
+     "Drunter und Drüber"
+    ],
+    "tier": 4
+   },
+   {
+    "id": "all-038-a0028",
+    "text": "Um Reifenbreite",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-038-a0029",
+    "text": "Bluff",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-038-a0030",
+    "text": "Manhattan",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-038-a0031",
+    "text": "El Grande",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-038-a0032",
+    "text": "Mississippi Queen",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-038-a0033",
+    "text": "Elfenland",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-038-a0034",
+    "text": "Tikal",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-038-a0035",
+    "text": "Torres",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-038-a0036",
+    "text": "Villa Paletti",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-038-a0037",
+    "text": "Alhambra",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-038-a0038",
+    "text": "Niagara",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-038-a0039",
+    "text": "Thurn und Taxis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-038-a0040",
+    "text": "Zooloretto",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-038-a0041",
+    "text": "Keltis",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-038-a0042",
+    "text": "Kingdom Builder",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-038-a0043",
+    "text": "Colt Express",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-038-a0044",
+    "text": "Pictures",
+    "aliases": [],
+    "tier": 4
+   },
+   {
+    "id": "all-038-a0045",
+    "text": "MicroMacro: Crime City",
+    "aliases": [
+     "MicroMacro"
+    ],
+    "tier": 3
+   },
+   {
+    "id": "all-038-a0046",
+    "text": "Sky Team",
+    "aliases": [],
+    "tier": 3
+   },
+   {
+    "id": "all-038-a0047",
+    "text": "Bomb Busters",
+    "aliases": [],
+    "tier": 3
+   }
+  ]
  }
 ]

@@ -1,0 +1,26 @@
+@id spo-019
+@text Nenne einen Spieler aus dem deutschen Weltmeister-Kader 1974
+@typ geschlossen
+
+1 Franz Beckenbauer = Beckenbauer; Kaiser
+1 Gerd Müller
+2 Sepp Maier = Maier
+2 Paul Breitner = Breitner
+2 Berti Vogts = Vogts
+2 Uli Hoeneß = Hoeneß
+2 Wolfgang Overath = Overath
+2 Günter Netzer = Netzer
+2 Jürgen Grabowski = Grabowski
+3 Hans-Georg Schwarzenbeck = Schwarzenbeck; Katsche Schwarzenbeck
+3 Rainer Bonhof = Bonhof
+3 Bernd Hölzenbein = Hölzenbein
+3 Jupp Heynckes = Heynckes
+3 Horst-Dieter Höttges = Höttges
+4 Wolfgang Kleff = Kleff
+4 Norbert Nigbur = Nigbur
+4 Heinz Flohe = Flohe
+4 Herbert Wimmer = Wimmer
+4 Bernd Cullmann = Cullmann
+4 Dieter Herzog = Herzog
+4 Helmut Kremers = Kremers
+4 Jürgen Kapellmann = Kapellmann

@@ -1,0 +1,32 @@
+@id geo-058
+@text Nenne ein Mitgliedsland der Europäischen Union
+@typ geschlossen
+# 27 Mitglieder (Stand 2026). Nicht: Vereinigtes Königreich (ausgetreten), Schweiz, Norwegen.
+
+1 Deutschland
+1 Frankreich
+2 Italien
+2 Spanien
+2 Österreich
+2 Niederlande = Holland
+2 Belgien
+2 Polen
+3 Portugal
+3 Griechenland
+3 Schweden
+3 Dänemark
+3 Finnland
+3 Irland
+3 Tschechien = Tschechische Republik
+3 Ungarn
+3 Kroatien
+3 Luxemburg
+4 Rumänien
+4 Bulgarien
+4 Slowakei
+4 Slowenien
+4 Malta
+4 Zypern
+5 Estland
+5 Lettland
+5 Litauen

@@ -1,0 +1,42 @@
+@id mus-023
+@text Nenne einen Song von Eminem
+@typ geschlossen
+
+1 Lose Yourself
+1 The Real Slim Shady = Real Slim Shady
+1 Without Me
+2 Stan
+2 Mockingbird
+2 Love the Way You Lie
+2 Not Afraid
+2 Rap God
+2 Till I Collapse
+2 My Name Is
+3 Sing for the Moment
+3 Cleanin’ Out My Closet = Cleaning Out My Closet
+3 When I’m Gone
+3 Like Toy Soldiers
+3 Superman
+3 Just Lose It
+3 Beautiful
+3 The Monster = Monster
+3 Berzerk
+3 Godzilla
+3 River
+3 Venom
+3 Lucky You
+3 Killshot
+3 Houdini
+3 The Way I Am
+3 Guilty Conscience
+4 Mosh
+4 Kim
+4 Love Me
+4 Ass Like That
+4 Shake That
+4 We Made You
+4 Crack a Bottle
+4 Space Bound
+4 Tone Deaf
+4 Darkness
+4 Business

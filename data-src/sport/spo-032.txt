@@ -1,0 +1,54 @@
+@id spo-032
+@text Nenne ein Formel-1-Team (aktuell oder ehemalig)
+@typ geschlossen
+
+1 Ferrari = Scuderia Ferrari
+1 Mercedes = Mercedes AMG
+1 Red Bull = Red Bull Racing
+2 McLaren
+2 Williams
+2 Aston Martin
+2 Alpine
+2 Haas
+2 Sauber = Kick Sauber
+2 Audi
+2 Racing Bulls = RB; Visa Cash App RB
+2 Renault
+2 Lotus
+3 AlphaTauri
+3 Toro Rosso
+3 Alfa Romeo
+3 Cadillac
+3 BMW Sauber = BMW
+3 Brawn GP = Brawn
+3 Jordan
+3 Benetton
+3 Toyota
+3 Honda
+3 Force India
+3 Racing Point
+3 Jaguar
+3 Minardi
+3 Brabham
+3 Tyrrell
+4 BAR = British American Racing
+4 Arrows
+4 Ligier
+4 Stewart
+4 Prost
+4 Caterham
+4 Marussia
+4 Manor
+4 HRT = Hispania
+4 Virgin
+4 Spyker
+4 Super Aguri
+4 Cooper
+4 March
+4 Maserati
+5 Vanwall
+5 Lola
+5 Matra
+5 Footwork
+5 Midland
+5 Zakspeed

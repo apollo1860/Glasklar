@@ -1,0 +1,74 @@
+@id mar-031
+@text Nenne einen Streaming-Dienst (Video oder Musik)
+@typ geschlossen
+
+1 Netflix
+1 Spotify
+1 Amazon Prime Video = Prime Video; Amazon Prime
+2 Disney+ = Disney Plus
+2 Apple TV+
+2 YouTube = YouTube Premium
+2 Apple Music
+2 Sky = Sky Go; WOW
+2 DAZN
+2 Joyn
+2 RTL+ = RTL Plus; TVNow
+2 Paramount+ = Paramount Plus
+2 Amazon Music
+2 Deezer
+2 Twitch
+3 MagentaTV
+3 Tidal
+3 SoundCloud
+3 Crunchyroll
+3 ARD Mediathek = ARD Plus
+3 ZDF Mediathek
+3 waipu.tv = waipu
+3 Zattoo
+3 HBO Max = Max
+3 Canal+
+3 Hulu
+3 Peacock
+3 Mubi
+3 Pluto TV
+3 Rakuten TV
+3 Plex
+3 Audible
+3 Napster
+3 YouTube Music
+4 Kick
+3 Arte Mediathek = Arte
+3 Discovery+ = Discovery Plus
+4 Freevee
+4 Lionsgate+ = Starzplay
+4 BritBox
+4 Netzkino
+4 Filmfriend
+4 Qobuz
+4 Pandora
+4 Anghami
+4 Kividoo
+3 Maxdome
+4 Sky Ticket
+3 Funk
+4 Dyn
+4 Sportdeutschland.tv
+3 Magenta Sport
+4 Eurosport Player
+4 Ran = ran.de
+4 BookBeat
+4 Nextory
+3 Storytel
+3 Vimeo
+4 Dailymotion
+4 Tubi
+4 Showtime
+4 Starz
+4 Crave
+4 Stan
+3 Viaplay
+3 SkyShowtime
+4 iQIYI
+4 Viki
+4 Shudder
+4 Criterion Channel

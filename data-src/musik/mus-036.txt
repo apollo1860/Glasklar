@@ -1,0 +1,38 @@
+@id mus-036
+@text Nenne einen Song von Bruno Mars
+@typ geschlossen
+
+1 Uptown Funk
+1 Just the Way You Are
+2 Grenade
+2 The Lazy Song = Lazy Song
+2 Locked Out of Heaven
+2 When I Was Your Man
+2 Treasure
+2 24K Magic
+2 That’s What I Like
+2 Talking to the Moon
+2 APT.
+2 Die with a Smile
+3 Finesse
+3 Versace on the Floor
+3 Marry You
+3 It Will Rain
+3 Count on Me
+3 Leave the Door Open
+3 Young Girls
+3 Gorilla
+3 Runaway Baby
+3 Chunky
+3 Calling All My Lovelies
+3 Smokin Out the Window
+3 Skate
+4 Liquor Store Blues
+4 Perm
+4 Straight Up & Down
+4 Moonshine
+4 If I Knew
+4 Too Good to Say Goodbye
+4 Natalie
+4 Show Me
+4 Our First Time

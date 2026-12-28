@@ -1,0 +1,57 @@
+@id mar-023
+@text Nenne eine Automarke aus Japan, Südkorea oder China
+@typ geschlossen
+
+1 Toyota
+1 Hyundai
+2 Honda
+2 Nissan
+2 Mazda
+2 Kia
+2 Subaru
+2 Mitsubishi
+2 Suzuki
+2 Lexus
+2 BYD
+3 Infiniti
+3 Daihatsu
+3 Isuzu
+3 Datsun
+3 Acura
+3 Genesis
+3 SsangYong = KGM
+3 Daewoo
+3 Nio
+3 Xpeng
+3 MG
+3 Geely
+3 Great Wall = GWM
+3 Chery
+3 Lynk & Co = Lynk
+4 Polestar
+4 Ora
+4 Aiways
+4 Zeekr
+3 Xiaomi
+4 Li Auto
+4 Leapmotor
+4 Omoda
+4 Jaecoo
+4 Hongqi
+4 Haval
+4 Wuling
+4 Dongfeng
+4 SAIC
+4 Changan
+4 Voyah
+4 Scion
+4 Hino
+4 GAC
+4 JAC
+4 Seres
+4 Avatr
+4 Denza
+4 Yangwang
+4 Zotye
+4 Baojun
+4 Tank

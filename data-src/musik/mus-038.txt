@@ -1,0 +1,36 @@
+@id mus-038
+@text Nenne einen Song von Dua Lipa
+@typ geschlossen
+
+1 New Rules
+1 Levitating
+2 Don’t Start Now
+2 One Kiss
+2 IDGAF
+2 Physical
+2 Be the One
+2 Cold Heart
+2 Dance the Night
+2 Houdini
+3 Blow Your Mind (Mwah) = Blow Your Mind
+3 Hallucinate
+3 Break My Heart
+3 Training Season
+3 Illusion
+3 Love Again
+3 Electricity
+3 Scared to Be Lonely
+3 Kiss and Make Up
+3 Hotter Than Hell
+3 Last Dance
+3 We’re Good
+3 Sweetest Pie
+4 Swan Song
+4 These Walls
+4 Future Nostalgia
+4 Pretty Please
+4 Fever
+4 Want To
+4 Thinking ’Bout You
+4 Fun
+4 Bad Together

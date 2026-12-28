@@ -1,0 +1,25 @@
+@id geo-064
+@text Nenne ein Land, in dem Spanisch Amtssprache ist
+@typ geschlossen
+
+1 Spanien
+1 Mexiko
+2 Argentinien
+2 Kolumbien
+2 Kuba
+2 Chile
+2 Peru
+2 Venezuela
+3 Ecuador
+3 Bolivien
+3 Uruguay
+3 Paraguay
+3 Costa Rica
+3 Dominikanische Republik
+3 Panama
+3 Guatemala
+3 Honduras
+3 Nicaragua
+3 El Salvador
+4 Äquatorialguinea
+4 Puerto Rico

@@ -1,0 +1,30 @@
+@id mus-045
+@text Nenne einen Song von Marius Müller-Westernhagen
+@typ geschlossen
+
+1 Sexy
+1 Freiheit
+2 Johnny Walker
+2 Mit 18
+2 Wieder hier = Ich bin wieder hier
+2 Willenlos
+2 Weil ich dich liebe
+2 Schweigen ist feige
+2 Es ist an der Zeit
+3 Dicke
+3 Lass uns leben
+3 Fertig
+3 Pfefferminz
+3 Ganz und gar
+3 Halleluja
+3 Krieg
+3 Taximann
+3 Wahnsinn
+3 Engel
+3 Jesus
+4 Hier in der Kneipe fühl ich mich frei = Hier in der Kneipe
+4 Nimm mich mit
+4 Lady
+4 Durch deine Liebe
+4 Alphatier
+4 Rosi

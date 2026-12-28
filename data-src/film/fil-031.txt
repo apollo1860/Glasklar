@@ -1,0 +1,33 @@
+@id fil-031
+@text Nenne eine Figur aus der „Sesamstraße“
+@typ geschlossen
+
+1 Ernie
+1 Bert
+1 Krümelmonster
+2 Elmo
+2 Grobi
+2 Graf Zahl
+2 Bibo
+2 Oscar = Oscar aus der Mülltonne
+2 Samson
+2 Tiffy
+3 Herr von Bödefeld = Bödefeld
+3 Finchen
+3 Rumpel
+3 Kermit
+3 Abby = Abby Cadabby
+3 Zoe
+3 Telly
+3 Herr Schnuffelpuffel = Schnuffelpuffel
+3 Pferd
+3 Wolle
+3 Moritz
+4 Lulu
+4 Rosita
+4 Prairie Dawn
+4 Baby Bär
+4 Goldie
+4 Julia
+4 Lilly
+4 Gustav

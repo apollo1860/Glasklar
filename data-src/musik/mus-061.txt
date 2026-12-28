@@ -1,0 +1,43 @@
+@id mus-061
+@text Nenne einen Song von Green Day
+@typ geschlossen
+
+1 Boulevard of Broken Dreams
+1 American Idiot
+2 Basket Case
+2 Wake Me Up When September Ends
+2 Good Riddance (Time of Your Life) = Good Riddance; Time of Your Life
+2 Holiday
+2 When I Come Around
+2 Longview
+2 21 Guns
+3 Know Your Enemy
+3 Jesus of Suburbia
+3 Welcome to Paradise
+3 Minority
+3 Warning
+3 Waiting
+3 Hitchin’ a Ride
+3 Brain Stew
+3 Geek Stink Breath
+3 Nice Guys Finish Last
+3 Redundant
+3 Poprocks & Coke
+3 Oh Love
+3 Kill the DJ
+3 Let Yourself Go
+3 Bang Bang
+3 Still Breathing
+3 Revolution Radio
+3 Father of All…
+3 The Saints Are Coming
+3 21st Century Breakdown
+4 East Jesus Nowhere
+4 Last Night on Earth
+4 Burnout
+4 She
+4 Stuck with Me
+4 J.A.R.
+4 Dilemma
+4 Look Ma No Brains!
+4 Oh Yeah!

@@ -1,0 +1,36 @@
+@id spo-017
+@text Nenne ein Team aus der NHL
+@typ geschlossen
+
+1 Toronto Maple Leafs = Maple Leafs
+1 Edmonton Oilers = Oilers
+2 Montreal Canadiens = Canadiens; Habs
+2 Boston Bruins = Bruins
+2 Chicago Blackhawks = Blackhawks
+2 New York Rangers = Rangers
+2 Pittsburgh Penguins = Penguins
+2 Detroit Red Wings = Red Wings
+3 Los Angeles Kings = LA Kings
+3 Tampa Bay Lightning = Lightning
+3 Vegas Golden Knights = Golden Knights
+3 Colorado Avalanche = Avalanche
+3 Philadelphia Flyers = Flyers
+3 Washington Capitals = Capitals; Caps
+3 San Jose Sharks = Sharks
+3 Florida Panthers = Florida
+3 Anaheim Ducks = Ducks
+3 Vancouver Canucks = Canucks
+4 Calgary Flames = Flames
+4 Ottawa Senators = Senators
+4 Buffalo Sabres = Sabres
+4 New Jersey Devils = Devils
+4 New York Islanders = Islanders
+4 Dallas Stars = Stars
+4 St. Louis Blues = Blues
+4 Minnesota Wild = Wild
+4 Winnipeg Jets = Winnipeg
+4 Nashville Predators = Predators
+5 Carolina Hurricanes = Hurricanes
+5 Columbus Blue Jackets = Blue Jackets
+5 Seattle Kraken = Kraken
+5 Utah Mammoth = Utah Hockey Club

@@ -1,0 +1,31 @@
+@id geo-059
+@text Nenne die Hauptstadt eines EU-Mitgliedslandes
+@typ geschlossen
+
+1 Berlin
+1 Paris
+2 Rom
+2 Madrid
+2 Wien
+2 Amsterdam
+2 Brüssel
+2 Warschau
+3 Lissabon
+3 Athen
+3 Stockholm
+3 Kopenhagen
+3 Helsinki
+3 Dublin
+3 Prag
+3 Budapest
+3 Luxemburg = Luxemburg-Stadt
+4 Zagreb
+4 Bukarest
+4 Sofia
+4 Bratislava = Pressburg
+4 Ljubljana = Laibach
+4 Valletta
+4 Nikosia = Nicosia
+5 Tallinn = Reval
+5 Riga
+5 Vilnius = Wilna

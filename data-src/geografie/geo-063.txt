@@ -1,0 +1,26 @@
+@id geo-063
+@text Nenne ein Land, das ans Mittelmeer grenzt
+@typ geschlossen
+
+1 Italien
+1 Spanien
+1 Griechenland
+2 Frankreich
+2 Kroatien
+2 Türkei
+2 Ägypten
+2 Zypern
+2 Malta
+3 Tunesien
+3 Marokko
+3 Monaco
+3 Israel
+3 Libanon
+3 Algerien
+3 Libyen
+3 Albanien
+3 Syrien
+3 Montenegro
+4 Slowenien
+4 Bosnien und Herzegowina = Bosnien
+4 Palästina = Gaza; Gazastreifen

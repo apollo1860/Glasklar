@@ -1,0 +1,44 @@
+@id fil-038
+@text Nenne einen Film mit Tom Hanks
+@typ geschlossen
+
+1 Forrest Gump
+1 Cast Away = Cast Away – Verschollen
+2 Der Soldat James Ryan = Saving Private Ryan
+2 The Green Mile = Green Mile
+2 Philadelphia
+2 Apollo 13
+2 Toy Story
+2 Catch Me If You Can
+2 Terminal
+2 The Da Vinci Code = Sakrileg; Da Vinci Code
+2 Big
+2 Schlaflos in Seattle
+3 e-m@il für Dich = E-Mail für dich; You’ve Got Mail
+3 Illuminati
+3 Inferno
+3 Captain Phillips
+3 Sully
+3 Bridge of Spies
+3 Road to Perdition
+3 Der Polarexpress
+3 Cloud Atlas
+3 Saving Mr. Banks
+3 Elvis
+3 Ein Mann namens Otto
+3 Splash = Splash – Jungfrau am Haken
+3 Ladykillers
+3 Greyhound
+3 Finch
+3 Neues aus der Welt
+3 Larry Crowne
+3 Die Verlegerin = The Post
+3 Charlie Wilson’s War = Der Krieg des Charlie Wilson
+3 Extrem laut und unglaublich nah
+4 Eine Klasse für sich
+4 Geschenkt ist noch zu teuer
+4 Joe gegen den Vulkan
+4 Fegefeuer der Eitelkeiten
+4 Pinocchio
+4 Here
+4 Asteroid City

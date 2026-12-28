@@ -1,0 +1,59 @@
+@id mar-036
+@text Nenne eine gesetzliche Krankenkasse in Deutschland
+@typ geschlossen
+
+1 Techniker Krankenkasse = TK; Techniker
+1 AOK
+2 Barmer
+2 DAK = DAK-Gesundheit
+2 IKK classic = IKK
+2 KKH = Kaufmännische Krankenkasse
+2 hkk
+2 Knappschaft
+2 BKK = Betriebskrankenkasse
+2 HEK = Hanseatische Krankenkasse
+3 SBK = Siemens-Betriebskrankenkasse
+3 Audi BKK
+3 Mobil Krankenkasse = Mobil
+3 BIG direkt gesund = BIG
+3 Pronova BKK = Pronova
+3 Bosch BKK
+3 Viactiv
+4 IKK gesund plus
+4 IKK Südwest
+3 Mercedes-Benz BKK = BKK Mercedes
+4 BKK firmus = firmus
+4 BKK VBU = mkk
+4 Bahn-BKK
+4 Debeka BKK
+4 Salus BKK
+4 TBK = Thüringer Betriebskrankenkasse
+4 BKK24
+4 Energie-BKK
+4 R+V BKK
+4 BKK ProVita
+3 Novitas BKK = Novitas
+4 Heimat Krankenkasse
+4 BKK Linde
+3 Securvita
+4 Continentale BKK
+4 BKK Pfalz
+4 Vivida BKK = Vivida
+4 SKD BKK
+4 BKK Werra-Meissner
+4 WMF BKK
+3 BMW BKK
+4 BKK Faber-Castell
+4 Krones BKK
+4 SVLFG = Landwirtschaftliche Krankenkasse
+3 AOK Bayern
+3 AOK Plus
+4 AOK Nordost
+4 AOK Niedersachsen
+4 AOK Baden-Württemberg
+4 AOK Rheinland/Hamburg
+4 AOK Nordwest
+4 AOK Hessen
+4 AOK Rheinland-Pfalz/Saarland
+4 AOK Sachsen-Anhalt
+4 IKK Brandenburg und Berlin = IKK BB

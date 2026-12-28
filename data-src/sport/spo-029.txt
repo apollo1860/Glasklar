@@ -1,0 +1,66 @@
+@id spo-029
+@text Nenne einen Spieler, der mit dem FC Bayern die Champions League gewonnen hat (2001, 2013, 2020)
+@typ geschlossen
+
+1 Thomas Müller
+1 Manuel Neuer = Neuer
+1 Robert Lewandowski = Lewandowski; Lewy
+2 Oliver Kahn = Kahn
+2 Arjen Robben = Robben
+2 Franck Ribéry = Ribery
+2 Philipp Lahm = Lahm
+2 Bastian Schweinsteiger = Schweinsteiger
+2 Jérôme Boateng = Boateng
+2 David Alaba = Alaba
+2 Joshua Kimmich = Kimmich
+2 Toni Kroos = Kroos
+2 Stefan Effenberg = Effenberg
+2 Mehmet Scholl = Scholl
+3 Leon Goretzka = Goretzka
+3 Serge Gnabry = Gnabry
+3 Kingsley Coman = Coman
+3 Alphonso Davies = Davies
+3 Thiago Alcântara = Thiago
+3 Javi Martínez
+3 Mario Mandžukić = Mandzukic
+3 Mario Gomez = Gomez
+3 Claudio Pizarro = Pizarro
+3 Giovane Élber = Elber
+3 Hasan Salihamidžić = Salihamidzic; Brazzo
+3 Bixente Lizarazu = Lizarazu
+3 Willy Sagnol = Sagnol
+3 Owen Hargreaves = Hargreaves
+3 Dante
+3 Philippe Coutinho = Coutinho
+3 Ivan Perišić = Perisic
+3 Jamal Musiala = Musiala
+4 Benjamin Pavard = Pavard
+4 Lucas Hernández
+4 Corentin Tolisso = Tolisso
+4 Niklas Süle = Süle
+4 Sven Ulreich = Ulreich
+4 Xherdan Shaqiri = Shaqiri
+4 Luiz Gustavo
+4 Daniel Van Buyten = Van Buyten
+4 Rafinha
+4 Anatolij Tymoschtschuk = Tymoschtschuk
+4 Samuel Kuffour = Kuffour
+4 Patrik Andersson = Andersson
+4 Thomas Linke = Linke
+4 Carsten Jancker = Jancker
+4 Alexander Zickler = Zickler
+4 Paulo Sérgio
+4 Roque Santa Cruz = Santa Cruz
+4 Jens Jeremies = Jeremies
+4 Thorsten Fink = Fink
+4 Michael Tarnat = Tarnat
+4 Joshua Zirkzee = Zirkzee
+5 Ciriaco Sforza = Sforza
+5 Stefan Wessels = Wessels
+5 Bernd Dreher = Dreher
+5 Diego Contento = Contento
+5 Tom Starke = Starke
+5 Emre Can
+5 Álvaro Odriozola = Odriozola
+5 Mickaël Cuisance = Cuisance
+5 Hans-Jörg Butt = Butt

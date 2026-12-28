@@ -1,0 +1,36 @@
+@id spo-015
+@text Nenne ein Team aus der NFL
+@typ geschlossen
+
+1 Kansas City Chiefs = Chiefs
+1 New England Patriots = Patriots; Pats
+2 Tampa Bay Buccaneers = Buccaneers; Bucs
+2 Green Bay Packers = Packers
+2 Dallas Cowboys = Cowboys
+2 Pittsburgh Steelers = Steelers
+2 San Francisco 49ers = 49ers; Niners
+2 Philadelphia Eagles = Eagles
+3 Seattle Seahawks = Seahawks
+3 Buffalo Bills = Bills
+3 Denver Broncos = Broncos
+3 Miami Dolphins = Dolphins
+3 Las Vegas Raiders = Raiders; Oakland Raiders
+3 Baltimore Ravens = Ravens
+3 Chicago Bears = Bears
+3 New York Giants = Giants
+3 New York Jets = Jets
+3 Los Angeles Rams = Rams
+3 Detroit Lions = Lions
+3 Minnesota Vikings = Vikings
+3 Cincinnati Bengals = Bengals
+4 Atlanta Falcons = Falcons
+4 New Orleans Saints = Saints
+4 Indianapolis Colts = Colts
+4 Los Angeles Chargers = Chargers
+4 Arizona Cardinals = Cardinals
+4 Cleveland Browns = Browns
+4 Carolina Panthers = Panthers
+4 Washington Commanders = Commanders; Washington Redskins; Redskins
+5 Jacksonville Jaguars = Jaguars
+5 Houston Texans = Texans
+5 Tennessee Titans = Titans

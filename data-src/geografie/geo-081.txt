@@ -1,0 +1,24 @@
+@id geo-081
+@text Nenne ein Land in Mittelamerika oder der Karibik
+@typ geschlossen
+
+1 Kuba
+1 Costa Rica
+2 Jamaika
+2 Dominikanische Republik
+2 Panama
+2 Haiti
+2 Bahamas
+2 Guatemala
+3 Honduras
+3 Nicaragua
+3 El Salvador
+3 Belize
+3 Barbados
+3 Trinidad und Tobago = Trinidad
+4 Grenada
+4 St. Lucia = Saint Lucia
+4 Antigua und Barbuda = Antigua
+4 Dominica
+4 St. Kitts und Nevis = St. Kitts
+4 St. Vincent und die Grenadinen = St. Vincent

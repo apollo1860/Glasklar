@@ -1,0 +1,54 @@
+@id pol-007
+@text Nenne ein Mitglied der britischen Königsfamilie (seit 1900)
+@typ geschlossen
+
+1 Queen Elizabeth II. = Elizabeth II; Queen Elizabeth; Elisabeth II
+1 König Charles III. = Charles; Prinz Charles; King Charles
+1 Prinz William = William
+1 Prinz Harry = Harry
+2 Kate Middleton = Kate; Catherine; Prinzessin Kate
+2 Meghan Markle = Meghan
+2 Camilla = Königin Camilla
+2 Prinzessin Diana = Diana; Lady Di; Lady Diana
+2 Prinz Philip = Philip
+2 Prinz George = George
+2 Prinzessin Charlotte = Charlotte
+2 Prinz Louis = Louis
+2 Prinzessin Anne = Anne
+2 Prinz Andrew = Andrew; Andrew Mountbatten-Windsor
+3 Prinz Edward = Edward
+3 Sophie = Herzogin von Edinburgh; Sophie Rhys-Jones
+3 Prinzessin Beatrice = Beatrice
+3 Prinzessin Eugenie = Eugenie
+3 Archie
+3 Lilibet
+3 Zara Tindall = Zara Phillips; Zara
+3 Peter Phillips
+3 Lady Louise Windsor = Louise
+3 James, Earl of Wessex = James
+3 Prinzessin Margaret = Margaret
+3 Queen Mum = Königinmutter; Elizabeth Bowes-Lyon
+3 Georg VI. = George VI
+3 Edward VIII.
+3 Sarah Ferguson = Fergie
+3 Mike Tindall
+4 Timothy Laurence
+4 Georg V. = George V
+4 Edward VII.
+4 Königin Victoria = Victoria
+4 Mary von Teck = Queen Mary
+4 Wallis Simpson
+4 Mark Phillips
+4 Antony Armstrong-Jones = Lord Snowdon
+4 Edoardo Mapelli Mozzi
+4 Jack Brooksbank
+4 August Brooksbank
+4 Sienna Mapelli Mozzi
+4 Mia Tindall
+4 Lena Tindall
+4 Lucas Tindall
+4 Savannah Phillips
+4 Isla Phillips
+4 Prinz Michael von Kent
+4 Herzog von Kent = Edward, Duke of Kent
+4 Prinz Richard = Herzog von Gloucester

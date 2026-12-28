@@ -1,0 +1,96 @@
+@id ess-026
+@text Nenne einen Cocktail von der offiziellen IBA-Cocktail-Liste
+@typ geschlossen
+# Liste der International Bartenders Association (Stand 2020/2024). Nicht auf der Liste: Hugo, Gin Tonic, Wodka-Energy. Aperol Spritz = „Spritz“.
+
+1 Mojito
+1 Caipirinha
+1 Aperol Spritz = Spritz; Spritz Veneziano
+2 Piña Colada
+2 Margarita
+2 Cosmopolitan
+2 Long Island Iced Tea = Long Island
+2 Moscow Mule
+2 Sex on the Beach
+2 Tequila Sunrise
+2 Cuba Libre
+2 Espresso Martini
+2 Negroni
+2 Old Fashioned
+2 Whiskey Sour
+2 Mai Tai
+2 Daiquiri
+2 Bloody Mary
+2 Dry Martini = Martini
+3 Manhattan
+3 Black Russian
+3 Pisco Sour
+3 Irish Coffee
+3 Bellini
+3 Mimosa
+3 Kir = Kir Royal
+3 French 75
+3 Zombie
+3 Singapore Sling
+3 Mint Julep
+3 Paloma
+3 Dark ’n’ Stormy = Dark and Stormy
+3 Americano
+3 Gin Fizz
+3 Sidecar
+3 Tommy’s Margarita
+3 Lemon Drop Martini = Lemon Drop
+3 Hemingway Special
+3 Sea Breeze
+3 Bramble
+3 Penicillin
+3 Grasshopper
+3 Champagne Cocktail
+3 Alexander = Brandy Alexander
+4 Boulevardier
+4 Aviation
+4 Clover Club
+4 Sazerac
+4 Vesper
+4 Last Word
+4 Paper Plane
+4 Bee’s Knees
+4 French Martini
+4 Corpse Reviver #2 = Corpse Reviver
+4 Rusty Nail
+4 Stinger
+4 Horse’s Neck
+4 Planter’s Punch
+4 Ramos Fizz
+4 John Collins
+4 Russian Spring Punch
+4 Southside
+4 Golden Dream
+4 French Connection
+4 Old Cuban
+4 New York Sour
+4 Naked and Famous
+4 Spicy Fifty
+4 Suffering Bastard
+4 Yellow Bird
+4 Barracuda
+4 Fernandito
+4 Canchánchara
+4 Illegal
+4 Trinidad Sour
+4 Tipperary
+4 Ve.n.to
+5 Angel Face
+5 Between the Sheets
+5 Brandy Crusta
+5 Casino
+5 Hanky Panky
+5 Martinez
+5 Mary Pickford
+5 Monkey Gland
+5 Paradise
+5 Porto Flip
+5 Tuxedo
+5 Vieux Carré
+5 White Lady
+5 Rose

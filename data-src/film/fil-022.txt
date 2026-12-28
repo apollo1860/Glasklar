@@ -1,0 +1,60 @@
+@id fil-022
+@text Nenne einen abendfüllenden Disney-Zeichentrickfilm (Walt Disney Animation Studios)
+@typ geschlossen
+
+1 Der König der Löwen = Lion King
+1 Die Eiskönigin = Frozen; Die Eiskönigin – Völlig unverfroren
+2 Aladdin
+2 Arielle, die Meerjungfrau = Arielle
+2 Die Schöne und das Biest
+2 Das Dschungelbuch
+2 Bambi
+2 Schneewittchen = Schneewittchen und die sieben Zwerge
+2 Cinderella = Aschenputtel
+2 Rapunzel = Rapunzel – Neu verföhnt
+2 Vaiana = Moana
+2 Mulan
+2 Tarzan
+2 Pinocchio
+2 Dumbo
+2 Zoomania = Zootopia
+2 101 Dalmatiner
+2 Lilo & Stitch
+3 Pocahontas
+3 Hercules
+3 Der Glöckner von Notre Dame
+3 Susi und Strolch
+3 Peter Pan
+3 Dornröschen
+3 Alice im Wunderland
+3 Aristocats
+3 Robin Hood
+3 Küss den Frosch
+3 Encanto
+3 Die Eiskönigin 2 = Frozen 2
+3 Baymax = Baymax – Riesiges Robowabohu
+3 Ralph reicht’s = Wreck-It Ralph
+3 Ein Königreich für ein Lama
+3 Fantasia
+3 Bolt = Bolt – Ein Hund für alle Fälle
+3 Bärenbrüder
+3 Atlantis = Atlantis – Das Geheimnis der verlorenen Stadt
+4 Vaiana 2 = Moana 2
+4 Zoomania 2
+4 Chaos im Netz
+4 Raya = Raya und der letzte Drache
+4 Wish
+4 Strange World
+4 Der Schatzplanet
+4 Dinosaurier
+4 Triff die Robinsons
+4 Himmel und Huhn
+4 Die Kühe sind los
+4 Bernard und Bianca
+4 Cap und Capper
+4 Basil, der große Mäusedetektiv = Basil
+4 Oliver & Co.
+4 Die Hexe und der Zauberer
+4 Taran und der Zauberkessel
+4 Winnie Puuh
+4 Fantasia 2000

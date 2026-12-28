@@ -1,0 +1,64 @@
+@id ess-030
+@text Nenne eine Rebsorte
+@typ geschlossen
+
+1 Riesling
+1 Merlot
+1 Chardonnay
+2 Cabernet Sauvignon
+2 Grauburgunder = Pinot Grigio; Pinot Gris
+2 Spätburgunder = Pinot Noir
+2 Sauvignon Blanc
+2 Weißburgunder = Pinot Blanc
+2 Müller-Thurgau = Rivaner
+2 Silvaner
+2 Dornfelder
+2 Grüner Veltliner
+2 Primitivo = Zinfandel
+2 Syrah = Shiraz
+3 Tempranillo
+3 Sangiovese
+3 Nebbiolo
+3 Malbec
+3 Grenache = Garnacha
+3 Gewürztraminer = Traminer
+3 Lemberger = Blaufränkisch
+3 Trollinger
+3 Zweigelt
+3 Muskateller = Muscat
+3 Kerner
+3 Scheurebe
+3 Cabernet Franc
+3 Montepulciano
+3 Glera = Prosecco
+3 Portugieser
+3 Regent
+4 Pinotage
+4 Carménère
+4 Chenin Blanc
+4 Viognier
+4 Barbera
+4 Albariño
+4 Verdejo
+4 Gamay
+4 Sémillon
+4 Bacchus
+4 Ortega
+4 Auxerrois
+4 Mourvèdre
+4 Petit Verdot
+4 Nero d’Avola
+4 Aglianico
+4 Touriga Nacional
+4 Furmint
+4 Vermentino
+4 Trebbiano
+4 Cabernet Dorsa
+4 Acolon
+4 Schwarzriesling = Pinot Meunier
+4 Solaris
+4 Cabernet Blanc
+5 Elbling
+5 Huxelrebe
+5 Ehrenfelser
+5 Gutedel = Chasselas

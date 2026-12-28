@@ -1,0 +1,54 @@
+@id fil-030
+@text Nenne eine Figur aus dem „Super Mario“-Universum
+@typ geschlossen
+
+1 Mario
+1 Luigi
+1 Prinzessin Peach = Peach
+1 Bowser
+2 Yoshi
+2 Toad
+2 Wario
+2 Waluigi
+2 Prinzessin Daisy = Daisy
+2 Donkey Kong
+2 Bowser Jr.
+2 Rosalina
+2 Buu Huu = Boo
+2 Gumba = Goomba
+2 Koopa = Koopa Troopa
+3 Diddy Kong = Diddy
+3 Toadette
+3 Kamek
+3 Birdo
+3 Shy Guy
+3 Lakitu
+3 Bob-omb
+3 Kettenhund
+3 Piranha-Pflanze = Piranha Plant
+3 Knochentrocken = Dry Bones
+3 Hammer-Bruder = Hammer Bro
+3 King Buu Huu = King Boo
+3 Pauline
+3 Cappy
+3 Wiggler
+3 Blooper
+4 Larry Koopa = Larry
+4 Ludwig von Koopa = Ludwig
+4 Lemmy Koopa = Lemmy
+4 Roy Koopa = Roy
+4 Iggy Koopa = Iggy
+4 Morton Koopa Jr. = Morton
+4 Wendy O. Koopa = Wendy
+4 Professor I. Gidd = Professor Gidd
+4 Toadsworth
+4 Nabbit
+4 Petey Piranha = Petey
+4 Funky Kong
+4 Cranky Kong
+4 Kumo
+4 Bullet Bill = Kugelwilli
+4 Thwomp = Steinblock
+4 Spike
+4 Pom Pom
+4 Tatanga

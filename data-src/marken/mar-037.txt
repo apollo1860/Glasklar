@@ -1,0 +1,79 @@
+@id mar-037
+@text Nenne eine Luxus- oder Designer-Modemarke
+@typ geschlossen
+
+1 Gucci
+1 Louis Vuitton = LV
+1 Prada
+2 Chanel
+2 Dior = Christian Dior
+2 Hermès
+2 Versace
+2 Armani = Giorgio Armani; Emporio Armani
+2 Dolce & Gabbana = D&G; Dolce und Gabbana
+2 Burberry
+2 Balenciaga
+2 Saint Laurent = YSL; Yves Saint Laurent
+2 Fendi
+2 Hugo Boss = Boss
+2 Moncler
+2 Valentino
+2 Givenchy
+3 Bottega Veneta
+3 Loewe
+3 Celine
+3 Alexander McQueen = McQueen
+3 Off-White
+3 Balmain
+3 Miu Miu
+3 Tom Ford
+3 Ralph Lauren
+3 Michael Kors
+3 Kenzo
+3 Jil Sander
+3 Escada
+3 Philipp Plein
+3 Moschino
+3 Chloé
+3 Lanvin
+3 Stella McCartney
+3 Max Mara
+4 Missoni
+3 Roberto Cavalli = Cavalli
+3 Salvatore Ferragamo = Ferragamo
+4 Tod’s
+4 Brioni
+4 Zegna = Ermenegildo Zegna
+3 Marc Jacobs
+3 Vivienne Westwood
+4 Rick Owens
+4 Maison Margiela = Margiela
+4 Jacquemus
+4 Kiton
+3 Loro Piana
+4 Brunello Cucinelli
+4 Etro
+3 Lacoste
+3 Tommy Hilfiger
+3 Calvin Klein
+3 Diesel
+3 Karl Lagerfeld = Lagerfeld
+3 Wolfgang Joop = Joop
+3 Bogner
+4 Strenesse
+3 MCM
+4 Goyard
+3 Coach
+4 Kate Spade
+4 Thom Browne
+4 Palm Angels
+4 Amiri
+3 Stone Island
+4 Acne Studios = Acne
+4 Isabel Marant
+4 Ganni
+4 Golden Goose
+3 Christian Louboutin = Louboutin
+3 Jimmy Choo
+4 Manolo Blahnik
+3 Supreme

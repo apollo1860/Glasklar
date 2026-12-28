@@ -1,0 +1,54 @@
+@id mus-018
+@text Nenne einen Song von Rammstein
+@typ geschlossen
+
+1 Du hast
+1 Sonne
+1 Engel
+2 Ich will
+2 Deutschland
+2 Du riechst so gut
+2 Links 2-3-4
+2 Mein Teil
+2 Amerika
+2 Feuer frei!
+2 Mein Herz brennt
+2 Rosenrot
+2 Haifisch
+2 Ohne dich
+2 Radio
+2 Ausländer
+3 Pussy
+3 Keine Lust
+3 Mutter
+3 Ich tu dir weh
+3 Seemann
+3 Stripped
+3 Mann gegen Mann
+3 Benzin
+3 Zeit
+3 Zick Zack
+3 Sehnsucht
+3 Asche zu Asche
+3 Rammstein
+3 Moskau
+3 Reise, Reise
+3 Dalai Lama
+3 Mein Land
+3 Te quiero puta!
+3 Tier
+4 Adieu
+4 Weißes Fleisch
+4 Klavier
+4 Puppe
+4 Bück dich
+4 Spieluhr
+4 Wollt ihr das Bett in Flammen sehen?
+4 Heirate mich
+4 Waidmanns Heil
+4 Frühling in Paris
+4 Spiel mit mir
+4 Laichzeit
+4 Hallelujah
+4 Rammlied
+4 Wiener Blut

@@ -1,0 +1,34 @@
+@id mus-044
+@text Nenne einen Song von Udo Jürgens
+@typ geschlossen
+
+1 Griechischer Wein
+1 Aber bitte mit Sahne
+2 Ich war noch niemals in New York
+2 Merci, Chérie
+2 Mit 66 Jahren
+2 Siebzehn Jahr, blondes Haar
+2 Buenos Días, Argentina
+2 Ein ehrenwertes Haus
+3 Immer wieder geht die Sonne auf
+3 Vielen Dank für die Blumen
+3 Liebe ohne Leiden
+3 Lieb Vaterland
+3 Es wird Nacht, Señorita
+3 Was ich dir sagen will
+3 Gehet hin und vermehret euch
+3 Der Teufel hat den Schnaps gemacht
+3 Tausend Jahre sind ein Tag
+3 Anuschka
+3 Bleib doch bis zum Frühstück
+3 Ihr von morgen
+3 Heute beginnt der Rest deines Lebens
+4 Warum nur, warum?
+4 Sag ihr, ich lass sie grüßen
+4 Paris – Ein Lied
+4 Mein Ziel
+4 Ich weiß, was ich will
+4 Was wichtig ist
+4 Tante Emma
+4 Gestern – heute – morgen
+4 Das ist dein Tag

@@ -1,0 +1,45 @@
+@id tie-025
+@text Nenne eine Katzenart (Wild- und Großkatzen)
+@typ geschlossen
+
+1 Löwe
+1 Tiger
+2 Leopard
+2 Gepard
+2 Jaguar
+2 Puma = Berglöwe
+2 Luchs
+2 Schneeleopard
+2 Panther = Schwarzer Panther
+2 Wildkatze = Europäische Wildkatze
+2 Hauskatze
+3 Ozelot
+3 Serval
+3 Karakal = Wüstenluchs
+3 Nebelparder
+3 Rotluchs = Bobcat
+3 Kanadaluchs
+3 Pardelluchs = Iberischer Luchs
+3 Sandkatze = Wüstenkatze
+3 Manul = Pallaskatze
+3 Fischkatze
+3 Jaguarundi
+3 Margay = Baumozelot
+3 Goldkatze
+3 Bengalkatze = Leopardkatze
+3 Schwarzfußkatze
+3 Falbkatze
+4 Rohrkatze = Sumpfluchs
+4 Rostkatze
+4 Marmorkatze
+4 Flachkopfkatze
+4 Borneo-Goldkatze
+4 Andenkatze
+4 Kleinfleckkatze
+4 Pampaskatze
+4 Ozelotkatze = Tigerkatze
+4 Chinesische Graukatze = Graukatze
+4 Kodkod
+4 Sunda-Nebelparder
+4 Liger
+4 Tigon

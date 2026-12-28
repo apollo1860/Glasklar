@@ -1,0 +1,32 @@
+@id spo-028
+@text Nenne einen Cheftrainer des FC Bayern München (seit 1963)
+@typ geschlossen
+
+1 Pep Guardiola = Guardiola
+1 Jupp Heynckes = Heynckes
+2 Ottmar Hitzfeld = Hitzfeld
+2 Hansi Flick = Flick
+2 Julian Nagelsmann = Nagelsmann
+2 Thomas Tuchel = Tuchel
+2 Vincent Kompany = Kompany
+2 Carlo Ancelotti = Ancelotti
+2 Louis van Gaal = van Gaal
+2 Jürgen Klinsmann = Klinsmann
+2 Felix Magath = Magath
+3 Niko Kovač = Kovac
+3 Giovanni Trapattoni = Trapattoni; Trap
+3 Udo Lattek = Lattek
+3 Franz Beckenbauer = Beckenbauer
+3 Otto Rehhagel = Rehhagel
+3 Erich Ribbeck = Ribbeck
+4 Willy Sagnol = Sagnol
+4 Dettmar Cramer = Cramer
+4 Pál Csernai = Csernai
+4 Søren Lerby = Lerby
+4 Andries Jonker = Jonker
+4 Klaus Augenthaler = Augenthaler
+4 Branko Zebec = Zebec
+5 Zlatko Čajkovski = Cajkovski; Tschik Cajkovski
+5 Gyula Lóránt = Lorant
+5 Reinhard Saftig = Saftig
+5 Hermann Gerland = Gerland

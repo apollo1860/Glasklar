@@ -1,0 +1,54 @@
+@id mar-028
+@text Nenne ein Modell von BMW
+@typ geschlossen
+
+1 3er = 3er BMW; 3er-Reihe
+1 5er = 5er-Reihe
+2 1er = 1er-Reihe
+2 X5
+2 X3
+2 7er
+2 X1
+2 M3
+2 i3
+2 Z4
+2 2er
+2 4er
+2 X6
+2 i8
+2 M5
+3 6er
+3 8er
+3 X2
+3 X4
+3 X7
+3 XM
+3 Z1
+3 Z3
+3 Z8
+3 i4
+3 i5
+3 i7
+3 iX
+3 iX1
+3 iX2
+3 iX3
+3 M1
+3 M2
+3 M4
+3 M6
+3 M8
+3 Isetta
+4 2002 = BMW 2002
+4 Neue Klasse
+4 1500
+4 507
+4 503
+4 Barockengel = 501; 502
+4 3.0 CSL = CSL
+4 M3 GTR
+4 X3 M
+4 X5 M
+4 iX M60
+4 1M = 1er M
+4 700

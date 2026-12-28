@@ -1,0 +1,43 @@
+@id fil-043
+@text Nenne eine Figur aus „Scrubs“
+@typ geschlossen
+
+1 J.D. = John Dorian
+1 Turk = Christopher Turk
+1 Dr. Cox = Cox; Perry Cox
+2 Elliot = Elliot Reid
+2 Carla = Carla Espinosa
+2 Dr. Kelso = Kelso; Bob Kelso
+2 Der Hausmeister = Janitor
+2 Ted = Ted Buckland
+2 Todd
+2 Laverne
+2 Jordan = Jordan Sullivan
+3 Doug = Doug Murphy
+3 Keith
+3 Kim = Kim Briggs
+3 Sam = Sam Dorian
+3 Jack Cox = Jack
+3 Izzy
+3 Lucy
+3 Cole
+3 Drew
+3 Denise
+3 Sunny
+3 Dr. Wen = Wen
+3 Hooch = Dr. Hooch
+3 Lonnie
+3 Colonel Doctor
+3 Danni
+3 Dan = Dan Dorian
+3 Ben Sullivan = Ben
+3 Rex
+3 Mrs. Wilk
+4 Gooch = Stephanie Gooch
+4 Harvey Corman
+4 Snoop Dogg Assistenzarzt = Snoop Dogg
+4 Kylie
+4 Molly Clock = Molly
+4 Jamie
+4 Mr. Bojangles
+4 Die Ted-Band = Worthless Peons

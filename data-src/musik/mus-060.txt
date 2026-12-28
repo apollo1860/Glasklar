@@ -1,0 +1,43 @@
+@id mus-060
+@text Nenne einen Song der Red Hot Chili Peppers
+@typ geschlossen
+
+1 Californication
+1 Can’t Stop
+2 Under the Bridge
+2 Scar Tissue
+2 Otherside
+2 By the Way
+2 Dani California
+2 Snow (Hey Oh) = Snow; Hey Oh
+2 Give It Away
+3 The Zephyr Song = Zephyr Song
+3 Dark Necessities
+3 Around the World
+3 Universally Speaking
+3 Tell Me Baby
+3 Hump de Bump
+3 Black Summer
+3 Soul to Squeeze
+3 Higher Ground
+3 Aeroplane
+3 My Friends
+3 Suck My Kiss
+3 Breaking the Girl
+3 Parallel Universe
+3 Road Trippin’
+3 Tippa My Tongue
+3 Look Around
+3 Wet Sand
+3 Charlie
+3 Knock Me Down
+4 Fortune Faded
+4 The Adventures of Rain Dance Maggie = Rain Dance Maggie
+4 Monarchy of Roses
+4 Throw Away Your Television
+4 Desecration Smile
+4 Fight Like a Brave
+4 Show Me Your Soul
+4 Dosed
+4 Love Rollercoaster
+4 Brendan’s Death Song

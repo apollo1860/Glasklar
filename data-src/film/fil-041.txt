@@ -1,0 +1,68 @@
+@id fil-041
+@text Nenne eine Figur aus „One Piece“
+@typ geschlossen
+
+1 Ruffy = Monkey D. Ruffy; Luffy
+1 Zorro = Lorenor Zorro; Zoro
+2 Nami
+2 Sanji
+2 Lysop = Usopp
+2 Chopper = Tony Tony Chopper
+2 Nico Robin = Robin
+2 Franky
+2 Brook
+2 Shanks
+2 Ace = Portgas D. Ace
+2 Whitebeard = Edward Newgate
+2 Blackbeard = Marshall D. Teach
+3 Jinbei
+3 Sabo
+3 Buggy
+3 Mihawk = Falkenauge
+3 Boa Hancock = Hancock
+3 Crocodile
+3 Doflamingo = Don Quijote de Flamingo
+3 Kaido
+3 Big Mom = Charlotte Linlin
+3 Trafalgar Law = Law
+3 Eustass Kid = Kid
+3 Garp
+3 Akainu
+3 Aokiji
+3 Kizaru
+3 Smoker
+3 Gol D. Roger
+3 Vivi
+3 Arlong
+3 Enel
+3 Rob Lucci = Lucci
+3 Dragon
+3 Bartholomew Bär = Kuma
+3 Coby
+3 Rayleigh = Silvers Rayleigh
+3 Yamato
+4 Carrot
+4 Kureha
+4 Dr. Hiluluk = Hiluluk
+4 Bon Clay = Mr. 2
+4 Moria = Gecko Moria
+4 Kinemon
+4 Momonosuke
+4 Perona
+4 Tashigi
+4 Sengoku
+4 Kalifa
+4 Iva = Ivankov
+4 Kaya
+4 Zeff
+4 Bellemere
+4 Nojiko
+4 Marco
+4 Pudding
+4 Katakuri
+4 Fujitora
+4 Ryokugyu
+4 Wapol
+4 Krieg = Don Krieg
+4 Hody Jones
+4 Kuro = Captain Kuro

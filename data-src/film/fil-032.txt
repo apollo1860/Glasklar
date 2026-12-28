@@ -1,0 +1,36 @@
+@id fil-032
+@text Nenne eine Figur aus „Haus des Geldes“
+@typ geschlossen
+
+1 Der Professor = Sergio Marquina
+1 Tokio
+1 Berlin
+2 Nairobi
+2 Rio
+2 Denver
+2 Moskau
+2 Helsinki
+2 Lissabon = Raquel
+2 Oslo
+2 Stockholm = Mónica Gaztambide
+3 Palermo
+3 Bogotá
+3 Marseille
+3 Manila
+3 Arturo = Arturito
+3 Alicia Sierra = Alicia
+3 Ángel = Ángel Rubio
+3 Oberst Tamayo = Tamayo
+3 Gandía
+3 Tatiana
+3 Rafael
+3 Paula
+3 Colonel Prieto = Prieto
+4 Mercedes Colmenar = Mercedes
+4 Ariadna
+4 Alison Parker = Alison
+4 Benjamín
+4 Sagasta
+4 Suárez
+4 Cincinnati
+4 Axel

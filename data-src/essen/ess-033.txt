@@ -1,0 +1,51 @@
+@id ess-033
+@text Nenne eine Teesorte
+@typ geschlossen
+
+1 Pfefferminztee = Pfefferminze; Minztee
+1 Schwarzer Tee
+1 Grüner Tee
+2 Kamillentee = Kamille
+2 Früchtetee
+2 Kräutertee
+2 Rooibos = Rotbusch; Rooibostee
+2 Earl Grey
+2 Chai
+2 Matcha
+2 Ingwertee = Ingwer
+2 Fencheltee = Fenchel
+3 Jasmintee = Jasmin
+3 Oolong
+3 Weißer Tee
+3 Darjeeling
+3 Assam
+3 Ceylon
+3 English Breakfast
+3 Salbeitee = Salbei
+3 Hagebuttentee = Hagebutte
+3 Brennnesseltee = Brennnessel
+3 Lindenblütentee = Lindenblüte
+3 Mate = Matetee
+3 Melissentee = Melisse; Zitronenmelisse
+3 Ostfriesentee = Ostfriesische Mischung
+3 Eistee
+3 Sencha
+3 Bubble Tea
+4 Lapsang Souchong
+4 Pu-Erh
+4 Gunpowder
+4 Thymiantee = Thymian
+4 Hibiskustee = Hibiskus
+4 Rosmarintee = Rosmarin
+4 Lavendeltee = Lavendel
+4 Holunderblütentee = Holunderblüte
+4 Anistee = Anis
+4 Kurkumatee = Kurkuma
+4 Genmaicha
+4 Bancha
+4 Gyokuro
+4 Hojicha
+4 Lemongrass = Zitronengras
+4 Honeybush
+4 Kombucha
+4 Russian Caravan

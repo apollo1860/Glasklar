@@ -1,0 +1,29 @@
+@id geo-076
+@text Nenne eine kreisfreie Stadt in Bayern
+@typ geschlossen
+
+1 München
+1 Nürnberg
+2 Augsburg
+2 Regensburg
+2 Ingolstadt
+2 Würzburg
+3 Fürth
+3 Erlangen
+3 Bamberg
+3 Bayreuth
+3 Landshut
+3 Rosenheim
+3 Passau
+3 Kempten
+3 Aschaffenburg
+3 Schweinfurt
+4 Hof
+4 Kaufbeuren
+4 Amberg
+4 Coburg
+4 Weiden in der Oberpfalz = Weiden
+4 Straubing
+4 Ansbach
+4 Memmingen
+4 Schwabach

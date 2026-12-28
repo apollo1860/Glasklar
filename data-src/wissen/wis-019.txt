@@ -1,0 +1,29 @@
+@id wis-019
+@text Nenne eine Amtssprache der Europäischen Union
+@typ geschlossen
+# 24 Amtssprachen.
+
+1 Deutsch
+1 Englisch
+1 Französisch
+2 Spanisch
+2 Italienisch
+2 Niederländisch = Holländisch
+2 Polnisch
+2 Portugiesisch
+2 Schwedisch
+2 Dänisch
+2 Griechisch
+2 Finnisch
+3 Tschechisch
+3 Ungarisch
+3 Rumänisch
+3 Bulgarisch
+3 Kroatisch
+3 Slowakisch
+3 Slowenisch
+3 Irisch = Gälisch
+3 Maltesisch
+4 Estnisch
+4 Lettisch
+4 Litauisch

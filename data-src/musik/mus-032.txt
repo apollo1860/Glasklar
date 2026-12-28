@@ -1,0 +1,38 @@
+@id mus-032
+@text Nenne einen Song von Bon Jovi
+@typ geschlossen
+
+1 It’s My Life
+1 Livin’ on a Prayer = Living on a Prayer
+2 Always
+2 Bed of Roses
+2 You Give Love a Bad Name
+2 Wanted Dead or Alive
+2 Have a Nice Day
+2 Bad Medicine
+2 Runaway
+2 Keep the Faith
+3 Everyday
+3 Thank You for Loving Me
+3 Born to Be My Baby
+3 Lay Your Hands on Me
+3 I’ll Be There for You
+3 Blaze of Glory
+3 In These Arms
+3 Someday I’ll Be Saturday Night
+3 These Days
+3 This Ain’t a Love Song
+3 Who Says You Can’t Go Home
+3 Lie to Me
+3 Misunderstood
+3 We Weren’t Born to Follow
+3 Because We Can
+3 Never Say Goodbye
+4 Dry County
+4 Hey God
+4 Legendary
+4 Limitless
+4 Living in Sin
+4 Santa Fe
+4 Bounce
+4 All About Lovin’ You

@@ -1,0 +1,34 @@
+@id geo-078
+@text Nenne einen deutschen Flughafen mit Linienflügen
+@typ geschlossen
+
+1 Frankfurt = Frankfurt am Main
+1 München = Franz Josef Strauß
+2 Berlin = BER; Berlin Brandenburg
+2 Düsseldorf
+2 Hamburg
+2 Stuttgart
+2 Köln/Bonn = Köln; Bonn
+3 Hannover
+3 Nürnberg
+3 Leipzig/Halle = Leipzig
+3 Bremen
+3 Dortmund
+3 Dresden
+3 Memmingen = Allgäu Airport
+3 Hahn = Frankfurt-Hahn
+3 Weeze = Niederrhein
+3 Karlsruhe/Baden-Baden = Baden-Baden; Karlsruhe
+3 Münster/Osnabrück = Münster; Osnabrück
+3 Friedrichshafen = Bodensee-Airport
+4 Paderborn/Lippstadt = Paderborn
+4 Saarbrücken
+4 Rostock-Laage = Rostock
+4 Erfurt-Weimar = Erfurt
+4 Sylt = Westerland
+4 Kassel = Kassel-Calden
+4 Lübeck
+4 Heringsdorf = Usedom
+4 Helgoland
+5 Zweibrücken
+5 Braunschweig

@@ -1,0 +1,67 @@
+@id fil-024
+@text Nenne eine Figur aus „Game of Thrones“
+@typ geschlossen
+
+1 Jon Snow = Jon
+1 Daenerys Targaryen = Daenerys; Khaleesi
+1 Tyrion Lannister = Tyrion
+2 Cersei Lannister = Cersei
+2 Jaime Lannister = Jaime
+2 Arya Stark = Arya
+2 Sansa Stark = Sansa
+2 Ned Stark = Eddard Stark; Ned
+2 Joffrey Baratheon = Joffrey
+2 Khal Drogo = Drogo
+2 Hodor
+2 Bran Stark = Bran
+2 Robb Stark = Robb
+2 Tywin Lannister = Tywin
+3 Catelyn Stark = Catelyn
+3 Theon Graufreud = Theon
+3 Ramsay Bolton = Ramsay
+3 Petyr Baelish = Kleinfinger; Littlefinger
+3 Varys
+3 Brienne von Tarth = Brienne
+3 Sandor Clegane = Der Bluthund; The Hound
+3 Gregor Clegane = Der Berg
+3 Jorah Mormont = Jorah
+3 Samwell Tarly = Sam; Samwell
+3 Stannis Baratheon = Stannis
+3 Robert Baratheon = Robert
+3 Melisandre
+3 Davos Seewert = Davos
+3 Margaery Tyrell = Margaery
+3 Olenna Tyrell = Olenna
+3 Tormund
+3 Ygritte
+3 Gendry
+3 Missandei
+3 Grauer Wurm = Grey Worm
+3 Oberyn Martell = Oberyn
+3 Bronn
+3 Der Nachtkönig = Night King
+3 Viserys Targaryen = Viserys
+3 Jaqen H’ghar = Jaqen
+4 Renly Baratheon = Renly
+4 Rickon Stark = Rickon
+4 Podrick = Pod
+4 Shae
+4 Euron Graufreud = Euron
+4 Yara Graufreud = Yara; Asha
+4 Ellaria Sand = Ellaria
+4 Daario Naharis = Daario
+4 Walder Frey
+4 Roose Bolton
+4 Lysa Arryn
+4 Gilly
+4 Lyanna Mormont
+4 Jeor Mormont
+4 Qyburn
+4 Der Hohe Spatz = Hoher Spatz
+4 Tommen
+4 Myrcella
+4 Talisa
+4 Shireen
+4 Osha
+4 Meera Reed = Meera
+4 Benjen Stark = Benjen

@@ -1,0 +1,33 @@
+@id fil-039
+@text Nenne einen Film mit Jim Carrey
+@typ geschlossen
+
+1 Die Maske = The Mask
+1 Der Grinch
+2 Ace Ventura = Ace Ventura – Ein tierischer Detektiv
+2 Dumm und Dümmer
+2 Die Truman Show
+2 Bruce Allmächtig
+2 Der Dummschwätzer = Liar Liar
+2 Der Ja-Sager = Yes Man
+3 Ace Ventura – Jetzt wird’s wild = Ace Ventura 2
+3 Vergiss mein nicht!
+3 Man on the Moon
+3 Ich, beide & sie
+3 Cable Guy = Cable Guy – Die Nervensäge
+3 Batman Forever
+3 Sonic the Hedgehog = Sonic
+3 Sonic the Hedgehog 2 = Sonic 2
+3 Sonic the Hedgehog 3 = Sonic 3
+3 Lemony Snicket – Rätselhafte Ereignisse = Lemony Snicket
+3 Mr. Poppers Pinguine
+3 Number 23
+3 I Love You Phillip Morris
+3 Dick und Jane
+3 Disneys Eine Weihnachtsgeschichte = Eine Weihnachtsgeschichte
+3 Horton hört ein Hu!
+3 Dumm und Dümmehr = Dumm und Dümmer 2
+3 Kick-Ass 2
+4 The Majestic
+4 Der unglaubliche Burt Wonderstone = Burt Wonderstone
+4 Peggy Sue hat geheiratet

@@ -1,0 +1,35 @@
+@id mus-052
+@text Nenne einen Song von Sarah Connor
+@typ geschlossen
+
+1 From Sarah with Love
+1 Wie schön du bist
+2 Let’s Get Back to Bed – Boy!
+2 Bounce
+2 Vincent
+2 Kommst du mit ihr
+2 Just One Last Dance
+2 Music Is the Key
+2 Living to Love You
+2 He’s Unbelievable
+2 Muttersprache
+3 Skin on Skin
+3 From Zero to Hero
+3 Christmas in My Heart
+3 Sexual Healing
+3 Son of a Preacher Man
+3 Augen auf
+3 Flugzeug aus Papier
+3 Ich wünsch dir
+3 Bye Bye
+3 Love Is Color-Blind
+3 Natural
+3 Unendlich
+4 Keiner ist wie du
+4 Ruiniert
+4 Hallo Leben
+4 Stark
+4 Bedingungslos
+4 Not So Damn Special
+4 Sweet Dreams
+4 One Nite Stand

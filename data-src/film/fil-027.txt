@@ -1,0 +1,45 @@
+@id fil-027
+@text Nenne eine Figur aus „Toy Story“
+@typ geschlossen
+
+1 Woody
+1 Buzz Lightyear = Buzz
+2 Jessie
+2 Mr. Potato Head = Mr. Kartoffelkopf
+2 Rex
+2 Hamm
+2 Slinky
+2 Andy
+2 Porzellinchen = Bo Peep
+2 Bullseye
+2 Lotso
+2 Sid
+3 Mrs. Potato Head
+3 Die Aliens = Little Green Men
+3 Ken
+3 Barbie
+3 Forky
+3 Zurg = Imperator Zurg
+3 Stinky Pete = Der Goldsucher
+3 Al = Al McWhiggin
+3 Bonnie
+3 Big Baby
+3 Duke Caboom
+3 Gabby Gabby
+3 Ducky & Bunny = Ducky; Bunny
+3 Molly
+3 Sarge = Sergeant
+4 Scud
+4 Trixie
+4 Buttercup
+4 Mr. Pricklepants
+4 Dolly
+4 Chunk
+4 Twitch
+4 Wheezy
+4 Lenny
+4 RC
+4 Rocky
+4 Giggle McDimples
+4 Benson
+4 Babyface

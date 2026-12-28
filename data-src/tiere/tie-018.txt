@@ -1,0 +1,62 @@
+@id tie-018
+@text Nenne eine Katzenrasse
+@typ geschlossen
+
+1 Maine Coon
+1 Perser = Perserkatze
+2 Britisch Kurzhaar = Britisch Kurzhaarkatze; BKH
+2 Siam = Siamkatze
+2 Bengal = Bengalkatze
+2 Ragdoll
+2 Sphynx = Nacktkatze
+2 Norwegische Waldkatze
+2 Europäisch Kurzhaar = EKH
+2 Heilige Birma = Birma
+3 Scottish Fold
+3 Russisch Blau
+3 Kartäuser
+3 Sibirische Katze = Sibirer
+3 Abessinier
+3 Savannah
+3 Türkisch Angora = Angora
+3 Türkisch Van
+3 Burma = Burmese
+3 Exotic Shorthair = Exotisch Kurzhaar
+3 Devon Rex
+3 Cornish Rex
+3 Orientalisch Kurzhaar
+3 Britisch Langhaar
+3 Neva Masquerade
+3 Ragamuffin
+3 Selkirk Rex
+3 Somali
+3 Ägyptische Mau = Mau
+3 Manx
+3 Balinese
+3 Munchkin
+3 Toyger
+4 Bombay
+4 Ocicat
+4 Singapura
+4 Tonkinese
+4 American Shorthair = Amerikanisch Kurzhaar
+4 American Curl
+4 Japanese Bobtail
+4 Kurilen-Bobtail
+4 LaPerm
+4 Chausie
+4 Korat
+4 Havana
+4 Nebelung
+4 Snowshoe
+4 Peterbald
+4 Donskoy
+4 Lykoi
+4 Highlander
+4 Pixie-Bob
+4 Thai = Thai-Katze
+4 Burmilla
+4 Cymric
+4 Khao Manee
+4 Serengeti
+4 York Chocolate

@@ -1,0 +1,57 @@
+@id fil-033
+@text Nenne eine Figur aus „Dragon Ball“
+@typ geschlossen
+
+1 Son Goku = Goku
+1 Vegeta
+2 Son Gohan = Gohan
+2 Piccolo
+2 Krillin = Kuririn
+2 Bulma
+2 Freezer = Frieza
+2 Cell
+2 Boo = Majin Boo
+2 Trunks
+2 Son Goten = Goten
+2 Shenlong
+3 Chichi
+3 Muten Roshi = Herr der Schildkröten
+3 Yamchu
+3 Tenshinhan
+3 Chao-Zu
+3 Radditz
+3 Nappa
+3 Mr. Satan = Hercule
+3 C-17
+3 C-18
+3 Beerus
+3 Whis
+3 Meister Kaio = Kaio
+3 Dende
+3 Videl
+3 Pan
+3 Broly
+3 Gotenks
+3 Vegetto
+3 Gogeta
+3 Oolong
+3 Puar
+4 Jiren
+4 Zamasu
+4 Goku Black = Black Goku
+4 Yajirobe
+4 Meister Quitte = Quitte
+4 Mr. Popo = Popo
+4 Gott = Kami
+4 Ginyu = Captain Ginyu
+4 Zarbon
+4 Dodoria
+4 C-16
+4 Dr. Gero
+4 Bardock
+4 Uub
+4 Babidi
+4 Dabura
+4 Kibitoshin = Kaioshin
+4 Mutaito
+4 Red Ribbon = Red Ribbon Armee

@@ -1,0 +1,24 @@
+@id geo-077
+@text Nenne einen Landkreis in Oberbayern
+@typ geschlossen
+
+1 Landkreis München = München
+1 Starnberg
+2 Dachau
+2 Freising
+2 Erding
+2 Ebersberg
+2 Fürstenfeldbruck
+2 Rosenheim
+2 Garmisch-Partenkirchen = Garmisch
+2 Bad Tölz-Wolfratshausen = Bad Tölz; Wolfratshausen
+2 Miesbach
+3 Traunstein
+3 Berchtesgadener Land = Berchtesgaden
+3 Altötting
+3 Mühldorf am Inn = Mühldorf
+3 Landsberg am Lech = Landsberg
+3 Weilheim-Schongau = Weilheim; Schongau
+3 Pfaffenhofen an der Ilm = Pfaffenhofen
+3 Eichstätt
+4 Neuburg-Schrobenhausen = Neuburg; Schrobenhausen

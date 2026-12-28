@@ -1,0 +1,63 @@
+@id mar-029
+@text Nenne einen Smartphone-Hersteller
+@typ geschlossen
+
+1 Apple
+1 Samsung
+2 Xiaomi
+2 Huawei
+2 Google = Pixel
+2 Nokia
+2 Sony
+2 Motorola
+2 OnePlus
+2 LG
+2 Oppo
+2 BlackBerry
+2 HTC
+3 Vivo
+3 Honor
+3 Realme
+3 Nothing
+3 Fairphone
+3 Asus
+3 ZTE
+3 Lenovo
+3 Alcatel
+3 Siemens
+3 Gigaset
+4 Doro
+4 Emporia
+4 Poco
+4 Redmi
+4 Tecno
+4 Infinix
+4 Meizu
+4 Palm
+4 Sony Ericsson = Ericsson
+4 Microsoft = Lumia
+4 Cat = Caterpillar
+4 Ulefone
+4 Doogee
+4 Blackview
+4 Shift = Shiftphone
+4 Wiko
+4 TCL
+4 Sharp
+4 Kyocera
+4 Panasonic
+4 Philips
+4 Benq = BenQ-Siemens
+4 Sagem
+4 Vertu
+4 Essential
+4 iQOO
+4 Nubia
+4 Red Magic
+4 Oukitel
+4 HMD
+4 Crosscall
+4 Volla
+4 Punkt
+4 Light Phone
+4 Teracube

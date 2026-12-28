@@ -1,0 +1,60 @@
+@id wis-012
+@text Nenne ein Schulfach an deutschen Schulen
+@typ geschlossen
+
+1 Mathematik = Mathe
+1 Deutsch
+1 Englisch
+2 Sport
+2 Biologie = Bio
+2 Chemie
+2 Physik
+2 Geschichte
+2 Erdkunde = Geografie; Geographie
+2 Kunst
+2 Musik
+2 Religion = Reli
+2 Ethik
+2 Französisch
+2 Latein
+2 Spanisch
+3 Informatik
+3 Sozialkunde = Politik; Gemeinschaftskunde
+3 Wirtschaft = Wirtschaft und Recht; WiSo
+3 Sachunterricht = HSU; Heimat- und Sachunterricht
+3 Italienisch
+3 Philosophie
+3 Pädagogik
+3 Psychologie
+3 Werken = Technik
+3 Hauswirtschaft
+3 Textiles Gestalten = Textilarbeit; Handarbeit
+3 Darstellendes Spiel = Theater
+3 Griechisch = Altgriechisch
+3 Russisch
+3 Chinesisch
+3 Türkisch
+3 Polnisch
+3 Niederländisch
+3 Astronomie
+3 Naturwissenschaften = NaWi
+3 Arbeitslehre
+3 Seminar = P-Seminar; W-Seminar
+3 Lebenskunde = LER
+3 Medienkunde
+3 Ernährung und Gesundheit = Ernährung
+3 Schwimmen
+3 Kochen
+3 Sexualkunde
+3 Rechtskunde
+3 Gesellschaftslehre = GL
+3 Verbraucherbildung
+3 Natur und Technik = NuT
+3 Geschichte-Sozialkunde-Geografie = GSG
+3 Wahlpflichtfach
+4 Japanisch
+4 Hebräisch
+4 Dänisch
+4 Sorbisch
+4 Plattdeutsch
+4 Glück = Schulfach Glück

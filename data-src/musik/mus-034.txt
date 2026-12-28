@@ -1,0 +1,35 @@
+@id mus-034
+@text Nenne einen Song von Udo Lindenberg
+@typ geschlossen
+
+1 Hinterm Horizont
+1 Sonderzug nach Pankow
+2 Cello
+2 Mädchen aus Ost-Berlin
+2 Stark wie zwei
+2 Ich lieb dich überhaupt nicht mehr
+2 Wozu sind Kriege da?
+2 Ich mach mein Ding
+2 Reeperbahn
+2 Alles klar auf der Andrea Doria = Andrea Doria
+3 Bis ans Ende der Welt
+3 Durch die schweren Zeiten
+3 Odyssee
+3 Candy Jane
+3 Gegen die Strömung
+3 Der Greis ist heiß
+3 Johnny Controletti
+3 Rudi Ratlos
+3 Woddy Woddy Wodka
+3 Bunte Republik Deutschland
+3 Komet
+3 Ein Herz kann man nicht reparieren
+3 Wir ziehen in den Frieden
+4 Kugel im Colt
+4 Interview mit Gott
+4 Mein Body und ich
+4 Plan B
+4 Honky Tonky Show
+4 Daumen im Wind
+4 Riki Masorati
+4 Bodo Ballermann

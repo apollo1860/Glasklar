@@ -1,0 +1,53 @@
+@id wis-014
+@text Nenne einen Muskel des menschlichen Körpers
+@typ geschlossen
+
+1 Bizeps
+1 Trizeps
+2 Bauchmuskel = Sixpack; gerader Bauchmuskel
+2 Herzmuskel = Herz
+2 Wadenmuskel = Wade
+2 Gesäßmuskel = Gluteus; Po-Muskel
+2 Brustmuskel = Pectoralis
+2 Quadrizeps = Oberschenkelmuskel; vierköpfiger Oberschenkelmuskel
+2 Deltamuskel = Deltoideus; Schultermuskel
+2 Trapezmuskel = Trapezius; Kapuzenmuskel
+2 Zwerchfell
+2 Latissimus = Breiter Rückenmuskel
+3 Zungenmuskel = Zunge
+3 Kaumuskel = Masseter
+3 Schließmuskel
+3 Beinbeuger = Hamstrings; Ischiokrurale Muskulatur
+3 Adduktoren
+3 Schienbeinmuskel
+3 Unterarmmuskel = Unterarmbeuger
+3 Rückenstrecker
+3 Schräge Bauchmuskeln = Schräger Bauchmuskel
+3 Kopfnicker = Sternocleidomastoideus
+3 Rautenmuskel = Rhomboideus
+3 Sägemuskel = Serratus
+3 Zwillingswadenmuskel = Gastrocnemius
+3 Schollenmuskel = Soleus
+3 Hüftbeuger = Iliopsoas
+3 Schneidermuskel = Sartorius
+3 Rotatorenmanschette
+3 Augenmuskel
+3 Stirnmuskel
+3 Ringmuskel
+3 Beckenboden = Beckenbodenmuskulatur
+4 Zwischenrippenmuskel
+4 Brachialis
+4 Großer Rundmuskel = Teres major
+4 Kleiner Rundmuskel = Teres minor
+4 Obergrätenmuskel = Supraspinatus
+4 Untergrätenmuskel = Infraspinatus
+4 Unterschulterblattmuskel = Subscapularis
+4 Kleiner Brustmuskel
+3 Lachmuskel
+4 Pyramidalis
+4 Platysma
+4 Steigbügelmuskel
+4 Plantaris
+4 Gracilis
+4 Piriformis
+4 Mittlerer Gesäßmuskel

@@ -1,0 +1,82 @@
+@id wis-015
+@text Nenne ein Märchen der Brüder Grimm
+@typ geschlossen
+
+1 Rotkäppchen
+1 Hänsel und Gretel
+1 Schneewittchen
+2 Aschenputtel
+2 Dornröschen
+2 Rapunzel
+2 Rumpelstilzchen
+2 Frau Holle
+2 Der Froschkönig
+2 Die Bremer Stadtmusikanten
+2 Der Wolf und die sieben jungen Geißlein = Der Wolf und die sieben Geißlein; Sieben Geißlein
+2 Schneeweißchen und Rosenrot
+2 Tischlein deck dich = Tischchen deck dich, Goldesel und Knüppel aus dem Sack
+2 Das tapfere Schneiderlein = Tapferes Schneiderlein
+2 Sterntaler
+3 Der gestiefelte Kater
+3 Die goldene Gans
+3 Hans im Glück
+3 Brüderchen und Schwesterchen
+3 Die zwölf Brüder
+3 Die sechs Schwäne
+3 Die sieben Raben
+3 Allerleirauh
+3 Der süße Brei = Süßer Brei
+3 König Drosselbart
+3 Jorinde und Joringel
+3 Das Waldhaus
+3 Die Gänsemagd
+3 Der Teufel mit den drei goldenen Haaren
+3 Das Wasser des Lebens
+3 Die zertanzten Schuhe
+3 Der Fischer und seine Frau = Vom Fischer und seiner Frau
+3 Das Lumpengesindel
+3 Die Wichtelmänner = Die Heinzelmännchen
+3 Der Hase und der Igel = Hase und Igel
+3 Das Märchen von einem, der auszog, das Fürchten zu lernen = Der auszog, das Fürchten zu lernen
+3 Die kluge Else
+3 Der Eisenhans
+3 Spindel, Weberschiffchen und Nadel
+3 Daumesdick
+3 Die drei Federn
+4 Der Geist im Glas
+4 Die Bienenkönigin
+4 Das singende, springende Löweneckerchen = Löweneckerchen
+4 Die Gänsehirtin am Brunnen
+4 Der Zaunkönig
+4 Die drei Spinnerinnen
+4 Die Rübe
+4 Der Grabhügel
+4 Der Meisterdieb
+4 Die Kristallkugel
+4 Simeliberg
+4 Die drei Brüder
+4 Die vier kunstreichen Brüder
+4 Die Nixe im Teich
+4 Der Trommler
+4 Der Krautesel
+4 Das blaue Licht
+4 Die Alte im Wald
+4 Der Arme und der Reiche
+4 Die Goldkinder
+4 Fundevogel
+4 Frau Trude
+4 Gevatter Tod
+4 Der junge Riese
+4 Der Bärenhäuter
+4 Die weiße Schlange
+4 Strohhalm, Kohle und Bohne
+4 Katz und Maus in Gesellschaft
+4 Marienkind
+4 Der treue Johannes
+4 Das Mädchen ohne Hände
+4 Die drei Männlein im Walde
+4 Der singende Knochen
+4 Der Liebste Roland
+4 Die drei Sprachen
+4 Doktor Allwissend
+4 Hans mein Igel

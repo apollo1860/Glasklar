@@ -1,0 +1,30 @@
+@id geo-070
+@text Nenne die Hauptstadt eines Landes, die mit „B“ beginnt
+@typ geschlossen
+
+1 Berlin
+1 Brüssel
+2 Bern
+2 Budapest
+2 Bukarest
+2 Belgrad
+2 Bangkok
+2 Buenos Aires
+2 Bratislava
+3 Beirut
+3 Bagdad
+3 Bogotá
+3 Brasília
+3 Baku
+3 Beijing = Peking
+4 Bischkek
+4 Bamako
+4 Bangui
+4 Banjul
+4 Bissau
+4 Brazzaville
+4 Bujumbura
+4 Belmopan
+4 Bridgetown
+5 Bandar Seri Begawan
+5 Basseterre

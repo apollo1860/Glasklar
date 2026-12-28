@@ -1,0 +1,40 @@
+@id spo-009
+@text Nenne einen Formel-1-Weltmeister (Fahrer)
+@typ geschlossen
+# Alle Fahrerweltmeister 1950–2025.
+
+1 Michael Schumacher = Schumacher; Schumi
+1 Lewis Hamilton = Hamilton
+2 Sebastian Vettel = Vettel
+2 Max Verstappen = Verstappen
+2 Ayrton Senna = Senna
+2 Niki Lauda = Lauda
+2 Fernando Alonso = Alonso
+3 Nico Rosberg = Rosberg
+3 Kimi Räikkönen = Räikkönen; Raikkonen
+3 Alain Prost = Prost
+3 Mika Häkkinen = Häkkinen; Hakkinen
+3 Jenson Button = Button
+3 Lando Norris = Norris
+3 Juan Manuel Fangio = Fangio
+4 Nigel Mansell = Mansell
+4 Damon Hill
+4 Jacques Villeneuve = Villeneuve
+4 Nelson Piquet = Piquet
+4 Jackie Stewart
+4 Emerson Fittipaldi = Fittipaldi
+4 Jim Clark
+4 Graham Hill
+4 James Hunt = Hunt
+4 Mario Andretti = Andretti
+4 Jochen Rindt = Rindt
+5 Alberto Ascari = Ascari
+5 Giuseppe Farina = Nino Farina; Farina
+5 Mike Hawthorn = Hawthorn
+5 Jack Brabham = Brabham
+5 Phil Hill
+5 John Surtees = Surtees
+5 Denny Hulme = Hulme
+5 Jody Scheckter = Scheckter
+5 Alan Jones
+5 Keke Rosberg

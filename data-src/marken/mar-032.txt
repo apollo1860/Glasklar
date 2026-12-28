@@ -1,0 +1,61 @@
+@id mar-032
+@text Nenne eine Supermarkt- oder Discounterkette in Deutschland
+@typ geschlossen
+
+1 Aldi = Aldi Süd; Aldi Nord
+1 Lidl
+1 Edeka
+1 Rewe
+2 Kaufland
+2 Penny
+2 Netto = Netto Marken-Discount
+2 Norma
+2 Real
+2 Globus
+2 Marktkauf
+2 Tegut
+3 Netto (Scottie) = Netto mit dem Hund; Dansk Supermarked
+3 Famila
+3 Hit
+3 Combi
+3 V-Markt
+3 Feneberg
+3 NP = NP-Markt
+3 Nahkauf
+3 Denns = Denns BioMarkt
+3 Alnatura
+4 Basic
+3 Metro
+4 Selgros
+4 Mix Markt
+3 Kaiser’s = Kaiser’s Tengelmann; Tengelmann
+3 Plus
+4 Wasgau
+4 Cap-Markt = CAP
+4 Diska
+4 Simmel
+4 Konsum
+4 Bio Company
+4 Hieber
+3 E-Center = Edeka Center
+3 Rewe City
+3 Billa
+3 Spar
+4 Bünting
+4 Jibi
+4 K+K
+4 Markant
+4 Sky = Sky Supermarkt
+4 Citti
+4 Frischeparadies
+4 Akzenta
+4 Kupsch
+4 Treff 3000
+4 Rewe Center
+4 Edeka Neukauf = Neukauf
+4 Mere
+3 Picnic
+3 Flink
+4 Getir
+3 Gorillas
+4 Knuspr

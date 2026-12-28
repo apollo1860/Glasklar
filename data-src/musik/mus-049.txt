@@ -1,0 +1,42 @@
+@id mus-049
+@text Nenne einen Song von Ariana Grande
+@typ geschlossen
+
+1 7 Rings
+1 Thank U, Next
+2 Positions
+2 Side to Side
+2 Into You
+2 Break Free
+2 Problem
+2 No Tears Left to Cry
+2 God Is a Woman
+2 Bang Bang
+2 Dangerous Woman
+2 Yes, And?
+2 We Can’t Be Friends
+3 Love Me Harder
+3 One Last Time
+3 Santa Tell Me
+3 The Way
+3 Breathin
+3 Break Up with Your Girlfriend, I’m Bored = Break Up with Your Girlfriend
+3 Stuck with U
+3 34+35
+3 Focus
+3 Twilight Zone
+3 Imagine
+3 Boyfriend
+3 Supernatural
+3 Bloodline
+3 Needy
+3 The Boy Is Mine
+4 Everytime
+4 Moonlight
+4 Baby I
+4 Right There
+4 Almost Is Never Enough
+4 Motive
+4 Pov
+4 Just Like Magic
+4 Eternal Sunshine

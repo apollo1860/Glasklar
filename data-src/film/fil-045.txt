@@ -1,0 +1,39 @@
+@id fil-045
+@text Nenne eine Figur aus „Fluch der Karibik“
+@typ geschlossen
+
+1 Jack Sparrow = Captain Jack Sparrow; Sparrow
+1 Will Turner = Will
+1 Elizabeth Swann = Elizabeth
+2 Barbossa = Hector Barbossa
+2 Davy Jones
+2 Blackbeard = Schwarzbart; Edward Teach
+2 Joshamee Gibbs = Gibbs; Mr. Gibbs
+2 James Norrington = Norrington
+2 Tia Dalma = Calypso
+2 Stiefelriemen-Bill = Bootstrap Bill; Bill Turner
+2 Lord Cutler Beckett = Beckett
+3 Pintel
+3 Ragetti
+3 Angelica
+3 Salazar = Armando Salazar
+3 Henry Turner = Henry
+3 Carina Smyth = Carina
+3 Gouverneur Swann = Weatherby Swann
+3 Jack (der Affe) = Affe Jack
+3 Cotton
+3 Marty
+3 Sao Feng
+3 Philip
+3 Syrena
+3 Captain Teague = Teague
+4 Mullroy
+4 Murtogg
+4 Groves
+4 Gillette
+4 Mercer
+4 Scrum
+4 Maccus
+4 Hadras
+4 Bo’sun
+4 Kraken

@@ -1,0 +1,44 @@
+@id mus-028
+@text Nenne einen Song von Linkin Park
+@typ geschlossen
+
+1 In the End
+1 Numb
+2 Faint
+2 Crawling
+2 What I’ve Done
+2 Breaking the Habit
+2 Somewhere I Belong
+2 One Step Closer
+2 Papercut
+2 Bleed It Out
+2 Heavy
+3 Shadow of the Day
+3 New Divide
+3 Burn It Down
+3 Castle of Glass
+3 Leave Out All the Rest
+3 Given Up
+3 Points of Authority
+3 Waiting for the End
+3 Iridescent
+3 Lost
+3 The Emptiness Machine = Emptiness Machine
+3 Final Masquerade
+3 Lost in the Echo
+3 Powerless
+3 Talking to Myself
+3 Runaway
+3 With You
+4 Pushing Me Away
+4 Easier to Run
+4 From the Inside
+4 Numb/Encore
+4 Heavy Is the Crown
+4 Two Faced
+4 Up from the Bottom
+4 Over Each Other
+4 Guilty All the Same
+4 Roads Untraveled
+4 Hands Held High
+4 Wretches and Kings

@@ -1,0 +1,65 @@
+@id mar-024
+@text Nenne eine Automarke aus Frankreich, Italien oder Großbritannien
+@typ geschlossen
+
+1 Ferrari
+1 Renault
+1 Fiat
+2 Peugeot
+2 Citroën
+2 Lamborghini
+2 Maserati
+2 Alfa Romeo
+2 Rolls-Royce
+2 Bentley
+2 Aston Martin
+2 Jaguar
+2 Land Rover = Range Rover
+2 Mini
+2 McLaren
+2 Bugatti
+3 Lancia
+3 Abarth
+3 Pagani
+3 DS = DS Automobiles
+3 Alpine
+3 Lotus
+3 MG
+3 Rover
+3 Vauxhall
+3 Morgan
+3 Triumph
+3 TVR
+3 Caterham
+3 Austin
+3 Morris
+3 Iveco
+3 De Tomaso
+4 Autobianchi
+4 Innocenti
+3 Simca
+4 Talbot
+4 Matra
+4 Venturi
+4 Panhard
+4 Facel Vega
+4 Ligier
+4 Aixam
+4 Microcar
+4 Noble
+4 Ariel
+4 Bristol
+4 Sunbeam
+4 Hillman
+4 Riley
+4 Wolseley
+4 Austin-Healey
+4 Ginetta
+4 Radical
+4 Lister
+4 Gordon Murray = GMA
+4 Ineos
+4 Bizzarrini
+4 Cizeta
+4 Iso
+4 Mazzanti

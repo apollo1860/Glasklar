@@ -1,0 +1,158 @@
+@id tie-023
+@text Nenne einen in Deutschland heimischen Vogel
+@typ geschlossen
+
+1 Amsel
+1 Spatz = Haussperling; Sperling
+1 Meise = Kohlmeise; Blaumeise
+2 Rotkehlchen
+2 Taube = Stadttaube; Ringeltaube
+2 Krähe = Rabenkrähe; Nebelkrähe
+2 Elster
+2 Specht = Buntspecht; Grünspecht; Schwarzspecht
+2 Storch = Weißstorch
+2 Adler = Steinadler; Seeadler
+2 Mäusebussard = Bussard
+2 Eule = Waldkauz; Uhu; Schleiereule
+2 Schwalbe = Rauchschwalbe; Mehlschwalbe
+2 Fink = Buchfink
+2 Ente = Stockente
+2 Schwan = Höckerschwan
+2 Möwe = Lachmöwe; Silbermöwe
+2 Kuckuck
+2 Star
+2 Falke = Turmfalke; Wanderfalke
+3 Habicht
+3 Sperber
+3 Rotmilan = Milan
+3 Graureiher = Reiher
+3 Kranich
+3 Eisvogel
+3 Gimpel = Dompfaff
+3 Stieglitz = Distelfink
+3 Zaunkönig
+3 Kleiber
+3 Grünfink
+3 Gans = Graugans; Kanadagans
+3 Blässhuhn
+3 Kormoran
+3 Fasan
+3 Rebhuhn
+3 Wachtel
+3 Kiebitz
+3 Lerche = Feldlerche
+3 Nachtigall
+3 Drossel = Singdrossel; Misteldrossel
+3 Wiedehopf
+3 Pirol
+3 Bachstelze
+3 Rabe = Kolkrabe
+3 Dohle
+3 Eichelhäher
+3 Mauersegler
+3 Haubentaucher
+3 Gartenrotschwanz = Rotschwanz; Hausrotschwanz
+3 Austernfischer
+3 Auerhuhn
+3 Birkhuhn
+3 Bienenfresser
+3 Wiesenweihe = Weihe; Rohrweihe
+3 Wespenbussard
+3 Schwarzstorch
+3 Goldammer = Ammer
+4 Girlitz
+4 Zeisig = Erlenzeisig
+4 Hänfling = Bluthänfling
+4 Wintergoldhähnchen = Goldhähnchen
+4 Mönchsgrasmücke = Grasmücke
+4 Zilpzalp
+4 Fitis
+4 Wasseramsel
+4 Gebirgsstelze
+4 Schafstelze
+4 Neuntöter
+4 Raubwürger = Würger
+4 Ziegenmelker
+4 Wendehals
+4 Brachvogel = Großer Brachvogel
+4 Uferschwalbe
+4 Teichhuhn
+4 Rohrdommel
+4 Wachtelkönig
+4 Säbelschnäbler
+4 Seeschwalbe = Flussseeschwalbe
+4 Sturmmöwe
+4 Eiderente
+4 Gänsesäger = Säger
+4 Reiherente
+4 Krickente
+4 Löffelente
+4 Tafelente
+4 Kernbeißer
+4 Saatkrähe
+4 Tannenhäher
+4 Schwanzmeise
+4 Sumpfmeise
+4 Haubenmeise
+4 Tannenmeise
+4 Feldsperling
+4 Heckenbraunelle = Braunelle
+4 Waldbaumläufer = Baumläufer
+4 Trauerschnäpper = Schnäpper; Grauschnäpper
+4 Steinkauz
+4 Waldohreule
+4 Sumpfohreule
+4 Raufußkauz
+4 Sperlingskauz
+4 Baumfalke
+4 Fischadler
+4 Schwarzmilan
+4 Kornweihe
+4 Turteltaube
+4 Hohltaube
+4 Türkentaube
+4 Wiesenpieper = Pieper
+4 Braunkehlchen
+4 Schwarzkehlchen
+4 Steinschmätzer
+4 Blaukehlchen
+4 Sprosser
+4 Feldschwirl = Schwirl
+4 Teichrohrsänger = Rohrsänger
+4 Gelbspötter
+4 Beutelmeise
+4 Bartmeise
+4 Mittelspecht
+4 Kleinspecht
+4 Dreizehenspecht
+4 Weißrückenspecht
+4 Grauspecht
+4 Alpendohle
+4 Alpenschneehuhn = Schneehuhn
+4 Mauerläufer
+4 Bergfink
+4 Birkenzeisig
+4 Fichtenkreuzschnabel = Kreuzschnabel
+4 Zippammer
+4 Rohrammer
+4 Grauammer
+4 Ortolan
+4 Kampfläufer
+4 Rotschenkel
+4 Bekassine
+4 Waldschnepfe = Schnepfe
+4 Flussregenpfeifer = Regenpfeifer
+4 Uferschnepfe
+4 Wasserralle = Ralle
+4 Zwergtaucher
+4 Schwarzhalstaucher
+4 Moorente
+4 Schellente
+4 Mittelsäger
+4 Brandgans
+4 Nilgans
+4 Singschwan
+4 Silberreiher
+4 Löffler
+4 Großtrappe = Trappe
+4 Halsbandsittich = Sittich

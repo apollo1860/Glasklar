@@ -1,0 +1,67 @@
+@id wis-017
+@text Nenne eine Gottheit der römischen Mythologie
+@typ geschlossen
+
+1 Jupiter
+1 Mars
+1 Venus
+2 Neptun
+2 Merkur
+2 Juno
+2 Minerva
+2 Apollo
+2 Diana
+2 Pluto
+2 Saturn
+2 Vulcanus = Vulkan
+2 Bacchus
+2 Amor = Cupido
+2 Ceres
+2 Vesta
+2 Janus
+3 Aurora
+3 Fortuna
+3 Faunus
+3 Victoria
+3 Proserpina
+3 Luna
+4 Sol
+4 Orcus
+4 Bellona
+4 Flora
+4 Pomona
+4 Terra = Tellus
+4 Liber
+4 Quirinus
+4 Silvanus
+4 Lares = Laren
+4 Penaten
+4 Genius
+4 Fides
+4 Concordia
+4 Spes
+4 Pax
+4 Libitina
+4 Nox
+4 Somnus
+4 Mors
+4 Discordia
+4 Fauna
+4 Ops
+4 Vertumnus
+4 Portunus
+4 Robigus
+4 Pales
+4 Lucina
+4 Juventas
+4 Fama
+4 Invidia
+4 Salus
+4 Pietas
+4 Mithras
+4 Sol Invictus
+4 Bona Dea
+4 Dis Pater
+4 Caelus
+4 Hercules = Herkules
+4 Aesculapius = Äskulap

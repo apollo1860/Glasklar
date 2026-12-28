@@ -1,0 +1,40 @@
+@id ess-027
+@text Nenne ein Produkt von Ferrero
+@typ geschlossen
+
+1 Nutella
+1 Kinder Schokolade
+1 Kinder Überraschung = Überraschungsei; Ü-Ei; Kinder Überraschungsei
+2 Kinder Bueno = Bueno
+2 Ferrero Rocher = Rocher
+2 Raffaello
+2 Hanuta
+2 Duplo = Kinder Duplo
+2 Mon Chéri
+2 Milchschnitte = Kinder Milchschnitte
+2 Kinder Riegel
+2 Tic Tac
+2 Kinder Country = Country
+2 Kinder Pingui = Pingui
+2 Kinder Maxi King = Maxi King
+3 Giotto
+3 Yogurette
+3 Kinder Happy Hippo = Happy Hippo
+3 Kinder Joy
+3 Kinder Schoko-Bons = Schoko-Bons
+3 Ferrero Küsschen = Küsschen
+3 Kinder Cards
+3 Pocket Coffee
+3 Rondnoir
+3 Kinder Choco Fresh = Choco Fresh
+3 Kinder Mini Eggs
+3 Kinder Délice
+3 Nutella B-ready = B-ready
+3 Kinder Cerealé = Cerealé
+4 Kinder Brioss
+4 Ferrero Prestige
+4 Ferrero Collection
+4 Nutella Biscuits
+4 Kinder Bueno White = Bueno White
+4 Nutella Ice Cream
+4 Kinder Ice Cream

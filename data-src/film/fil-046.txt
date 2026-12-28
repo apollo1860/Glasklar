@@ -1,0 +1,48 @@
+@id fil-046
+@text Nenne einen Film mit Brad Pitt
+@typ geschlossen
+
+1 Fight Club
+1 Troja
+2 Sieben = Se7en; Seven
+2 Mr. & Mrs. Smith = Mr and Mrs Smith
+2 Ocean’s Eleven
+2 Inglourious Basterds
+2 Once Upon a Time in Hollywood
+2 Der seltsame Fall des Benjamin Button = Benjamin Button
+2 World War Z
+2 Bullet Train
+2 F1 = F1 – Der Film
+2 Ocean’s Twelve
+2 Ocean’s Thirteen
+3 Moneyball
+3 Babylon
+3 Thelma & Louise = Thelma und Louise
+3 Interview mit einem Vampir
+3 Legenden der Leidenschaft
+3 12 Monkeys
+3 Sieben Jahre in Tibet
+3 Rendezvous mit Joe Black = Joe Black
+3 Snatch = Snatch – Schweine und Diamanten
+3 Spy Game
+3 The Mexican
+3 Babel
+3 Burn After Reading
+3 Die Ermordung des Jesse James durch den Feigling Robert Ford = Die Ermordung des Jesse James
+3 Herz aus Stahl = Fury
+3 The Big Short
+3 Allied = Allied – Vertraute Fremde
+3 Ad Astra
+3 The Tree of Life
+3 Wolfs
+3 Megamind
+3 Aus der Mitte entspringt ein Fluss
+3 True Romance
+3 Sleepers
+4 Killing Them Softly
+4 Kalifornia
+4 Johnny Suede
+4 Cool World
+4 Sindbad – Der Herr der sieben Meere = Sindbad
+4 Vertrauter Feind = The Devil’s Own
+4 Deadpool 2

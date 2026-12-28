@@ -1,0 +1,45 @@
+@id mus-021
+@text Nenne einen Song von Coldplay
+@typ geschlossen
+
+1 Viva la Vida
+1 Yellow
+1 Fix You
+2 The Scientist = Scientist
+2 Clocks
+2 Paradise
+2 Hymn for the Weekend
+2 A Sky Full of Stars = Sky Full of Stars
+2 Something Just Like This
+2 Adventure of a Lifetime
+2 My Universe
+3 Speed of Sound
+3 Trouble
+3 In My Place
+3 Every Teardrop Is a Waterfall
+3 Magic
+3 Higher Power
+3 Violet Hill
+3 Lovers in Japan
+3 Talk
+3 Shiver
+3 Charlie Brown
+3 Princess of China
+3 Up&Up = Up and Up
+3 Orphans
+3 feelslikeimfallinginlove
+3 Don’t Panic
+3 Christmas Lights
+3 Strawberry Swing
+4 We Pray
+4 Daddy
+4 Life in Technicolor
+4 Midnight
+4 Everglow
+4 Ink
+4 Atlas
+4 Lost!
+4 Cemeteries of London
+4 Yes
+4 Spies
+4 Swallowed in the Sea

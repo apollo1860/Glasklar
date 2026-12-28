@@ -1,0 +1,40 @@
+@id all-030
+@text Nenne ein Feld auf dem klassischen deutschen Monopoly-Spielbrett
+@typ geschlossen
+
+1 Schlossallee
+1 Badstraße
+1 Los
+2 Parkstraße
+2 Gefängnis = Im Gefängnis; Nur zu Besuch
+2 Frei Parken
+2 Gehe ins Gefängnis = Gehen Sie in das Gefängnis
+2 Turmstraße
+2 Hauptbahnhof
+2 Bahnhofstraße
+2 Opernplatz
+2 Ereignisfeld = Ereigniskarte; Ereignis
+2 Gemeinschaftsfeld = Gemeinschaftskarte; Gemeinschaft
+2 Elektrizitätswerk = E-Werk
+2 Wasserwerk
+2 Einkommensteuer
+2 Zusatzsteuer
+2 Südbahnhof
+2 Westbahnhof
+2 Nordbahnhof
+2 Rathausplatz
+2 Goethestraße
+2 Schillerstraße
+2 Lessingstraße
+2 Museumstraße
+2 Theaterstraße
+2 Hauptstraße
+3 Chausseestraße
+3 Elisenstraße
+3 Poststraße
+3 Seestraße
+3 Hafenstraße
+3 Neue Straße
+3 Münchner Straße
+3 Wiener Straße
+3 Berliner Straße

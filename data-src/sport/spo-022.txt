@@ -1,0 +1,24 @@
+@id spo-022
+@text Nenne einen Verein aus der Premier League der Saison 2025/26
+@typ geschlossen
+
+1 Manchester United = Man United; ManUtd
+1 FC Liverpool = Liverpool
+2 Manchester City = Man City
+2 FC Arsenal = Arsenal
+2 FC Chelsea = Chelsea
+2 Tottenham Hotspur = Tottenham; Spurs
+3 Newcastle United = Newcastle
+3 Aston Villa = Villa
+3 West Ham United = West Ham
+3 FC Everton = Everton
+3 Brighton & Hove Albion = Brighton
+3 Nottingham Forest = Nottingham
+3 Leeds United = Leeds
+3 Crystal Palace = Palace
+3 FC Fulham = Fulham
+3 Wolverhampton Wanderers = Wolverhampton; Wolves
+4 FC Brentford = Brentford
+4 AFC Bournemouth = Bournemouth
+4 FC Burnley = Burnley
+4 AFC Sunderland = Sunderland

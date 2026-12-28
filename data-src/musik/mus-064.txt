@@ -1,0 +1,44 @@
+@id mus-064
+@text Nenne einen Song von Bob Marley
+@typ geschlossen
+
+1 No Woman, No Cry
+1 Buffalo Soldier
+2 Could You Be Loved
+2 Three Little Birds = Don’t Worry About a Thing
+2 One Love = One Love/People Get Ready
+2 Redemption Song
+2 Get Up, Stand Up
+2 Is This Love
+2 Jamming
+2 Iron Lion Zion
+2 I Shot the Sheriff
+2 Stir It Up
+3 Exodus
+3 Sun Is Shining
+3 Waiting in Vain
+3 Natural Mystic
+3 Satisfy My Soul
+3 Africa Unite
+3 Lively Up Yourself
+3 Concrete Jungle
+3 Zimbabwe
+3 War
+3 Trenchtown Rock
+3 Positive Vibration
+3 So Much Trouble in the World
+3 Easy Skanking
+3 Small Axe
+3 Soul Rebel
+3 Kaya
+3 Turn Your Lights Down Low
+3 Punky Reggae Party
+3 Roots, Rock, Reggae
+4 Coming in from the Cold
+4 Duppy Conqueror
+4 Them Belly Full
+4 Rebel Music
+4 Running Away
+4 Rastaman Vibration
+4 Who the Cap Fit
+4 Mr. Brown
