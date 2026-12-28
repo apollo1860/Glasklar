@@ -454,7 +454,9 @@ export function createMultiplayer(ctx) {
     if (M.question?.seq !== qs.seq) return false; // überholt
     M.q = data;
     M.shownSeq = qs.seq;
-    M.submitted = !!M.answered?.[uid()];
+    // Nur lokal merken, ob für DIESE Frage schon abgeschickt wurde: `answered`
+    // kann beim Fragewechsel noch den Stand der vorigen Frage enthalten.
+    M.submitted = submittedSeq() === qs.seq;
     M.timerKey = null;
     played.add(qs.id);
 
@@ -533,9 +535,17 @@ export function createMultiplayer(ctx) {
     $('#game-timer').hidden = !on;
   }
 
+  function submittedSeq() {
+    try { return Number(sessionStorage.getItem(`glasklar:sent:${M.code}`)) || null; } catch { return null; }
+  }
+  function markSubmitted() {
+    M.submitted = true;
+    try { sessionStorage.setItem(`glasklar:sent:${M.code}`, String(M.question?.seq ?? '')); } catch { /* egal */ }
+  }
+
   async function onSubmit(sub) {
     if (M.meta?.phase !== 'frage' || M.submitted) return;
-    M.submitted = true;
+    markSubmitted();
     ctx.answerInput.lock('Warte auf die anderen …');
     try {
       await M.be.update(R(), { [`answers/${uid()}`]: sub, [`answered/${uid()}`]: true });
@@ -552,7 +562,7 @@ export function createMultiplayer(ctx) {
     const sel = ctx.answerInput.currentSelection();
     if (!M.submitted && sel) onSubmit(sel);
     else if (!M.submitted) {
-      M.submitted = true;
+      markSubmitted();
       ctx.answerInput.lock('Zeit abgelaufen – gleich kommt die Auflösung');
     }
     if (isHost()) setTimeout(() => triggerReveal(seq), REVEAL_GRACE_MS);
