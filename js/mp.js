@@ -271,6 +271,13 @@ export function createMultiplayer(ctx) {
     $('#pause-overlay').hidden = !isPaused();
     if (M.meta.phase !== 'reveal') closeQReview();
 
+    // Phase (meta) und Frage kommen über getrennte Listener an und können in
+    // beliebiger Reihenfolge eintreffen. Erst weitermachen, wenn beide zur
+    // selben Frage gehören – sonst würde z. B. die neue Frage kurz als
+    // „Auflösung“ ohne Antworten gezeigt („Zu langsam“) und die Eingabe bliebe zu.
+    if ((M.meta.phase === 'frage' || M.meta.phase === 'reveal')
+      && M.meta.seq != null && M.question?.seq !== M.meta.seq) return;
+
     switch (M.meta.phase) {
       case 'lobby': renderLobby(); break;
       case 'frage': await syncQuestion(); break;
@@ -380,8 +387,10 @@ export function createMultiplayer(ctx) {
     if (!pick) { toast('Keine Fragen in den gewählten Kategorien'); return; }
     roundQ[pick.id] = true;
     const TS = M.be.TS;
+    const seq = (M.question?.seq || 0) + 1;
     const upd = {
       'meta/phase': 'frage',
+      'meta/seq': seq,
       'meta/round': round,
       'meta/qNum': qNum,
       'meta/lastCat': pick.kategorie,
@@ -389,7 +398,7 @@ export function createMultiplayer(ctx) {
       'meta/pausedAt': null,
       'meta/lastActive': TS,
       question: {
-        seq: (M.question?.seq || 0) + 1,
+        seq,
         id: pick.id,
         kategorie: pick.kategorie,
         shownAt: TS,
